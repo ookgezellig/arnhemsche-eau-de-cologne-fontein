@@ -1,0 +1,28 @@
+{
+ "uitleg": "Camera van foto 1 (CUBA_ph103.1a.jpg, 934 beeldpunten breed), berekend uit voetpunten en koppen van de zuiltjes en de komranden. Lengten in mm op modelschaal 1:12.",
+ "plaats": [
+  -257.33,
+  -711.22,
+  149.18
+ ],
+ "rechts": [
+  0.939151,
+  -0.342734,
+  -0.023011
+ ],
+ "boven": [
+  0.000709,
+  -0.065054,
+  0.997881
+ ],
+ "voorwaarts": [
+  0.343504,
+  0.937177,
+  0.060853
+ ],
+ "brandpunt_px": 972.9,
+ "midden_px": [
+  456.0,
+  575.0
+ ]
+}

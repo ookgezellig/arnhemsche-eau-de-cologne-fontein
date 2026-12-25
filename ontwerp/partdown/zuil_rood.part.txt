@@ -1,0 +1,25 @@
+partdown 3
+part "Zuiltje, rode schacht" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 4, infill: 60, multicolor: true, piece: "zuil")
+
+  // De pen onderaan staat 4,7 mm in het platform
+  sketch pen_plan on xy(-4.7 mm) { p = rect(9 mm, 9 mm) }
+  pen = extrude(pen_plan, 5 mm)
+  sketch voet1 on xy { p = rect(14 mm, 14 mm) }
+  sokkel = extrude(voet1, 7 mm)
+  sketch voet2a on xy(6.9 mm) { p = rect(14 mm, 14 mm) }
+  sketch voet2b on xy(9 mm) { p = rect(11 mm, 11 mm) }
+  helling = loft([voet2a, voet2b])
+  sketch voet3 on xy(8.9 mm) { p = rect(11 mm, 11 mm) }
+  blok = extrude(voet3, 6.1 mm)
+  sketch schacht_plan on xy(14.9 mm) { p = circle(d: 7 mm) }
+  schacht = extrude(schacht_plan, 59.2 mm)
+  // Groef voor de gouden spiraal
+  sketch band on xz { p = rect(2 mm, 2.4 mm, center: [3.4 mm, 22 mm]) }
+  spiraal = cut(band, along: helix(pitch: 6.8 mm, turns: 7.2))
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(pen.bottom, at: [0, 0])
+}

@@ -1,0 +1,32 @@
+partdown 3
+part "Leeuwenschaal" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 15, multicolor: true, piece: "schaal")
+
+  sketch schaal_profiel on xz { helft = polygon([[0 mm, 0 mm], [31 mm, 0 mm], [31.5 mm, 1.5 mm], [30.5 mm, 3 mm], [33 mm, 5 mm], [41 mm, 6 mm], [49 mm, 9.4 mm], [53.2 mm, 11 mm], [54.8 mm, 11.6 mm], [54.8 mm, 12.2 mm], [53.8 mm, 12.2 mm], [56.8 mm, 18.8 mm], [57.6 mm, 18.8 mm], [57.6 mm, 21 mm], [58.8 mm, 21.6 mm], [58.8 mm, 24 mm], [0 mm, 24 mm]]) }
+  schaal = revolve(schaal_profiel, axis: y)
+  // Kraallijst langs de rand en een geribbelde band onderaan
+  sketch kraal_vorm on xz(56.6 mm) { p = circle(d: 1.9 mm, center: [0, 19.9 mm]) }
+  kraal = extrude(kraal_vorm, 1.7 mm)
+  kralen = spin(kraal, count: 70, about: z)
+  sketch ribbel_plan on xy(0.2 mm) { p = rect(1.5 mm, 3 mm, center: [0, -31 mm]) }
+  ribbel = extrude(ribbel_plan, 2.8 mm)
+  ribbels = spin(ribbel, count: 48, about: z)
+  // Vakjes voor de drie drakenkoppen
+  sketch draakvak on schaal.top { v = rect(4.3 mm, 4.3 mm, center: [0, -51 mm]) + rect(4.3 mm, 4.3 mm, center: [36.06 mm, -36.06 mm], turn: 45 deg) + rect(4.3 mm, 4.3 mm, center: [-36.06 mm, -36.06 mm], turn: 45 deg) }
+  draakgaten = cut(draakvak, depth: 3.3 mm)
+  // Vier gaatjes voor de pennen op de ruggen van de ridders
+  ruggaten = hole(schaal.bottom, at: [[0.00 mm, 28.00 mm],[26.63 mm, 8.65 mm],[-26.63 mm, 8.65 mm],[0.00 mm, -28.00 mm]], d: 4.5 mm, depth: 2.6 mm)
+  // Gat met klikgroef voor een nopje
+  onder = hole(schaal.bottom, at: [[8 mm, -8 mm], [-8 mm, 8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on schaal.bottom { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, -8 mm], [-8 mm, 8 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(schaal.top, at: [[8 mm, -8 mm], [-8 mm, 8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on schaal.top { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, -8 mm], [-8 mm, 8 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(schaal.top, at: [0, 0])
+}

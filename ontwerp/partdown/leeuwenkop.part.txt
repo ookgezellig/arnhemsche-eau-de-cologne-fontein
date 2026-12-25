@@ -1,0 +1,18 @@
+partdown 3
+part "Leeuwenkop in de groef van het reservoir" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 4, infill: 100, multicolor: true, piece: "reservoir")
+
+  figuur = sculpt([
+    ball([0 mm, -51.6 mm, 21.9 mm], d: [6.2 mm, 4 mm, 6.2 mm], blend: 0.2 mm),
+    raise(ball([0 mm, -51.6 mm, 21.9 mm], d: [7.2 mm, 5 mm, 7.2 mm]), by: 0.4 mm, rough: 1.4 mm, blend: 0.2 mm),
+    ball([0 mm, -53.4 mm, 21.9 mm], d: [4.4 mm, 3.4 mm, 4.4 mm], blend: 0.5 mm),
+    ball([0 mm, -55 mm, 21.2 mm], d: [2.6 mm, 2.4 mm, 2.2 mm], blend: 0.5 mm),
+    ball([1.1 mm, -54.8 mm, 22.7 mm], d: [1.1 mm, 0.8 mm, 0.9 mm], pair: true, blend: 0.2 mm)
+  ], blend: 0.6 mm, detail: 0.25 mm)
+  sketch binnen on xz { p = polygon([[0, 10 mm], [60 mm, 10 mm], [60 mm, 14.21 mm], [51.22 mm, 21.52 mm], [51.22 mm, 24.95 mm], [60 mm, 24.95 mm], [60 mm, 30 mm], [0, 30 mm]]) }
+  vrij = cut(binnen, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

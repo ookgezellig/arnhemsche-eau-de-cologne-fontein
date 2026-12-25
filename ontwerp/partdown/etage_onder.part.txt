@@ -1,0 +1,20 @@
+partdown 3
+part "Etagère, onderste plateau" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 20)
+
+  sketch plateau_profiel on xz { helft = polygon([[0 mm, 0 mm], [44 mm, 0 mm], [46 mm, 1.5 mm], [46 mm, 3 mm], [45 mm, 4 mm], [14 mm, 4 mm], [14 mm, 20 mm], [0 mm, 20 mm]]) }
+  plateau = revolve(plateau_profiel, axis: y)
+  // Gat met klikgroef voor een nopje
+  onder = hole(plateau.bottom, at: [[7 mm, 0 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on plateau.bottom { ring = repeat(circle(d: 5.9 mm), at: [[7 mm, 0 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(plateau.top, at: [[-7 mm, 0 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on plateau.top { ring = repeat(circle(d: 5.9 mm), at: [[-7 mm, 0 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plateau.bottom, at: [0, 0])
+}

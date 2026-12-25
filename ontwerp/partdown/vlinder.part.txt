@@ -1,0 +1,12 @@
+partdown 3
+part "Koppelstuk voor het platform" {
+  material "PETG"
+  color "#2c2c30"
+  made by print(walls: 3, infill: 40)
+
+  sketch plan on xy { p = polygon([[-7 mm, 0], [-10 mm, 10 mm], [10 mm, 10 mm], [7 mm, 0], [10 mm, -10 mm], [-10 mm, -10 mm]]) }
+  plaat = extrude(plan, 4 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plaat.bottom, at: [0, 0])
+}

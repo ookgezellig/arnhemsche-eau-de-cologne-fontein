@@ -1,0 +1,20 @@
+partdown 3
+part "Etagère, voet" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 3, infill: 15)
+
+  sketch voet_profiel on xz { helft = polygon([[0 mm, 0 mm], [19 mm, 0 mm], [19 mm, 2.5 mm], [17 mm, 5 mm], [17 mm, 20 mm], [19 mm, 22.5 mm], [19 mm, 24 mm], [0 mm, 24 mm]]) }
+  voet = revolve(voet_profiel, axis: y)
+  // Gat met klikgroef voor een nopje
+  onder = hole(voet.bottom, at: [[-9 mm, 9 mm], [9 mm, 9 mm], [-9 mm, -9 mm], [9 mm, -9 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on voet.bottom { ring = repeat(circle(d: 5.9 mm), at: [[-9 mm, 9 mm], [9 mm, 9 mm], [-9 mm, -9 mm], [9 mm, -9 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(voet.top, at: [[7 mm, 0 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on voet.top { ring = repeat(circle(d: 5.9 mm), at: [[7 mm, 0 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(voet.bottom, at: [0, 0])
+}

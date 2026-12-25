@@ -1,0 +1,20 @@
+partdown 3
+part "Leeuwenschaal, driehoeken en parels" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 60, multicolor: true, piece: "schaal")
+
+  // Driehoeken en parels om en om, naar de gravure
+  sketch punt_vorm on xz(50 mm) { p = polygon([[-2.2 mm, 12.5 mm], [2.2 mm, 12.5 mm], [0.5 mm, 18.4 mm], [-0.5 mm, 18.4 mm]]) }
+  punt = extrude(punt_vorm, 10 mm)
+  punten = spin(punt, count: 36, about: z)
+  sketch parel_vorm on xz(50 mm) { p = circle(d: 2.8 mm, center: [4.85 mm, 16.8 mm]) }
+  parel = extrude(parel_vorm, 10 mm)
+  parels = spin(parel, count: 36, about: z)
+  sketch binnen on xz { p = polygon([[0, 10 mm], [53.8 mm, 10 mm], [58.8 mm, 21 mm], [0, 21 mm]]) }
+  vrij = cut(binnen, axis: y)
+  sketch buiten on xz { p = polygon([[54.6 mm, 10 mm], [59.6 mm, 21 mm], [70 mm, 21 mm], [70 mm, 10 mm]]) }
+  glad = cut(buiten, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

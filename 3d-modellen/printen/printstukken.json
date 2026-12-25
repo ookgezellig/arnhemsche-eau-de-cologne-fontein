@@ -1,0 +1,532 @@
+[
+ {
+  "naam": "platform",
+  "aantal": 4,
+  "kleuren": [
+   "zwart"
+  ],
+  "maat_mm": [
+   149.9,
+   149.9,
+   8.0
+  ]
+ },
+ {
+  "naam": "vlinder",
+  "aantal": 4,
+  "kleuren": [
+   "zwart"
+  ],
+  "maat_mm": [
+   20.0,
+   20.0,
+   4.0
+  ]
+ },
+ {
+  "naam": "kern",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   48.0,
+   48.0,
+   78.7
+  ]
+ },
+ {
+  "naam": "wandpaneel_arnhemsche",
+  "aantal": 4,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   71.4,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "wandpaneel_eau-de-cologne",
+  "aantal": 4,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   86.9,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "wandpaneel_fabriek",
+  "aantal": 4,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   71.4,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "hoekstijl",
+  "aantal": 4,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   17.9,
+   13.9,
+   83.2
+  ]
+ },
+ {
+  "naam": "toonbankblad",
+  "aantal": 4,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   123.9,
+   123.9,
+   12.0
+  ]
+ },
+ {
+  "naam": "zuiltje",
+  "aantal": 16,
+  "kleuren": [
+   "steenrood",
+   "goud"
+  ],
+  "maat_mm": [
+   14.0,
+   14.0,
+   112.0
+  ]
+ },
+ {
+  "naam": "etagevoet",
+  "aantal": 3,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   38.0,
+   38.0,
+   24.0
+  ]
+ },
+ {
+  "naam": "etage_onder",
+  "aantal": 3,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   92.0,
+   92.0,
+   20.0
+  ]
+ },
+ {
+  "naam": "etage_boven",
+  "aantal": 3,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   85.0,
+   85.0,
+   17.0
+  ]
+ },
+ {
+  "naam": "flessenring_glas_onder",
+  "aantal": 1,
+  "kleuren": [
+   "doorschijnend lichtgroen",
+   "creme"
+  ],
+  "maat_mm": [
+   89.2,
+   89.2,
+   13.8
+  ]
+ },
+ {
+  "naam": "flessenring_glas_boven",
+  "aantal": 1,
+  "kleuren": [
+   "doorschijnend lichtgroen",
+   "creme"
+  ],
+  "maat_mm": [
+   82.4,
+   82.4,
+   13.0
+  ]
+ },
+ {
+  "naam": "kom_linksvoor",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkergroen",
+   "creme"
+  ],
+  "maat_mm": [
+   61.8,
+   61.8,
+   27.0
+  ]
+ },
+ {
+  "naam": "flessenring_slank_onder",
+  "aantal": 2,
+  "kleuren": [
+   "creme",
+   "donkergroen",
+   "steenrood"
+  ],
+  "maat_mm": [
+   89.2,
+   89.2,
+   15.7
+  ]
+ },
+ {
+  "naam": "flessenring_slank_boven",
+  "aantal": 2,
+  "kleuren": [
+   "creme",
+   "steenrood"
+  ],
+  "maat_mm": [
+   82.4,
+   82.4,
+   13.5
+  ]
+ },
+ {
+  "naam": "kom_rechtsvoor",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkergroen",
+   "creme"
+  ],
+  "maat_mm": [
+   61.8,
+   61.8,
+   27.0
+  ]
+ },
+ {
+  "naam": "kom_linksachter",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkergroen",
+   "creme"
+  ],
+  "maat_mm": [
+   61.8,
+   61.8,
+   27.0
+  ]
+ },
+ {
+  "naam": "flessenblad_linksvoor",
+  "aantal": 1,
+  "kleuren": [
+   "doorschijnend lichtgroen",
+   "creme"
+  ],
+  "maat_mm": [
+   121.0,
+   121.0,
+   15.4
+  ]
+ },
+ {
+  "naam": "flessenblad_rechtsvoor",
+  "aantal": 1,
+  "kleuren": [
+   "creme",
+   "doorschijnend lichtgroen",
+   "donkergroen",
+   "steenrood"
+  ],
+  "maat_mm": [
+   121.0,
+   121.0,
+   19.4
+  ]
+ },
+ {
+  "naam": "flessenblad_linksachter",
+  "aantal": 1,
+  "kleuren": [
+   "creme",
+   "doorschijnend lichtgroen",
+   "donkergroen",
+   "steenrood"
+  ],
+  "maat_mm": [
+   121.0,
+   121.0,
+   19.4
+  ]
+ },
+ {
+  "naam": "flessenblad_rechtsachter",
+  "aantal": 1,
+  "kleuren": [
+   "creme",
+   "donkergroen",
+   "steenrood"
+  ],
+  "maat_mm": [
+   121.0,
+   121.0,
+   19.4
+  ]
+ },
+ {
+  "naam": "trommel",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   58.8,
+   58.8,
+   24.0
+  ]
+ },
+ {
+  "naam": "ridderbasis",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   78.4,
+   78.0,
+   26.0
+  ]
+ },
+ {
+  "naam": "schacht",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   40.0,
+   40.0,
+   65.0
+  ]
+ },
+ {
+  "naam": "leeuwenschaal",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   117.6,
+   117.6,
+   24.0
+  ]
+ },
+ {
+  "naam": "wapenkern",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   60.1,
+   54.5,
+   51.0
+  ]
+ },
+ {
+  "naam": "reservoir",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   112.0,
+   112.4,
+   25.0
+  ]
+ },
+ {
+  "naam": "deksel",
+  "aantal": 1,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   111.2,
+   111.2,
+   38.0
+  ]
+ },
+ {
+  "naam": "ridder_midden",
+  "aantal": 1,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   28.7,
+   26.7,
+   72.3
+  ]
+ },
+ {
+  "naam": "ridder_rechts",
+  "aantal": 1,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   26.3,
+   25.3,
+   72.0
+  ]
+ },
+ {
+  "naam": "ridder_links",
+  "aantal": 1,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   25.1,
+   30.3,
+   71.8
+  ]
+ },
+ {
+  "naam": "ridder_achter",
+  "aantal": 1,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   27.1,
+   27.8,
+   72.1
+  ]
+ },
+ {
+  "naam": "wapen_nl",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkerblauw",
+   "steenrood"
+  ],
+  "maat_mm": [
+   58.2,
+   16.8,
+   55.0
+  ]
+ },
+ {
+  "naam": "nopje",
+  "aantal": 45,
+  "kleuren": [
+   "zwart"
+  ],
+  "maat_mm": [
+   5.6,
+   20.0,
+   4.2
+  ]
+ },
+ {
+  "naam": "wapen_vs",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "donkerblauw",
+   "steenrood",
+   "creme"
+  ],
+  "maat_mm": [
+   56.0,
+   13.7,
+   49.1
+  ]
+ },
+ {
+  "naam": "wapen_keulen",
+  "aantal": 1,
+  "kleuren": [
+   "goud",
+   "steenrood",
+   "creme",
+   "zwart"
+  ],
+  "maat_mm": [
+   55.1,
+   13.0,
+   45.0
+  ]
+ },
+ {
+  "naam": "drakenkop",
+  "aantal": 3,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   8.0,
+   11.9,
+   18.8
+  ]
+ },
+ {
+  "naam": "maagd",
+  "aantal": 1,
+  "kleuren": [
+   "goud"
+  ],
+  "maat_mm": [
+   28.2,
+   27.0,
+   97.1
+  ]
+ },
+ {
+  "naam": "dame",
+  "aantal": 1,
+  "kleuren": [
+   "creme"
+  ],
+  "maat_mm": [
+   44.7,
+   54.3,
+   132.2
+  ]
+ }
+]

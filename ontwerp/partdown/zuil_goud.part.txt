@@ -1,0 +1,17 @@
+partdown 3
+part "Zuiltje, gouden spiraal en kapiteel" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 4, infill: 60, multicolor: true, piece: "zuil")
+
+  sketch band on xz { p = rect(1.6 mm, 2.4 mm, center: [3.2 mm, 22 mm]) }
+  spiraal = sweep(band, along: helix(pitch: 6.8 mm, turns: 7.2))
+  // Kapiteel: achtkante kelk met dekplaat
+  sketch kelk1 on xy(74.1 mm) { p = circle(d: 7 mm) }
+  sketch kelk2 on xy(77.6 mm) { p = rect(11 mm, 11 mm, corner: 1 mm) }
+  kelk = loft([kelk1, kelk2])
+  sketch dek_plan on xy(77.5 mm) { p = rect(12 mm, 12 mm, corner: 0.8 mm) }
+  dekplaat = extrude(dek_plan, 1.5 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

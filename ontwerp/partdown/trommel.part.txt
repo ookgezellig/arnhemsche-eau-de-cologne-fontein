@@ -1,0 +1,20 @@
+partdown 3
+part "Middenzuil, trommel" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 3, infill: 15)
+
+  sketch trommel_profiel on xz { helft = polygon([[0 mm, 0 mm], [29.4 mm, 0 mm], [29.4 mm, 24 mm], [0 mm, 24 mm]]) }
+  trommel = revolve(trommel_profiel, axis: y)
+  // Gat met klikgroef voor een nopje
+  onder = hole(trommel.bottom, at: [[6.36 mm, 6.36 mm], [19.09 mm, -6.36 mm], [-6.36 mm, -6.36 mm], [6.36 mm, -19.09 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on trommel.bottom { ring = repeat(circle(d: 5.9 mm), at: [[6.36 mm, 6.36 mm], [19.09 mm, -6.36 mm], [-6.36 mm, -6.36 mm], [6.36 mm, -19.09 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(trommel.top, at: [[8 mm, 8 mm], [-8 mm, -8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on trommel.top { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, 8 mm], [-8 mm, -8 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(trommel.bottom, at: [0, 0])
+}

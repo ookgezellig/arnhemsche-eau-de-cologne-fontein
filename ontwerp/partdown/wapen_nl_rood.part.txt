@@ -1,0 +1,13 @@
+partdown 3
+part "Wapen van Nederland, kroon en spreuk" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 4, infill: 40, multicolor: true, piece: "wapen_nl")
+
+  sketch kap_plan on xz(10.8 mm) { k = polygon([[1.4 mm, 41.76 mm], [8.8 mm, 41.76 mm], [12 mm, 45.0 mm], [11.8 mm, 47.28 mm], [9.4 mm, 49.19 mm], [5 mm, 50.52 mm], [1.4 mm, 50.9 mm]]) + polygon([[-1.4 mm, 50.9 mm], [-5 mm, 50.52 mm], [-9.4 mm, 49.19 mm], [-11.8 mm, 47.28 mm], [-12 mm, 45.0 mm], [-8.8 mm, 41.76 mm], [-1.4 mm, 41.76 mm]]) }
+  kappen = extrude(kap_plan, 0.5 mm)
+  sketch spreuk_plan on xz(13 mm) { t = text("JE MAINTIENDRAI", height: 3.2 mm, font: bold, at: [0, 1.7 mm], align: center) }
+  spreuk = extrude(spreuk_plan, 0.7 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

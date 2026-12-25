@@ -1,0 +1,30 @@
+partdown 3
+part "Wapen van Keulen" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 4, infill: 40, multicolor: true, piece: "wapen_keulen")
+
+  sketch voet_plan on xy { p = rect(52 mm, 12 mm, center: [0, -7 mm], corner: 1 mm) }
+  voet = extrude(voet_plan, 6.4 mm)
+  // Het schild met een dikke rug, die op de wapenkern klikt
+  sketch schild_plan on xz(6 mm) { s = polygon([[-13.99 mm, 40.4 mm], [13.99 mm, 40.4 mm], [13.99 mm, 20.83 mm], [13.64 mm, 17.87 mm], [12.69 mm, 14.9 mm], [10.91 mm, 11.94 mm], [8.42 mm, 9.45 mm], [5.22 mm, 7.67 mm], [1.9 mm, 6.84 mm], [0.0 mm, 6.72 mm], [-1.9 mm, 6.84 mm], [-5.22 mm, 7.67 mm], [-8.42 mm, 9.45 mm], [-10.91 mm, 11.94 mm], [-12.69 mm, 14.9 mm], [-13.64 mm, 17.87 mm], [-13.99 mm, 20.83 mm]]) }
+  schild = extrude(schild_plan, 5.6 mm)
+  sketch rug_plan on xz { r = rect(14 mm, 29 mm, center: [0, 14.6 mm]) }
+  rug = extrude(rug_plan, 7 mm)
+  // Gebogen steunen naast het schild, zoals rechts op de foto te zien is
+  krullen = sculpt([
+    limb([[25 mm, -9 mm, 5 mm], [20 mm, -8 mm, 14 mm], [17.5 mm, -7 mm, 26 mm], [19 mm, -7 mm, 38 mm], [15 mm, -7 mm, 43 mm], [10 mm, -7 mm, 38 mm]], d: [5 mm, 4.4 mm, 4 mm, 4 mm, 4 mm, 4 mm], pair: true),
+    limb([[17.5 mm, -7 mm, 24 mm], [12 mm, -7 mm, 24 mm]], d: 4 mm, pair: true),
+    limb([[21 mm, -8 mm, 12 mm], [12.5 mm, -7 mm, 12.5 mm]], d: 4 mm, pair: true)
+  ], blend: 1 mm, detail: 0.5 mm)
+  sketch kronen_plan on xz(11.5 mm) { k = repeat(polygon([[-2.79 mm, -3.44 mm], [2.79 mm, -3.44 mm], [2.91 mm, -1.42 mm], [3.2 mm, 1.54 mm], [2.67 mm, 1.07 mm], [2.55 mm, 0.12 mm], [1.84 mm, 0.24 mm], [1.84 mm, -0.36 mm], [2.37 mm, -0.59 mm], [2.02 mm, -1.54 mm], [1.54 mm, -1.72 mm], [0.95 mm, -1.42 mm], [0.65 mm, -0.59 mm], [1.25 mm, -0.36 mm], [1.25 mm, 0.24 mm], [0.47 mm, 0.59 mm], [0.55 mm, 1.19 mm], [0.0 mm, 1.9 mm], [-0.55 mm, 1.19 mm], [-0.47 mm, 0.59 mm], [-1.25 mm, 0.24 mm], [-1.25 mm, -0.36 mm], [-0.65 mm, -0.59 mm], [-0.95 mm, -1.42 mm], [-1.54 mm, -1.72 mm], [-2.02 mm, -1.54 mm], [-2.37 mm, -0.59 mm], [-1.84 mm, -0.36 mm], [-1.84 mm, 0.24 mm], [-2.55 mm, 0.12 mm], [-2.67 mm, 1.07 mm], [-3.2 mm, 1.54 mm], [-2.91 mm, -1.42 mm]]), at: [[-8.3 mm, 34.0 mm], [0.0 mm, 34.0 mm], [8.3 mm, 34.0 mm]]) }
+  kronen = extrude(kronen_plan, 1.4 mm)
+  // Liggend klikgat in de rug
+  sketch klikgat_vorm on xz(10.5 mm) { c = circle(d: 5.3 mm, center: [0, 20 mm]) }
+  klikgat = cut(klikgat_vorm, depth: 10.5 mm)
+  sketch klikgat_groef_vorm on xz(8.4 mm) { c = circle(d: 5.9 mm, center: [0, 20 mm]) }
+  klikgat_groef = cut(klikgat_groef_vorm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(voet.bottom, at: [0, 0])
+}

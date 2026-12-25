@@ -1,0 +1,13 @@
+partdown 3
+part "Balustradestang, messing 2 mm" {
+  material "360 brass"
+  color "#c9a24a"
+  bought
+  designation "Messing rondstaf 2 mm x {lengte:mm}, op maat gezaagd"
+
+  param lengte = 266 mm in 200..300 mm "Lengte"
+  sketch plan on yz { p = circle(d: 2 mm) }
+  stang = extrude(plan, lengte, both: true)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

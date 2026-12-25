@@ -1,0 +1,19 @@
+partdown 3
+part "Wandpaneel, groene velden" {
+  material "PETG"
+  color "#2f5d4c"
+  made by print(walls: 3, infill: 20, multicolor: true, piece: "wand")
+
+  param vak: count = 0 in 0..2 "Vak: 0 links, 1 midden, 2 rechts"
+  // Het middenvak is breder, zodat de zuiltjes voor de naden staan
+  let breed = [67.4 mm, 82.9 mm, 67.4 mm][vak]
+  let paneel = breed / 2 - 6 mm
+  let midden = [breed / 4 + 0.5 mm, breed * 3 / 4 - 0.5 mm]
+
+  sketch velden on xz(-3.2 mm) { p = repeat(rect(paneel, 48 mm), at: [[midden[0], 43 mm], [midden[1], 43 mm]]) }
+  veld = extrude(velden, 1.2 mm)
+  sketch fries_plan on xz(-2 mm) { p = rect(breed - 4 mm, 8 mm, center: [breed / 2, 75.5 mm]) }
+  friesveld = extrude(fries_plan, 1.2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

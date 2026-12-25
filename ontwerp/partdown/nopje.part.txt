@@ -1,0 +1,20 @@
+partdown 3
+part "Klikpen (nopje)" {
+  material "PETG"
+  color "#2c2c30"
+  made by print(walls: 3, infill: 100)
+
+  param klikrug = 5.6 mm in 5.3..5.8 mm "Dikte van de klikrug"
+  // De pen, met een rug die in de groef van het gat klikt
+  sketch helft on xz { p = polygon([[0, -10 mm], [1.9 mm, -10 mm], [2.5 mm, -9 mm], [2.5 mm, -8.3 mm], [klikrug / 2, -7.7 mm], [klikrug / 2, -7.1 mm], [2.5 mm, -6.5 mm], [2.5 mm, 6.5 mm], [klikrug / 2, 7.1 mm], [klikrug / 2, 7.7 mm], [2.5 mm, 8.3 mm], [2.5 mm, 9 mm], [1.9 mm, 10 mm], [0, 10 mm]]) }
+  pen = revolve(helft, axis: y)
+  // Twee platte kanten: de pen wordt liggend geprint, dus sterk langs de lagen
+  voorkant_plat = cut(above: xz(2.1 mm))
+  achterkant_plat = cut(below: xz(-2.1 mm))
+  // Sleuven waardoor de vingers kunnen veren
+  sketch sleuf on xz { s = rect(1.2 mm, 9.5 mm, center: [0, 5.75 mm]) + rect(1.2 mm, 9.5 mm, center: [0, -5.75 mm]) }
+  sleuven = cut(sleuf)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, -2.1 mm, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

@@ -1,0 +1,27 @@
+partdown 3
+part "Deksel met tafeltje" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 20)
+
+  sketch deksel_profiel on xz { helft = polygon([[0 mm, 0 mm], [55 mm, 0 mm], [55.6 mm, 0.7 mm], [55.4 mm, 1.8 mm], [52 mm, 4 mm], [42 mm, 9.8 mm], [30 mm, 15.4 mm], [20 mm, 19.2 mm], [17.6 mm, 21 mm], [9 mm, 21 mm], [9 mm, 22.5 mm], [5.8 mm, 25 mm], [5.6 mm, 27.4 mm], [7 mm, 31 mm], [8 mm, 34 mm], [8 mm, 36 mm], [0 mm, 36 mm]]) }
+  deksel = revolve(deksel_profiel, axis: y)
+  sketch poten_plan on xy(20 mm) { p = repeat(rect(4.4 mm, 4.4 mm), at: grid(center: [0, 0], count: [2, 2], step: [22 mm, 22 mm])) }
+  poten = extrude(poten_plan, 15.6 mm)
+  // De poten lopen onderaan iets uit
+  sketch teen_plan on xy(16.4 mm) { p = repeat(rect(5.8 mm, 5.8 mm, corner: 1 mm), at: grid(center: [0, 0], count: [2, 2], step: [22.8 mm, 22.8 mm])) }
+  tenen = extrude(teen_plan, 4.6 mm)
+  sketch blad_plan on xy(35.5 mm) { p = rect(31 mm, 31 mm, corner: 2 mm) }
+  blad = extrude(blad_plan, 2.5 mm)
+  // Gat met klikgroef voor een nopje
+  onder = hole(deksel.bottom, at: [[8 mm, 8 mm], [-8 mm, -8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on deksel.bottom { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, 8 mm], [-8 mm, -8 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(blad.top, at: [[0 mm, 0 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on blad.top { ring = repeat(circle(d: 5.9 mm), at: [[0 mm, 0 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(deksel.bottom, at: [0, 0])
+}

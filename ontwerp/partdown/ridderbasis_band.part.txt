@@ -1,0 +1,11 @@
+partdown 3
+part "Middenzuil, groene band" {
+  material "PETG"
+  color "#2f5d4c"
+  made by print(walls: 3, infill: 30, multicolor: true, piece: "ridderbasis")
+
+  sketch p on xz { q = rect(1 mm, 3.6 mm, center: [32.5 mm, 4.2 mm]) }
+  ring = revolve(p, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

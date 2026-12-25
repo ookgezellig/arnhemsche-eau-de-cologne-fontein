@@ -1,0 +1,34 @@
+partdown 3
+part "Middenzuil, ridderbasis" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 25, multicolor: true, piece: "ridderbasis")
+
+  sketch basis_profiel on xz { helft = polygon([[0 mm, 0 mm], [31 mm, 0 mm], [33 mm, 1.5 mm], [33 mm, 2.4 mm], [32 mm, 2.4 mm], [32 mm, 6 mm], [33 mm, 6 mm], [33 mm, 6.7 mm], [31 mm, 8 mm], [17 mm, 8 mm], [17 mm, 26 mm], [0 mm, 26 mm]]) }
+  basis = revolve(basis_profiel, axis: y)
+  // Vier consoles waar de ridders op staan
+  sketch console_plan on xy(7.9 mm) { p = rect(14 mm, 9 mm, center: [0.0 mm, -24.5 mm], turn: -90 deg) + rect(14 mm, 9 mm, center: [23.3 mm, -7.57 mm], turn: -18 deg) + rect(14 mm, 9 mm, center: [-23.3 mm, -7.57 mm], turn: -162 deg) + rect(14 mm, 9 mm, center: [0.0 mm, 24.5 mm], turn: 90 deg) }
+  consoles = extrude(console_plan, 14.2 mm)
+  // De consoles lopen naar boven breder uit
+  sketch rib_plan on xy(11 mm) { p = rect(15.4 mm, 3 mm, center: [0.0 mm, -25.6 mm], turn: -90 deg) + rect(15.4 mm, 3 mm, center: [24.35 mm, -7.91 mm], turn: -18 deg) + rect(15.4 mm, 3 mm, center: [-24.35 mm, -7.91 mm], turn: -162 deg) + rect(15.4 mm, 3 mm, center: [0.0 mm, 25.6 mm], turn: 90 deg) }
+  ribben = extrude(rib_plan, 11.2 mm)
+  sketch kraag_plan on xy(16 mm) { p = rect(15.4 mm, 10.6 mm, center: [0.0 mm, -25.4 mm], turn: -90 deg) + rect(15.4 mm, 10.6 mm, center: [24.16 mm, -7.85 mm], turn: -18 deg) + rect(15.4 mm, 10.6 mm, center: [-24.16 mm, -7.85 mm], turn: -162 deg) + rect(15.4 mm, 10.6 mm, center: [0.0 mm, 25.4 mm], turn: 90 deg) }
+  kragen = extrude(kraag_plan, 6.2 mm)
+  sketch lijst_plan on xy(19.4 mm) { p = rect(16.2 mm, 12 mm, center: [0.0 mm, -26.4 mm], turn: -90 deg) + rect(16.2 mm, 12 mm, center: [25.11 mm, -8.16 mm], turn: -18 deg) + rect(16.2 mm, 12 mm, center: [-25.11 mm, -8.16 mm], turn: -162 deg) + rect(16.2 mm, 12 mm, center: [0.0 mm, 26.4 mm], turn: 90 deg) }
+  lijsten = extrude(lijst_plan, 2.8 mm)
+  sketch plaat_plan on xy(22 mm) { p = rect(18 mm, 13.5 mm, center: [0.0 mm, -30.0 mm], turn: -90 deg) + rect(18 mm, 13.5 mm, center: [28.53 mm, -9.27 mm], turn: -18 deg) + rect(18 mm, 13.5 mm, center: [-28.53 mm, -9.27 mm], turn: -162 deg) + rect(18 mm, 13.5 mm, center: [0.0 mm, 30.0 mm], turn: 90 deg) }
+  platen = extrude(plaat_plan, 4 mm)
+  sketch vak_plan on xy(26 mm) { p = rect(6.3 mm, 6.3 mm, center: [0.0 mm, -33.0 mm], turn: -90 deg) + rect(6.3 mm, 6.3 mm, center: [31.38 mm, -10.2 mm], turn: -18 deg) + rect(6.3 mm, 6.3 mm, center: [-31.38 mm, -10.2 mm], turn: -162 deg) + rect(6.3 mm, 6.3 mm, center: [0.0 mm, 33.0 mm], turn: 90 deg) }
+  vakken = cut(vak_plan, depth: 3.3 mm)
+  // Gat met klikgroef voor een nopje
+  onder = hole(basis.bottom, at: [[8 mm, -8 mm], [-8 mm, 8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on basis.bottom { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, -8 mm], [-8 mm, 8 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(basis.top, at: [[8 mm, -8 mm], [-8 mm, 8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on basis.top { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, -8 mm], [-8 mm, 8 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(basis.bottom, at: [0, 0])
+}

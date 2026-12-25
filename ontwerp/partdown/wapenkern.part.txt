@@ -1,0 +1,30 @@
+partdown 3
+part "Wapenkern" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 3, infill: 20)
+
+  sketch kern_profiel on xz { helft = polygon([[0 mm, 0 mm], [27 mm, 0 mm], [27 mm, 3 mm], [24 mm, 8 mm], [21 mm, 30 mm], [20.5 mm, 45 mm], [24 mm, 48 mm], [24 mm, 51 mm], [0 mm, 51 mm]]) }
+  kern = revolve(kern_profiel, axis: y)
+  // Drie steunblokken voor de wapenschilden
+  sketch blok_plan on xy(12 mm) { b = spin(rect(25 mm, 14 mm, center: [0, -20.5 mm]), count: 3) }
+  blokken = extrude(blok_plan, 16 mm)
+  // Liggende klikgaten voor de drie wapens
+  sketch zij_vorm on xz(27.5 mm) { c = circle(d: 5.3 mm, center: [0, 20 mm]) }
+  zij = cut(zij_vorm, depth: 10.5 mm)
+  sketch zijgroef_vorm on xz(21.1 mm) { c = circle(d: 5.9 mm, center: [0, 20 mm]) }
+  zijgroef = cut(zijgroef_vorm, depth: 2 mm)
+  zijgaten = spin(zij, count: 3, about: z)
+  zijgroeven = spin(zijgroef, count: 3, about: z)
+  // Gat met klikgroef voor een nopje
+  onder = hole(kern.bottom, at: [[8 mm, 8 mm], [-8 mm, -8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on kern.bottom { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, 8 mm], [-8 mm, -8 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(kern.top, at: [[8 mm, 8 mm], [-8 mm, -8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on kern.top { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, 8 mm], [-8 mm, -8 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(kern.bottom, at: [0, 0])
+}

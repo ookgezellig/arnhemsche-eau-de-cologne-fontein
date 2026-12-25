@@ -1,0 +1,1663 @@
+{
+ "title": "Build it",
+ "about": "Alle delen printen en in elkaar klikken",
+ "show": "build",
+ "format": "4.156",
+ "made": {
+  "stang.part": "saw"
+ },
+ "inputs": [
+  "platform.dik = 8 mm",
+  "262 mm <= stang.lengte <= 270 mm",
+  "5.3 mm <= nopje.klikrug <= 5.8 mm"
+ ],
+ "buy": [
+  {
+   "name": "{material} filament, goudkleurig",
+   "parts": [
+    "wand_goud.part",
+    "opschrift_1.part",
+    "opschrift_2.part",
+    "opschrift_3.part",
+    "blad.part",
+    "zuil_goud.part",
+    "leeuw.part",
+    "etage_onder.part",
+    "etage_boven.part",
+    "kom_goud.part",
+    "ridderbasis.part",
+    "schaal.part",
+    "reservoir.part",
+    "deksel.part",
+    "ridder_links.part",
+    "ridder_midden.part",
+    "ridder_rechts.part",
+    "ridder_achter.part",
+    "drakenkop.part",
+    "maagd.part",
+    "leeuwenkop.part",
+    "wapen_nl_goud.part",
+    "wapen_vs_goud.part",
+    "wapen_keulen_goud.part",
+    "schaal_sier.part",
+    "ridderbasis_sier.part"
+   ],
+   "note": "Ongeveer {parts.mass as mass} in het model. Koop ruimer in: kleurwissels en steunmateriaal kosten extra.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "{material} filament, steenrood",
+   "parts": [
+    "kern.part",
+    "wand_rood.part",
+    "hoekstijl.part",
+    "zuil_rood.part",
+    "etagevoet.part",
+    "trommel.part",
+    "schacht.part",
+    "wapenkern.part",
+    "wapen_nl_rood.part",
+    "wapen_vs_rood.part",
+    "wapen_keulen_rood.part",
+    "blad_rv_rood.part",
+    "blad_la_rood.part",
+    "blad_ra_rood.part",
+    "ring_a_onder_rood.part",
+    "ring_a_boven_rood.part"
+   ],
+   "note": "Ongeveer {parts.mass as mass} in het model. Koop ruimer in: kleurwissels en steunmateriaal kosten extra.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "{material} filament, donkergroen",
+   "parts": [
+    "wand_groen.part",
+    "kom_band.part",
+    "ridderbasis_band.part",
+    "schaal_band.part",
+    "reservoir_band.part",
+    "blad_rv_groen.part",
+    "blad_la_groen.part",
+    "blad_ra_groen.part",
+    "ring_a_onder_groen.part"
+   ],
+   "note": "Ongeveer {parts.mass as mass} in het model. Koop ruimer in: kleurwissels en steunmateriaal kosten extra.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "{material} filament, crème",
+   "parts": [
+    "wapen_vs_creme.part",
+    "wapen_keulen_creme.part",
+    "kom_versiering_vl.part",
+    "kom_versiering_vr.part",
+    "kom_versiering_al.part",
+    "dame.part",
+    "blad_lv_creme.part",
+    "blad_rv_creme.part",
+    "blad_la_creme.part",
+    "blad_ra_creme.part",
+    "ring_a_onder_creme.part",
+    "ring_a_boven_creme.part",
+    "ring_b_onder_creme.part",
+    "ring_b_boven_creme.part"
+   ],
+   "note": "Ongeveer {parts.mass as mass} in het model. Koop ruimer in: kleurwissels en steunmateriaal kosten extra.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "{material} filament, doorschijnend lichtgroen",
+   "parts": [
+    "blad_lv_glas.part",
+    "blad_rv_glas.part",
+    "blad_la_glas.part",
+    "ring_b_onder_glas.part",
+    "ring_b_boven_glas.part"
+   ],
+   "note": "Voor de glazen flesjes: ongeveer {parts.mass as mass}. Doorschijnend filament lijkt het meest op glas, maar gewoon dekkend filament werkt ook.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "{material} filament, zwart",
+   "parts": [
+    "platform.part",
+    "vlinder.part",
+    "nopje.part",
+    "wapen_keulen_zwart.part"
+   ],
+   "note": "Ongeveer {parts.mass as mass} in het model. Koop ruimer in: kleurwissels en steunmateriaal kosten extra.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "{material} filament, donkerblauw",
+   "parts": [
+    "wapen_nl_blauw.part",
+    "wapen_vs_blauw.part"
+   ],
+   "note": "Alleen voor twee wapens: ongeveer {parts.mass as mass}. Een restje is genoeg.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "Messing rondstaf 2 mm, 1 m",
+   "size": [
+    "1000 mm",
+    "2 mm",
+    "2 mm"
+   ],
+   "color": "#c9a24a",
+   "holdable": [
+    "60 mm",
+    0
+   ],
+   "kerf": "1 mm",
+   "pieces": [
+    {
+     "part": "stang.part",
+     "name": "Balustradestang"
+    }
+   ],
+   "step": {
+    "mark": {
+     "title": "Meet de vier stangen af",
+     "note": "Elke stang wordt {stang.lengte as length} lang.\nZet een streepje met een stift.",
+     "do": [
+      {
+       "tool": "ruler",
+       "pen": "marker"
+      }
+     ]
+    },
+    "title": "Zaag de messing stangen",
+    "note": "Klem de staaf vlak naast de streep in de bankschroef.\nZaag rustig met een fijn zaagblad, zodat hij niet buigt.",
+    "do": {
+     "tool": "hacksaw",
+     "in": "vise"
+    }
+   }
+  },
+  {
+   "name": "Secondelijm, gel",
+   "count": 1
+  },
+  {
+   "name": "Schuurpapier korrel 240",
+   "count": 2
+  }
+ ],
+ "tools": [
+  "Liniaal",
+  "IJzerzaag met fijn blad",
+  "Bankschroef",
+  "Fijne vijl",
+  "Boortje van 2 mm in een handhouder",
+  "Kniptang voor steunmateriaal",
+  "Veiligheidsbril"
+ ],
+ "before": [
+  {
+   "title": "Regel een meerkleurenprinter",
+   "note": "Vraag een makerspace of printservice naar PETG in minstens drie kleuren per onderdeel.\nHet bed moet minstens 180 × 180 mm zijn.\nGeef de 3MF mee: daar zitten kleuren en instellingen in."
+  },
+  {
+   "title": "Print eerst één proefklik",
+   "note": "Print één nopje en één etagèrevoet.\nHet nopje moet met duimkracht vastklikken en er met een stevige ruk weer uit komen.\nTe strak of te los? Pas ‘Dikte van de klikrug’ van het nopje aan en print opnieuw. Print daarna pas de rest."
+  }
+ ],
+ "making": [
+  {
+   "parts": [
+    "leeuw.part"
+   ],
+   "inputs": [
+    "method = print"
+   ],
+   "steps": [
+    {
+     "title": "Maak de leeuwenbekken schoon",
+     "note": "Haal het steunmateriaal weg.\nDraai het 2 mm-boortje met de hand door elke bek, tot de messing stang er soepel door schuift.",
+     "do": {
+      "tool": "pin_vise",
+      "on": "bekgat"
+     }
+    }
+   ]
+  },
+  {
+   "parts": [
+    "stang.part"
+   ],
+   "inputs": [
+    "method = Saw"
+   ],
+   "steps": [
+    {
+     "title": "Vijl de uiteinden glad",
+     "note": "Neem de braam weg en rond de randen iets af, dan schuift de stang makkelijk door de bekken.",
+     "do": {
+      "tool": "file",
+      "on": "ends",
+      "in": "vise"
+     }
+    }
+   ]
+  }
+ ],
+ "flexible": [
+  "wand_goud_v1",
+  "wand_groen_v1",
+  "opschrift_v1",
+  "wand_goud_v2",
+  "wand_groen_v2",
+  "opschrift_v2",
+  "wand_goud_v3",
+  "wand_groen_v3",
+  "opschrift_v3",
+  "wand_goud_r1",
+  "wand_groen_r1",
+  "opschrift_r1",
+  "wand_goud_r2",
+  "wand_groen_r2",
+  "opschrift_r2",
+  "wand_goud_r3",
+  "wand_groen_r3",
+  "opschrift_r3",
+  "wand_goud_a1",
+  "wand_groen_a1",
+  "opschrift_a1",
+  "wand_goud_a2",
+  "wand_groen_a2",
+  "opschrift_a2",
+  "wand_goud_a3",
+  "wand_groen_a3",
+  "opschrift_a3",
+  "wand_goud_l1",
+  "wand_groen_l1",
+  "opschrift_l1",
+  "wand_goud_l2",
+  "wand_groen_l2",
+  "opschrift_l2",
+  "wand_goud_l3",
+  "wand_groen_l3",
+  "opschrift_l3",
+  "zuil_goud_v1",
+  "leeuw_v1",
+  "zuil_goud_v2",
+  "leeuw_v2",
+  "zuil_goud_v3",
+  "leeuw_v3",
+  "zuil_goud_v4",
+  "leeuw_v4",
+  "zuil_goud_r1",
+  "leeuw_r1",
+  "zuil_goud_r2",
+  "leeuw_r2",
+  "zuil_goud_r3",
+  "leeuw_r3",
+  "zuil_goud_r4",
+  "leeuw_r4",
+  "zuil_goud_a1",
+  "leeuw_a1",
+  "zuil_goud_a2",
+  "leeuw_a2",
+  "zuil_goud_a3",
+  "leeuw_a3",
+  "zuil_goud_a4",
+  "leeuw_a4",
+  "zuil_goud_l1",
+  "leeuw_l1",
+  "zuil_goud_l2",
+  "leeuw_l2",
+  "zuil_goud_l3",
+  "leeuw_l3",
+  "zuil_goud_l4",
+  "leeuw_l4",
+  "kom_band_vl",
+  "kom_band_vr",
+  "kom_band_al",
+  "ridderbasis_band",
+  "ridderbasis_sier",
+  "schaal_band",
+  "schaal_sier",
+  "kom_versiering_vl",
+  "kom_versiering_vr",
+  "kom_versiering_al",
+  "reservoir_band",
+  "leeuwenkop_1",
+  "leeuwenkop_2",
+  "leeuwenkop_3",
+  "leeuwenkop_4",
+  "leeuwenkop_5",
+  "leeuwenkop_6",
+  "wapen_nl_blauw",
+  "wapen_nl_rood",
+  "wapen_vs_blauw",
+  "wapen_vs_rood",
+  "wapen_vs_creme",
+  "wapen_keulen_rood",
+  "wapen_keulen_creme",
+  "wapen_keulen_zwart",
+  "blad_lv_creme",
+  "blad_rv_glas",
+  "blad_rv_groen",
+  "blad_rv_rood",
+  "blad_la_glas",
+  "blad_la_groen",
+  "blad_la_rood",
+  "blad_ra_groen",
+  "blad_ra_rood",
+  "ring_a_onder_groen_vr",
+  "ring_a_onder_rood_vr",
+  "ring_a_onder_groen_al",
+  "ring_a_onder_rood_al",
+  "ring_a_boven_rood_vr",
+  "ring_a_boven_rood_al",
+  "ring_b_onder_creme_vl",
+  "ring_b_boven_creme_vl"
+ ],
+ "steps": [
+  {
+   "title": "Leg de vier platformdelen ondersteboven",
+   "note": "Leg een vlakke plaat of tafel klaar.\nSchuif de rechte kanten strak tegen elkaar. De afgeschuinde rand komt buiten.",
+   "moves": [
+    {
+     "on": "platform_vl",
+     "up": "-z"
+    },
+    {
+     "add": "platform_vr",
+     "on": "platform_vl",
+     "from": "+x"
+    },
+    {
+     "add": "platform_al",
+     "on": "platform_vl",
+     "from": "+y"
+    },
+    {
+     "add": "platform_ar",
+     "on": "platform_vr",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Koppel de delen met de vlinders",
+   "note": "Doe wat lijm in elke uitsparing.\nDruk de vier vlindervormige koppelstukken erin tot ze vlak liggen.\nLeg er een boek op tot de lijm hard is.",
+   "moves": [
+    {
+     "add": "koppel_vl",
+     "on": "platform_vl",
+     "from": "-z",
+     "by": "press",
+     "glue": true,
+     "with": "hand"
+    },
+    {
+     "add": "koppel_vr",
+     "on": "platform_vr",
+     "from": "-z",
+     "by": "press",
+     "glue": true,
+     "with": "hand"
+    },
+    {
+     "add": "koppel_ar",
+     "on": "platform_ar",
+     "from": "-z",
+     "by": "press",
+     "glue": true,
+     "with": "hand"
+    },
+    {
+     "add": "koppel_al",
+     "on": "platform_al",
+     "from": "-z",
+     "by": "press",
+     "glue": true,
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Draai om en zet de kernkolom vast",
+   "note": "Draai het platform om.\nZet de vier poten van de kolom in de vier gaten in het midden, met een druppel lijm in elk gat.",
+   "moves": [
+    {
+     "add": "kern",
+     "on": "platform_vl",
+     "from": "+z",
+     "up": "+z",
+     "by": "press",
+     "glue": true,
+     "with": "hand"
+    }
+   ],
+   "mark": {
+    "parts": [
+     "kern"
+    ],
+    "on": "platform_vl",
+    "from": "+z"
+   }
+  },
+  {
+   "title": "Zet de vier hoekstijlen in de groef",
+   "note": "De sokkel wijst naar buiten.\nNog niet lijmen: eerst moeten alle wanden passen.",
+   "moves": [
+    {
+     "add": "hoekstijl_vl",
+     "on": "platform_vl",
+     "from": "+z"
+    },
+    {
+     "add": "hoekstijl_vr",
+     "on": "platform_vr",
+     "from": "+z"
+    },
+    {
+     "add": "hoekstijl_ar",
+     "on": "platform_ar",
+     "from": "+z"
+    },
+    {
+     "add": "hoekstijl_al",
+     "on": "platform_al",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Laat de wanden van de voorkant zakken",
+   "note": "Van links naar rechts: ARNHEMSCHE, EAU·DE·COLOGNE, FABRIEK.\nLaat elk paneel van boven in de groef zakken. De lip rechts valt achter het volgende deel.",
+   "moves": [
+    {
+     "add": [
+      "wand_rood_v1",
+      "wand_goud_v1",
+      "wand_groen_v1",
+      "opschrift_v1"
+     ],
+     "on": "platform_vl",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_v2",
+      "wand_goud_v2",
+      "wand_groen_v2",
+      "opschrift_v2"
+     ],
+     "on": "platform_vl",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_v3",
+      "wand_goud_v3",
+      "wand_groen_v3",
+      "opschrift_v3"
+     ],
+     "on": "platform_vr",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Laat de wanden van de rechterkant zakken",
+   "note": "Van links naar rechts: ARNHEMSCHE, EAU·DE·COLOGNE, FABRIEK.\nLaat elk paneel van boven in de groef zakken. De lip rechts valt achter het volgende deel.",
+   "moves": [
+    {
+     "add": [
+      "wand_rood_r1",
+      "wand_goud_r1",
+      "wand_groen_r1",
+      "opschrift_r1"
+     ],
+     "on": "platform_vr",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_r2",
+      "wand_goud_r2",
+      "wand_groen_r2",
+      "opschrift_r2"
+     ],
+     "on": "platform_vr",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_r3",
+      "wand_goud_r3",
+      "wand_groen_r3",
+      "opschrift_r3"
+     ],
+     "on": "platform_ar",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Laat de wanden van de achterkant zakken",
+   "note": "Van links naar rechts: ARNHEMSCHE, EAU·DE·COLOGNE, FABRIEK.\nLaat elk paneel van boven in de groef zakken. De lip rechts valt achter het volgende deel.",
+   "moves": [
+    {
+     "add": [
+      "wand_rood_a1",
+      "wand_goud_a1",
+      "wand_groen_a1",
+      "opschrift_a1"
+     ],
+     "on": "platform_ar",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_a2",
+      "wand_goud_a2",
+      "wand_groen_a2",
+      "opschrift_a2"
+     ],
+     "on": "platform_ar",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_a3",
+      "wand_goud_a3",
+      "wand_groen_a3",
+      "opschrift_a3"
+     ],
+     "on": "platform_al",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Laat de wanden van de linkerkant zakken",
+   "note": "Van links naar rechts: ARNHEMSCHE, EAU·DE·COLOGNE, FABRIEK.\nLaat elk paneel van boven in de groef zakken. De lip rechts valt achter het volgende deel.",
+   "moves": [
+    {
+     "add": [
+      "wand_rood_l1",
+      "wand_goud_l1",
+      "wand_groen_l1",
+      "opschrift_l1"
+     ],
+     "on": "platform_al",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_l2",
+      "wand_goud_l2",
+      "wand_groen_l2",
+      "opschrift_l2"
+     ],
+     "on": "platform_al",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "wand_rood_l3",
+      "wand_goud_l3",
+      "wand_groen_l3",
+      "opschrift_l3"
+     ],
+     "on": "platform_vl",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Lijm de naden aan de binnenkant",
+   "note": "Kijk of alles recht staat en de bovenkanten gelijk liggen.\nZet dan aan de binnenkant een druppel lijm onder en boven op elke naad.",
+   "do": {
+    "tool": "glue",
+    "on": "joints(hoekstijl_vl, wand_rood_v1) + joints(wand_rood_v1, wand_rood_v2) + joints(wand_rood_v2, wand_rood_v3)"
+   }
+  },
+  {
+   "title": "Klik de vier toonbankbladen erop",
+   "note": "Druk eerst vier nopjes half in de kernkolom.\nZet elk blad met de sierrand naar buiten en druk recht omlaag tot je een klik voelt.\nLijm dit niet, dan kun je er later nog in.",
+   "moves": [
+    {
+     "add": "nop_1",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_2",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_3",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_4",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "blad_vl",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "blad_vr",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "blad_ar",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "blad_al",
+     "on": "kern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Zet vier leeuwenzuiltjes aan de voorkant",
+   "note": "Doe een druppel lijm in elk vierkant gat.\nDe leeuwen kijken naar buiten.\nLaat de lijm pas hard worden als de stang erdoor zit.",
+   "moves": [
+    {
+     "add": [
+      "zuil_rood_v1",
+      "zuil_goud_v1",
+      "leeuw_v1"
+     ],
+     "on": "platform_vl",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_v2",
+      "zuil_goud_v2",
+      "leeuw_v2"
+     ],
+     "on": "platform_vl",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_v3",
+      "zuil_goud_v3",
+      "leeuw_v3"
+     ],
+     "on": "platform_vr",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_v4",
+      "zuil_goud_v4",
+      "leeuw_v4"
+     ],
+     "on": "platform_vr",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Schuif de stang door de voorkant",
+   "note": "Schuif de messing stang van opzij door de vier leeuwenbekken, tot hij aan beide kanten evenver uitsteekt.\nZet hem bij de buitenste twee leeuwen vast met een klein druppeltje secondelijm.",
+   "moves": [
+    {
+     "add": "stang_v",
+     "on": "leeuw_v1",
+     "from": "-x"
+    }
+   ]
+  },
+  {
+   "title": "Zet vier leeuwenzuiltjes aan de rechterkant",
+   "note": "Doe een druppel lijm in elk vierkant gat.\nDe leeuwen kijken naar buiten.\nLaat de lijm pas hard worden als de stang erdoor zit.",
+   "moves": [
+    {
+     "add": [
+      "zuil_rood_r1",
+      "zuil_goud_r1",
+      "leeuw_r1"
+     ],
+     "on": "platform_vr",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_r2",
+      "zuil_goud_r2",
+      "leeuw_r2"
+     ],
+     "on": "platform_vr",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_r3",
+      "zuil_goud_r3",
+      "leeuw_r3"
+     ],
+     "on": "platform_ar",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_r4",
+      "zuil_goud_r4",
+      "leeuw_r4"
+     ],
+     "on": "platform_ar",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Schuif de stang door de rechterkant",
+   "note": "Schuif de messing stang van opzij door de vier leeuwenbekken, tot hij aan beide kanten evenver uitsteekt.\nZet hem bij de buitenste twee leeuwen vast met een klein druppeltje secondelijm.",
+   "moves": [
+    {
+     "add": "stang_r",
+     "on": "leeuw_r1",
+     "from": "-y"
+    }
+   ]
+  },
+  {
+   "title": "Zet vier leeuwenzuiltjes aan de achterkant",
+   "note": "Doe een druppel lijm in elk vierkant gat.\nDe leeuwen kijken naar buiten.\nLaat de lijm pas hard worden als de stang erdoor zit.",
+   "moves": [
+    {
+     "add": [
+      "zuil_rood_a1",
+      "zuil_goud_a1",
+      "leeuw_a1"
+     ],
+     "on": "platform_ar",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_a2",
+      "zuil_goud_a2",
+      "leeuw_a2"
+     ],
+     "on": "platform_ar",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_a3",
+      "zuil_goud_a3",
+      "leeuw_a3"
+     ],
+     "on": "platform_al",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_a4",
+      "zuil_goud_a4",
+      "leeuw_a4"
+     ],
+     "on": "platform_al",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Schuif de stang door de achterkant",
+   "note": "Schuif de messing stang van opzij door de vier leeuwenbekken, tot hij aan beide kanten evenver uitsteekt.\nZet hem bij de buitenste twee leeuwen vast met een klein druppeltje secondelijm.",
+   "moves": [
+    {
+     "add": "stang_a",
+     "on": "leeuw_a1",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "Zet vier leeuwenzuiltjes aan de linkerkant",
+   "note": "Doe een druppel lijm in elk vierkant gat.\nDe leeuwen kijken naar buiten.\nLaat de lijm pas hard worden als de stang erdoor zit.",
+   "moves": [
+    {
+     "add": [
+      "zuil_rood_l1",
+      "zuil_goud_l1",
+      "leeuw_l1"
+     ],
+     "on": "platform_al",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_l2",
+      "zuil_goud_l2",
+      "leeuw_l2"
+     ],
+     "on": "platform_al",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_l3",
+      "zuil_goud_l3",
+      "leeuw_l3"
+     ],
+     "on": "platform_vl",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "zuil_rood_l4",
+      "zuil_goud_l4",
+      "leeuw_l4"
+     ],
+     "on": "platform_vl",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Schuif de stang door de linkerkant",
+   "note": "Schuif de messing stang van opzij door de vier leeuwenbekken, tot hij aan beide kanten evenver uitsteekt.\nZet hem bij de buitenste twee leeuwen vast met een klein druppeltje secondelijm.",
+   "moves": [
+    {
+     "add": "stang_l",
+     "on": "leeuw_l1",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Lijm de flessenbladen op de hoeken",
+   "note": "Elk blad heeft zijn eigen plek: de vierkante glazen flesjes linksvoor, de hoge slanke rechtsvoor.\nHet smalste blad gaat naar de hoek bij de middenzuil.\nSchuur de onderkant licht en leg er een dunne rups lijm onder.",
+   "moves": [
+    {
+     "add": [
+      "blad_lv_glas",
+      "blad_lv_creme"
+     ],
+     "on": "blad_vl",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "blad_rv_creme",
+      "blad_rv_glas",
+      "blad_rv_groen",
+      "blad_rv_rood"
+     ],
+     "on": "blad_vr",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "blad_ra_creme",
+      "blad_ra_groen",
+      "blad_ra_rood"
+     ],
+     "on": "blad_ar",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": [
+      "blad_la_creme",
+      "blad_la_glas",
+      "blad_la_groen",
+      "blad_la_rood"
+     ],
+     "on": "blad_al",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Bouw de etagère linksvoor",
+   "note": "Klik de voet met vier nopjes op de toonbank.\nDaarna per laag één nopje: onderste plateau, bovenste plateau, kom.\nLeg de flessenring steeds om de naaf voordat de volgende laag erop gaat.\nElke ring krijgt drie druppels lijm.",
+   "moves": [
+    {
+     "add": "nop_5",
+     "on": "blad_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_6",
+     "on": "blad_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_7",
+     "on": "blad_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_8",
+     "on": "blad_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etagevoet_vl",
+     "on": "blad_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_21",
+     "on": "etagevoet_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etage_onder_vl",
+     "on": "etagevoet_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "ring_b_onder_glas_vl",
+      "ring_b_onder_creme_vl"
+     ],
+     "on": "etage_onder_vl",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "nop_22",
+     "on": "etage_onder_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etage_boven_vl",
+     "on": "etage_onder_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "ring_b_boven_glas_vl",
+      "ring_b_boven_creme_vl"
+     ],
+     "on": "etage_boven_vl",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "nop_23",
+     "on": "etage_boven_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "kom_goud_vl",
+      "kom_band_vl",
+      "kom_versiering_vl"
+     ],
+     "on": "etage_boven_vl",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Bouw de etagère rechtsvoor",
+   "note": "Klik de voet met vier nopjes op de toonbank.\nDaarna per laag één nopje: onderste plateau, bovenste plateau, kom.\nLeg de flessenring steeds om de naaf voordat de volgende laag erop gaat.\nElke ring krijgt drie druppels lijm.",
+   "moves": [
+    {
+     "add": "nop_9",
+     "on": "blad_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_10",
+     "on": "blad_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_11",
+     "on": "blad_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_12",
+     "on": "blad_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etagevoet_vr",
+     "on": "blad_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_24",
+     "on": "etagevoet_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etage_onder_vr",
+     "on": "etagevoet_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "ring_a_onder_creme_vr",
+      "ring_a_onder_groen_vr",
+      "ring_a_onder_rood_vr"
+     ],
+     "on": "etage_onder_vr",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "nop_25",
+     "on": "etage_onder_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etage_boven_vr",
+     "on": "etage_onder_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "ring_a_boven_creme_vr",
+      "ring_a_boven_rood_vr"
+     ],
+     "on": "etage_boven_vr",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "nop_26",
+     "on": "etage_boven_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "kom_goud_vr",
+      "kom_band_vr",
+      "kom_versiering_vr"
+     ],
+     "on": "etage_boven_vr",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Bouw de etagère linksachter",
+   "note": "Klik de voet met vier nopjes op de toonbank.\nDaarna per laag één nopje: onderste plateau, bovenste plateau, kom.\nLeg de flessenring steeds om de naaf voordat de volgende laag erop gaat.\nElke ring krijgt drie druppels lijm.",
+   "moves": [
+    {
+     "add": "nop_13",
+     "on": "blad_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_14",
+     "on": "blad_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_15",
+     "on": "blad_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_16",
+     "on": "blad_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etagevoet_al",
+     "on": "blad_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_27",
+     "on": "etagevoet_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etage_onder_al",
+     "on": "etagevoet_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "ring_a_onder_creme_al",
+      "ring_a_onder_groen_al",
+      "ring_a_onder_rood_al"
+     ],
+     "on": "etage_onder_al",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "nop_28",
+     "on": "etage_onder_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "etage_boven_al",
+     "on": "etage_onder_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "ring_a_boven_creme_al",
+      "ring_a_boven_rood_al"
+     ],
+     "on": "etage_boven_al",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "nop_29",
+     "on": "etage_boven_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "kom_goud_al",
+      "kom_band_al",
+      "kom_versiering_al"
+     ],
+     "on": "etage_boven_al",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Klik de trommel op de toonbank",
+   "note": "Dit is de achterhoek zonder etagère.\nGebruik vier nopjes en druk recht omlaag.",
+   "moves": [
+    {
+     "add": "nop_17",
+     "on": "blad_ar",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_18",
+     "on": "blad_ar",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_19",
+     "on": "blad_ar",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_20",
+     "on": "blad_ar",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "trommel",
+     "on": "blad_ar",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Stapel de ridderbasis en de schacht",
+   "note": "Twee nopjes per laag.\nDe voorkant van de zuil kijkt schuin naar de hoek linksvoor.",
+   "moves": [
+    {
+     "add": "nop_30",
+     "on": "trommel",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_31",
+     "on": "trommel",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "ridderbasis",
+      "ridderbasis_band",
+      "ridderbasis_sier"
+     ],
+     "on": "trommel",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_32",
+     "on": "ridderbasis",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_33",
+     "on": "ridderbasis",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "schacht",
+     "on": "ridderbasis",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Zet de vier ridders op hun voetstukken",
+   "note": "Doe een druppel lijm in elk vierkant vakje.\nDe ridders kijken naar buiten en de pennen op hun ruggen wijzen omhoog.",
+   "moves": [
+    {
+     "add": "ridder_1",
+     "on": "ridderbasis",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "ridder_2",
+     "on": "ridderbasis",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "ridder_3",
+     "on": "ridderbasis",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "ridder_4",
+     "on": "ridderbasis",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Klik de schaal en de wapenkern vast",
+   "note": "Twee nopjes per laag. Doe dit voordat de lijm van de ridders hard is.\nDe pennen op de vier ruggen vallen in de gaatjes onder de schaal.",
+   "moves": [
+    {
+     "add": "nop_34",
+     "on": "schacht",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_35",
+     "on": "schacht",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "schaal",
+      "schaal_band",
+      "schaal_sier"
+     ],
+     "on": "schacht",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_36",
+     "on": "schaal",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_37",
+     "on": "schaal",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "wapenkern",
+     "on": "schaal",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Klik de drie wapens tegen de kern",
+   "note": "Eén liggend nopje per wapen.\nHet Nederlandse wapen komt aan de kant van de hoek linksvoor.",
+   "moves": [
+    {
+     "add": "nop_wapen_nl",
+     "on": "wapenkern",
+     "from": [
+      -1,
+      -1,
+      0
+     ],
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "wapen_nl_goud",
+      "wapen_nl_blauw",
+      "wapen_nl_rood"
+     ],
+     "on": "wapenkern",
+     "from": [
+      -1,
+      -1,
+      0
+     ],
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_wapen_vs",
+     "on": "wapenkern",
+     "from": [
+      0.966,
+      -0.259,
+      0
+     ],
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "wapen_vs_goud",
+      "wapen_vs_blauw",
+      "wapen_vs_rood",
+      "wapen_vs_creme"
+     ],
+     "on": "wapenkern",
+     "from": [
+      0.966,
+      -0.259,
+      0
+     ],
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_wapen_keulen",
+     "on": "wapenkern",
+     "from": [
+      -0.259,
+      0.966,
+      0
+     ],
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "wapen_keulen_goud",
+      "wapen_keulen_rood",
+      "wapen_keulen_creme",
+      "wapen_keulen_zwart"
+     ],
+     "on": "wapenkern",
+     "from": [
+      -0.259,
+      0.966,
+      0
+     ],
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Lijm de drie drakenkoppen op de rand",
+   "note": "Een druppel lijm in elk vakje. Elke bek wijst naar een kom.",
+   "moves": [
+    {
+     "add": "drakenkop_1",
+     "on": "schaal",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "drakenkop_2",
+     "on": "schaal",
+     "from": "+z",
+     "glue": true
+    },
+    {
+     "add": "drakenkop_3",
+     "on": "schaal",
+     "from": "+z",
+     "glue": true
+    }
+   ]
+  },
+  {
+   "title": "Zet het reservoir en het deksel erop",
+   "note": "Twee nopjes onder het reservoir, twee onder het deksel.",
+   "moves": [
+    {
+     "add": "nop_38",
+     "on": "wapenkern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_39",
+     "on": "wapenkern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": [
+      "reservoir",
+      "reservoir_band",
+      "leeuwenkop_1",
+      "leeuwenkop_2",
+      "leeuwenkop_3",
+      "leeuwenkop_4",
+      "leeuwenkop_5",
+      "leeuwenkop_6"
+     ],
+     "on": "wapenkern",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_40",
+     "on": "reservoir",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "nop_41",
+     "on": "reservoir",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "deksel",
+     "on": "reservoir",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Klik de maagd met de spons bovenop",
+   "note": "Eén nopje midden in het tafeltje.\nHaar gezicht kijkt naar de hoek linksvoor. Pak haar bij de rok vast, niet bij de arm.",
+   "moves": [
+    {
+     "add": "nop_42",
+     "on": "deksel",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    },
+    {
+     "add": "maagd",
+     "on": "deksel",
+     "from": "+z",
+     "by": "snap",
+     "with": "hand"
+    }
+   ]
+  },
+  {
+   "title": "Zet de dame naast de fontein",
+   "note": "Zij staat los. Op schaal 1:12 is zij 1,60 m, en zo groot was de echte fontein naast haar.",
+   "moves": [
+    {
+     "add": "dame",
+     "on": "platform_vl",
+     "from": "-x"
+    }
+   ]
+  }
+ ]
+}

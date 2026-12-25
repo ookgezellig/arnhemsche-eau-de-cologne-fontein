@@ -1,0 +1,28 @@
+partdown 3
+part "Leeuw met stang in de bek" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 4, infill: 60, multicolor: true, piece: "zuil")
+
+  // Zittende leeuw, recht omhoog, kijkend naar buiten (-y), zoals op de foto
+  leeuw = sculpt([
+    slab(rect(10.5 mm, 10.5 mm, corner: 1 mm), 1.6 mm, on: xy, round: 0.3 mm, at: [0, 0, 79.7 mm]),
+    limb([[0, 2.2 mm, 83 mm], [0, 1.2 mm, 90 mm], [0, -0.4 mm, 97 mm]], d: [[8.6 mm, 7 mm, 7 mm], [7 mm, 6.4 mm, 6 mm], [5.8 mm, 5.6 mm, 5 mm]]),
+    limb([[2.1 mm, -2.2 mm, 95 mm], [2.2 mm, -3 mm, 88 mm], [2.2 mm, -3.2 mm, 81.4 mm]], d: [3.4 mm, 2.6 mm, 2.5 mm], pair: true, blend: 1 mm),
+    ball([2.3 mm, -4 mm, 81.2 mm], d: [2.8 mm, 3 mm, 1.8 mm], pair: true, blend: 0.6 mm),
+    limb([[3.6 mm, 2.4 mm, 85 mm], [4 mm, -0.6 mm, 83.4 mm], [3.8 mm, -1.6 mm, 81.2 mm]], d: [5 mm, 4 mm, 2.4 mm], pair: true, blend: 1 mm),
+    ball([0, -0.2 mm, 99.5 mm], d: [8 mm, 7 mm, 9 mm]),
+    ball([0, -1.6 mm, 103.2 mm], d: [6.4 mm, 6.6 mm, 6.6 mm], blend: 1 mm),
+    slab(rect(4.8 mm, 5 mm, corner: 1.6 mm), 4.6 mm, on: xy, round: 1 mm, at: [0, -4.2 mm, 102.8 mm], blend: 0.8 mm),
+    limb([[2.2 mm, 0, 105 mm], [2.8 mm, 0.2 mm, 106.4 mm]], d: [2.4 mm, 1.8 mm], pair: true, blend: 0.5 mm),
+    ball([0, 0.4 mm, 99 mm], d: [9.6 mm, 8 mm, 10 mm], blend: 1 mm),
+    raise(ball([0, 0.4 mm, 99 mm], d: [11 mm, 9 mm, 11 mm]), by: 0.35 mm, rough: 1.6 mm, blend: 1 mm)
+  ], blend: 1.6 mm, detail: 0.35 mm)
+  // Doorgang voor de messing stang van 2 mm, tussen de kaken
+  sketch stang_plan on yz { p = circle(d: 2.3 mm, center: [-4 mm, 102.6 mm]) }
+  bekgat = cut(stang_plan)
+  // Vlakke onderkant op het kapiteel
+  onderkant = cut(below: xy(79 mm))
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

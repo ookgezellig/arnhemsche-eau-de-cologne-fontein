@@ -1,0 +1,12 @@
+partdown 3
+part "Opschrift ARNHEMSCHE" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 20, multicolor: true, piece: "wand")
+
+  // Gouden letters op het groene fries; per zijde drie vakken, als op de foto
+  sketch letters on xz(-0.8 mm) { t = text("ARNHEMSCHE", height: 4.6 mm, font: bold, at: [33.7 mm, 73.2 mm], align: center) }
+  opschrift = extrude(letters, 0.8 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,20 @@
+partdown 3
+part "Middenzuil, schacht" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 3, infill: 20)
+
+  sketch schacht_profiel on xz { helft = polygon([[0 mm, 0 mm], [17 mm, 0 mm], [17 mm, 2 mm], [15.5 mm, 4 mm], [15.5 mm, 58 mm], [18 mm, 61 mm], [20 mm, 63.5 mm], [20 mm, 65 mm], [0 mm, 65 mm]]) }
+  schacht = revolve(schacht_profiel, axis: y)
+  // Gat met klikgroef voor een nopje
+  onder = hole(schacht.bottom, at: [[8 mm, 8 mm], [-8 mm, -8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on schacht.bottom { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, 8 mm], [-8 mm, -8 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Gat met klikgroef voor een nopje
+  boven = hole(schacht.top, at: [[8 mm, 8 mm], [-8 mm, -8 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch boven_groef_vorm on schacht.top { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, 8 mm], [-8 mm, -8 mm]]) }
+  boven_groef = cut(boven_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(schacht.bottom, at: [0, 0])
+}

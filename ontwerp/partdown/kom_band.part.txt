@@ -1,0 +1,11 @@
+partdown 3
+part "Kom, groene band" {
+  material "PETG"
+  color "#2f5d4c"
+  made by print(walls: 3, infill: 30, multicolor: true, piece: "kom")
+
+  sketch p on xz { q = polygon([[22.3 mm, 13.6 mm], [22.3 mm, 16 mm], [23.4 mm, 19 mm], [24.9 mm, 21 mm], [25.74 mm, 21 mm], [24.2 mm, 19 mm], [23.1 mm, 16 mm], [23.03 mm, 13.6 mm]]) }
+  ring = revolve(p, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

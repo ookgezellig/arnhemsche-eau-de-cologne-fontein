@@ -1,0 +1,11 @@
+partdown 3
+part "Leeuwenschaal, groene band" {
+  material "PETG"
+  color "#2f5d4c"
+  made by print(walls: 3, infill: 30, multicolor: true, piece: "schaal")
+
+  sketch p on xz { q = polygon([[53.8 mm, 12.2 mm], [54.8 mm, 12.2 mm], [57.8 mm, 18.8 mm], [56.8 mm, 18.8 mm]]) }
+  ring = revolve(p, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,17 @@
+partdown 3
+part "Middenzuil, bogen op de groene band" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 60, multicolor: true, piece: "ridderbasis")
+
+  // Een rij boogjes met een parel, zoals op de foto
+  sketch boog_vorm on xz(32 mm) { p = circle(d: 3.4 mm, center: [0, 4.2 mm]) - circle(d: 1.8 mm, center: [0, 4.2 mm]) }
+  boog = extrude(boog_vorm, 2 mm)
+  bogen = spin(boog, count: 40, about: z)
+  sketch binnen on xz { p = rect(33 mm, 10 mm, center: [16.5 mm, 4 mm]) }
+  vrij = cut(binnen, axis: y)
+  sketch buiten on xz { p = rect(20 mm, 10 mm, center: [43.6 mm, 4 mm]) }
+  glad = cut(buiten, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

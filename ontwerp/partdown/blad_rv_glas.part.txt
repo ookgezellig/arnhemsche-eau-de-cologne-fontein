@@ -1,0 +1,17 @@
+partdown 3
+part "Flessenblad rechtsvoor, buikige en hoge flessen, glas" {
+  material "PETG"
+  color "#9dbfb6"
+  made by print(walls: 3, infill: 40, multicolor: true, piece: "bladrv")
+
+  sketch voet_1_plan on xy(1.4 mm) { r = repeat(circle(d: 3.8 mm), at: [[5.0 mm, -118.4 mm], [11.2 mm, -118.4 mm], [17.4 mm, -118.4 mm], [23.6 mm, -118.4 mm], [6.5 mm, -112.2 mm], [12.7 mm, -112.2 mm], [18.9 mm, -112.2 mm], [25.1 mm, -112.2 mm], [5.0 mm, -106 mm], [11.2 mm, -106 mm], [17.4 mm, -106 mm], [23.6 mm, -106 mm], [6.5 mm, -99.8 mm], [12.7 mm, -99.8 mm], [18.9 mm, -99.8 mm], [25.1 mm, -99.8 mm]]) }
+  voet_1 = extrude(voet_1_plan, 0.3 mm)
+  sketch buik_2_plan on xy(4.71 mm) { r = repeat(circle(d: 5.2 mm), at: [[5.0 mm, -118.4 mm], [11.2 mm, -118.4 mm], [17.4 mm, -118.4 mm], [23.6 mm, -118.4 mm], [6.5 mm, -112.2 mm], [12.7 mm, -112.2 mm], [18.9 mm, -112.2 mm], [25.1 mm, -112.2 mm], [5.0 mm, -106 mm], [11.2 mm, -106 mm], [17.4 mm, -106 mm], [23.6 mm, -106 mm], [6.5 mm, -99.8 mm], [12.7 mm, -99.8 mm], [18.9 mm, -99.8 mm], [25.1 mm, -99.8 mm]]) }
+  buik_2 = extrude(buik_2_plan, 3.31 mm, draft: 14 deg, down: true)
+  sketch schouder_3_plan on xy(4.71 mm) { r = repeat(circle(d: 5.2 mm), at: [[5.0 mm, -118.4 mm], [11.2 mm, -118.4 mm], [17.4 mm, -118.4 mm], [23.6 mm, -118.4 mm], [6.5 mm, -112.2 mm], [12.7 mm, -112.2 mm], [18.9 mm, -112.2 mm], [25.1 mm, -112.2 mm], [5.0 mm, -106 mm], [11.2 mm, -106 mm], [17.4 mm, -106 mm], [23.6 mm, -106 mm], [6.5 mm, -99.8 mm], [12.7 mm, -99.8 mm], [18.9 mm, -99.8 mm], [25.1 mm, -99.8 mm]]) }
+  schouder_3 = extrude(schouder_3_plan, 3.72 mm, draft: 23.27 deg)
+  sketch nek_4_plan on xy(8.13 mm) { r = repeat(circle(d: 1.9 mm), at: [[5.0 mm, -118.4 mm], [11.2 mm, -118.4 mm], [17.4 mm, -118.4 mm], [23.6 mm, -118.4 mm], [6.5 mm, -112.2 mm], [12.7 mm, -112.2 mm], [18.9 mm, -112.2 mm], [25.1 mm, -112.2 mm], [5.0 mm, -106 mm], [11.2 mm, -106 mm], [17.4 mm, -106 mm], [23.6 mm, -106 mm], [6.5 mm, -99.8 mm], [12.7 mm, -99.8 mm], [18.9 mm, -99.8 mm], [25.1 mm, -99.8 mm]]) }
+  nek_4 = extrude(nek_4_plan, 2.28 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

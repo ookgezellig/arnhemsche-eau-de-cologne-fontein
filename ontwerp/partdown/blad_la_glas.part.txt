@@ -1,0 +1,19 @@
+partdown 3
+part "Flessenblad linksachter, vierkante en hoge flessen, glas" {
+  material "PETG"
+  color "#9dbfb6"
+  made by print(walls: 3, infill: 40, multicolor: true, piece: "bladla")
+
+  sketch voet_1_plan on xy(1.4 mm) { r = repeat(rect(7 mm, 7 mm), at: [[-117.6 mm, 5.5 mm], [-117.6 mm, 13.6 mm], [-117.6 mm, 21.7 mm], [-117.6 mm, 29.8 mm], [-117.6 mm, 37.9 mm], [-117.6 mm, 46.0 mm], [-109.5 mm, 5.5 mm], [-109.5 mm, 13.6 mm], [-109.5 mm, 21.7 mm], [-109.5 mm, 29.8 mm], [-109.5 mm, 37.9 mm], [-109.5 mm, 46.0 mm], [-101.4 mm, 5.5 mm], [-101.4 mm, 13.6 mm], [-101.4 mm, 21.7 mm], [-101.4 mm, 29.8 mm], [-101.4 mm, 37.9 mm], [-101.4 mm, 46.0 mm]]) }
+  voet_1 = extrude(voet_1_plan, 0.8 mm)
+  sketch kern_2_plan on xy(2.2 mm) { r = repeat(rect(7 mm, 7 mm), at: [[-117.6 mm, 5.5 mm], [-117.6 mm, 13.6 mm], [-117.6 mm, 21.7 mm], [-117.6 mm, 29.8 mm], [-117.6 mm, 37.9 mm], [-117.6 mm, 46.0 mm], [-109.5 mm, 5.5 mm], [-109.5 mm, 13.6 mm], [-109.5 mm, 21.7 mm], [-109.5 mm, 29.8 mm], [-109.5 mm, 37.9 mm], [-109.5 mm, 46.0 mm], [-101.4 mm, 5.5 mm], [-101.4 mm, 13.6 mm], [-101.4 mm, 21.7 mm], [-101.4 mm, 29.8 mm], [-101.4 mm, 37.9 mm], [-101.4 mm, 46.0 mm]]) - (repeat(rect(0.8 mm, 4.6 mm), at: [[-120.7 mm, 5.5 mm], [-120.7 mm, 13.6 mm], [-120.7 mm, 21.7 mm], [-120.7 mm, 29.8 mm], [-120.7 mm, 37.9 mm], [-120.7 mm, 46.0 mm]])) }
+  kern_2 = extrude(kern_2_plan, 5.54 mm)
+  sketch romp_4_plan on xy(7.74 mm) { r = repeat(rect(7 mm, 7 mm), at: [[-117.6 mm, 5.5 mm], [-117.6 mm, 13.6 mm], [-117.6 mm, 21.7 mm], [-117.6 mm, 29.8 mm], [-117.6 mm, 37.9 mm], [-117.6 mm, 46.0 mm], [-109.5 mm, 5.5 mm], [-109.5 mm, 13.6 mm], [-109.5 mm, 21.7 mm], [-109.5 mm, 29.8 mm], [-109.5 mm, 37.9 mm], [-109.5 mm, 46.0 mm], [-101.4 mm, 5.5 mm], [-101.4 mm, 13.6 mm], [-101.4 mm, 21.7 mm], [-101.4 mm, 29.8 mm], [-101.4 mm, 37.9 mm], [-101.4 mm, 46.0 mm]]) }
+  romp_4 = extrude(romp_4_plan, 1.54 mm)
+  sketch schouder_5_plan on xy(9.28 mm) { r = repeat(rect(7 mm, 7 mm), at: [[-117.6 mm, 5.5 mm], [-117.6 mm, 13.6 mm], [-117.6 mm, 21.7 mm], [-117.6 mm, 29.8 mm], [-117.6 mm, 37.9 mm], [-117.6 mm, 46.0 mm], [-109.5 mm, 5.5 mm], [-109.5 mm, 13.6 mm], [-109.5 mm, 21.7 mm], [-109.5 mm, 29.8 mm], [-109.5 mm, 37.9 mm], [-109.5 mm, 46.0 mm], [-101.4 mm, 5.5 mm], [-101.4 mm, 13.6 mm], [-101.4 mm, 21.7 mm], [-101.4 mm, 29.8 mm], [-101.4 mm, 37.9 mm], [-101.4 mm, 46.0 mm]]) }
+  schouder_5 = extrude(schouder_5_plan, 1.7 mm, draft: 45 deg)
+  sketch nek_6_plan on xy(10.68 mm) { r = repeat(circle(d: 2.8 mm), at: [[-117.6 mm, 5.5 mm], [-117.6 mm, 13.6 mm], [-117.6 mm, 21.7 mm], [-117.6 mm, 29.8 mm], [-117.6 mm, 37.9 mm], [-117.6 mm, 46.0 mm], [-109.5 mm, 5.5 mm], [-109.5 mm, 13.6 mm], [-109.5 mm, 21.7 mm], [-109.5 mm, 29.8 mm], [-109.5 mm, 37.9 mm], [-109.5 mm, 46.0 mm], [-101.4 mm, 5.5 mm], [-101.4 mm, 13.6 mm], [-101.4 mm, 21.7 mm], [-101.4 mm, 29.8 mm], [-101.4 mm, 37.9 mm], [-101.4 mm, 46.0 mm]]) }
+  nek_6 = extrude(nek_6_plan, 2.71 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

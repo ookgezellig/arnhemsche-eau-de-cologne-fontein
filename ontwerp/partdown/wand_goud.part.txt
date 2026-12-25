@@ -1,0 +1,30 @@
+partdown 3
+part "Wandpaneel, goudwerk" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 20, multicolor: true, piece: "wand")
+
+  param vak: count = 0 in 0..2 "Vak: 0 links, 1 midden, 2 rechts"
+  // Het middenvak is breder, zodat de zuiltjes voor de naden staan
+  let breed = [67.4 mm, 82.9 mm, 67.4 mm][vak]
+  let paneel = breed / 2 - 6 mm
+  let midden = [breed / 4 + 0.5 mm, breed * 3 / 4 - 0.5 mm]
+
+  // Briefpanelen met spitse einden, zoals op de kleurtekening
+  let b = paneel / 2 - 1.8 mm
+  sketch vouw_plan on xz(-2 mm) {
+    vouw = path([-b, -21 mm], line([-b * 0.55, -20 mm]), line([-b * 0.5, -17.5 mm]), arc([0, -10 mm], radius: 12 mm, way: ccw), arc([b * 0.5, -17.5 mm], radius: 12 mm, way: ccw), line([b * 0.55, -20 mm]), line([b, -21 mm]), line([b, 21 mm]), line([b * 0.55, 20 mm]), line([b * 0.5, 17.5 mm]), arc([0, 10 mm], radius: 12 mm, way: ccw), arc([-b * 0.5, 17.5 mm], radius: 12 mm, way: ccw), line([-b * 0.55, 20 mm]), line([-b, 21 mm]))
+    p = repeat(vouw, at: [[midden[0], 43 mm], [midden[1], 43 mm]])
+  }
+  vouwen = extrude(vouw_plan, 1 mm)
+  // Opstaande plooien
+  sketch plooi_plan on xz(-1 mm) {
+    p = repeat(rect(1.2 mm, 36 mm, center: [-b * 0.72, 0]) + rect(1.2 mm, 28 mm, center: [-b * 0.3, 0]) + rect(1.2 mm, 28 mm, center: [b * 0.3, 0]) + rect(1.2 mm, 36 mm, center: [b * 0.72, 0]), at: [[midden[0], 43 mm], [midden[1], 43 mm]])
+  }
+  plooien = extrude(plooi_plan, 0.9 mm)
+  // Lijst om elk paneel
+  sketch lijst_plan on xz(-2 mm) { p = repeat(rect(paneel, 48 mm) - rect(paneel - 1.8 mm, 46.2 mm), at: [[midden[0], 43 mm], [midden[1], 43 mm]]) }
+  lijsten = extrude(lijst_plan, 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

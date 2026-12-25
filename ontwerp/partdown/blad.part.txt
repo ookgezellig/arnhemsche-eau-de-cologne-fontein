@@ -1,0 +1,29 @@
+partdown 3
+part "Toonbankblad, kwart" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 3, infill: 20)
+
+  sketch plan on xy { p = rect(123.9 mm, 123.9 mm, center: [-62 mm, -62 mm]) }
+  blad = extrude(plan, 5 mm)
+  // Geprofileerde rand
+  rand = chamfer(edges(blad.bottom, blad.front + blad.left), 2.5 mm)
+  bovenrand = fillet(edges(blad.top, blad.front + blad.left), 0.8 mm)
+  // Ribben die binnen de wanden vallen en het blad stijf maken
+  sketch ribben on xy { r = rect(103 mm, 3 mm, center: [-52.5 mm, -109 mm]) + rect(3 mm, 103 mm, center: [-109 mm, -52.5 mm]) + rect(80 mm, 3 mm, center: [-68 mm, -40 mm]) + rect(3 mm, 80 mm, center: [-40 mm, -68 mm]) }
+  verstijving = extrude(ribben, 7 mm, down: true)
+  // Dikke voeten rond de nopgaten
+  sketch voeten on xy { v = rect(30 mm, 30 mm, center: [-75 mm, -75 mm], corner: 3 mm) + rect(20 mm, 20 mm, center: [-14 mm, -14 mm], corner: 2 mm) }
+  dikte = extrude(voeten, 7 mm, down: true)
+  // Gat met klikgroef voor een nopje
+  nopgaten = hole(blad.top, at: [[-84 mm, -84 mm], [-66 mm, -84 mm], [-84 mm, -66 mm], [-66 mm, -66 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch nopgaten_groef_vorm on blad.top { ring = repeat(circle(d: 5.9 mm), at: [[-84 mm, -84 mm], [-66 mm, -84 mm], [-84 mm, -66 mm], [-66 mm, -66 mm]]) }
+  nopgaten_groef = cut(nopgaten_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // Van onderaf op de kernkolom
+  kerngat = hole(dikte.end.near([-14 mm, -14 mm, -7 mm]), at: [[-14 mm, -14 mm, -7 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch kerngroef_vorm on xy(1.4 mm) { ring = circle(d: 5.9 mm, center: [-14 mm, -14 mm]) }
+  kerngroef = cut(kerngroef_vorm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(blad.top, at: [0, 0])
+}

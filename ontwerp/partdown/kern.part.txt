@@ -1,0 +1,19 @@
+partdown 3
+part "Kernkolom onder de toonbank" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 3, infill: 12)
+
+  sketch plan on xy { p = rect(48 mm, 48 mm, corner: 3 mm) }
+  kolom = extrude(plan, 74 mm)
+  // Vier poten zakken in de vier platformkwarten
+  sketch poten_plan on kolom.bottom { v = repeat(rect(8 mm, 8 mm), at: grid(center: [0, 0], count: [2, 2], step: [28 mm, 28 mm])) }
+  poten = extrude(poten_plan, 4.7 mm)
+  // Gat met klikgroef voor een nopje
+  nopgaten = hole(kolom.top, at: [[-14 mm, -14 mm], [14 mm, -14 mm], [-14 mm, 14 mm], [14 mm, 14 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch nopgaten_groef_vorm on kolom.top { ring = repeat(circle(d: 5.9 mm), at: [[-14 mm, -14 mm], [14 mm, -14 mm], [-14 mm, 14 mm], [14 mm, 14 mm]]) }
+  nopgaten_groef = cut(nopgaten_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(kolom.top, at: [0, 0])
+}

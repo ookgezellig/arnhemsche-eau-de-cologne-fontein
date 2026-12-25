@@ -1,0 +1,23 @@
+partdown 3
+part "Hoekstijl" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 4, infill: 30)
+
+  // Lokale nul: de buitenhoek van de kast; het lichaam loopt naar +x en +y
+  sketch plan on xy(-2.5 mm) { p = rect(9.9 mm, 9.9 mm, center: [4.95 mm, 4.95 mm]) }
+  stijl = extrude(plan, 83.2 mm)
+  sketch plint_a on xy { p = rect(13.9 mm, 13.9 mm, center: [2.95 mm, 2.95 mm]) }
+  plint1 = extrude(plint_a, 10 mm)
+  sketch plint_b on xy(9.9 mm) { p = rect(11.9 mm, 11.9 mm, center: [3.95 mm, 3.95 mm]) }
+  plint2 = extrude(plint_b, 7 mm)
+  // Naad naar de wand rechts (langs +x): lip achter de wand
+  sketch lip_plan on xy(-2.5 mm) { p = rect(5 mm, 3.9 mm, center: [11.4 mm, 6.05 mm]) }
+  lip = extrude(lip_plan, 83.2 mm)
+  // Sponning voor de lip van de andere wand (langs +y)
+  sketch sponning_plan on xy(81 mm) { p = rect(4.3 mm, 4.3 mm, center: [6.15 mm, 8.05 mm]) }
+  sponning = cut(sponning_plan, depth: 90 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(stijl.bottom, at: [0, 0])
+}

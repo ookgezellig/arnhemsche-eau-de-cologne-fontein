@@ -1,0 +1,102 @@
+partdown 3
+part "De maagd met de spons" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 4, infill: 80)
+
+  figuur = sculpt([
+    limb([[3.52 mm, 0.21 mm, 3.52 mm], [1.24 mm, 0.0 mm, 29.01 mm], [0.0 mm, 0.0 mm, 51.8 mm]], d: [[20.1 mm, 16.99 mm, 8.29 mm], [15.13 mm, 13.05 mm, 16.58 mm], [12.64 mm, 10.77 mm, 12.43 mm]], blend: 1.66 mm),
+    limb([[0.83 mm, 0.0 mm, 37.3 mm], [0.21 mm, 0.0 mm, 48.69 mm], [0.0 mm, 0.0 mm, 58.53 mm]], d: [[17.82 mm, 15.13 mm, 8.29 mm], [15.95 mm, 13.47 mm, 14.5 mm], [12.02 mm, 9.95 mm, 8.29 mm]], blend: 1.04 mm),
+    limb([[0.0 mm, 0.0 mm, 58.02 mm], [0.0 mm, -0.83 mm, 64.23 mm], [0.0 mm, 0.0 mm, 68.79 mm]], d: [[11.4 mm, 9.32 mm, 7.25 mm], [13.05 mm, 10.57 mm, 9.32 mm], [14.3 mm, 8.29 mm, 7.25 mm]], blend: 1.24 mm),
+    ball([2.69 mm, -3.73 mm, 64.65 mm], d: [5.18 mm, 4.56 mm, 5.18 mm], blend: 1.45 mm),
+    ball([-2.69 mm, -3.73 mm, 64.65 mm], d: [5.18 mm, 4.56 mm, 5.18 mm], blend: 1.45 mm),
+    limb([[-5.8 mm, -1.45 mm, 59.47 mm], [0.0 mm, -5.18 mm, 59.05 mm], [5.8 mm, -1.45 mm, 59.47 mm]], d: [1.66 mm, 1.66 mm, 1.66 mm], blend: 0.73 mm),
+    limb([[-2.9 mm, -3.52 mm, 43.51 mm], [-3.52 mm, -6.01 mm, 29.01 mm], [-2.9 mm, -5.59 mm, 12.43 mm]], d: [5.8 mm, 4.97 mm, 3.32 mm], blend: 2.49 mm),
+    limb([[0.21 mm, 0.21 mm, 69.83 mm], [0.62 mm, -0.62 mm, 76.25 mm]], d: [5.08 mm, 4.56 mm], blend: 1.24 mm),
+    ball([0.39 mm, -1.48 mm, 81.14 mm], d: [7.25 mm, 8.08 mm, 7.87 mm], blend: 0.62 mm),
+    ball([0.91 mm, -2.06 mm, 78.47 mm], d: [5.8 mm, 5.8 mm, 6.63 mm], blend: 0.93 mm),
+    ball([1.36 mm, -2.69 mm, 75.99 mm], d: [2.9 mm, 2.69 mm, 2.49 mm], blend: 0.83 mm),
+    limb([[-0.58 mm, -5.16 mm, 80.11 mm], [-0.17 mm, -5.5 mm, 78.15 mm]], d: [1.04 mm, 1.4 mm], blend: 0.52 mm),
+    limb([[-2.19 mm, -3.62 mm, 80.04 mm], [-1.16 mm, -4.65 mm, 80.37 mm]], d: [0.93 mm, 0.93 mm], blend: 0.73 mm),
+    limb([[1.43 mm, -4.84 mm, 81.02 mm], [-0.02 mm, -5.03 mm, 80.68 mm]], d: [0.93 mm, 0.93 mm], blend: 0.73 mm),
+    ball([0.6 mm, -4.16 mm, 76.94 mm], d: [1.86 mm, 1.24 mm, 0.93 mm], blend: 0.41 mm),
+    ball([0.46 mm, -0.33 mm, 82.35 mm], d: [8.91 mm, 7.87 mm, 7.87 mm], blend: 0.62 mm),
+    ball([1.91 mm, 1.96 mm, 79.81 mm], d: [7.67 mm, 5.8 mm, 7.67 mm], blend: 1.04 mm),
+    limb([[6.42 mm, 0.21 mm, 69.0 mm], [8.5 mm, 0.31 mm, 75.63 mm], [9.84 mm, 0.31 mm, 81.84 mm], [10.05 mm, 0.21 mm, 85.37 mm], [9.01 mm, -0.1 mm, 88.68 mm], [6.42 mm, -0.52 mm, 92.2 mm], [3.32 mm, -0.93 mm, 95.31 mm]], d: [5.18 mm, 4.56 mm, 4.04 mm, 3.83 mm, 3.63 mm, 3.21 mm, 2.8 mm], blend: 0.83 mm),
+    limb([[6.01 mm, 0.41 mm, 66.72 mm], [7.25 mm, 0.41 mm, 71.48 mm], [8.5 mm, 0.41 mm, 76.66 mm]], d: [[7.25 mm, 8.29 mm, 7.25 mm], [6.84 mm, 7.46 mm, 6.22 mm], [5.59 mm, 6.01 mm, 2.49 mm]], blend: 1.24 mm),
+    limb([[8.7 mm, 0.62 mm, 74.59 mm], [7.67 mm, 0.83 mm, 68.38 mm], [5.39 mm, 0.62 mm, 61.12 mm]], d: [[3.11 mm, 5.18 mm, 4.14 mm], [3.73 mm, 5.8 mm, 5.18 mm], [2.49 mm, 4.77 mm, 4.14 mm]], blend: 1.66 mm),
+    ball([2.28 mm, -1.04 mm, 95.73 mm], d: [4.14 mm, 3.52 mm, 2.69 mm], blend: 0.52 mm),
+    ball([-0.41 mm, -1.24 mm, 94.07 mm], d: [6.22 mm, 5.18 mm, 3.32 mm], blend: 0.41 mm),
+    raise(ball([-0.41 mm, -1.24 mm, 94.07 mm], d: [7.25 mm, 6.22 mm, 4.35 mm]), by: 0.31 mm, rough: 1.24 mm, blend: 0.41 mm),
+    limb([[-0.52 mm, -1.24 mm, 93.65 mm], [-0.73 mm, -1.24 mm, 84.54 mm]], d: [[4.56 mm, 2.07 mm, 2.07 mm], [4.97 mm, 2.49 mm, 2.07 mm]], blend: 0.31 mm),
+    limb([[-1.97 mm, -1.97 mm, 93.45 mm], [-2.18 mm, -2.07 mm, 84.54 mm]], d: [1.35 mm, 1.45 mm], blend: 0.31 mm),
+    limb([[-0.41 mm, -2.28 mm, 93.45 mm], [-0.62 mm, -2.38 mm, 84.54 mm]], d: [1.45 mm, 1.55 mm], blend: 0.31 mm),
+    limb([[1.04 mm, -1.97 mm, 93.45 mm], [0.93 mm, -2.07 mm, 84.54 mm]], d: [1.35 mm, 1.45 mm], blend: 0.31 mm),
+    limb([[-6.42 mm, 0.1 mm, 68.58 mm], [-8.91 mm, -0.21 mm, 64.23 mm], [-9.95 mm, -0.83 mm, 60.5 mm]], d: [5.8 mm, 5.8 mm, 5.18 mm], blend: 1.24 mm),
+    limb([[-9.95 mm, -0.83 mm, 60.5 mm], [-6.63 mm, -4.56 mm, 59.47 mm], [-1.66 mm, -6.84 mm, 59.47 mm]], d: [4.97 mm, 3.94 mm, 2.8 mm], blend: 0.73 mm),
+    ball([-0.83 mm, -7.25 mm, 59.26 mm], d: [3.73 mm, 2.69 mm, 2.9 mm], blend: 0.41 mm),
+    limb([[-9.12 mm, -1.45 mm, 59.67 mm], [-10.15 mm, -1.45 mm, 53.46 mm], [-9.12 mm, -1.66 mm, 47.66 mm]], d: [[5.18 mm, 8.29 mm, 6.22 mm], [4.35 mm, 8.29 mm, 6.22 mm], [2.49 mm, 4.77 mm, 3.11 mm]], blend: 1.04 mm),
+    limb([[-6.22 mm, -4.56 mm, 59.05 mm], [-7.67 mm, -4.77 mm, 53.25 mm], [-8.7 mm, -2.69 mm, 47.66 mm]], d: [[4.14 mm, 3.32 mm, 4.14 mm], [3.52 mm, 3.11 mm, 4.14 mm], [2.07 mm, 2.07 mm, 2.07 mm]], blend: 0.83 mm),
+    limb([[-0.41 mm, -7.04 mm, 58.43 mm], [0.41 mm, -8.29 mm, 47.66 mm], [2.07 mm, -8.29 mm, 35.22 mm]], d: [[4.56 mm, 3.11 mm, 4.14 mm], [4.97 mm, 3.11 mm, 5.18 mm], [2.69 mm, 2.07 mm, 2.49 mm]], blend: 0.52 mm),
+    limb([[-2.69 mm, -6.63 mm, 58.02 mm], [-2.9 mm, -7.87 mm, 47.66 mm], [-2.07 mm, -8.08 mm, 38.33 mm]], d: [[3.11 mm, 2.49 mm, 4.14 mm], [3.32 mm, 2.49 mm, 5.18 mm], [2.07 mm, 1.86 mm, 2.28 mm]], blend: 0.52 mm),
+    limb([[-5.39 mm, -2.69 mm, 68.79 mm], [-0.41 mm, -5.59 mm, 65.27 mm], [5.18 mm, -2.69 mm, 69.0 mm]], d: [1.24 mm, 1.45 mm, 1.24 mm], blend: 0.62 mm),
+    limb([[-6.22 mm, -3.11 mm, 66.72 mm], [-0.83 mm, -6.01 mm, 62.78 mm], [5.59 mm, -3.11 mm, 67.34 mm]], d: [1.24 mm, 1.45 mm, 1.24 mm], blend: 0.62 mm),
+    limb([[-8.29 mm, -2.07 mm, 65.68 mm], [-10.15 mm, -3.11 mm, 59.26 mm], [-5.18 mm, -5.59 mm, 57.19 mm]], d: [1.66 mm, 1.86 mm, 1.24 mm], blend: 0.73 mm),
+    limb([[-9.74 mm, -2.69 mm, 60.71 mm], [-10.57 mm, -4.14 mm, 55.32 mm], [-6.42 mm, -5.8 mm, 54.49 mm]], d: [1.55 mm, 1.86 mm, 1.24 mm], blend: 0.73 mm),
+    ball([5.39 mm, -8.5 mm, 3.0 mm], d: [3.32 mm, 4.77 mm, 2.28 mm], blend: 0.62 mm),
+    ball([-2.49 mm, -7.87 mm, 3.0 mm], d: [3.32 mm, 4.14 mm, 2.28 mm], blend: 0.62 mm),
+    limb([[0.0 mm, 2.69 mm, 66.3 mm], [0.21 mm, 3.32 mm, 49.73 mm], [1.45 mm, 3.11 mm, 29.01 mm], [2.9 mm, 2.69 mm, 4.14 mm]], d: [[13.47 mm, 6.22 mm, 8.29 mm], [15.95 mm, 8.29 mm, 14.5 mm], [17.2 mm, 9.95 mm, 16.58 mm], [19.06 mm, 12.85 mm, 8.29 mm]], blend: 1.66 mm),
+    limb([[-1.09 mm, -4.18 mm, 84.91 mm], [1.57 mm, -4.31 mm, 84.14 mm], [2.83 mm, -3.97 mm, 83.0 mm], [3.93 mm, -3.57 mm, 81.82 mm], [5.21 mm, -3.24 mm, 80.68 mm], [5.28 mm, -2.51 mm, 79.22 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[-0.42 mm, -3.08 mm, 85.86 mm], [1.91 mm, -2.81 mm, 84.37 mm], [3.51 mm, -2.28 mm, 82.67 mm], [5.53 mm, -1.89 mm, 81.09 mm], [6.81 mm, -1.25 mm, 79.31 mm], [6.71 mm, -0.15 mm, 77.15 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[0.05 mm, -1.59 mm, 86.4 mm], [1.98 mm, -1.0 mm, 84.43 mm], [4.27 mm, -0.54 mm, 82.56 mm], [6.55 mm, -0.07 mm, 80.67 mm], [7.25 mm, 0.92 mm, 78.37 mm], [7.46 mm, 2.09 mm, 75.94 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[0.33 mm, 0.19 mm, 86.27 mm], [2.13 mm, 0.63 mm, 84.53 mm], [4.61 mm, 0.85 mm, 82.97 mm], [6.18 mm, 1.38 mm, 81.17 mm], [6.27 mm, 2.4 mm, 78.97 mm], [6.72 mm, 3.3 mm, 76.88 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[-1.84 mm, -3.92 mm, 84.71 mm], [-3.4 mm, -2.62 mm, 82.82 mm], [-3.54 mm, -1.8 mm, 81.29 mm], [-3.53 mm, -1.05 mm, 79.81 mm], [-3.72 mm, -0.22 mm, 78.29 mm], [-2.68 mm, 0.2 mm, 77.09 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[-2.1 mm, -2.52 mm, 85.42 mm], [-2.87 mm, -1.18 mm, 83.09 mm], [-2.89 mm, -0.1 mm, 80.95 mm], [-3.35 mm, 1.12 mm, 78.7 mm], [-3.05 mm, 2.09 mm, 76.66 mm], [-1.38 mm, 2.6 mm, 74.99 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[-1.82 mm, -0.95 mm, 85.91 mm], [-1.92 mm, 0.32 mm, 83.39 mm], [-2.37 mm, 1.71 mm, 80.78 mm], [-2.81 mm, 3.1 mm, 78.17 mm], [-1.68 mm, 3.96 mm, 75.98 mm], [-0.06 mm, 4.64 mm, 73.92 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[-0.93 mm, 0.61 mm, 85.93 mm], [-1.13 mm, 1.74 mm, 83.66 mm], [-2.0 mm, 3.1 mm, 81.2 mm], [-1.96 mm, 4.13 mm, 79.0 mm], [-0.44 mm, 4.68 mm, 77.18 mm], [0.71 mm, 5.35 mm, 75.27 mm]], d: [1.97 mm, 2.28 mm, 2.38 mm, 2.38 mm, 2.18 mm, 1.55 mm], blend: 0.36 mm),
+    limb([[-0.07 mm, 5.19 mm, 76.99 mm], [-2.72 mm, 3.73 mm, 72.93 mm], [-2.65 mm, 4.56 mm, 69.0 mm], [-1.84 mm, 4.35 mm, 65.68 mm]], d: [2.69 mm, 2.69 mm, 2.38 mm, 1.35 mm], blend: 0.36 mm),
+    limb([[2.02 mm, 4.49 mm, 77.54 mm], [-0.56 mm, 3.73 mm, 72.93 mm], [-0.6 mm, 4.56 mm, 69.0 mm], [-0.25 mm, 4.35 mm, 65.68 mm]], d: [2.69 mm, 2.69 mm, 2.38 mm, 1.35 mm], blend: 0.36 mm),
+    limb([[4.3 mm, 3.71 mm, 78.16 mm], [1.8 mm, 3.73 mm, 72.93 mm], [1.64 mm, 4.56 mm, 69.0 mm], [1.49 mm, 4.35 mm, 65.68 mm]], d: [2.69 mm, 2.69 mm, 2.38 mm, 1.35 mm], blend: 0.36 mm),
+    limb([[6.39 mm, 2.99 mm, 78.72 mm], [3.97 mm, 3.73 mm, 72.93 mm], [3.69 mm, 4.56 mm, 69.0 mm], [3.09 mm, 4.35 mm, 65.68 mm]], d: [2.69 mm, 2.69 mm, 2.38 mm, 1.35 mm], blend: 0.36 mm),
+    ball([0.87 mm, 5.77 mm, 75.89 mm], d: 2.9 mm, blend: 0.36 mm),
+    ball([3.12 mm, 5.84 mm, 76.01 mm], d: 2.9 mm, blend: 0.36 mm),
+    ball([5.15 mm, 5.09 mm, 76.77 mm], d: 2.9 mm, blend: 0.36 mm),
+    ball([6.65 mm, 3.53 mm, 77.59 mm], d: 2.9 mm, blend: 0.36 mm),
+    ball([3.16 mm, 5.2 mm, 79.25 mm], d: 2.9 mm, blend: 0.36 mm),
+    ball([0.69 mm, 5.69 mm, 78.95 mm], d: 2.9 mm, blend: 0.36 mm),
+    ball([5.19 mm, 4.09 mm, 80.37 mm], d: 2.9 mm, blend: 0.36 mm),
+    limb([[-5.8 mm, 0.21 mm, 2.9 mm], [-6.39 mm, 1.71 mm, 17.61 mm], [-5.94 mm, 2.54 mm, 35.22 mm]], d: [3.94 mm, 3.35 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[-4.94 mm, -3.25 mm, 2.9 mm], [-6.51 mm, -1.22 mm, 17.61 mm], [-6.63 mm, 0.21 mm, 35.22 mm]], d: [2.69 mm, 2.29 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[-2.51 mm, -6.1 mm, 2.9 mm], [-5.23 mm, -3.94 mm, 17.61 mm], [-6.13 mm, -2.18 mm, 35.22 mm]], d: [3.32 mm, 2.82 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[1.07 mm, -7.87 mm, 2.9 mm], [-2.79 mm, -5.98 mm, 17.61 mm], [-4.54 mm, -4.18 mm, 35.22 mm]], d: [3.94 mm, 3.35 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[5.18 mm, -8.25 mm, 2.9 mm], [0.41 mm, -6.97 mm, 17.61 mm], [-2.13 mm, -5.45 mm, 35.22 mm]], d: [2.69 mm, 2.29 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[9.12 mm, -7.15 mm, 2.9 mm], [3.81 mm, -6.78 mm, 17.61 mm], [0.68 mm, -5.79 mm, 35.22 mm]], d: [3.32 mm, 2.82 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[12.19 mm, -4.79 mm, 2.9 mm], [6.82 mm, -5.4 mm, 17.61 mm], [3.42 mm, -5.12 mm, 35.22 mm]], d: [3.94 mm, 3.35 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[13.87 mm, -1.55 mm, 2.9 mm], [8.91 mm, -3.09 mm, 17.61 mm], [5.59 mm, -3.57 mm, 35.22 mm]], d: [2.69 mm, 2.29 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[13.87 mm, 1.97 mm, 2.9 mm], [9.74 mm, -0.25 mm, 17.61 mm], [6.84 mm, -1.4 mm, 35.22 mm]], d: [3.32 mm, 2.82 mm, 1.86 mm], blend: 0.93 mm),
+    limb([[-5.13 mm, -0.6 mm, 56.98 mm], [-6.97 mm, -0.85 mm, 47.66 mm], [-7.69 mm, -1.0 mm, 41.44 mm]], d: [1.45 mm, [4.14 mm, 2.57 mm, 5.18 mm], [3.32 mm, 2.07 mm, 2.49 mm]], blend: 0.93 mm),
+    limb([[-4.3 mm, -2.43 mm, 56.98 mm], [-5.8 mm, -3.42 mm, 47.66 mm], [-6.3 mm, -4.05 mm, 31.08 mm]], d: [1.45 mm, [4.56 mm, 2.83 mm, 5.18 mm], [3.65 mm, 2.28 mm, 2.49 mm]], blend: 0.93 mm),
+    limb([[-2.75 mm, -3.69 mm, 56.98 mm], [-3.64 mm, -5.18 mm, 47.66 mm], [-3.73 mm, -6.15 mm, 36.26 mm]], d: [1.45 mm, [3.94 mm, 2.44 mm, 5.18 mm], [3.15 mm, 1.97 mm, 2.49 mm]], blend: 0.93 mm),
+    limb([[1.43 mm, -4.19 mm, 56.98 mm], [2.21 mm, -5.87 mm, 47.66 mm], [3.2 mm, -6.97 mm, 40.4 mm]], d: [1.45 mm, [4.14 mm, 2.57 mm, 5.18 mm], [3.32 mm, 2.07 mm, 2.49 mm]], blend: 0.93 mm),
+    limb([[3.33 mm, -3.34 mm, 56.98 mm], [4.87 mm, -4.68 mm, 47.66 mm], [6.36 mm, -5.55 mm, 32.12 mm]], d: [1.45 mm, [4.77 mm, 2.95 mm, 5.18 mm], [3.81 mm, 2.38 mm, 2.49 mm]], blend: 0.93 mm),
+    limb([[4.65 mm, -1.91 mm, 56.98 mm], [6.72 mm, -2.68 mm, 47.66 mm], [8.56 mm, -3.18 mm, 36.26 mm]], d: [1.45 mm, [4.35 mm, 2.69 mm, 5.18 mm], [3.48 mm, 2.18 mm, 2.49 mm]], blend: 0.93 mm),
+    limb([[5.17 mm, -0.3 mm, 56.98 mm], [7.44 mm, -0.42 mm, 47.66 mm], [9.41 mm, -0.51 mm, 32.12 mm]], d: [1.45 mm, [4.14 mm, 2.57 mm, 5.18 mm], [3.32 mm, 2.07 mm, 2.49 mm]], blend: 0.93 mm),
+    limb([[12.33 mm, 2.31 mm, 3.11 mm], [9.14 mm, 1.86 mm, 35.22 mm], [6.08 mm, 1.53 mm, 65.27 mm]], d: [3.11 mm, 2.8 mm, 1.86 mm], blend: 1.04 mm),
+    limb([[10.49 mm, 6.03 mm, 3.11 mm], [7.52 mm, 4.9 mm, 35.22 mm], [4.9 mm, 3.73 mm, 65.27 mm]], d: [3.11 mm, 2.8 mm, 1.86 mm], blend: 1.04 mm),
+    limb([[7.43 mm, 8.46 mm, 3.11 mm], [4.82 mm, 6.9 mm, 35.22 mm], [2.92 mm, 5.17 mm, 65.27 mm]], d: [3.11 mm, 2.8 mm, 1.86 mm], blend: 1.04 mm),
+    limb([[3.57 mm, 9.51 mm, 3.11 mm], [1.42 mm, 7.75 mm, 35.22 mm], [0.44 mm, 5.79 mm, 65.27 mm]], d: [3.11 mm, 2.8 mm, 1.86 mm], blend: 1.04 mm),
+    limb([[-0.39 mm, 8.98 mm, 3.11 mm], [-2.07 mm, 7.32 mm, 35.22 mm], [-2.12 mm, 5.48 mm, 65.27 mm]], d: [3.11 mm, 2.8 mm, 1.86 mm], blend: 1.04 mm),
+    limb([[-4.03 mm, 6.74 mm, 3.11 mm], [-5.28 mm, 5.49 mm, 35.22 mm], [-4.48 mm, 4.15 mm, 65.27 mm]], d: [3.11 mm, 2.8 mm, 1.86 mm], blend: 1.04 mm),
+    limb([[-6.36 mm, 2.93 mm, 3.11 mm], [-7.33 mm, 2.36 mm, 35.22 mm], [-5.98 mm, 1.9 mm, 65.27 mm]], d: [3.11 mm, 2.8 mm, 1.86 mm], blend: 1.04 mm)
+  ], blend: 0.83 mm, detail: 0.34 mm)
+  onderkant = cut(below: xy(0.5 mm))
+  sketch voet_plan on xy { p = circle(d: 27 mm, center: [1 mm, 0]) }
+  voet = extrude(voet_plan, 2.4 mm)
+  // Gat met klikgroef voor een nopje
+  onder = hole(voet.bottom, at: [[0 mm, 0 mm]], d: 5.3 mm, depth: 10.5 mm)
+  sketch onder_groef_vorm on voet.bottom { ring = repeat(circle(d: 5.9 mm), at: [[0 mm, 0 mm]]) }
+  onder_groef = cut(onder_groef_vorm, from: 6.4 mm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(voet.bottom, at: [0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 3
+part "Wapen van Keulen, schildhoofd" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 4, infill: 40, multicolor: true, piece: "wapen_keulen")
+
+  sketch p on xz(11.6 mm) {
+    veld = polygon([[-13.01 mm, 39.47 mm], [13.01 mm, 39.47 mm], [13.01 mm, 20.98 mm], [12.69 mm, 18.18 mm], [11.8 mm, 15.38 mm], [10.15 mm, 12.58 mm], [7.83 mm, 10.23 mm], [4.85 mm, 8.54 mm], [1.77 mm, 7.76 mm], [0.0 mm, 7.65 mm], [-1.77 mm, 7.76 mm], [-4.85 mm, 8.54 mm], [-7.83 mm, 10.23 mm], [-10.15 mm, 12.58 mm], [-11.8 mm, 15.38 mm], [-12.69 mm, 18.18 mm], [-13.01 mm, 20.98 mm]])
+    hoofd = rect(40 mm, 20 mm, center: [0, 38.54 mm])
+    kronen = repeat(polygon([[-2.79 mm, -3.44 mm], [2.79 mm, -3.44 mm], [2.91 mm, -1.42 mm], [3.2 mm, 1.54 mm], [2.67 mm, 1.07 mm], [2.55 mm, 0.12 mm], [1.84 mm, 0.24 mm], [1.84 mm, -0.36 mm], [2.37 mm, -0.59 mm], [2.02 mm, -1.54 mm], [1.54 mm, -1.72 mm], [0.95 mm, -1.42 mm], [0.65 mm, -0.59 mm], [1.25 mm, -0.36 mm], [1.25 mm, 0.24 mm], [0.47 mm, 0.59 mm], [0.55 mm, 1.19 mm], [0.0 mm, 1.9 mm], [-0.55 mm, 1.19 mm], [-0.47 mm, 0.59 mm], [-1.25 mm, 0.24 mm], [-1.25 mm, -0.36 mm], [-0.65 mm, -0.59 mm], [-0.95 mm, -1.42 mm], [-1.54 mm, -1.72 mm], [-2.02 mm, -1.54 mm], [-2.37 mm, -0.59 mm], [-1.84 mm, -0.36 mm], [-1.84 mm, 0.24 mm], [-2.55 mm, 0.12 mm], [-2.67 mm, 1.07 mm], [-3.2 mm, 1.54 mm], [-2.91 mm, -1.42 mm]]), at: [[-8.3 mm, 34.0 mm], [0.0 mm, 34.0 mm], [8.3 mm, 34.0 mm]])
+    v = (veld & hoofd) - kronen
+  }
+  laag = extrude(p, 0.8 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

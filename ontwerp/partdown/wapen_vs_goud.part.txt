@@ -1,0 +1,57 @@
+partdown 3
+part "Wapen van de Verenigde Staten" {
+  material "PETG"
+  color "#d2a63c"
+  made by print(walls: 4, infill: 60, multicolor: true, piece: "wapen_vs")
+
+  sketch voet_plan on xy { p = rect(52 mm, 12 mm, center: [0, -7 mm], corner: 1 mm) }
+  voet = extrude(voet_plan, 6.4 mm)
+  sketch rug_plan on xz { r = rect(15 mm, 34 mm, center: [0, 17.2 mm]) }
+  rug = extrude(rug_plan, 8 mm)
+  // Gebogen steunen naast het schild, zoals rechts op de foto te zien is
+  krullen = sculpt([
+    limb([[25 mm, -9 mm, 5 mm], [20 mm, -8 mm, 14 mm], [17.5 mm, -7 mm, 26 mm], [19 mm, -7 mm, 38 mm], [15 mm, -7 mm, 43 mm], [10 mm, -7 mm, 38 mm]], d: [5 mm, 4.4 mm, 4 mm, 4 mm, 4 mm, 4 mm], pair: true),
+    limb([[17.5 mm, -7 mm, 24 mm], [12 mm, -7 mm, 24 mm]], d: 4 mm, pair: true),
+    limb([[21 mm, -8 mm, 12 mm], [12.5 mm, -7 mm, 12.5 mm]], d: 4 mm, pair: true)
+  ], blend: 1 mm, detail: 0.5 mm)
+  // Adelaar met gespreide vleugels en olijftak
+  adelaar = sculpt([
+    limb([[5 mm, -8.6 mm, 31 mm], [11 mm, -9 mm, 40 mm], [18 mm, -8.6 mm, 46 mm], [24.5 mm, -8 mm, 48 mm]], d: [[6 mm, 4.4 mm, 6 mm], [5 mm, 4 mm, 5 mm], 3.6 mm, 2.2 mm], pair: true),
+    limb([[21.5 mm, -8.4 mm, 47 mm], [24.25 mm, -8.8 mm, 44.6 mm], [27 mm, -8.4 mm, 43 mm]], d: [3.4 mm, 3.6 mm, 2 mm], pair: true, blend: 0.25 mm),
+    limb([[18.5 mm, -8.4 mm, 46 mm], [22.55 mm, -8.8 mm, 41.6 mm], [26.6 mm, -8.4 mm, 38 mm]], d: [3.4 mm, 3.6 mm, 2 mm], pair: true, blend: 0.25 mm),
+    limb([[15.5 mm, -8.4 mm, 44 mm], [20.25 mm, -8.8 mm, 38.3 mm], [25 mm, -8.4 mm, 33.4 mm]], d: [3.4 mm, 3.6 mm, 2 mm], pair: true, blend: 0.25 mm),
+    limb([[13 mm, -8.4 mm, 42 mm], [17.8 mm, -8.8 mm, 35.3 mm], [22.6 mm, -8.4 mm, 29.4 mm]], d: [3.4 mm, 3.6 mm, 2 mm], pair: true, blend: 0.25 mm),
+    limb([[11 mm, -8.4 mm, 39.6 mm], [15.3 mm, -8.8 mm, 32.5 mm], [19.6 mm, -8.4 mm, 26.2 mm]], d: [3.4 mm, 3.6 mm, 2 mm], pair: true, blend: 0.25 mm),
+    limb([[9 mm, -8.4 mm, 36.6 mm], [12.6 mm, -8.8 mm, 29.9 mm], [16.2 mm, -8.4 mm, 24 mm]], d: [3.4 mm, 3.6 mm, 2 mm], pair: true, blend: 0.25 mm),
+    limb([[0 mm, -8 mm, 33 mm], [0 mm, -9.6 mm, 40 mm]], d: [[9 mm, 6 mm, 6 mm], [6.4 mm, 6 mm, 6 mm]], blend: 1 mm),
+    ball([-0.2 mm, -10.2 mm, 42 mm], d: [6.6 mm, 6.6 mm, 6.2 mm], blend: 0.8 mm),
+    limb([[-2.4 mm, -11 mm, 42.2 mm], [-5.2 mm, -11.4 mm, 41.4 mm], [-5.8 mm, -11.4 mm, 40 mm]], d: [[3 mm, 2.6 mm, 2.6 mm], [2.2 mm, 2 mm, 2 mm], 1.2 mm], blend: 0.3 mm),
+    ball([-1.6 mm, -13.2 mm, 43 mm], d: [1.2 mm, 1 mm, 1 mm], blend: 0.2 mm),
+    limb([[5.6 mm, -8.6 mm, 17 mm], [11 mm, -9.4 mm, 12.6 mm]], d: [4.6 mm, 3 mm], pair: true, blend: 0.6 mm),
+    limb([[10.6 mm, -9.4 mm, 12.8 mm], [13 mm, -11 mm, 10.4 mm]], d: [2.4 mm, 1.8 mm], pair: true, blend: 0.3 mm),
+    limb([[10.6 mm, -9.4 mm, 12.8 mm], [14.6 mm, -9.8 mm, 11.6 mm]], d: [2.4 mm, 1.8 mm], pair: true, blend: 0.3 mm),
+    limb([[10.6 mm, -9.4 mm, 12.8 mm], [11 mm, -11 mm, 9.6 mm]], d: [2.4 mm, 1.8 mm], pair: true, blend: 0.3 mm),
+    limb([[-9.4 mm, -10.6 mm, 9.6 mm], [-14 mm, -10.6 mm, 13 mm], [-19.4 mm, -10 mm, 20.4 mm]], d: [1.8 mm, 1.8 mm, 1.4 mm], blend: 0.3 mm),
+    limb([[-14.6 mm, -10.6 mm, 14 mm], [-16.58 mm, -10.8 mm, 14.11 mm], [-18.2 mm, -10.4 mm, 14.2 mm]], d: [1.2 mm, 2.2 mm, 1 mm], blend: 0.2 mm),
+    limb([[-15.2 mm, -10.6 mm, 14.6 mm], [-14.98 mm, -10.8 mm, 16.47 mm], [-14.8 mm, -10.4 mm, 18.0 mm]], d: [1.2 mm, 2.2 mm, 1 mm], blend: 0.2 mm),
+    limb([[-16.8 mm, -10.6 mm, 16.8 mm], [-18.78 mm, -10.8 mm, 17.13 mm], [-20.4 mm, -10.4 mm, 17.4 mm]], d: [1.2 mm, 2.2 mm, 1 mm], blend: 0.2 mm),
+    limb([[-17 mm, -10.6 mm, 17 mm], [-16.67 mm, -10.8 mm, 18.98 mm], [-16.4 mm, -10.4 mm, 20.6 mm]], d: [1.2 mm, 2.2 mm, 1 mm], blend: 0.2 mm),
+    limb([[-18.4 mm, -10.6 mm, 19 mm], [-20.27 mm, -10.8 mm, 19.77 mm], [-21.8 mm, -10.4 mm, 20.4 mm]], d: [1.2 mm, 2.2 mm, 1 mm], blend: 0.2 mm),
+    limb([[-18.8 mm, -10.6 mm, 19.6 mm], [-18.69 mm, -10.8 mm, 21.69 mm], [-18.6 mm, -10.4 mm, 23.4 mm]], d: [1.2 mm, 2.2 mm, 1 mm], blend: 0.2 mm),
+    limb([[-2.7 mm, -8.6 mm, 14 mm], [-4.8 mm, -9.4 mm, 9.5 mm], [-6 mm, -9.4 mm, 6.2 mm]], d: [2.8 mm, 3 mm, 2.4 mm], blend: 0.25 mm),
+    limb([[-1.35 mm, -8.6 mm, 14 mm], [-2.4 mm, -9.4 mm, 9.5 mm], [-3 mm, -9.4 mm, 6.2 mm]], d: [2.8 mm, 3 mm, 2.4 mm], blend: 0.25 mm),
+    limb([[0.0 mm, -8.6 mm, 14 mm], [0.0 mm, -9.4 mm, 9.5 mm], [0 mm, -9.4 mm, 6.2 mm]], d: [2.8 mm, 3 mm, 2.4 mm], blend: 0.25 mm),
+    limb([[1.35 mm, -8.6 mm, 14 mm], [2.4 mm, -9.4 mm, 9.5 mm], [3 mm, -9.4 mm, 6.2 mm]], d: [2.8 mm, 3 mm, 2.4 mm], blend: 0.25 mm),
+    limb([[2.7 mm, -8.6 mm, 14 mm], [4.8 mm, -9.4 mm, 9.5 mm], [6 mm, -9.4 mm, 6.2 mm]], d: [2.8 mm, 3 mm, 2.4 mm], blend: 0.25 mm)
+  ], blend: 0.7 mm, detail: 0.35 mm)
+  sketch schild_plan on xz(6 mm) { s = polygon([[-10.5 mm, 35.25 mm], [10.5 mm, 35.25 mm], [10.5 mm, 21.75 mm], [9.6 mm, 18.38 mm], [7.12 mm, 15.75 mm], [3.75 mm, 14.25 mm], [0.0 mm, 12.75 mm], [-3.75 mm, 14.25 mm], [-7.12 mm, 15.75 mm], [-9.6 mm, 18.38 mm], [-10.5 mm, 21.75 mm]]) }
+  schild = extrude(schild_plan, 5.6 mm)
+  // Liggend klikgat in de rug
+  sketch klikgat_vorm on xz(10.5 mm) { c = circle(d: 5.3 mm, center: [0, 20 mm]) }
+  klikgat = cut(klikgat_vorm, depth: 10.5 mm)
+  sketch klikgat_groef_vorm on xz(8.4 mm) { c = circle(d: 5.9 mm, center: [0, 20 mm]) }
+  klikgat_groef = cut(klikgat_groef_vorm, depth: 2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(voet.bottom, at: [0, 0])
+}

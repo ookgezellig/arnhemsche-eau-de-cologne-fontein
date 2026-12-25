@@ -1,0 +1,18 @@
+partdown 3
+part "Wapen van de Verenigde Staten, rode banen en spreuk" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 4, infill: 40, multicolor: true, piece: "wapen_vs")
+
+  sketch p on xz(11.6 mm) {
+    veld = polygon([[-9.45 mm, 34.12 mm], [9.45 mm, 34.12 mm], [9.45 mm, 21.98 mm], [8.64 mm, 18.94 mm], [6.41 mm, 16.57 mm], [3.38 mm, 15.22 mm], [0.0 mm, 13.88 mm], [-3.38 mm, 15.22 mm], [-6.41 mm, 16.57 mm], [-8.64 mm, 18.94 mm], [-9.45 mm, 21.98 mm]])
+    banen = rect(1.454 mm, 40 mm, center: [-7.269 mm, 20 mm]) + rect(1.454 mm, 40 mm, center: [-4.362 mm, 20 mm]) + rect(1.454 mm, 40 mm, center: [-1.454 mm, 20 mm]) + rect(1.454 mm, 40 mm, center: [1.454 mm, 20 mm]) + rect(1.454 mm, 40 mm, center: [4.362 mm, 20 mm]) + rect(1.454 mm, 40 mm, center: [7.269 mm, 20 mm])
+    hoofd = rect(40 mm, 20 mm, center: [0, 38.12 mm])
+    v = (veld & banen) - hoofd
+  }
+  laag = extrude(p, 0.8 mm)
+  sketch spreuk_plan on xz(13 mm) { t = text("E PLURIBUS UNUM", height: 3.2 mm, font: bold, at: [0, 1.7 mm], align: center) }
+  spreuk = extrude(spreuk_plan, 0.7 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
