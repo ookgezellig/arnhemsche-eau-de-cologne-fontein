@@ -4,9 +4,6 @@ Waar het model op berust, wat de bronnen tegenspreken en welke keuze is gemaakt.
 bevindingen over de fontein zelf staan in [BEVINDINGEN.md](BEVINDINGEN.md) en worden hier niet
 herhaald.
 
-> **Tussenstand, 25 december 2026.** De tekst volgt het model waar nu aan gewerkt wordt. De bouwtekeningen, de renders en de
-> printbestanden in deze map zijn nog van een oudere versie, met zestien leeuwen en een zuil met trapjes.
-
 ## De bronnen
 
 Alles staat in [bronnen/](bronnen). De bestanden zijn inhoudelijk ongewijzigd; `bronnen/sha256.txt`
@@ -21,6 +18,9 @@ bevat hun controlegetallen.
 | Plattegrond uit het officiële verslag over 1876, `PlattegrondPhiladelphia1876/` | Plek van de zuil en de kommen, maat van het voetstuk |
 | Lijntekening, `CUBAd103 documentatie/` en `P1080393` | Waterstralen. Voor de vorm gaat foto 3 nu voor |
 | Presentatietekening van P.J.H. Cuypers, `CUBAt103 Presentatietekening/` en `ontwerpCuypersHiRes.jpg` | **Kleuren**, wapens, gezicht en plooien van de maagd, de vrouw, de ware grootte |
+| Vijftien krantenberichten uit 1875 tot 1879, [`kranten/`](bronnen/kranten/README.md) | Water, maten, kleur, materiaal en plaatsen. De tabel daar noemt per bericht de link en de plek op de pagina |
+| [Advertentie](bronnen/aangeleverd/advertentie-het-nieuws-van-den-dag-1876-01-05.webp) in Het nieuws van den dag, [5 januari 1876, p. 2](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002), helemaal rechtsonder | De fontein in het Paleis voor Volksvlijt. Op de website hangt de advertentie groot aan de muur; dat is een toevoeging op verzoek van Olaf |
+| [Handelsmerk van de fabriek](https://commons.wikimedia.org/wiki/File:Handelmerk_Arnhemsche_Eau_de_Colognefabriek_1876.jpg), Arnhemsche Courant, 1 maart 1876, `media/Handelmerk_…_1876.jpg` | Vergeleken met het etiket, zie [bevinding 2](BEVINDINGEN.md#is-het-etiket-het-handelsmerk-van-de-fabriek). Niet in het model gebruikt |
 | Foto 1879, Gelders Archief 1583-15296 | Rug en lang haar van de maagd, knoppen in de reservoirrand |
 | Moderne tekeningen van het wapen van Keulen en het grootzegel van de Verenigde Staten | Opbouw van die twee wapens. Dit zijn **hedendaagse** versies, niet die van 1876 |
 
@@ -37,27 +37,59 @@ Keulen en de Verenigde Staten.
 | Leeuwen op zuiltjes | drie in zicht, op de hoeken | vier links en vier vooraan, geen bewijs voor rechts en achter | acht |
 | Ridders | gehurkt | rechtop, voorovergebogen onder de schaal | als op de foto |
 | Maagd | rechterarm omhoog | linkerarm omhoog | als op de foto |
-| Rand van de leeuwenschaal | opengewerkte krul | knoppen op stelen met blad, en parels | als op de foto |
-| Rand van het reservoir | touwrand | groef met zes koppen, daaronder een band met ranken | als op de foto |
+| Rand van de leeuwenschaal | opengewerkte krul | bladeren en knoppen op stelen, onder een dubbele rand | als op de foto |
+| Rand van het reservoir | touwrand | groef met zes leeuwenkoppen, daaronder een band met ranken | als op de foto |
 | Voorste kom | letters, leesbaar als "ARNHEMSCH..." | geen letters, wel vogels en ranken | vogels en ranken |
 | Flessen | bossen op de toonbank en twee etages | rijen, zes soorten | als op de foto |
+
+## Welk onderdeel komt uit welke bron?
+
+Bij elk zichtbaar onderdeel hoort een plek in een beeld die je kunt nakijken. De getallen zijn beeldpunten, van linksboven naar rechtsonder.
+Foto 3 is 3534 bij 5220 beeldpunten, `ontwerpCuypersHiRes.jpg` 1554 bij 2358. De plekken op foto 3 zijn berekend door het model over
+de foto te leggen en kunnen enkele tientallen beeldpunten afwijken. Op de website zie je elke uitsnede door op het onderdeel te tikken.
+
+| Onderdeel | Foto 3, x en y | Andere bron |
+|---|---|---|
+| Maagd met spons | 1800–2110, 1020–1630 | `CUBAt103 Presentatietekening/20180223_120437.jpg`; rug: foto 1879 |
+| Deksel en reservoir | 1580–2310, 1500–1950 | ontwerp 581–974, 982–1226 |
+| Leeuwenkoppen aan het reservoir | 1640–1720, 1730–1810 en verder naar rechts | ontwerp 715–840, 1085–1163 |
+| Wapen van Nederland | 1670–2070, 1770–2170 | ontwerp 616–927, 1171–1398 |
+| Wapen van Keulen | niet te zien | stereofoto (hoge resolutie) 180–335, 360–470; moderne wapentekening |
+| Wapen van de Verenigde Staten | niet te zien | alleen genoemd in de krant van 28 december 1875; moderne tekening van het grootzegel |
+| Drakenkoppen | 1630–2150, 2060–2170 | ontwerp 558–629, 1336–1406 |
+| Leeuwenschaal | 1550–2320, 2010–2340 | ontwerp 558–998, 1339–1453 |
+| Ridders | 1620–2150, 2130–2650 | geen: op het ontwerp staan andere figuren |
+| Schacht achter de ridders | 1700–2170, 2170–2640 | plattegrond voor de plek |
+| Ridderbasis en trommel | 1670–2170, 2540–2870 | geen |
+| Kommen | 1030–1400, 1200–1720 en 2090–2570, alle 2280–2550 | ontwerp 291–526, 1485–1603, alleen kleur |
+| Etages met flessen | 940–2700, 2410–2850 | ontwerp 236–589, 1556–1747, alleen kleur |
+| Flessen op de toonbank | 820–2860, 2610–3130 | geen |
+| Leeuwen, zuiltjes en reling | 740–2970, 2690–3700 | ontwerp 0–110, 1776–2176 |
+| Kast, panelen en letters | 840–2870, 2790–3660 | ontwerp 157–581, 1823–2153 |
+| Vrouw | geen | ontwerp 44–220, 1650–2156 |
+| Vuldop, buizen, opvangvat, kraan | geen | **geen beeld.** Redenering uit de krant van 9 november 1875, zie [bevinding 14](BEVINDINGEN.md#14-hoe-het-water-liep) |
+| Platform, kern, klikverbindingen | geen | geen: alleen nodig voor de print |
 
 ## Hoe zeker is elk onderdeel?
 
 | Onderdeel | Uit een bron | Ingevuld |
 |---|---|---|
 | Kast, zuiltjes, reling | foto 3: voorzijde en linkerzijde | rechterzijde en achterzijde zijn vlak gehouden; hoe ze eruitzagen is niet bekend |
-| Deuren in de kast | een krantenbericht noemt een bergkast; foto 3 toont een rond stangetje per paneel | geen deuren in het model: scharnieren, knoppen of een slot zijn niet te zien |
+| Deuren in de kast | volgens de krant van 9 november 1875 dienden de kasten als bergplaats; foto 3 toont een rond stangetje per paneel | geen deuren in het model: scharnieren, knoppen of een slot zijn niet te zien |
 | Kommen | foto: vorm, getrapte rand, richel onder de band | zie de tabel hieronder |
-| Flessen | foto 3, zie [bevinding 2](BEVINDINGEN.md#2-vier-soorten-flessen) | achterzijde, rechterzijde, alle kleuren. Het donkergroen van de kegelflessen en de twee etages linksvoor geeft alleen weer dat ze donkerder zijn. De vorm van het sierglas links is vereenvoudigd |
+| Flessen | foto 3, zie [bevinding 2](BEVINDINGEN.md#2-zes-soorten-flessen) | achterzijde, rechterzijde, alle kleuren, het figuurtje op het rechthoekige etiket. Details fijner dan een nozzle van 0,4 mm, zoals het lint op het etiket, komen in een print mogelijk niet uit. Het donkergroen van de kegelflessen en de twee etages linksvoor geeft alleen weer dat ze donkerder zijn. De vorm van het sierglas links is vereenvoudigd |
 | Ridder links | foto 3: houding, kap, snor en puntbaard, geplooide rok, zwaardje | rug |
-| Ridder midden | foto 3: houding, gebogen hoofd in een nauwe kap met opgerolde rand, zwaardje | rug; het gezicht ligt op de foto in de schaduw |
+| Ridder midden | foto 3: houding, gebogen hoofd in een nauwe kap met een brede zachte kraag, zwaardje | rug; het gezicht ligt op de foto in de schaduw |
 | Ridder rechts | foto 3: houding, golvend haar, volle baard, halsdoek in plooien, brede gordel | rug |
-| Vierde ridder | het artikel noemt er vier; op de foto's zijn er drie te zien | alles, zie [bevinding 9](BEVINDINGEN.md#9-drie-of-vier-ridders) |
+| Vierde ridder | de krant van 28 december 1875 noemt er vier; op de foto's zijn er drie te zien | alles, zie [bevinding 9](BEVINDINGEN.md#9-drie-of-vier-ridders) |
 | Voetstukken van de ridders | foto 3: vierkant en getrapt, op opengewerkt bladwerk, met donkere ruimte ertussen | precieze vorm van de bladeren; de donkere kleur van de kern |
 | Wapen van Nederland | foto 3: plaats, schildvorm, kroon, gekroonde leeuwen, lint; ontwerp: kleuren, spreuk | kleine details |
-| Wapens van Keulen en de VS | het artikel noemt ze. De stereofoto toont een tweede schild, waarschijnlijk Keulen | vorm, helm en dekkleden; de plek van de VS |
+| Wapens van Keulen en de VS | dezelfde krant noemt ze. De stereofoto toont een tweede schild, waarschijnlijk Keulen | alles op het schild; de precieze omlijsting; de plek van de VS |
 | Dierenkoppen als spuiter | foto 3: open bek op een hals | richting: in het model recht naar de kommen, zie [bevinding 13](BEVINDINGEN.md#13-de-spuiters-staan-niet-recht-op-de-kommen) |
+| Leeuwenkoppen aan het reservoir | ontwerp en foto 3, zie [bevinding 15](BEVINDINGEN.md#15-de-koppen-aan-het-reservoir-zijn-leeuwen) | de koppen aan de achterkant |
+| Leeuwenschaal | foto 3: bladeren, knoppen, dubbele rand, drie ronde lijsten eronder | het aantal: 22 hele en 22 gespleten bladeren, 44 knoppen |
+| Trommel | foto 3: band met cirkels en krullen, naad in het zink | 27 cirkels; de voetring |
+| Waterloop | de krant noemt een reservoir van 300 liter en opvang in het voetstuk | buizen, opvangvat, kraan en vuldop, zie [bevinding 14](BEVINDINGEN.md#14-hoe-het-water-liep) |
 | Maagd | houding: foto; gezicht, haar, plooien: ontwerp, gespiegeld; rug: foto 1879 | spons, kleine plooien |
 | Vrouw | ontwerp, detailfoto's 646 en 707 | rug; ze is niet gekleurd omdat ze alleen als maat dient |
 
@@ -73,20 +105,16 @@ presentatietekening. De ranken zijn in het model dikker dan op de foto, zodat ze
 
 ## Schaal en maten
 
-| Aanwijzing | Schaal waarbij het model van 30 cm klopt |
+Het model is **27 bij 27 cm** en staat op circa **1:12,8**. Het begon op 30 bij 30 cm en 1:12. Metingen op foto 3 en de stereofoto lieten zien
+dat het voetstuk naar verhouding smaller was. Alleen het voetstuk is toen verkleind; de hoogte bleef 44,4 cm.
+
+| Aanwijzing | Schaal die daarbij hoort |
 |---|---|
-| Zijde van het voetstuk op de plattegrond, 3,46 m | 1:11,5 |
-| Zijde van het voetstuk op de tekening, vrouw 1,60 m | 1:12,0 tot 1:12,2 |
-| Hoogte van de toonbank | 1:11,8 tot 1:12,0 |
-| Totale hoogte | 1:11,1 tot 1:11,7 |
-| Leeuwtjes | circa 1:11 |
-| "Ten minste 6 meter hoog" uit de krant | 1:13,5 |
+| Zijde van het voetstuk op de plattegrond, 3,46 m | 1:12,8 |
+| Vrouw van 1,60 m, 12,5 cm in het model | 1:12,8 |
+| "Ongeveer zes meter hoog" uit de krant | 1:13,5 |
 
-Een open punt: op foto 3 lijkt het voetstuk naar verhouding smaller dan in het model, circa 266 mm in plaats van 300. De rest van
-het model zou dan op circa 1:12,9 staan. Zie [bevinding 12](BEVINDINGEN.md#12-past-het-model-van-30-cm-op-de-foto). Daarover is nog
-niet beslist.
-
-Gekozen is **1:12**. De bandbreedte is 1:11 tot 1:13,5. De 1,60 m voor de vrouw is een aanname van
+Bij 1:12,8 is de fontein circa 5,7 m hoog. Dat is een schatting. De 1,60 m voor de vrouw is een aanname van
 Olaf. Ter vergelijking: de ondergrens voor Nederlandse dienstplichtigen ging in 1862 van 157 naar
 155 cm (Quanjer en Kok, 2020, [doi:10.1017/ssh.2020.13](https://doi.org/10.1017/ssh.2020.13)). Een
 cijfer voor vrouwen is niet gevonden.
@@ -122,7 +150,9 @@ waar de fontein niet beschilderd of verguld lijkt.
 | Kleur in het model | Onderdelen | Grond |
 |---|---|---|
 | Goud | maagd, ridders, leeuwen, wapens, lijsten, letters | De teksten noemen een "verguld vrouwenbeeld", een voet die geschitterd moet hebben "van goud en email" en een "vergulde trophee". Verder de presentatietekening |
-| Zinkgrijs | binnenkant van de kommen, reservoir en deksel, leeuwenschaal, toonbankblad, etages, tafeltje onder de maagd | Een gedachte van Olaf (kommen, schotel onder de maagd), door ons doorgetrokken naar de andere delen. **Geen bron beschrijft deze plekken als kaal zink** |
+| Zinkgrijs | binnenkant van de kommen, reservoir en deksel, lijsten onder de leeuwenschaal, kern achter de wapens, schacht achter de ridders, trommel, toonbankblad, etages, tafeltje onder de maagd | Een gedachte van Olaf (kommen, schotel onder de maagd), door ons doorgetrokken naar de andere delen. **Geen bron beschrijft deze plekken als kaal zink** |
+
+Al het zinkgrijs in het model is dezelfde tint, #8f979b. De schacht, de trommel en de kern waren eerst rood, zonder bron.
 
 De zinkfabriek zegt iets over het materiaal en niet over de afwerking. Op de presentatietekening is het reservoir geel en
 glimmend; dat pleit daar tegen zink. Zie [bevinding 10](BEVINDINGEN.md#10-goud-en-zink).
@@ -137,6 +167,8 @@ inzending te zien zijn, worden niet nagemaakt.
 ## Rechten
 
 - **Foto 3:** publiek domein (albuminedruk, 1875–1876, maker onbekend).
+- **Handelsmerk:** publiek domein volgens Wikimedia Commons.
+- **Krantenberichten uit 1875 tot 1879:** uitsneden uit Delpher en Krantenbank Zeeland. De stukken uit 1958 en 1972 zijn alleen gelinkt.
 - **Artikelen:** deel 1 CC BY-SA 3.0, deel 2 CC BY-SA 4.0, volgens Wikimedia Commons.
 
 Over de licentie van dit project is nog niet beslist. Controleer ook de rechten op de foto van het

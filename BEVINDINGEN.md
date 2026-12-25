@@ -12,18 +12,22 @@ gelden steeds gezien vanaf het standpunt van de fotograaf.
 | Nr. | Bevinding | Zekerheid |
 |---|---|---|
 | 1 | De middenzuil staat niet in het midden, maar rechtsachter | Zeker: plattegrond, foto 3 en stereofoto wijzen hetzelfde aan |
-| 2 | Er staan zes soorten flessen, niet vier | Groot voor vijf, redelijk voor de zesde (sierglas) |
+| 2 | Er staan zes soorten flessen, niet vier. Op de lichte flessen zit een etiket met een schild | Soorten: groot voor vijf, redelijk voor de zesde. Schild: redelijk. Of het het handelsmerk is: niet bewezen |
 | 3 | Cuypers' presentatietekening kijkt recht op een hoek | Groot |
 | 4 | De lijntekening is naar de foto gemaakt | Waarschijnlijk |
 | 5 | De maagd is gespiegeld uitgevoerd | Groot |
-| 6 | Het voetstuk was circa 3,42 bij 3,50 m, de diagonaal circa 4,9 m | Redelijk, marge circa 10 cm. De hoogte blijft een schatting |
+| 6 | Het voetstuk was circa 3,42 bij 3,50 m, de diagonaal circa 4,9 m. Twee maten in ellen passen bij de oude el | Redelijk, marge circa 10 cm. De hoogte blijft een schatting |
 | 7 | De leeuwen stonden alleen links en vooraan, acht in totaal | Groot voor links en voor, waarschijnlijk voor rechts en achter |
 | 8 | De stereofoto kijkt langs de linkerzijde en toont een tweede wapenschild | Kant: groot, dankzij de plattegrond. Welk wapen: onzeker |
-| 9 | Er zijn drie ridders te zien, een vierde is niet aangetoond | Open |
-| 10 | Verguldsel is beschreven, zichtbaar zink niet | Bron voor goud: groot. Plek van kaal zink: een keuze |
+| 9 | Er zijn drie ridders te zien. Een krant uit 1875 telt er vier | Aantal: groot. Plek van de vierde: open |
+| 10 | Rood, groen, goud en email zijn beschreven, en zink als materiaal. Zichtbaar kaal zink niet | Bron voor de kleuren: groot, wel uit 1878. Plek van kaal zink: een keuze |
 | 11 | Foto 3 weerlegt een aantal eerdere lezingen | Groot |
-| 12 | Voetstuk en bovenbouw passen niet precies op het model van 30 cm | Voetstuk: waarschijnlijk. Bovenbouw: onzeker |
+| 12 | Het voetstuk was smaller dan in het eerste model van 30 cm. Het model is nu 27 cm breed | Voetstuk: waarschijnlijk. Bovenbouw: onzeker |
 | 13 | De spuiters staan circa 60 graden uit elkaar | Redelijk voor twee, zwak voor de derde |
+| 14 | Het reservoir zat boven de spuiters. Het water werd in het voetstuk opgevangen | Opvang in het voetstuk: groot. Vorm van reservoir en leidingen: reconstructie |
+| 15 | De koppen aan het reservoir zijn leeuwen, en geen spuiters | Leeuwen: groot. Geen spuiters: redelijk |
+| 16 | Amsterdam 1875-1876, Philadelphia 1876, Parijs 1878, Arnhem 1879 | Groot |
+| 17 | Boven het gordijn op foto 3 zitten sierlijsten en een gewelf met rozetten | Aanwezig: groot. Maten: geschat |
 
 **Wie zag wat?** Olaf Janssen vond foto 3, de stereofoto en de plattegrond. Hij merkte op dat:
 
@@ -33,7 +37,12 @@ gelden steeds gezien vanaf het standpunt van de fotograaf.
 - er versiering naast de woorden op de kast staat, en stangetjes op de panelen, mogelijk van deuren;
 - de lijntekening waarschijnlijk naar de foto is gemaakt;
 - de wapens per tentoonstelling wisselden (1876: Nederland, Keulen en de Verenigde Staten; 1879:
-  Nederland, Arnhem en Brazilië).
+  Nederland, Arnhem en Brazilië);
+- de kegelflessen een ovaal in het glas hebben, en de vatvormige flessen geen wit etiket;
+- er zonder pomp een reservoir boven de spuiters moet zijn geweest, en een opvangvat eronder;
+- de koppen aan het reservoir leeuwen met een open bek zijn;
+- het etiket op de flessen het handelsmerk van de fabriek zou kunnen zijn;
+- de noten in deel 1 van zijn artikel naar de originele krantenberichten leiden.
 
 De schaalbalk op de plattegrond, de metingen en de overige bevindingen kwamen uit dit project.
 
@@ -48,6 +57,7 @@ De schaalbalk op de plattegrond, de metingen en de overige bevindingen kwamen ui
 | Foto 1879 | uitsnede, Gelders Archief 1583-15296 | Bovenkant van achteren, Musis Sacrum in Arnhem |
 | Lijntekening | `CUBAd103 documentatie/`, `P1080393` | Gedrukte prent |
 | Presentatietekening | `CUBAt103 Presentatietekening/`, `ontwerpCuypersHiRes.jpg` | Gekleurd ontwerp van Cuypers |
+| Krantenberichten | [`bronnen/kranten/`](bronnen/kranten/README.md) | Vijftien originele berichten uit 1875 tot 1879, gevonden via de noten van artikel 1 en door extra zoeken in Delpher |
 
 ## 1. De middenzuil staat niet in het midden
 
@@ -117,32 +127,52 @@ de rand van een vierde kom uit.
   stereofoto hetzelfde laat zien, maakt dat voor de plek van de zuil onwaarschijnlijk.
 - De lijntekening is waarschijnlijk naar de foto gemaakt en is geen onafhankelijk bewijs.
 
-## 2. Vier soorten flessen
+## 2. Zes soorten flessen
 
 Een eerdere versie telde vier soorten, op grond van foto 1 en de lijntekening. Foto 3 laat er zes zien.
-De titel van deze paragraaf is gebleven omdat er links naar verwijzen.
 
-| Soort | Vorm | Plek |
+| Soort | Wat er te zien is | Plek |
 |---|---|---|
-| **1** | Hoog en rond, slank toelopend, licht van kleur, met een breed etiket met medaillon | Kom rechtsvoor en kom linksachter (twee maten) en rechts op de toonbank (de grootste) |
-| **2** | Buikig, met een donkere inhoud, licht etiket en bolle stop | Onderste etage linksvoor |
-| **3** | Klein, met een grote geslepen stop | Bovenste etage linksvoor |
-| **4** | Rechthoekig met schuine kanten, hoog etiket met een lichte rand en een ronde bovenkant | Toonbank linksvoor |
-| **5** | Kegelvormig: brede vlakke voet, smalle hals, ovaal medaillon in reliëf | Toonbank vooraan in het midden |
+| **1** | Hoog en rond, licht van kleur. Lage donkere etiketband met daarop lichte versiering, een dunne lijn en een lichte voet. Kapje met een ring eronder | Kom rechtsvoor en kom linksachter (twee maten) en rechts op de toonbank (de grootste, met een slankere schouder) |
+| **2** | Vatvormig, van donker glas. Boven en onder staande ribben, in het midden een gladde brede band. Lichte omwikkelde hals met een dichtgebonden kapje. **Geen etiket** | Onderste etage linksvoor |
+| **3** | Vierkant en donker, met een licht etiket dat grillig is uitgeknipt en een grote lichte geplooide kap | Bovenste etage linksvoor |
+| **4** | Rechthoekig, helder glas, schuine hoeken, getrapte voet. Hoog smal etiket met een lichte lijst, een licht ovaal bovenaan en een donker veld | Toonbank linksvoor |
+| **5** | Rond en afgeknot kegelvormig, helder glas, met een ovaal in het glas zelf | Toonbank vooraan in het midden |
 | **6** | Groter sierglas, waaronder een fles met een stop als een figuurtje en een groot vat met ruiten | Toonbank links, om de hoek |
 
+![De flessen op foto 3 naast het model](beelden/onderzoek/03-zes-soorten-flessen.jpg)
+
+**Twee correcties.** De vatvormige flessen hadden in het model eerst een wit etiket. Olaf Janssen wees erop dat dit niet
+klopte: de lichte plekken op de foto zijn spiegelingen op het glas. En de kegelflessen waren eerst vierkant; ze zijn rond.
+
 **Zekerheid.** Soort 1 tot en met 5 zijn op foto 3 los van elkaar te herkennen. Soort 6 is vaag: dat het
-om afwijkend, groter glas gaat is redelijk zeker, de vormen zijn dat niet. De "kleine bolronde fles op
-een voetje" uit de eerdere indeling bestaat niet; dat zijn de kegelflessen.
+om afwijkend, groter glas gaat is redelijk zeker, de vormen zijn dat niet.
 
-**Niet bekend:** wat erin zat, welke producten het waren, de kleuren, en wat er rechts en achter stond.
-In het model zijn die kleuren en kanten ingevuld. Achter de kegelflessen lijken nog kleine flesjes met een
-donkere dop te staan, en achter de bovenste etage rechts een stang of glazen rand. Beide zijn te onzeker om na
-te maken.
+**Wat de kranten zeggen.** Een ooggetuige zag in 1875 "prachtige flacons van verschillende grootten en vorm"
+([Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003)). De krant uit
+1879 noemt "tallooze kristallen flacons" op "sierlijke étagères".
 
-De afbeelding hieronder hoort nog bij de oude indeling in vier soorten.
+**Ingevuld in het model:** alle kleuren, het figuurtje op het etiket van soort 4, hoe het etiket van soort 1 rondom verder
+liep, en alles wat rechts en achter stond. Achter de kegelflessen lijken nog kleine flesjes met een donkere dop te staan, en
+achter de bovenste etage rechts een stang of glazen rand. Beide zijn te onzeker om na te maken.
 
-![De eerdere indeling in vier soorten](beelden/onderzoek/03-vier-soorten-flessen.jpg)
+### Is het etiket het handelsmerk van de fabriek?
+
+Dat is een idee van Olaf Janssen. Het [handelsmerk](https://commons.wikimedia.org/wiki/File:Handelmerk_Arnhemsche_Eau_de_Colognefabriek_1876.jpg)
+stond in de Arnhemsche Courant van 1 maart 1876.
+
+![Het handelsmerk naast twee vergrotingen van het etiket](beelden/onderzoek/08-etiket-en-handelsmerk.jpg)
+
+| | Handelsmerk | Etiket op foto 3 |
+|---|---|---|
+| Schilden | twee, naast elkaar | één, in het midden, met een punt onderaan |
+| Bovenaan | helm met vleugels | een plat licht ovaal of boogje, misschien een kroon |
+| Opzij | krullend dekkleed | lichte krullen |
+| Onderaan | de letters B.V. | een gebogen lint |
+
+Het soort versiering komt overeen. Maar waar het merk een opening tussen twee schilden heeft, zit op het etiket juist
+een schild. **Waarschijnlijk is het dus niet precies dit merk.** Een variant ervan kan wel. Op het schild is niets te lezen,
+en daarom is het in het model leeg gelaten. Het handelsmerk staat niet op de flessen in het model.
 
 **Vervolgonderzoek:** vergelijken met bewaard gebleven flessen, prijslijsten en advertenties
 van de fabriek.
@@ -214,11 +244,29 @@ marge van circa 10 cm is redelijk.
 De twee schattingen van de zijde schelen 4 tot 6%. De plattegrond gaat voor, want die heeft een eigen
 schaal.
 
-- De "ruim vijf meter" uit de krantenberichten kan de diagonaal zijn geweest. Dat is een vermoeden.
-- "Ten minste 6 meter" hoog past niet bij de tekening: de vrouw zou dan circa 1,85 tot 1,95 m lang
+**Wat de krant zegt.** De Arnhemsche Courant van
+[9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:p001) geeft de oudste maten: een hoogte van
+"ongeveer zes meter", en een breedte van "ruim vijf meter" voor "het voetstuk met de drie ontvangbekkens".
+
+- De "ruim vijf meter" kan de diagonaal zijn geweest. Dat is een vermoeden.
+- Zes meter hoog past niet bij de tekening: de vrouw zou dan circa 1,85 tot 1,95 m lang
   zijn. De plattegrond geeft geen hoogten.
 - Als het voetstuk op de foto (zie 12) 3,46 m breed was, komt de hoogte uit op circa 5,7 m, met 5,5 tot
   5,9 m als bandbreedte. Dat ligt dichter bij de krant, maar het is een afgeleide van een onzekere maat.
+
+**Twee maten in ellen.** Hetzelfde bericht noemt het voetstuk "bijna twee el hoog", en zegt dat de stralen kommen bereiken
+"die op ongeveer twee el er van zijn verwijderd". Een el kon toen een meter zijn, of de oude el van circa 0,69 m.
+
+| Maat | Oude el (circa 1,38 m) | El van een meter (2 m) | Model, op ware grootte |
+|---|---|---|---|
+| Hoogte van het voetstuk | past | past niet | circa 1,15 m tot de toonbank, circa 1,4 m met reling en leeuwen |
+| Van spuiter naar kom | past | past niet | circa 1,2 tot 1,4 m |
+
+Beide maten wijzen dus op de oude el. Dat is een afleiding uit dit model en geen onafhankelijk bewijs. De
+omrekening van de el is nog niet in een bron nagezocht.
+
+**Gekozen maat.** Het model is **27 bij 27 cm** en staat daarmee op circa **1 op 12,8**. De hoogte van 44,4 cm komt dan overeen
+met circa 5,7 m. Dat laatste is een schatting.
 
 ## 7. De leeuwen stonden alleen links en vooraan
 
@@ -267,11 +315,12 @@ krullend bladwerk. Eerst is dat voor losse versiering aangezien.
 - De verschuiving tussen de twee helften is 3,0 beeldpunten, gelijk aan die van de zuil. Het voorwerp op de
   voorgrond verschuift 14 beeldpunten. Het schild hoort dus bij de fontein.
 - Het staat circa 120 graden naast het wapen van Nederland. Dat past bij drie wapens rondom.
-- Bovenaan is een lichte strook te zien, met erboven een rechtopstaand deel en bladwerk aan beide kanten. Dat lijkt op
-  een helm met dekkleden, en past beter bij Keulen dan bij de Verenigde Staten.
+- Bovenaan is een lichte strook te zien, met erboven een rechtopstaand deel en bladwerk aan beide kanten. Een eerdere
+  versie las dat als een helm met dekkleden. Dat is te stellig: er is geen helm te herkennen.
 
 **Het is waarschijnlijk Keulen, maar niet bewezen.** Het beeld op het schild zelf is niet te lezen. In het model staat
-Keulen op die plek. De helm en de dekkleden zijn ingevuld.
+Keulen op die plek. Het schild volgt een moderne tekening van het wapen. De strook, de knop en het bladwerk eromheen zijn vaag naar
+de stereofoto gemaakt; de precieze vorm is ingevuld. De verzonnen helm is weg.
 
 **Een onverklaard verschil.** Koppen in de reservoirrand, schildhouder en ridder staan op de stereofoto 16 tot 28
 graden anders dan op foto 3. Hun onderlinge stand klopt wel. De zuil kan in Philadelphia iets gedraaid zijn opgebouwd ten
@@ -284,24 +333,37 @@ Op foto 3 zijn **drie** ridders te zien. Vanaf het midden van de zuil staan ze o
 
 | Aanwijzing | Wijst op |
 |---|---|
-| Het artikel noemt er vier | vier |
+| Het nieuws van den dag, [28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003), door iemand die de fontein in Amsterdam zag: "terwijl het geheel gedragen wordt door vier beelden" | vier |
 | Drie op 50 graden beslaan nog geen derde deel van de omtrek | niet gelijk verdeeld; aan de achterkant is ruimte voor meer |
 | De stereofoto toont er één, aan de linkerkant | sluit niets uit |
 | Geen enkele foto toont de rechterachterkant onder de schaal | geen bewijs voor of tegen |
 
-Het model heeft er vier, omdat de tekst dat zegt. De vierde is in houding, gezicht en plek ingevuld. Een foto van
+Het model heeft er vier, omdat de krant dat zegt. De vierde is in houding, gezicht en plek ingevuld. Een foto van
 rechtsachter zou dit beslissen.
 
 ## 10. Goud en zink
 
-**Wat de teksten zeggen.** Er was zichtbaar verguldsel:
+**Rood en groen.** Het [Rotterdamsch Nieuwsblad van 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005)
+schrijft over de fontein op de wereldtentoonstelling in Parijs: "Voorts is het heele ding hard rood en leelijk groen geverfd".
+Dat is de enige gevonden tekst die de kleuren noemt, en ze passen bij de presentatietekening. Het bericht is van twee jaar na
+Philadelphia. Dat de fontein in de tussentijd is overgeschilderd, is niet uit te sluiten.
+
+**Bont.** Volgens het [Dagblad van Zuidholland van 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005)
+vonden sommigen de fontein in Amsterdam "wat te bont van kleur". Dat pleit voor kleur vanaf het begin, zonder te zeggen welke.
+Een krant uit 1875 noemt het voetstuk een "sierlijk geschilderd en rijk geornamenteerd vierkant".
+
+**Zink als materiaal.** Het [Dagblad van Zuidholland van 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:p00001)
+schrijft "een zes meter hooge fontein (van zink)".
+
+**Goud.** Er was zichtbaar verguldsel:
 
 - de maagd was een "verguld vrouwenbeeld" (artikel 1, p. 8);
-- de voet "moet geschitterd hebben van goud en email" (artikel 1, p. 8);
+- het voetstuk "schittert van goud en email" en de kommen zijn "geëmailleerd" (Arnhemsche Courant, 9 november 1875);
+- in 1877 stond er een "kolossale vergulde beeldengroep" uit de etalage van Philadelphia in Arnhem (zie 16);
 - in 1879 heet het geheel een "bont-kleurige, vergulde trophee" (artikel 2, p. 3).
 
-De fontein is gemaakt in de zinkfabriek van Van der Made in Arnhem. Dat zegt iets over het **materiaal**, niet over wat er
-aan de buitenkant te zien was. Zink kon beschilderd of verguld zijn.
+De fontein is gemaakt in de zinkfabriek van Van der Made in Arnhem. Fabriek en krant zeggen iets over het **materiaal**, niet
+over wat er aan de buitenkant te zien was. Zink kon beschilderd of verguld zijn.
 
 **De gedachte van Olaf Janssen:** wat niet was beschilderd of verguld, kan er als zink hebben uitgezien, zoals de
 binnenkant van de kommen en de schotel onder de maagd. Hij wijst op de foto uit 1879, waarop die schotel donker is.
@@ -312,34 +374,41 @@ binnenkant van de kommen en de schotel onder de maagd. Hij wijst op de foto uit 
 - De presentatietekening pleit voor het reservoir tegen zink: dat is daar geel en glimmend.
 - Geen bron beschrijft een onbeschilderd deel.
 
-In het model zijn de binnenkant van de kommen, het reservoir met deksel, de leeuwenschaal, het toonbankblad, de etages en het
-tafeltje zinkgrijs. Dat is een **keuze**, geen bevinding.
+In het model zijn de binnenkant van de kommen, het reservoir met deksel, de zuil achter de ridders, de trommel eronder, de kern
+achter de wapens, het toonbankblad, de etages en het tafeltje zinkgrijs. Dat is een **keuze**, geen bevinding. De zuil, de trommel en
+de kern waren eerst rood. Daar was geen bron voor: rood is op de tekening alleen aan de steunen onder de etages te zien.
 
 ## 11. Wat foto 3 rechtzet
 
 | Onderdeel | Eerder gelezen als | Op foto 3 |
 |---|---|---|
 | Ridders | mannen in maliën | gladde kleding, geplooide rok, strakke hozen en lange puntschoenen; geen maliën |
-| Rand van de leeuwenschaal | driehoeken | knoppen op stelen met blad, circa 44 tot 48 stuks |
+| Rand van de leeuwenschaal | driehoeken | bladeren en knoppen op stelen, met erboven een dubbele rand. In het model 22 hele en 22 gespleten bladeren en 44 knoppen |
+| Onder de leeuwenschaal | niets | drie ronde lijsten boven elkaar. Achter de nekken van de ridders zijn geen steunen te zien |
+| Band om de trommel | glad | een rij cirkels met krullen, in het model 27 rondom |
 | Spuiters | lelies of drakenkoppen | dierenkoppen met open bek op een hals |
 | Banden op de kommen | vruchten, een schelp | vogels en dunne ranken, op alle drie de kommen |
 | Lichte vlekken op die banden | rozetten | spiegeling van ramen |
-| Basis onder de ridders | trapjes | opengewerkt bladwerk, los per ridder, met een vierkant voetstuk |
-| Groef van het reservoir | knoppen | zes koppen, om de 60 graden, met eronder een band met bladranken |
+| Basis onder de ridders | trapjes | opengewerkt bladwerk, los per ridder, met een vierkant, getrapt voetstuk |
+| Groef van het reservoir | knoppen | zes koppen, om de 60 graden, met eronder een band met bladranken. Zie 15 |
 | Kast | gladde panelen | briefpanelen met dunne ribben met bolletjes, zuiltjes op de naden, letters met schreef en blad ernaast |
 | Schild van Nederland | recht schild | schild met uitwaaierende voet, gekroonde leeuwen met dichte manen, los gekruld lint |
 
 **Bevestigd** zijn de houding van de ridders, de plek van de drie kommen en de geheven linkerarm van de maagd.
 
 **Deuren in de kast?** Rechts in elk paneel zit een rond stangetje met een spitse voet. Scharnieren, knoppen of een slot zijn
-niet te zien. Een krantenbericht noemt een bergkast. Dus: mogelijk deuren, niet aangetoond.
+niet te zien. De Arnhemsche Courant van 9 november 1875 schrijft dat "de kasten daaromhenen tot
+bergplaatsen strekken". Er was dus bergruimte in het voetstuk. Hoe die openging, is niet te zien.
 
 ## 12. Past het model van 30 cm op de foto?
+
+**Stand nu.** Het voetstuk van het model is op grond van deze meting van 300 naar 270 mm teruggebracht. De tabel vergelijkt de
+meting met het **oude** model van 30 cm.
 
 Het voetstuk is in foto 3 en de stereofoto samen opnieuw berekend. Alles in mm op modelschaal, met de kast (246 mm) als maat.
 De foutmarges zijn alleen die van de berekening zelf. Een fout in de lens of in de aangenomen vorm zit er niet in.
 
-| Maat | Model | Gemeten |
+| Maat | Oude model | Gemeten |
 |---|---|---|
 | Voetstuk, diepte | 300 | 265 |
 | Voetstuk steekt links uit | 27 | 14,7 |
@@ -370,10 +439,111 @@ minder. Dat is om de circa 60 graden, ongeveer onder de koppen in de reservoirra
 Hoe de stralen dan in de kommen vielen, is niet duidelijk: de spuiters kunnen schuin hebben gestaan. Dit is gemeten met de
 camera van bevinding 1 en nog niet met de camera van bevinding 12. Het model is er niet op aangepast.
 
+## 14. Hoe het water liep
+
+**Wat de bronnen zeggen**
+
+| Bron | Tekst |
+|---|---|
+| [Arnhemsche Courant, 9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:p001) | Het reservoir kan "driehonderd liter bevatten". "Een dag lang kan de fontein dit welriekende water uitspuiten, dat in het voetstuk weder wordt opgevangen, waarvan een gedeelte daartoe is ingerigt" |
+| [Dagblad van Zuidholland, 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:p00001) | De fontein kan "een dag lang achtereen springen" |
+| [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:p002) | De fontein "uit drie slangenkoppen spuit en het water in drie schoone vazen werpt" |
+| [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005) | De eau de cologne had "in den laatsten tijd" plaatsgemaakt voor gewoon water uit Philadelphia |
+| [Dagblad van Zuidholland, 7 oktober 1878](https://resolver.kb.nl/resolve?urn=MMKB19:003585031:mpeg21:p00001) | In Parijs: "een paar dunne straaltjes .... water" |
+| Bericht uit 1879, in artikel 2 | Een "nooit ophoudende dunne straal" |
+
+Geen bron noemt een pomp, leidingen, afvoeren, een kraan of een vulopening.
+
+**Waar zat het reservoir?** Olaf Janssen dacht eerst dat de hele kolom het reservoir was: de schotel, de kern met de wapens en de
+zuil achter de ridders. Daarna herzag hij dat. Er was waarschijnlijk geen pomp. Dan moet de vloeistof boven de spuiters staan, anders
+komt ze er niet uit.
+
+| Variant | Voor | Tegen |
+|---|---|---|
+| De hele kolom | veel ruimte; één geheel van zink | water onder de spuiters komt er zonder pomp niet uit |
+| Schotel met deksel, en mogelijk de kern met de wapens | ligt boven de spuiters; de krant hangt de wapens aan de fontein | de vorm van binnen is onbekend |
+
+De tweede variant is de gezamenlijke conclusie. Dat er geen pomp was, is een **aanname**.
+
+**Past er 300 liter in?** Op ware grootte is de buitenmaat van de schotel in het model circa 367 liter en die van de kern
+circa 173 liter. In de schotel alleen past 300 liter dus net.
+
+**Past dat bij een dunne straal?** Dit is een berekening en geen waarneming. 300 liter in 8 tot 10 uur, over drie spuiters, is circa 3 ml
+per seconde per spuiter. De vloeistof stond 0,2 tot 1 m boven de spuiter, afhankelijk van hoe vol het reservoir was. Ze komt er dan met 2 tot
+4 m per seconde uit, door een opening van circa 1 tot 2 mm. Dat is inderdaad een dunne straal.
+
+**Eén vulling of meer?** De krant zegt dat één vulling een dag meegaat. Olaf verwacht dat er op een dag vaker is bijgevuld. Bij een iets
+ruimere opening klopt dat ook: van 3 mm in plaats van 1,5 mm loopt het reservoir vier keer zo snel leeg. Beide blijven mogelijk.
+
+**Wat er in het model zit**
+
+| Onderdeel | Grond |
+|---|---|
+| Schotel en kern als één holle voorraad, drie spuiters, opvang in het voetstuk | bron, met de redenering hierboven |
+| Toevoer van de kern naar de spuiters, afvoer onder de kommen | afgeleid: zonder die twee werkt het niet |
+| Vuldop in het deksel, loop van de buizen, vorm en plek van het opvangvat, aftapkraan achterin | **ingevuld** |
+
+De buizen lopen in het model van de kommen door de etages naar het vat. De zuil achter de ridders heeft daarin geen taak. Dat is een keuze: ook
+een afvoer door de zuil was mogelijk geweest.
+
+## 15. De koppen aan het reservoir zijn leeuwen
+
+Om de rand van het reservoir zitten zes koppen, om de 60 graden. Olaf Janssen herkende leeuwen met een open bek.
+
+- **Uit het ontwerp:** op de vlakke scan van de presentatietekening (`ontwerpCuypersHiRes.jpg`, x 715 tot 840, y 1085 tot 1163) staat
+  een leeuwenmasker met twee ogen, een snuit en manen.
+- **Uit foto 3:** de open bek, de maat en de plek.
+- **Ingevuld:** de koppen die niet te zien zijn, hebben dezelfde vorm gekregen.
+
+Voor zover te zien komt er geen water uit. De kranten noemen drie spuitende koppen, en dat zijn de dieren lager op de schaal. De krant van 1875
+noemt die draken, die van 1876 slangenkoppen.
+
+## 16. Waar de fontein heeft gestaan
+
+| Wanneer | Waar | Bron |
+|---|---|---|
+| November 1875 | Zinkfabriek van Van der Made, Arnhem | [Arnhemsche Courant, 9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:p001) |
+| December 1875 tot januari 1876 | Paleis voor Volksvlijt, Amsterdam | [Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003) en [de advertentie van 5 januari 1876](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002) (rechtsonder op de pagina) |
+| 1876 | Philadelphia, "voor het bureau der Nederl. Hoofdcommissie", tegen de balustrade van de Braziliaanse afdeling | [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:p002) en [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005) |
+| Maart 1877 | Nutszaal, Arnhem: alleen een "kolossale vergulde beeldengroep" | [Arnhemsche Courant, 24 maart 1877](https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:p002) |
+| 1878 | Wereldtentoonstelling, Parijs | [Rotterdamsch Nieuwsblad, 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005) |
+| 1879 | Musis Sacrum, Arnhem | [Rotterdamsch Nieuwsblad, 25 augustus 1879](https://resolver.kb.nl/resolve?urn=ddd:011006498:mpeg21:p005) |
+
+**De advertentie van januari 1876.** Voor 25 cent was "De Monster-Etalage", "vervaardigd door den architect P. J. H. Cuypers", enkele dagen
+te zien. De fontein stond dus compleet in Amsterdam voordat ze naar Philadelphia ging. Dat ondersteunt dat foto 1, 2 en 3 daar zijn gemaakt, maar
+bewijst het niet: de advertentie noemt geen foto.
+
+**De beeldengroep van 1877.** Welke beelden dit waren, staat er niet. In dezelfde zaal ontsprong een aparte eau de cologne-fontein uit "een tusschen
+groen verscholen rotsje". Dat was dus een andere fontein.
+
+**Leeuwen en ridders in Parijs.** De krant van 1878 noemt "eene Arabische ornamentatie" op de vazen, "middel-eeuwsche beelden" die een vaas dragen en
+"oud-Hollandsche leeuwen" aan een balustrade. Dat past bij de kommen, de ridders en de reling op foto 3.
+
+**Herkomst.** De berichten komen uit de noten van artikel 1 en uit extra zoekvragen in Delpher. Twee latere krantenstukken zijn alleen gelinkt,
+omdat er nog auteursrecht op kan rusten: [De Tijd, 24 december 1958](https://resolver.kb.nl/resolve?urn=ddd:011234393:mpeg21:p016) en
+[Nieuwsblad van het Noorden, 21 januari 1972](https://resolver.kb.nl/resolve?urn=ddd:011016266:mpeg21:p031). Alle uitsneden staan in
+[bronnen/kranten](bronnen/kranten/README.md).
+
+## 17. De zaal achter de fontein
+
+Op foto 3 is boven het gordijn een deel van de zaal te zien. De website toont die zaal.
+
+| Te zien op foto 3 | Ingevuld op de website |
+|---|---|
+| Een sierlijst met een band van bladeren en een eierlijst | De exacte maten. Ze zijn teruggerekend uit de foto en dus geschat |
+| Daarboven een tweede lijst met een tandlijst, met panelen ertussen | De patronen in detail, en alle kleuren |
+| Een gewelf met een gordelboog met ronde rozetten | Het verloop van het tongewelf over de hele zaal, en twee herhaalde gordelbogen |
+| Een lichte boog in de hoek bij het gordijn | De kraagstenen |
+
+Of dit het Paleis voor Volksvlijt is, staat niet op de foto. Vergelijken met andere foto's van dat gebouw kan dat uitwijzen.
+
+**Geen reconstructie** zijn de ingelijste berichten aan de muur, de indeling ervan en de bordjes eronder. Die zijn voor de website bedacht. De
+bordjes zijn vrij ontworpen in de geest van 1876, met het lettertype Old Standard (licentie OFL).
+
 ## Hoe dit tot stand kwam
 
 De herkomst per vondst, met alle vragen, vergissingen en correcties, is terug te lezen in
 [PROMPTS.md](PROMPTS.md). De bronbespreking en de keuzes voor het model staan in
 [BRONNEN.md](BRONNEN.md). De metingen op foto 1 en de lijntekening zijn te herhalen met
 `scripts/onderzoek.py` en `scripts/prentfit.py`, die op de plattegrond met
-`scripts/plattegrond_nameten.py`. De scripts voor foto 3 en de stereofoto staan nog niet in deze map.
+`scripts/plattegrond_nameten.py`. Die op foto 3 en de stereofoto met `scripts/foto3_en_stereofoto.py`.

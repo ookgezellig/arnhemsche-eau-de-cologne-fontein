@@ -4,7 +4,7 @@ Hoe een verdwenen parfumfontein uit 1876 op één dag weer vorm kreeg, met de om
 
 Op 25 december 2026 vroeg Olaf Janssen aan Claude, een AI-model, om de Arnhemsche Eau de
 Cologne-fontein in 3D te reconstrueren. Van de fontein is na 1879 niets meer bekend. Wat rest zijn
-twee foto's, een prent, een ontwerptekening en krantenberichten. Olaf leverde de bronnen, keek mee
+foto's, een prent, een plattegrond, een ontwerptekening en krantenberichten. Olaf leverde de bronnen, keek mee
 en corrigeerde. Claude mat, modelleerde en tekende, in **Claude 3D Builds**. Het hele gesprek staat
 in [PROMPTS.md](PROMPTS.md).
 
@@ -16,11 +16,13 @@ in [PROMPTS.md](PROMPTS.md).
 2. [De camera terugrekenen](#2-de-camera-terugrekenen)
 3. [Figuren](#3-figuren)
 4. [Hoe groot was het echt?](#4-hoe-groot-was-het-echt)
-5. [Vier soorten flessen](#5-vier-soorten-flessen)
+5. [Zes soorten flessen](#5-zes-soorten-flessen)
 6. [Bouwtekeningen](#6-bouwtekeningen)
 7. [Printen en in elkaar zetten](#7-printen-en-in-elkaar-zetten)
 8. [Wat is gemeten en wat niet](#8-wat-is-gemeten-en-wat-niet)
 9. [Zelf aanpassen](#9-zelf-aanpassen)
+10. [Het water](#10-het-water)
+11. [De website](#11-de-website)
 
 ## 1. Beginnen bij de verkeerde bron
 
@@ -37,7 +39,7 @@ camera stond. Met die camera kan het model precies zo worden bekeken als de foto
 ![Foto 1 en het model vanaf hetzelfde standpunt](beelden/renders/foto-en-model.jpg)
 
 Elke volgende versie is zo over de foto gelegd. Dat bracht iets aan het licht dat geen van beiden
-verwachtte: de middenzuil staat waarschijnlijk niet in het midden. Zie [bevinding 1](BEVINDINGEN.md#1-de-middenzuil-staat-niet-in-het-midden).
+verwachtte: de middenzuil staat niet in het midden. De plattegrond en een veel scherpere foto bevestigden dat later. Zie [bevinding 1](BEVINDINGEN.md#1-de-middenzuil-staat-niet-in-het-midden).
 
 ## 3. Figuren
 
@@ -45,6 +47,10 @@ De ridders kostten de meeste rondes. Eerst waren het vier dezelfde poppetjes. To
 eigen houding en uiterlijk. Olaf zag vervolgens dat ze los onder de schaal stonden, terwijl ze op
 foto en prent gebukt gaan onder het gewicht. Nu raken hun ruggen de onderkant van de schaal en valt
 op elke rug een pen in een gaatje.
+
+Met de scherpe foto 3 zijn ze nog eens helemaal opnieuw gemaakt: links een man met kap en puntbaard, in het midden een gezicht in een
+brede zachte kraag, rechts golvend haar en een volle baard. Hun voeten staan los van elkaar, één naar voren. Naast de foto staan ze
+nog wat stijver, en de plooien in de rokken zijn minder diep.
 
 ![De ridders dragen de schaal](beelden/renders/ridders.jpg)
 
@@ -54,22 +60,26 @@ van de foto en haar rug van de foto uit 1879.
 ![De maagd met de spons](beelden/renders/maagd.jpg)
 
 Bloemen en loof in de kommen zijn er weer uitgehaald, want geen beeld toont ze. In plaats daarvan kregen
-de kommen hun versierde band. Daarop stond eerst een verzonnen krul die op letters leek. Die is
-vervangen door een takje.
+de kommen hun versierde band. Daarop stond eerst een verzonnen krul die op letters leek. Op
+foto 3 bleken het vogels en ranken te zijn. Die staan er nu op.
 
 ## 4. Hoe groot was het echt?
 
-Het model begon op 1:17, ging naar circa 1:14 en eindigde op **1:12**. De sprong kwam door de vrouw
+Het model begon op 1:17, ging naar circa 1:14 en daarna naar 1:12. Die sprong kwam door de vrouw
 op de tekening en door een misverstand: de "ruim vijf meter" uit de krant is waarschijnlijk de
-diagonaal en geen zijde. Zie [bevinding 6](BEVINDINGEN.md#6-de-ware-grootte). Het model zelf bleef
-30 bij 30 cm; de vrouw ernaast werd groter.
+diagonaal en geen zijde. Zie [bevinding 6](BEVINDINGEN.md#6-de-ware-grootte).
 
-## 5. Vier soorten flessen
+Daarna kwam foto 3. Daarop bleek het voetstuk smaller dan gedacht. Het ging van 30 naar **27 cm**, en de schaal
+naar circa **1:12,8**. Zie [bevinding 12](BEVINDINGEN.md#12-past-het-model-van-30-cm-op-de-foto).
 
-Eerst stonden overal dezelfde flesjes. Olaf zoomde in en zag verschillen. Nu staan er vier soorten,
-elk op de plek die foto en prent aangeven.
+## 5. Zes soorten flessen
 
-![Vier soorten flessen](beelden/onderzoek/03-vier-soorten-flessen.jpg)
+Eerst stonden overal dezelfde flesjes. Olaf zoomde in en zag verschillen. Het werden er vier, en met foto 3 zes. Onderweg gingen er twee
+dingen mis: de vatvormige flessen kregen een wit etiket dat er niet was, en de ronde kegelflessen werden vierkant. Olaf haalde beide eruit.
+
+![Zes soorten flessen](beelden/onderzoek/03-zes-soorten-flessen.jpg)
+
+Daarna vroeg Olaf of het etiket het handelsmerk van de fabriek kon zijn. Dat is [niet te bewijzen](BEVINDINGEN.md#is-het-etiket-het-handelsmerk-van-de-fabriek).
 
 ## 6. Bouwtekeningen
 
@@ -92,7 +102,7 @@ Van elk printstuk is er een werkblad met drie aanzichten, een doorsnede en maten
 > van 5,3 tot 5,8 mm).
 
 Uitgangspunten: bed van 250 x 250 mm, nozzle van 0,4 mm, een printer die van kleur kan wisselen, PETG.
-Reken op circa 2,6 kg filament, zonder steunmateriaal en kleurwissels.
+Hoeveel filament je nodig hebt, zie je in je sliceprogramma. Reken op meer dan een spoel van 1 kg.
 
 De 3MF-bestanden bevatten de kleuren. Elke naam eindigt op het aantal: `zuiltje_16x.3mf` print je zestien
 keer. De delen liggen in printstand.
@@ -101,22 +111,25 @@ keer. De delen liggen in printstand.
 |---|---|
 | ridders, maagd, vrouw, drakenkoppen, wapens | steunmateriaal nodig; de ridders raken het bed met maar circa 36 mm², dus gebruik een brim |
 | kommen | steun onder de wijde rand; print op hun voet |
+| buizen van de waterloop | dun en lang; druk ze liggend in de stand van het 3MF-bestand |
 | zuiltjes | 112 mm hoog op een voetje van circa 81 mm²; gebruik een brim |
 | flessen | hals van circa 2 mm dik; langzaam printen, met koeling |
 | glazen flesjes | doorschijnend filament lijkt het meest op glas, dekkend werkt ook |
-| reling | geen print: messing rondstaf van 2 mm, vier stukken van 266 mm, dus twee staven van 1 m |
+| reling | geen print: messing rondstaf van 2 mm: twee stukken van 242 mm en één kort stuk van 25,4 mm |
 
 De bouwvolgorde:
 
 1. Leg de vier platformdelen ondersteboven, lijm de vier vlinders erin en draai om.
-2. Zet de kernkolom, de vier hoekstijlen en de twaalf wandpanelen. Pas eerst, lijm daarna.
+2. Zet de kernkolom en het opvangvat, de vier hoekstijlen en de twaalf wandpanelen: zes met ornament links en vooraan, zes vlakke rechts en
+   achter. Pas eerst, lijm daarna.
 3. Klik de vier toonbankbladen erop. Lijm deze niet, dan kun je er later nog in.
-4. Zet per zijde vier zuiltjes en schuif de messing staaf door de leeuwen voordat de lijm hard is.
-5. Lijm de vier flessenbladen op hun hoek en bouw de drie etagères met hun flessenringen.
+4. Zet links en vooraan elk vier zuiltjes en schuif de messing staaf door de leeuwen voordat de lijm hard is.
+5. Lijm de vier flessenbladen op hun hoek en bouw de drie etagères met hun flessenringen en afvoerbuizen.
 6. Stapel de zuil: trommel, ridderbasis, schacht, vier ridders, leeuwenschaal, wapenkern.
-7. Voeg de drie wapens en de drie drakenkoppen toe, dan het reservoir, het deksel en de maagd.
+7. Voeg de drie wapens, de toevoer en de drie drakenkoppen toe, dan het reservoir, het deksel met de vuldop en de maagd.
 
 De stappen met beelden staan op het tabblad Build it van het 3D-model.
+De computer heeft de stappen als rechte bewegingen nagelopen en vond geen botsing. Klikverbindingen en ingelegde kleurdelen telden daarbij niet mee.
 
 De klikverbindingen zijn bedoeld om te kunnen worden losgehaald. Of ze sterk genoeg zijn, moet een
 proefprint uitwijzen. Til het model op aan het platform en niet aan de zuil. De zuil staat rechtsachter
@@ -125,10 +138,10 @@ en maakt het geheel daar zwaarder.
 ## 8. Wat is gemeten en wat niet
 
 - **Gemeten op de foto's:** verhoudingen, hoogten, de plek van de kommen en de zichtlijn van de zuil.
-- **Overgenomen van een tekening:** kleuren, wapen van Nederland, details van ridders en flessen.
+- **Overgenomen van een tekening:** kleuren, wapen van Nederland, gezicht en plooien van de maagd.
 - **Geschat:** de ware grootte.
-- **Ingevuld:** alles aan de rechterzijde en achterzijde, de vierde ridder, de wapens van Keulen en de
-  Verenigde Staten, de takjes op de kommen en de binnenkant.
+- **Ingevuld:** alles aan de rechterzijde en achterzijde, de vierde ridder, het beeld op de wapens van Keulen en de
+  Verenigde Staten, de buizen en de binnenkant.
 
 De volledige lijst staat in [BRONNEN.md](BRONNEN.md#hoe-zeker-is-elk-onderdeel).
 
@@ -141,6 +154,31 @@ De volledige lijst staat in [BRONNEN.md](BRONNEN.md#hoe-zeker-is-elk-onderdeel).
 | 3MF en GLB maken | `python scripts/exporteren.py maken` |
 | Bouwtekeningen | `python scripts/bouwtekeningen.py` (circa tien minuten) |
 | Onderzoeksbeelden en renders | `python scripts/onderzoek.py` |
+| Camera's en maten uit foto 3 en de stereofoto | `python scripts/foto3_en_stereofoto.py` |
+| Nameten van de plattegrond | `python scripts/plattegrond_nameten.py` |
+| Uitsneden uit de bronnen voor de website | `python scripts/website/maak_bronuitsneden.py` |
 
 Nodig: Python met NumPy en Pillow, en Node.js voor het renderen. De onderdelen zijn beschreven in
 Partdown (`ontwerp/partdown`), de tekst waarmee Claude 3D Builds rekent.
+
+## 10. Het water
+
+Waar bleef de eau de cologne? Olaf dacht eerst dat de hele kolom het reservoir was. Toen kwam de zwaartekracht ertussen: zonder pomp moet de
+voorraad boven de spuiters liggen. Zo werd het de schotel met deksel, met daaronder de kern achter de wapens. Een krant uit 1875 hielp met de
+rest: 300 liter, genoeg voor een dag, en opgevangen in het voetstuk.
+
+In het model loopt het water van de schotel via de kern naar de drie koppen, valt in de kommen en gaat door buizen naar een zinken vat met een
+kraan in de kast. De buizen en het vat zijn verzonnen, want geen bron beschrijft ze. **Het printmodel is niet bedoeld om met vloeistof te vullen.**
+De berekening staat in [bevinding 14](BEVINDINGEN.md#14-hoe-het-water-liep).
+
+## 11. De website
+
+Op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) kun je de fontein draaien, verschuiven en uit elkaar trekken, en
+hem massief, doorschijnend of als skelet bekijken. Tik op een onderdeel en je ziet het los, met het stukje van de bron waar het vandaan
+komt. In het uit-elkaar-beeld schuiven de schuine afvoerbuizen schuin naar buiten.
+
+De fontein staat in een zaal naar foto 3, met de sierlijsten en het gewelf boven het gordijn. Wat daarvan te zien is en wat is ingevuld, staat
+in [bevinding 17](BEVINDINGEN.md#17-de-zaal-achter-de-fontein). Aan de muur hangen zestien krantenberichten op volgorde van datum, van
+9 november 1875 tot 25 augustus 1879, elk met een link naar de originele pagina. Links hangen het ontwerp, de prent en de foto. De stereofoto en de
+plattegrond hangen er bewust niet: die horen bij het paviljoen in Philadelphia, en dat staat nog op de [lijst met plannen](BACKLOG.md).
+De lijsten, de bordjes en de hele hangindeling zijn een toevoeging van nu.
