@@ -5,6 +5,11 @@ Fabriek en die in 1876 op de wereldtentoonstelling in Philadelphia stond. Van de
 1879 niets meer bekend. Dit model is gemaakt naar twee foto's, een prent, de ontwerptekening en
 krantenberichten, door Olaf Janssen samen met Claude, een AI-model, op 25 december 2026.
 
+**[Bekijk de fontein op de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/)** en loop eromheen.
+
+> **Tussenstand.** Aan het model wordt nog gewerkt. De website toont al een nieuwere versie dan de
+> printbestanden, de bouwtekeningen en de teksten hieronder.
+
 ![Foto uit circa 1876 en het model vanaf hetzelfde standpunt](beelden/renders/foto-en-model.jpg)
 
 - **[Bevindingen](BEVINDINGEN.md):** wat het namaken aan nieuws over de fontein opleverde
@@ -46,7 +51,7 @@ Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 ## Nog te doen
 
 - [ ] **Licentie kiezen.** Dat is een beslissing van Olaf. Tot die tijd geldt geen vrije licentie.
-- [ ] Rechten nagaan van de foto van het Gelders Archief en de andere bronbeelden, voor de repo openbaar wordt
+- [ ] Rechten nagaan van de foto van het Gelders Archief en de andere bronbeelden
 - [ ] Proefprint van het nopje met een `etagevoet`, daarna van een ridder en een flessenring
 - [ ] Metingen uit BEVINDINGEN.md controleren op de originelen, en de signatuur op de prent lezen
 - [ ] Werkende animatie van de fontein, met een dunne straal die nooit ophoudt

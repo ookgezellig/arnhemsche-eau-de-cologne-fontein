@@ -3,7 +3,7 @@
 const HOOG = 1.6, KAMER = { x0: -14.7, x1: 3.62, z0: -12.1, z1: 14, h: 8.7 }, DOEK = -2.02;
 
 // Stand van de fotograaf bij CUBA_ph103.1a.jpg, teruggerekend uit de foto. raam = uitsnede in fotopixels.
-export const FOTO = {"o": [-3.08797, 1.79014, 8.5346], "r": [0.93915, -0.02301, 0.34273], "u": [0.00071, 0.99788, 0.06505], "f": [0.3435, 0.06085, -0.93718], "k": 972.9, "cx": 456, "cy": 575, "raam": [92, 97, 828, 1048]};
+export const FOTO = {"o": [-3.08797, 1.79014, 8.5346], "r": [0.93915, -0.02301, 0.34273], "u": [0.00071, 0.99788, 0.06505], "f": [0.3435, 0.06085, -0.93718], "k": 972.9, "cx": 456, "cy": 575, "raam": [122, 99, 806, 994]};
 
 // ---------- rekenen met vectoren en matrices (kolommen achter elkaar)
 const vmin = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]], punt = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -24,10 +24,11 @@ precision highp float; precision highp sampler2DShadow;
 in vec3 w,wn; in vec4 s; out vec4 uit;
 uniform vec3 oog,kleur,zon; uniform float metaal,ruw,dekking,soort; uniform sampler2DShadow schaduw;
 float ruis(vec2 p){ return fract(sin(dot(floor(p),vec2(12.9898,78.233)))*43758.5453); }
+float glad(vec2 p){ vec2 f=fract(p); f=f*f*(3.-2.*f); return mix(mix(ruis(p),ruis(p+vec2(1.,0.)),f.x),mix(ruis(p+vec2(0.,1.)),ruis(p+1.),f.x),f.y); }
 void main(){
   vec3 N=normalize(wn), V=normalize(oog-w); if(dot(N,V)<0.) N=-N;
   vec3 b=kleur;
-  if(soort>.5&&soort<1.5){ float pl=w.x/.25, naad=smoothstep(.0,.03,fract(pl))*smoothstep(.0,.03,1.-fract(pl)); b*=mix(.62,1.,naad)*(.9+.16*ruis(vec2(pl,(w.z+ruis(vec2(pl,3.))*3.)/2.6))); }
+  if(soort>.5&&soort<1.5){ b*=.93+.05*glad(w.xz*.7)+.05*glad(w.xz*vec2(5.,2.))+.03*glad(w.xz*23.); }
   if(soort>1.5&&soort<2.5){ vec2 q=vec2(w.z,w.y-1.2)/.7; vec2 f=abs(fract(q)-.5); b*=1.-.16*smoothstep(.485,.497,max(f.x,f.y)); }
   vec3 h=s.xyz/s.w*.5+.5; float licht=0.;
   if(h.x<0.||h.x>1.||h.y<0.||h.y>1.) licht=1.;
@@ -78,16 +79,18 @@ export async function start(doek, opties = {}) {
     const o = { vao, n: P.length / 3, t: 0, kleur: lin(kleur), dekking: 1, metaal: 0, ruw, soort, M: een, ...extra }; zaal.push(o); return o;
   }
   const vier = (a, b, c, d) => [[a, b, c], [a, c, d]], K = KAMER;
-  vlak(vier([K.x0, 0, K.z1], [K.x1, 0, K.z1], [K.x1, 0, K.z0], [K.x0, 0, K.z0]), '#b39a72', 1, .55);
+  vlak(vier([K.x0, 0, K.z1], [K.x1, 0, K.z1], [K.x1, 0, K.z0], [K.x0, 0, K.z0]), '#cfc3aa', 1, .8);
   const wand = '#a58d70', wit = '#e6dcc8';
   const muren = [[[K.x1, K.z0], [K.x1, K.z1]], [[K.x0, K.z1], [K.x0, K.z0]], [[K.x0, K.z0], [K.x1, K.z0]], [[K.x1, K.z1], [K.x0, K.z1]]];
   // doorsnede van plint, fries, kroonlijst en gewelf: [afstand tot de muur, hoogte]
-  const lijst = [[[.13, 0], [.13, .56], [.1, .6], [.07, .64], [.07, .71], [0, .71]], [[0, 5.45], [.06, 5.45], [.06, 5.54], [.03, 5.57], [.03, 5.97], [.07, 5.97], [.09, 6.06], [.16, 6.12], [.18, 6.19], [.28, 6.25], [.29, 6.34], [.34, 6.38], [.34, 6.46], [0, 6.46]],
-    Array.from({ length: 10 }, (_, i) => { const a = i / 9 * Math.PI / 2; return [2.2 * (1 - Math.cos(a)), 6.46 + 2.24 * Math.sin(a)] })];
+  const lijst = [[[.13, 0], [.13, .56], [.1, .6], [.07, .64], [.07, .71], [0, .71]], [[0, 5.45], [.06, 5.45], [.06, 5.54], [.03, 5.57], [.03, 5.97], [.07, 5.97], [.09, 6.03], [.13, 6.07], [.14, 6.13], [.19, 6.16], [.19, 6.2], [0, 6.2]],
+    Array.from({ length: 10 }, (_, i) => { const a = i / 9 * Math.PI / 2; return [.85 * (1 - Math.cos(a)), 6.2 + 1.49 * Math.sin(a)] }),
+    // zware sierlijst waar het gewelf eindigt; op de foto zit hier een band met bladwerk
+    [[.85, 7.69], [.8, 7.72], [.8, 7.78], [.9, 7.86], [.9, 7.92], [.84, 7.95], [.84, 8.04], [.95, 8.12], [.95, 8.4], [1.02, 8.44], [1.02, 8.52], [1.1, 8.58], [1.1, 8.7]]];
   for (const [a, b] of muren) {
     const r = norm([b[0] - a[0], 0, b[1] - a[1]]), n = [r[2], 0, -r[0]], naarBinnen = punt(n, [(K.x0 + K.x1) / 2 - a[0], 0, (K.z0 + K.z1) / 2 - a[1]]) > 0 ? n : n.map(v => -v);
     const q = (e, [u, y]) => [e[0] + naarBinnen[0] * u, y, e[1] + naarBinnen[2] * u];
-    vlak(vier(q(a, [0, 0]), q(b, [0, 0]), q(b, [0, 6.46]), q(a, [0, 6.46])), wand, Math.abs(r[2]) > .5 ? 2 : 3);
+    vlak(vier(q(a, [0, 0]), q(b, [0, 0]), q(b, [0, 6.2]), q(a, [0, 6.2])), wand, Math.abs(r[2]) > .5 ? 2 : 3);
     const t = []; for (const l of lijst) for (let i = 1; i < l.length; i++) t.push(...vier(q(a, l[i - 1]), q(b, l[i - 1]), q(b, l[i]), q(a, l[i])));
     vlak(t, wit);
     // velden in de fries
@@ -103,8 +106,8 @@ export async function start(doek, opties = {}) {
     const t = [], N = [], van = open ? K.x0 + 2.3 : K.x1 - .18, tot = K.x0 + .1, n = open ? 90 : 420, amp = open ? .16 : .085;
     const f = i => { const u = i / n, x = van + (tot - van) * u, k = i * (open ? 1.25 : .52); return [x, DOEK - .25 + amp * (Math.sin(k) + .45 * Math.sin(k * 1.73 + 1))] };
     for (let i = 0; i < n; i++) {
-      const a = f(i), b = f(i + 1), na = norm([-(f(i + 1)[1] - f(i - 1)[1]), 0, f(i + 1)[0] - f(i - 1)[0]]), nb = norm([-(f(i + 2)[1] - f(i)[1]), 0, f(i + 2)[0] - f(i)[0]]), y = 7.9;
-      t.push([[a[0], .02, a[1]], [b[0], .02, b[1]], [b[0], y, b[1]]], [[a[0], .02, a[1]], [b[0], y, b[1]], [a[0], y, a[1]]]); N.push([na, nb, nb], [na, nb, na]);
+      const a = f(i), b = f(i + 1), na = norm([-(f(i + 1)[1] - f(i - 1)[1]), 0, f(i + 1)[0] - f(i - 1)[0]]), nb = norm([-(f(i + 2)[1] - f(i)[1]), 0, f(i + 2)[0] - f(i)[0]]), y = x => x > 2.87 ? 7.5 - (x - 2.87) * 1.17 : 7.7, ya = y(a[0]), yb = y(b[0]);
+      t.push([[a[0], .02, a[1]], [b[0], .02, b[1]], [b[0], yb, b[1]]], [[a[0], .02, a[1]], [b[0], yb, b[1]], [a[0], ya, a[1]]]); N.push([na, nb, nb], [na, nb, na]);
     }
     return vlak(t, '#5b2a23', 3, 1, { N });
   };
@@ -126,7 +129,7 @@ export async function start(doek, opties = {}) {
   schaduw(false);
 
   // ---------- camera: draaien of lopen
-  const s = { wijze: 'draaien', a: -.42, b: .16, r: 9.2, doel: [.1, 2.35, 0], x: -4.2, z: 6.2, kijk: 0, op: .12 };
+  const s = { wijze: 'draaien', a: -.42, b: .16, r: 10.6, doel: [.1, 2.2, 0], x: -4.2, z: 6.2, kijk: 0, op: .12 };
   const toets = new Set(), stok = { x: 0, y: 0 }; let vuil = true, laatst = 0, doelpunt = null;
   function vrij(x, z) {
     const m = .32; if (x < K.x0 + m || x > K.x1 - m - .1 || z > K.z1 - m || z < K.z0 + m) return false;

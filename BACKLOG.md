@@ -1,0 +1,41 @@
+# Backlog
+
+Ideeën van Olaf Janssen voor later. Hier wordt nu niet aan gewerkt.
+
+## 1. Geanimeerde fontein
+
+De fontein laten werken op de website, met een dunne straal reukwater die nooit ophoudt. De
+lijntekening toont hoe de stralen van de koppen naar de drie kommen lopen.
+
+## 2. De fontein in het Nederlandse paviljoen in Philadelphia
+
+De scène van de stereofoto nabouwen, alsof je in 1876 het Nederlandse paviljoen in het Main
+Building binnenloopt.
+
+- **Uitgangspunt:** stereofoto 2283 (`stereofoto-netherlands-court-2283-hoge-resolutie.jpg`), "Netherlands Court, Interior, M.B.", Centennial Photographic
+  Co., in [bronnen/media/StereofotoPhiladelphia1876/](bronnen/media/StereofotoPhiladelphia1876).
+  Het zijn twee opnamen naast elkaar. Daaruit is in principe diepte te berekenen.
+- **Plattegrond:** [Plattegrond-NLAfdeling.pdf](bronnen/media/PlattegrondPhiladelphia1876/Plattegrond-NLAfdeling.pdf), met schaalbalk en een lijst van alle inzenders. De fontein is nummer 120.
+- **Nodig van Olaf:** zijn andere foto's, teksten en verslagen over het paviljoen. Die deelt hij als we hieraan beginnen.
+- **Vooraf uitzoeken:** hoogten en kleuren, want die staan niet op de plattegrond.
+
+## 3. De andere voorwerpen in het paviljoen
+
+De voorwerpen rond de fontein ook in 3D maken. Op de stereofoto staan onder meer:
+
+- een donkere, hoge piramide, zo te zien bekleed met lange pijpen; dat past bij nummer 111 op de plattegrond, P. Goedewagen;
+- een lichte piramide op een tafel met gedraaide poten;
+- een hoge zeskantige of achtkantige toren met een spitse punt;
+- een schuine vitrine met een kleed eronder;
+- de betimmering achterin, met zuiltjes, ronde ramen en een balustrade.
+
+De andere inzenders zijn nog niet aan een voorwerp gekoppeld. Links staat een inzending met
+geweren, waarschijnlijk nummer 109, de Rijksgeweerwinkel. Die wapens worden niet nagemaakt; de kast kan er wel zonder inhoud staan.
+
+## 4. Kleine uitvoering
+
+Een model van ongeveer 10 bij 10 centimeter voor op het bureau, of kleiner als hanger aan een ketting.
+
+## 5. De fontein in Arnhem, 1879
+
+Een tweede set wapenschilden, want die wisselden per tentoonstelling.

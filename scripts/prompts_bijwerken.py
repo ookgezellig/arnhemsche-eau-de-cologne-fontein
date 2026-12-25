@@ -28,6 +28,9 @@ def schoon(tekst):
     for tag in ("system-reminder", "artifact-view-context"):
         tekst = re.sub(rf"<{tag}\b.*?</{tag}>", "", tekst, flags=re.S)
     tekst = re.sub(r"\[Image: source:[^\]]*\]", "", tekst)
+    # Paden van de eigen schijf: binnen de repo relatief, daarbuiten alleen de bestandsnaam.
+    tekst = re.sub(r"[A-Z]:[\\/][^\"\n]*?arnhemsche-eau-de-cologne-fontein(?:[\\/]|\b)", " ", tekst)
+    tekst = re.sub(r"\"[A-Z]:[\\/][^\"\n]*[\\/]([^\"\\/\n]+)\"", r'"\1"', tekst)
     tekst = re.sub(r"[A-Z]:[\\/]Users[\\/][^\\/\s]+", "~", tekst)
     tekst = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "[e-mailadres]", tekst)
     return tekst.strip()
