@@ -20,7 +20,9 @@ def main():
         s.goto(adres + '/scripts/steentjes/doos.html', wait_until='domcontentloaded'); s.wait_for_function('window.klaar'); s.evaluate('Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]).then(() => 1)'); s.wait_for_timeout(500)
         for n in ('voor', 'achter'):
             im = Image.open(io.BytesIO((s.evaluate('n => { for (const e of document.querySelectorAll(".beeld")) e.hidden = e.id !== n }', n), s.screenshot(omit_background=True, timeout=60000))[1])); im.save(UIT / f'doos-{n}.webp', quality=88, method=4)
-        # de kanten los, voor de draaibare doos op de website
+        s.close(); s = b.new_page(viewport={'width': 1240, 'height': 1420}, device_scale_factor=2.4); s.route('**/__UIT__/*', lambda r: r.fulfill(path=str(bron / r.request.url.rsplit('/', 1)[1])))
+        s.goto(adres + '/scripts/steentjes/doos.html', wait_until='domcontentloaded'); s.wait_for_function('window.klaar'); s.evaluate('Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]).then(() => 1)')
+        # de kanten los, scherp genoeg om op in te zoomen, voor de draaibare doos op de website
         s.add_style_tag(content='.beeld{perspective:none!important}.doos{transform:none!important;left:0!important;top:0!important}.v{transform:none!important;left:0!important;top:0!important}.schim,.front:after{display:none!important}')
         for beeld, vlak, naam, b2 in (('voor', '.front', 'voorkant', 900), ('achter', '.front', 'achterkant', 900), ('voor', '.zij', 'links', 190), ('achter', '.zij', 'rechts', 190)):
             s.evaluate('([b, v]) => { for (const e of document.querySelectorAll(".beeld")) e.hidden = e.id !== b; for (const e of document.querySelectorAll(".v")) e.hidden = !e.matches(v) }', [beeld, vlak])

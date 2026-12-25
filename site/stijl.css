@@ -84,13 +84,13 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .inl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1rem 3rem;margin-bottom:2.4rem;align-items:end}
 .inl p{margin:0}
 .dozen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 2rem}.dozen figure{margin:0}
-.draai{position:relative;aspect-ratio:1240/1420;container-type:inline-size;perspective:300cqw;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.draai.vast{cursor:grabbing}
+.draai{position:relative;overflow:hidden;aspect-ratio:1240/1420;container-type:inline-size;perspective:300cqw;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.draai.vast{cursor:grabbing}
 .draai>img,.draai>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.draai>img:not(:only-child){visibility:hidden}
 .dozen figcaption{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:.6rem}.dozen button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;padding:.75em 1em;min-height:44px;min-width:44px;cursor:pointer}.dozen button:hover{background:var(--goud)}.dozen button:disabled{opacity:.45;cursor:default}
 .sleep{text-align:center;max-width:none;margin:1rem 0 2.4rem}
-.doos{position:absolute;left:14cqw;top:9cqw;width:72cqw;height:96cqw;transform-style:preserve-3d}.kant{position:absolute;overflow:hidden;background:#1a1110;backface-visibility:hidden}.kant img{display:block;width:100%;height:100%}
-.voorkant,.achterkant{inset:0;transform:translateZ(7.6cqw)}.achterkant{transform:rotateY(180deg) translateZ(7.6cqw)}.links,.rechts{left:28.4cqw;top:0;width:15.2cqw;height:96cqw;transform:rotateY(-90deg) translateZ(36cqw)}.rechts{transform:rotateY(90deg) translateZ(36cqw)}
-.kant.boven,.kant.onder{left:0;top:40.4cqw;width:72cqw;height:15.2cqw;background:#2b1e1c;transform:rotateX(90deg) translateZ(48cqw)}.kant.onder{background:#0d0808;transform:rotateX(-90deg) translateZ(48cqw)}
+.doos{--k:1;--c:calc(1cqw*var(--k));position:absolute;left:calc(50cqw - 36*var(--c));top:calc(57cqw - 48*var(--c));width:calc(72*var(--c));height:calc(96*var(--c));transform-style:preserve-3d}.kant{position:absolute;overflow:hidden;background:#1a1110;backface-visibility:hidden}.kant img{display:block;width:100%;height:100%;max-width:none}
+.voorkant,.achterkant{inset:0;transform:translateZ(calc(7.6*var(--c)))}.achterkant{transform:rotateY(180deg) translateZ(calc(7.6*var(--c)))}.links,.rechts{left:calc(28.4*var(--c));top:0;width:calc(15.2*var(--c));height:calc(96*var(--c));transform:rotateY(-90deg) translateZ(calc(36*var(--c)))}.rechts{transform:rotateY(90deg) translateZ(calc(36*var(--c)))}
+.kant.boven,.kant.onder{left:0;top:calc(40.4*var(--c));width:calc(72*var(--c));height:calc(15.2*var(--c));background:#2b1e1c;transform:rotateX(90deg) translateZ(calc(48*var(--c)))}.kant.onder{background:#0d0808;transform:rotateX(-90deg) translateZ(calc(48*var(--c)))}
 .kant i{position:absolute;inset:0;background:linear-gradient(rgba(8,4,4,var(--d,0)),rgba(8,4,4,var(--d,0))),linear-gradient(105deg,transparent 35%,rgba(255,240,220,.13) 48%,rgba(255,240,220,.13) 52%,transparent 65%) var(--g,50%) 0/300% 100%}.kant.boven i,.kant.onder i{background:none}
 .schim{position:absolute;left:50%;bottom:1.5cqw;width:88cqw;height:9cqw;transform:translateX(-50%) scaleX(var(--b,1));background:radial-gradient(ellipse at center,rgba(0,0,0,.5),transparent 68%)}
 .twee.boven{align-items:start}
@@ -209,8 +209,10 @@ footer a:hover{color:var(--goud)}
 .leesbalk button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;box-shadow:0 0 0 1px var(--goud);padding:.6em .9em;min-height:44px;cursor:pointer;white-space:nowrap}
 .leesbalk .lees{background:#8c1f1f;color:#fff}
 .leesbalk .lees:hover{background:#6d1616}
-.leesbalk .keuze{display:flex;gap:2px}
-.leesbalk [data-stem][aria-pressed=true]{background:var(--goud)}
+.leesplek{flex:1;min-width:0;display:flex;align-items:center;gap:10px;order:-1}
+.leesplek[hidden]{display:none}
+.leesplek input{flex:1;min-width:40px;height:44px;margin:0;accent-color:#8c1f1f;cursor:pointer}
+.leestijd{font:500 1rem/1 "Alegreya Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 .nuvoor{background:rgb(42 18 15/.82)!important;color:#f4e6cf!important;font-weight:400!important}
 .prentknoppen{position:absolute;right:44px;bottom:12px;display:flex;gap:2px}
 .prentknoppen button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;box-shadow:0 0 0 1px var(--goud);padding:.75em 1em;min-width:44px;min-height:44px;cursor:pointer}

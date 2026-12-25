@@ -96,7 +96,7 @@ export function kinderwagen({ bak = '#2f3d33', kap = '#241f1e', bies = '#b28c4a'
 const samen = (...l) => { const v = new Vorm(); for (const [d, p] of l) v.voeg(d, p); return v };
 // blad: kijkt naar dat bericht aan de muur, op afstand ver en opzij verschoven. Anders een vaste plek: x, z en het punt waar de figuur naar kijkt.
 export const maakBezoekers = () => [
-  { blad: 1, opzij: -.25, ver: 1.5, maak: () => samen([man({ jas: '#23242b', rechts: 'arm', stok: true }), { x: -.27 }], [vrouw({ japon: '#3f4f63', tunica: '#536a80', bies: '#c9c4b4', links: 'arm' }), { x: .28 }]) },
+  { blad: 2, opzij: -.25, ver: 1.5, maak: () => samen([man({ jas: '#23242b', rechts: 'arm', stok: true }), { x: -.27 }], [vrouw({ japon: '#3f4f63', tunica: '#536a80', bies: '#c9c4b4', links: 'arm' }), { x: .28 }]) },
   { blad: 3, opzij: .1, ver: 1.35, maak: () => vrouw({ japon: '#5a3044', tunica: '#6d3d53', bies: '#d8c39a', rechts: 'kin', hoed: '#3a2030' }) },
   { blad: 5, opzij: -.2, ver: 1.4, maak: () => man({ jas: '#4a3c2f', broek: '#6a6152', hoed: 'bol', kort: true, links: 'samen', rechts: 'samen', haar: '#6b4a2c' }) },
   { blad: 8, opzij: 0, ver: 1.5, maak: () => samen([vrouw({ japon: '#2f463b', tunica: '#3d5a4b', bies: '#cfc2a0', haar: '#6a4527', rechts: 'los' }), { x: -.25 }], [kind({ kleur: '#9c4640', links: 'los' }), { x: .3, z: .1 }]) },

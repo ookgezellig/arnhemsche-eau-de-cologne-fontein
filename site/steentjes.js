@@ -3,7 +3,8 @@ import { maakVorm } from './steentjes-vorm.js';
 const klem = (v, a, b) => Math.min(b, Math.max(a, v)), rustig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Slepen, uitrollen en pijltjes. s: { a, b } in radialen; b tussen bmin en bmax. Met een vinger draait het alleen opzij, zodat de pagina kan blijven scrollen.
-function draaibaar(el, s, { bmin, bmax, teken }) {
+function draaibaar(el, s, { bmin, bmax, zmax, teken }) {
+  Object.assign(s, { z: 1, px: 0, py: 0 }); let zd = 1, anker = [0, 0], zbezig = 0, wiel = 0, rol = 0; const vingers = new Map();
   let vast = null, va = 0, vb = 0, doel = null, bezig = 0, vorig = 0;
   const stap = t => {
     const dt = Math.min(50, t - vorig || 16); vorig = t; bezig = 0; let door = false;
@@ -12,12 +13,21 @@ function draaibaar(el, s, { bmin, bmax, teken }) {
     teken(); if (door) vraag();
   };
   const vraag = () => { if (!bezig) { if (!vorig || performance.now() - vorig > 100) vorig = performance.now(); bezig = requestAnimationFrame(stap) } };
-  el.addEventListener('pointerdown', e => { if (e.button) return; vast = { x: e.clientX, y: e.clientY, t: e.timeStamp }; va = vb = 0; doel = null; el.setPointerCapture(e.pointerId); el.classList.add('vast') });
-  el.addEventListener('pointermove', e => { if (!vast) return; const m = Math.PI * 1.25 / el.clientWidth, dx = (e.clientX - vast.x) * m, dy = e.pointerType === 'touch' ? 0 : (e.clientY - vast.y) * m, dt = Math.max(4, e.timeStamp - vast.t); s.a += dx; s.b = klem(s.b + dy, bmin, bmax); va = va * .5 + dx / dt * .5; vb = vb * .5 + dy / dt * .5; vast = { x: e.clientX, y: e.clientY, t: e.timeStamp }; vraag() });
-  const los = e => { if (!vast) return; if (e.timeStamp - vast.t > 90 || rustig) va = vb = 0; vast = null; el.classList.remove('vast'); vraag() }; for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) el.addEventListener(n, los);
+  // Zoomen: het punt onder de muis blijft op zijn plek. px en py zijn de verschuiving in beeldpunten vanaf het midden.
+  const zet = (z, a = anker) => { z = klem(z, 1, zmax); const k = z / s.z, mx = (z - 1) * el.clientWidth / 2, my = (z - 1) * el.clientHeight / 2; s.px = klem(a[0] - (a[0] - s.px) * k, -mx, mx); s.py = klem(a[1] - (a[1] - s.py) * k, -my, my); s.z = z };
+  const zstap = () => { zbezig = 0; const klaar = rustig || Math.abs(zd - s.z) < .004; zet(klaar ? zd : s.z + (zd - s.z) * .2); teken(); if (!klaar) zbezig = requestAnimationFrame(zstap) };
+  const zoom = (f, a = [0, 0]) => { zd = klem(zd * f, 1, zmax); anker = a; if (!zbezig) zbezig = requestAnimationFrame(zstap) };
+  const plek = (x, y) => { const r = el.getBoundingClientRect(); return [x - r.left - r.width / 2, y - r.top - r.height / 2] };
+  // Was de pagina al aan het scrollen, of kan het niet verder, dan scrolt de pagina gewoon door.
+  addEventListener('scroll', () => { rol = performance.now() }, { passive: true });
+  el.addEventListener('wheel', e => { const nu = performance.now(), d = e.deltaY * (e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? 400 : 1); if (!d || (!e.ctrlKey && nu - rol < 250)) return; if (d > 0 ? zd <= 1 : zd >= zmax) { if (nu - wiel < 350) { wiel = nu; e.preventDefault() } return } e.preventDefault(); wiel = nu; zoom(Math.exp(-klem(d, -120, 120) * (e.ctrlKey ? .01 : .0022)), plek(e.clientX, e.clientY)) }, { passive: false });
+  const knijp = () => { const [a, b] = [...vingers.values()]; return { l: Math.max(20, Math.hypot(a[0] - b[0], a[1] - b[1])), m: plek((a[0] + b[0]) / 2, (a[1] + b[1]) / 2) } }; let kn = null;
+  el.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { vingers.set(e.pointerId, [e.clientX, e.clientY]); if (vingers.size === 2) { kn = knijp(); vast = null; va = vb = 0; el.setPointerCapture(e.pointerId); return } } if (e.button || vingers.size > 1) return; vast = { x: e.clientX, y: e.clientY, t: e.timeStamp }; va = vb = 0; doel = null; el.setPointerCapture(e.pointerId); el.classList.add('vast') });
+  el.addEventListener('pointermove', e => { if (vingers.has(e.pointerId)) { vingers.set(e.pointerId, [e.clientX, e.clientY]); if (kn && vingers.size === 2) { const n = knijp(); zet(s.z * n.l / kn.l, n.m); const mx = (s.z - 1) * el.clientWidth / 2, my = (s.z - 1) * el.clientHeight / 2; s.px = klem(s.px + n.m[0] - kn.m[0], -mx, mx); s.py = klem(s.py + n.m[1] - kn.m[1], -my, my); zd = s.z; kn = n; teken(); return } } if (!vast) return; const m = Math.PI * 1.25 / el.clientWidth / s.z ** .8, dx = (e.clientX - vast.x) * m, dy = e.pointerType === 'touch' ? 0 : (e.clientY - vast.y) * m, dt = Math.max(4, e.timeStamp - vast.t); s.a += dx; s.b = klem(s.b + dy, bmin, bmax); va = va * .5 + dx / dt * .5; vb = vb * .5 + dy / dt * .5; vast = { x: e.clientX, y: e.clientY, t: e.timeStamp }; vraag() });
+  const los = e => { vingers.delete(e.pointerId); if (vingers.size < 2) kn = null; if (!vast) return; if (e.timeStamp - vast.t > 90 || rustig) va = vb = 0; vast = null; el.classList.remove('vast'); vraag() }; for (const n of ['pointerup', 'pointercancel', 'lostpointercapture']) el.addEventListener(n, los);
   el.addEventListener('keydown', e => { const k = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!k) return; e.preventDefault(); const u = doel || s; naar(u.a + k[0] * .26, u.b + k[1] * .13) });
   const naar = (a, b = s.b) => { va = vb = 0; doel = { a, b: klem(b, bmin, bmax) }; if (rustig) { Object.assign(s, doel); doel = null } vraag() };
-  return { naar, vraag };
+  return { naar, vraag, zoom };
 }
 // Draai langs de kortste weg naar een hoek.
 const kort = (nu, wil) => wil + Math.round((nu - wil) / (2 * Math.PI)) * 2 * Math.PI;
@@ -30,14 +40,15 @@ export function doos(el, knoppen) {
     const beelden = await Promise.all(['voorkant', 'achterkant', 'links', 'rechts'].map(async n => { const i = new Image(); i.src = new URL(`kant-${n}.webp`, map); i.alt = ''; i.draggable = false; await i.decode(); return [n, i] })).catch(() => null); if (!beelden) return;
     const vlak = {}; for (const [n, i] of [...beelden, ['boven'], ['onder']]) { const v = vlak[n] = document.createElement('div'); v.className = 'kant ' + n; if (i) v.append(i); const g = document.createElement('i'); v.append(g); d.append(v) }
     const schim = document.createElement('div'); schim.className = 'schim'; el.replaceChildren(schim, d);
-    const s = { a: rustig ? .42 : -.5, b: .09 }, N = { voorkant: 0, rechts: Math.PI / 2, achterkant: Math.PI, links: -Math.PI / 2 };
+    const s = { a: rustig ? .42 : -.5, b: .09 }, N = { voorkant: 0, rechts: Math.PI / 2, achterkant: Math.PI, links: -Math.PI / 2 }; let maatk = 1;
     const teken = () => {
-      d.style.transform = `rotateX(${-s.b}rad) rotateY(${s.a}rad)`; schim.style.setProperty('--b', (.62 + .38 * Math.abs(Math.cos(s.a))).toFixed(3));
+      const k = s.z > 1.35 ? 3 : 1; if (k !== maatk) { maatk = k; d.style.setProperty('--k', k) } // van dichtbij groter opmaken en terugschalen: dan tekent de browser hem scherp
+      d.style.transform = `translate(${s.px.toFixed(2)}px, ${s.py.toFixed(2)}px) scale3d(${(s.z / k).toFixed(4)}, ${(s.z / k).toFixed(4)}, ${1 / k}) rotateX(${-s.b}rad) rotateY(${s.a}rad)`; schim.style.opacity = klem(2.2 - 1.2 * s.z, 0, 1); schim.style.setProperty('--b', (.62 + .38 * Math.abs(Math.cos(s.a))).toFixed(3));
       // licht van linksvoor: een kant die wegdraait wordt donkerder, en over de grote vlakken schuift een glans
       for (const n in N) { const h = s.a + N[n], l = Math.max(0, Math.cos(h + .5)), g = vlak[n].lastChild; g.style.setProperty('--d', (.42 * (1 - l)).toFixed(3)); g.style.setProperty('--g', (50 - Math.sin(h) * 130).toFixed(1) + '%') }
     };
-    const draai = draaibaar(el, s, { bmin: -.35, bmax: .75, teken }); teken(); if (!rustig) inZicht(el, () => draai.naar(.42));
-    for (const k of knoppen) k.addEventListener('click', () => draai.naar(kort(s.a, +k.dataset.naar), .09)); window.DOOS = s;
+    const draai = draaibaar(el, s, { bmin: -.35, bmax: .75, zmax: 4, teken }); teken(); if (!rustig) inZicht(el, () => draai.naar(.42));
+    for (const k of knoppen) k.addEventListener('click', () => k.dataset.zoom ? draai.zoom(+k.dataset.zoom) : draai.naar(kort(s.a, +k.dataset.naar), .09)); window.DOOS = s;
   });
 }
 
@@ -96,14 +107,14 @@ async function bouw(el, knoppen) {
   const norm = a => { const l = Math.hypot(...a) || 1; return a.map(v => v / l) }, dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], kruis = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], plus = (a, b, k = 1) => a.map((v, i) => v + b[i] * k);
   const mul = (X, Y) => { const o = new Float32Array(16); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) for (let k = 0; k < 4; k++) o[j * 4 + i] += X[k * 4 + i] * Y[j * 4 + k]; return o }, kijk = (o, d) => { const z = norm(plus(o, d, -1)), x = norm(kruis(Math.abs(z[2]) > .999 ? [0, 1, 0] : [0, 0, 1], z)), y = kruis(z, x); return new Float32Array([x[0], y[0], z[0], 0, x[1], y[1], z[1], 0, x[2], y[2], z[2], 0, -dot(x, o), -dot(y, o), -dot(z, o), 1]) };
   const hal = (i, b) => { let f = 1, r = 0; while (i > 0) { f /= b; r += f * (i % b); i = Math.floor(i / b) } return r };
-  const MID = [13.5, 17, 22.4], s = { a: 0, b: .285, r: 148 }, BEURTEN = klein ? 40 : 72, EERST = 5; let beurt = 0, som = 0, lus = 0, rdoel = s.r;
+  const MID = [13.5, 17, 22.4], s = { a: 0, b: .285, r: 148 }, BEURTEN = klein ? 40 : 72, EERST = 5; let beurt = 0, som = 0, lus = 0;
   const lichtkaart = (S, d) => { const L = mul(new Float32Array([1 / 47, 0, 0, 0, 0, 1 / 47, 0, 0, 0, 0, -1 / 75, 0, 0, 0, -1, 1]), kijk(plus([14, 18, 20], d, 75), [14, 18, 20])); gl.bindFramebuffer(gl.FRAMEBUFFER, S.o); gl.viewport(0, 0, ZK, ZK); gl.clear(gl.DEPTH_BUFFER_BIT); gl.useProgram(sch.p); gl.uniformMatrix4fv(sch.u.PV, false, L); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1.5, 2); gl.drawElements(gl.TRIANGLES, G.dicht.length, gl.UNSIGNED_INT, 0); gl.disable(gl.POLYGON_OFFSET_FILL); return L };
   // Beurt 0 geeft meteen een compleet beeld met geschat zacht licht. Staat het model stil, dan komt er elke beurt een lichtrichting bij en wordt de schaduw zacht.
   const beeld = () => {
     maten(); if (!W) return; const i = beurt, az = -2.124 - s.a, cb = Math.cos(s.b), oog = plus(MID, [cb * Math.cos(az), cb * Math.sin(az), Math.sin(s.b)], s.r), rx = [-Math.sin(az), Math.cos(az), 0], vo = [Math.cos(az), Math.sin(az), 0];
     const z0 = norm([rx[0] * -.42 + vo[0] * .68, rx[1] * -.42 + vo[1] * .68, .8]), u = norm(kruis(z0, [0, 0, 1])), w = kruis(u, z0), q = i ? .17 * Math.sqrt(hal(i, 2)) : 0, h = 2 * Math.PI * hal(i, 3), d1 = norm(plus(plus(z0, u, q * Math.cos(h)), w, q * Math.sin(h))), z2 = .04 + .96 * hal(i, 5), h2 = 2 * Math.PI * hal(i, 7), c2 = Math.sqrt(1 - z2 * z2), d2 = [c2 * Math.cos(h2), c2 * Math.sin(h2), z2];
     gl.bindVertexArray(vao); gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.depthMask(true); gl.disable(gl.BLEND); const L1 = lichtkaart(S1, d1), L2 = i ? lichtkaart(S2, d2) : L1;
-    const t = 1 / Math.tan(.2415), n = Math.max(8, s.r - 75), f = s.r + 110, jx = i ? (hal(i, 2) - .5) * 2 / W : 0, jy = i ? (hal(i, 3) - .5) * 2 / H : 0, PV = mul(new Float32Array([t * Math.min(1, H / W * .87) , 0, 0, 0, 0, t * Math.min(1, H / W * .87) * W / H, 0, 0, -jx, -jy, (f + n) / (n - f), -1, 0, 0, 2 * f * n / (n - f), 0]), kijk(oog, MID));
+    const t = 1 / Math.tan(.2415), n = Math.max(8, s.r - 75), f = s.r + 110, jx = i ? (hal(i, 2) - .5) * 2 / W : 0, jy = i ? (hal(i, 3) - .5) * 2 / H : 0, lz = s.z * t * Math.min(1, H / W * .87), PV = mul(new Float32Array([lz, 0, 0, 0, 0, lz * W / H, 0, 0, -jx - 2 * s.px / el.clientWidth, -jy + 2 * s.py / el.clientHeight, (f + n) / (n - f), -1, 0, 0, 2 * f * n / (n - f), 0]), kijk(oog, MID));
     gl.bindFramebuffer(gl.FRAMEBUFFER, R); gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); gl.useProgram(verf.p); const v = verf.u; gl.uniformMatrix4fv(v.PV, false, PV); gl.uniformMatrix4fv(v.L1, false, L1); gl.uniformMatrix4fv(v.L2, false, L2); gl.uniform3fv(v.d1, d1); gl.uniform3fv(v.d2, d2); gl.uniform3fv(v.oog, oog); gl.uniform3fv(v.rx, rx); gl.uniform1f(v.koepel, i ? 1 : 0); [S1.t, S2.t, tex].forEach((x, k) => { gl.activeTexture(gl.TEXTURE0 + k); gl.bindTexture(gl.TEXTURE_2D, x) }); gl.uniform1i(v.s1, 0); gl.uniform1i(v.s2, 1); gl.uniform1i(v.druk, 2);
     gl.uniform1i(v.vloer, 0); gl.drawElements(gl.TRIANGLES, G.dicht.length, gl.UNSIGNED_INT, 0); if (s.b > 0) { gl.uniform1i(v.vloer, 1); gl.drawArrays(gl.TRIANGLES, G.n, 6) }
     gl.uniform1i(v.vloer, 0); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.drawElements(gl.TRIANGLES, G.helder.length, gl.UNSIGNED_INT, G.dicht.length * 4); gl.disable(gl.BLEND);
@@ -113,11 +124,10 @@ async function bouw(el, knoppen) {
   };
   let zichtbaar = true; const verder = () => { lus = 0; if (!zichtbaar || beurt >= BEURTEN) return; beeld(); wacht() }, wacht = () => { if (!lus && beurt < BEURTEN) lus = requestAnimationFrame(verder) };
   const opnieuw = () => { beurt = 0; wacht() };
-  const draai = draaibaar(el, s, { bmin: .02, bmax: 1.45, teken: opnieuw });
+  const draai = draaibaar(el, s, { bmin: .02, bmax: 1.45, zmax: 5, teken: opnieuw });
   new IntersectionObserver(l => { zichtbaar = l.at(-1).isIntersecting; if (zichtbaar) wacht() }).observe(el); new ResizeObserver(opnieuw).observe(el);
   c.addEventListener('webglcontextlost', () => { zichtbaar = false; c.remove() });
   if (!rustig) s.a = -.9; beeld(); el.append(c); if (!rustig) inZicht(el, () => draai.naar(0));
-  const zoom = () => { s.r += (rdoel - s.r) * .22; if (Math.abs(rdoel - s.r) < .3) s.r = rdoel; else requestAnimationFrame(zoom); opnieuw() };
-  for (const k of knoppen) { k.disabled = false; k.addEventListener('click', () => { if (k.dataset.zoom) { rdoel = klem(rdoel * +k.dataset.zoom, 70, 190); zoom() } else draai.naar(kort(s.a, +k.dataset.naar), +(k.dataset.hoog || .285)) }) }
+  for (const k of knoppen) { k.disabled = false; k.addEventListener('click', () => { if (k.dataset.zoom) draai.zoom(+k.dataset.zoom); else draai.naar(kort(s.a, +k.dataset.naar), +(k.dataset.hoog || .285)) }) }
   window.STEEN = { s, get beurt() { return beurt }, driehoeken: I.length / 3, punten: G.n, gl };
 }

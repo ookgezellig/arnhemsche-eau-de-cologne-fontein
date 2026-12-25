@@ -201,7 +201,8 @@ geroezemoes; dat klonk als een grote massa. Nu praten er een paar groepjes, ook 
 wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar aanklikken. Wat uit bronnen komt en wat is bedacht, staat in
 [bevinding 19](BEVINDINGEN.md#19-de-bezoekers-op-de-website).
 
-Olaf wilde het geluid ook verbinden met de artikelen. Bij elk bericht staat nu een knop *Lees voor*, met een mannen- of een vrouwenstem. Wie in de zaal het geluid aanzet, hoort bovendien
+Olaf wilde het geluid ook verbinden met de artikelen. Bij elk bericht staat nu een knop *Lees voor*. Eerst waren dat alleen de eerste regels, met een
+mannen- of een vrouwenstem. Later koos hij voor alleen de mannenstem, iets sneller, en voor het hele artikel. Zo kunnen ook mensen die niet kunnen zien alles volgen. Wie in de zaal het geluid aanzet, hoort bovendien
 iemand zacht een willekeurig artikel voorlezen.
 
 Later kwamen er een knop voor het bovenaanzicht en een uitgang bij. In de zaal zat nog geen deur. De witte flessen leken op moderne melkflessen; ze zien er nu uit als
@@ -221,7 +222,7 @@ Olaf wilde weten hoe de fontein eruit zou zien als grote Lego-doos. Het ontwerp 
 - **Wat is nagerekend:** geen steentje loopt door een ander heen, en elk steentje zit via andere steentjes vast aan de grondplaat. De vrouw staat los, op een eigen voetje.
 - **Wat niet is nagerekend:** of het stevig genoeg is, in welke volgorde je bouwt, en of elk steentje in deze kleur bestaat. Enkele onderdelen zijn bedacht, zoals de drakenkoppen en de bedrukte wapenschilden.
 - **Vereenvoudigd:** de panelen, de leeuwen en de ridders. Het aantal flesjes is niet dat van de echte fontein.
-- **Op de website** kun je de doos en het steentjesmodel ronddraaien. Daar zijn de ronde steentjes iets hoekiger dan op de plaatjes, zodat het ook op een telefoon soepel loopt.
+- **Op de website** kun je de doos en het steentjesmodel ronddraaien en van dichtbij bekijken. Daar zijn de ronde steentjes iets hoekiger dan op de plaatjes, zodat het ook op een telefoon soepel loopt.
 - **De doos** bestaat alleen op de website. Er staat bewust geen LEGO-logo op, want dat is een beschermd merk en dit is geen product van de LEGO Groep.
 
 Zelf opnieuw maken, met een lokale server in de hoofdmap:

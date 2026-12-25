@@ -632,8 +632,9 @@ ingevuld. De jurk is wit gelaten, omdat Cuypers haar niet inkleurde. Op de websi
 **Het geluid** is bedacht. De bezoekers praten zachtjes in zinnetjes die voor de website zijn geschreven, met woorden en feiten uit de krantenberichten. Computerstemmen spreken
 ze uit in het Nederlands van nu. De kinderstemmen zijn bewerkte stemmen van volwassenen. Ook het water is berekend. Er is geen opname uit de zaal gebruikt.
 
-**De voorgelezen artikelen** zijn wel echt: de computerstem leest de eerste regels van het bericht zelf. De oude spelling is modern geschreven, afkortingen zijn voluit en sommige zinnen zijn
-weggelaten om het kort te houden. Begint een uitsnede midden in een zin, dan begint het voorlezen bij de eerste hele zin. De teksten staan in [maak_voorlezen.py](scripts/website/maak_voorlezen.py).
+**De voorgelezen artikelen** zijn wel echt: de computerstem leest het hele artikel. De oude spelling is modern geschreven en afkortingen zijn voluit. Is een zin op de uitsnede
+niet compleet, dan is die overgeslagen. Van de twee artikelen in het Arnhems Historisch Tijdschrift worden de noten, de bijschriften en het stukje over de auteur niet gelezen. De teksten staan in
+[voorleesteksten](scripts/website/voorleesteksten).
 
 **Het plafond** buiten het beeld van foto 3 is ingevuld: cassettes met rozetten, een glaskap en een halfrond venster. De glaskap volgt foto's van de grote zaal van het Paleis voor Volksvlijt, zoals
 [RP-F-F01712-B](https://commons.wikimedia.org/w/index.php?search=RP-F-F01712-B) in het Rijksmuseum. Of de fontein in die zaal stond, is niet zeker.

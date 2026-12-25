@@ -3162,3 +3162,112 @@ Opzij vegen draait, omhoog vegen scrolt gewoon de pagina. Op de telefoon zet ik 
 **Claude** (23:38)
 
 Alles werkt, ook in Firefox. Alleen de hint staat niet netjes in het midden; dat herstel ik en dan gaat het online.
+
+
+**Claude** (23:41)
+
+Bij de telefoontest op de live site draaide de fontein één keer niet mee. Dat zoek ik nog uit.
+
+
+**Claude** (23:42)
+
+Alles staat live op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/#steentjes) en is gecommit en gepusht naar GitHub. Zie je nog de oude versie, ververs dan na een minuut of tien.
+
+**Lego**
+- **De fontein telt 2390 steentjes**, in 76 soorten en 13 kleuren. Hij is 42 cm hoog en heeft 350 flesjes. De vrouw in het wit staat ernaast, op dezelfde schaal.
+- **De doos en de fontein zijn 3D-objecten** die je kunt vastpakken en ronddraaien, met de muis, je vinger of de pijltjestoetsen. Onder de fontein zitten ook knoppen voor voor, achter, boven en zoomen.
+- **Ze staan onder het printgedeelte**, met een lijst van alle steentjes om te downloaden.
+- **Bestellen kan niet**, en dat staat er duidelijk bij.
+- **Wat is nagerekend:** alle steentjes zitten vast en er lopen er geen twee door elkaar. Of het stevig genoeg is en of elk steentje in die kleur bestaat, heb ik niet gecontroleerd.
+
+**De zaal en de fontein**
+- **Uitgang:** de zes berichten zijn naar links geschoven. Rechts van 31 december 1875 zit nu een dubbele deur in de stijl van de zaal, met UITGANG erboven. Hoe de echte deur eruitzag is onbekend, dus die staat in de documentatie als ingevuld.
+- **Boven:** deze knop staat naast Voor, Links, Achter en Rechts.
+- **Witte flessen:** die lijken nu op oud wit steengoed: gebroken wit, dof, met korrel en kleine oneffenheden. De verf en het metaal van de rest zijn ook minder glad.
+- **Materiaal van de flessen:** op de foto zijn ze licht en ondoorzichtig. Dat past bij steengoed, maar ook bij melkglas. Je observatie staat met die twijfel in de bevindingen.
+
+Ik heb de pagina getest in Chrome en Firefox en op telefoonformaat, maar niet op een echte telefoon.
+
+
+### Prompt 134 (23:44)
+
+> *[afbeelding]*
+>
+> nu dat je alle advertenties naar elkaar toe hebt gewogen, zeg maar. Dan hangen ze allemaal tegen elkaar, terwijl er links nog zat plek is. Dus doe alles meer naar links, die 6 advertenties, en dat er ook weer wat ruimte tussen de lijsten komt, zeg maar. Dus meer ademruimte. En maak dus gebruik van de ruimte links. Hè.
+
+
+**Claude** (23:44)
+
+Je hebt gelijk, links blijft een groot stuk leeg. Ik kijk eerst hoe ver ze naar links kunnen zonder dat je bij het lezen in de fontein komt te staan.
+
+
+### Prompt 135 (23:45)
+
+> Het 3D-model van de doos, daar wil ik ook kunnen inzoomen. Dus met het muiswieltje scroll, dan wil ik dat ik die doos van dichterbij kan bekijken. Dat ik de doos van dichterbij kan bekijken.
+
+
+### Prompt 136 (23:47)
+
+> Ik heb even de stemmen beluisterd, de artikelen voorlezen. Doe maar alleen de mannenstem en dan mag iets sneller voorgelezen worden. Het is een beetje langzaam.
+
+
+### Prompt 137 (23:47)
+
+> Dus dat betekent ook dat er geen man-vrouw knop meer bij het geluid, dat het gewoon standaard een mannenstem moet zijn.
+
+
+### Prompt 138 (23:47)
+
+> En doe ook maar het hele artikel. Dat is ook goed voor toegankelijkheid. De mensen die blind zijn of zo, dan kunnen ze toch het hele artikel horen.
+
+
+**Claude** (23:49)
+
+Het inzoomen is nu scherp. Nu het voorlezen: ik kijk welke volledige teksten er al zijn en waar de stem staat.
+
+
+**Claude** (23:50)
+
+Ik lees de zestien krantenberichten zelf van de scans over, zodat de voorleestekst klopt.
+
+
+**Claude** (23:51)
+
+De teksten heb ik compleet, ook die van je twee artikelen in het Arnhems Historisch Tijdschrift. Ik bekijk nog de advertentie en hoe je met het toetsenbord bij een artikel komt.
+
+
+**Claude** (23:51)
+
+Met het toetsenbord kom je via *Langs de muren* bij elk artikel. Nu schrijf ik de volledige teksten uit en laat ik ze inspreken.
+
+
+**Claude** (23:53)
+
+Deel 1 loopt goed door. Een paar woorden zijn door mijn spellingregels verkeerd gegaan ("tragis", "Van de Bergh"); die herstel ik, en daarna lees ik deel 2 na.
+
+
+**Claude** (23:53)
+
+Beide teksten lopen nu van begin tot eind. Ik zet de stem aan het werk en bouw intussen de voorleesknop om, met pauze en een balk om vooruit of terug te gaan.
+
+
+**Claude** (23:54)
+
+De stem is bezig. Ondertussen werk ik de documentatie bij en test ik de zaal en het inzoomen op een telefoon.
+
+
+**Claude** (23:57)
+
+De stem vraagt alle rekenkracht, daardoor liepen de tests vast. Ik wacht tot het inspreken klaar is en test daarna opnieuw.
+
+
+**Claude** (23:59)
+
+Het inspreken loopt goed door. Ik wacht op het eind ervan voordat ik verder test, anders zitten ze elkaar in de weg.
+
+
+**Claude** (23:59)
+
+De steentjesfontein en de doos kun je nu van dichtbij bekijken, ook met twee vingers op een telefoon. De zes berichten hangen verspreid over de muur, met ruimte ertussen. De mannenstem spreekt nu alle artikelen helemaal in, ook je twee lange stukken uit het Arnhems Historisch Tijdschrift.
+
+Dit staat nog niet online. Zodra het inspreken klaar is, test ik de voorleesknop en zet ik alles in één keer live.

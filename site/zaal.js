@@ -159,12 +159,12 @@ const UITGANG = { z: 12.45, b: 1.7, h: 3.15 }; // midden, breedte en hoogte van 
 const LIJST = .1, bordhoog = k => 180 + 58 * (k?.length > 2 ? k.length - 2 : 0); // een bordje met meer regels wordt hoger
 function HANG(l, K) {
   const breed = 1.32, tussen = .3, smal = 1.2, g = l.filter(b => b.galerij), vorm = b => b.maat[0] / b.maat[1], deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : vorm(b) < .4 ? 1.24 : 1;
-  const H = Math.min(2.9, (14.6 - .5 * (g.length - 1)) / g.reduce((t, b) => t + vorm(b) * deel(b), 0)); let v = 1.95, muur = 0; // aan het eind van de rechtermuur blijft plaats over voor de uitgang
+  const H = Math.min(2.9, (14.6 - .5 * (g.length - 1)) / g.reduce((t, b) => t + vorm(b) * deel(b), 0)); let v = -.75, muur = 0; // de rij begint naast de fontein; aan het eind van de rechtermuur blijft plaats over voor de uitgang
   return l.map((b, n) => {
     if (b.galerij && muur < 2) { muur = 2; v = Math.max(.5, (K.z1 + 1.6 - g.reduce((t, b) => t + H * deel(b) * vorm(b), 0) - .5 * (g.length - 1)) / 2) }
     const maat = () => vorm(b) > 3 ? muur ? 2.5 : 2.9 : muur ? smal : breed; if (!b.galerij && !muur && v + maat() > UITGANG.z - UITGANG.b / 2 - .4) { muur = 1; v = .42 }
     const h = b.galerij ? H * deel(b) : maat() / vorm(b), w = h * vorm(b), y = Math.max(b.galerij ? 2.7 : 2.3, 1.25 + h / 2);
-    const u = v, m = muur, p = (a, q, d = .02) => m === 2 ? [K.x0 + d, q, K.z1 - u - a] : m ? [K.x1 - u - a, q, K.z1 - d] : [K.x1 - d, q, u + a]; v += w + (b.galerij ? .5 : m ? tussen : .2);
+    const u = v, m = muur, p = (a, q, d = .02) => m === 2 ? [K.x0 + d, q, K.z1 - u - a] : m ? [K.x1 - u - a, q, K.z1 - d] : [K.x1 - d, q, u + a]; v += w + (b.galerij ? .5 : m ? tussen : .62);
     const vak = (x0, y0, x1, y1, d) => [p(x0, y1, d), p(x1, y1, d), p(x1, y0, d), p(x0, y0, d)], kb = b.artikel ? 1.7 : Math.min(w, 1.38), kt = y - h / 2 - .4 + Math.min(w, 1.38) * .18;
     return { ...b, muur, w, h, u, y, p, midden: p(w / 2, y), hoeken: vak(0, y - h / 2, w, y + h / 2, .02), kaartje: vak((w - kb) / 2, kt - kb * bordhoog(b.kaart) / 1000, (w + kb) / 2, kt, .02) };
   });
@@ -487,6 +487,7 @@ export async function start(doek, opties = {}) {
   const RECHTOP = [Math.PI / 2, Math.PI, -Math.PI / 2];
   function staVoor(b) { // de plek op de vloer recht voor een bericht, ver genoeg om het heel te zien
     const v = doek.clientWidth / Math.max(1, doek.clientHeight), t = Math.tan(v < 1 ? Math.atan(Math.tan(.525) / Math.max(v, .55)) : .525), c = b.u + b.w / 2, m = b.muur, af = klem(Math.max((b.h + 1.1) / 2 / Math.tan(.5), (b.w + .5) / 2 / (t * v)), 2.7, 5.5);
+    if (m === 0 && !vrij(K.x1 - af, c)) { const n = [1.45, 2.4], dx = K.x1 - n[0], dz = c - n[1]; return { naar: n, blik: Math.atan2(dx, -dz), op: Math.atan2(b.y - .15 - HOOG, Math.hypot(dx, dz)) } } // naast de fontein: kijk er vanaf de hoek schuin naar
     return { naar: m === 0 ? [K.x1 - af, c] : m === 1 ? [K.x1 - c, K.z1 - af] : [K.x0 + af, K.z1 - c], blik: RECHTOP[m], op: Math.atan2(b.y - .15 - HOOG, af) };
   }
   function loopNaar(x, y) {
