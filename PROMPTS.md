@@ -583,3 +583,262 @@ Dit is nog ruw gemeten. Ik corrigeer de tekening eerst voor de schuine camerahoe
 ### Prompt 26 (11:18)
 
 > Ja, dat groen wat je nu op die 3 schalen hebt gemaakt, wat er bovenop zit, ja, ik weet niet hoe accuraat dat is. Als je naar de ontwerptekeningen van Kuipers kijkt, dan zie je wel dat er op de schalen wel een band zit, halverwege, wit en groen. Maar die boven met groene dingen, die plantjes hebben die boven op de schalen zitten, dat weet ik niet of dat er nou accuraat is. Dus kan je daar nog eens naar kijken.
+
+
+**Claude** (11:19)
+
+Je twijfel is terecht: **ik haal de plantjes van de schalen af.** Op de foto's, de lijntekening en Cuypers' ontwerp zijn ze niet te zien. Ze komen alleen uit de krantentekst in je artikel, "levend groen en bloemen", en die vertelt niet waar het groen zat of hoe het eruitzag. Mijn krans was dus een gok. Misschien houd ik hem nog als losse print, maar niet in het model zelf.
+
+**De band halverwege de schaal werk ik juist beter uit:**
+- **Kleur:** lichte versiering op donkergroen, zoals op de ontwerptekening.
+- **Motief:** de fruit-, schelp- en bladvormen van de lijntekening, die vaag ook op de foto's te zien zijn. Op het ontwerp zitten er krullen en letters, maar ik volg de uitgevoerde versie.
+
+**De ware grootte is nu nagerekend.** De ontwerptekening kijkt inderdaad recht op een hoek. Met een vrouw van 1,60 meter kom ik uit op:
+
+| | Ware grootte |
+|---|---|
+| Diagonaal van het voetstuk | circa 5,1 m |
+| Eén zijde | circa 3,6 m |
+| Hoogte van de toonbank | circa 1,1 m |
+
+Die diagonaal past goed bij de "ruim vijf meter" uit jouw krantenbericht. Je artikel en de tekening spreken elkaar dus waarschijnlijk niet tegen.
+
+De schaal van je print wordt daarmee ongeveer 1:12, en de vrouw wordt ruim 13 cm. Zij krijgt nu ook de houding van de tekening.
+
+De nieuwe ridders, de groene banden en de bijgewerkte maagd staan intussen al in het artifact. De vrouw en de schalen volgen in de volgende versie.
+
+
+### Prompt 27 (11:27)
+
+> laat de nieuwe ridders en de maagd zien
+
+
+**Claude** (11:28)
+
+Hierboven zie je de nieuwe maagd en alle vier de ridders, naast de foto en de tekeningen. Ze staan ook al in het artifact. Ik heb gevraagd om het beeld daar op de zuil in te zoomen, maar weet niet zeker of dat is gelukt.
+
+**De maagd** is nu een stuk beter: de gebogen arm, de spons met het water, haar hand die het overkleed ophoudt en de plooien naar één kant. Wat nog afwijkt van de bronnen:
+- Op de tekening houdt ze haar hoofd schuiner.
+- Op de foto uit 1879 valt haar haar tot in haar nek.
+
+**De ridders** hebben nu natuurlijkere lichamen, maar ik ben er nog niet tevreden over:
+- **Te veel hetzelfde:** ze buigen nog bijna allemaal op dezelfde manier. Op de lijntekening staat de middelste rechtop met alleen zijn hoofd gebogen, en draait de rechter zijn borst naar je toe.
+- **Hoofden:** die zijn te groot, en het haar is een ruwe klont.
+- **Kleding:** de middelste mist zijn maliënhemd, en de rokken lijken te veel op een plooirok.
+
+Ik doe daarom nog een ronde ridders, voordat ik de werktekeningen maak.
+
+**Ander nieuws**
+- **Drie kommen:** ik heb nagemeten waar de rand van een vierde kom op de foto zou moeten zitten, en daar is niets te zien. Ik houd het dus op drie.
+- **De vrouw en de schalen zijn bijgewerkt:** het voetstuk komt nu tot haar taille, en de plantjes zijn weg.
+- **Git loopt:** je bronnen staan ongewijzigd in `bronnen/`, en de eerste commit is gemaakt.
+
+
+### Prompt 28 (11:36)
+
+> laat de nieuwste versie van de ridders zien
+
+
+**Claude** (11:36)
+
+Er is een nieuwe versie van 11:34. Ik maak er meteen beelden van.
+
+
+**Claude** (11:36)
+
+Dit zijn de nieuwste ridders, van 11:34 uur, van voren en schuin gezien naast de lijntekening. In het artifact staat nu nog de vorige versie, deze volgt zodra hij in het hele model past.
+
+**Wat er beter is**
+- **Hoofden:** ze zijn kleiner, met herkenbare gezichten, haar en baarden. De rechter draait zijn hoofd opzij, zoals op de tekening.
+- **Kleding:** de middelste heeft nu een kap en een maliënhemd. De rokken hangen rustiger, met bredere banen.
+- **Handen:** die hebben vingers en rusten op de heupen.
+
+**Wat nog niet klopt**
+- De kap van de middelste lijkt op een helm. Op de tekening valt er maliënstof tot op zijn schouders.
+- Op de tekening staat hij ook meer rechtop.
+- De linker en middelste dragen op de tekening een kort zwaard. Die komen er alleen als kleine, vereenvoudigde vorm bij, vast aan de rok. Dat is ook steviger voor de print.
+- De vierde ridder lijkt nog veel op de linker. Hij staat achter de zuil en is op geen enkele bron goed te zien, dus hij blijft een gok.
+
+Deze punten werk ik nog bij. Daarna ga ik verder met de printbestanden en bouwtekeningen. Wil je de ridders daarna toch nog fijner, dan kan dat altijd, maar in de print zijn ze maar zo'n 7 cm hoog.
+
+
+### Prompt 29 (11:38)
+
+> laat de nieuwste versie van het hele model zien
+
+
+**Claude** (11:39)
+
+Hierboven zie je het hele model met de nieuwste ridders. Er is net ook een nieuwe versie in het artifact opgeslagen, dus daar kun je er zelf omheen draaien.
+
+**Nieuw sinds je vorige blik op het geheel**
+- **Ridders:** drie verschillende mannen. De middelste heeft nu ook maliënstof tot op zijn schouders, en de zwaardjes zitten erop. De vierde blijft een gok.
+- **Vrouw:** op schaal, met haar armen over elkaar. De toonbank komt tot haar taille, zoals op Cuypers' tekening.
+- **Kommen:** geen plantjes meer, maar een lichte sierband op donkergroen.
+- **Kleuren:** de blauwe banden en panelen zijn nu donkergroen. Blauw zit alleen nog in de wapens.
+- **Schaal boven de ridders:** met de driehoekjes en bolletjes van de lijntekening.
+
+**Waar ik nog over twijfel**
+- **Het kale gouden vlak in het midden:** op de foto's is dat stuk grotendeels aan het zicht onttrokken. Ik laat het voorlopig leeg.
+- **De kleuren van de uitvoering:** die komen van het ontwerp. Dat de echte fontein bont en verguld was, staat vast, maar niet waar welke kleur zat.
+- **Stevigheid:** het model bouwt zonder fouten, maar een heel dun wandje bij de flesjes en een paar kleurdelen uit losse stukjes moeten nog worden nagekeken. Print dus nog niet.
+
+Hierna volgen de printbestanden, de bouwtekeningen met doorsneden, het bouwverhaal en daarna de website.
+
+
+### Prompt 30 (11:42)
+
+> *[afbeelding]*
+>
+>
+>
+> Bij mij over die headers. Als je goed kijkt op dat plaatje, dan zie je dat die headers echt die bovenliggende lichaam of zo, ik weet niet hoe het dan heet, dat ding daarboven, dat ze echt lijken te dragen op hun schouders en ellebogen. Hè. Je hebt nu het model is zodanig vormgegeven dat die headers los lijken te staan van het bovenliggende stuk. Wat ik op de tekening zie is dat die headers het bovenliggende stuk echt lijken te torsen, zeg maar, mee te dragen op hun schouder. Het ziet er echt uit alsof ze daar een zware last aan hebben. Ik zie ook dat ook die kom voor de headers lijkt ook het woord Arnhems te zien te zijn. Hè? Dus ik vind dat even die presentatietekeningen. Kijk even hoe dat de daadwerkelijke foto uiteindelijk of daar iets over te zien is. Nee, dat denk ik niet. De foto lijkt niet dat daar een naam op de kom staat, maar wel dat die ridders dat bovenliggende deel echt lijken te dragen op hun schouders en ruggen. Dus dat wil ik wel ook zo in het 3D-model gemodelleerd hebben. Even kijken op die documentatiemap. Een lijntekening van de fontein in staat. Ja, en daar zie je ook inderdaad dat die ridders echt dat bovenliggende deel op hun schouders met de handjes in de zij lijken te torsen. Dus dat moeten we nog wel aanpassen in het model. Ja, dus dat is nog niet helemaal klaar, zeg maar.
+
+
+**Claude** (11:42)
+
+Je hebt gelijk, en het is op alle bronnen te zien: de ridders **torsen** die schaal echt. In mijn model staan ze er te los onder. Dit past het beeld aan, dus ik doe nog een ronde ridders voordat ik aan de printbestanden begin.
+
+**Zo pas ik ze aan**
+- **Dragen:** hun nek, schouders en bovenrug komen tegen de onderkant van de schaal, zonder kier ertussen.
+- **Houding:** ze buigen onder het gewicht, met het hoofd naar voren, de knieën licht door en de handen in de zij.
+- **De middelste:** die wilde ik eerst juist rechter zetten, maar ook hij gaat nu zichtbaar gebukt.
+
+De schaal blijft op zijn hoogte, want die klopt met de foto. De ridders voegen zich dus naar de schaal.
+
+**Ook goed voor de print:** ik maak een kleine klikverbinding tussen elke rug en de schaal. Dan helpen de vier ridders de zuil ook echt steunen. Ik controleer nog of alles dan in elkaar te zetten blijft.
+
+**De tekst op de kom:** op de ontwerptekening staat inderdaad het begin van "Arnhemsche" op de voorste kom. Op de foto zie ik net als jij alleen versiering. Ik kijk nog een keer uitvergroot, en als er geen letters te zien zijn, houd ik de sierband aan. Het verschil komt in `BRONNEN.md`.
+
+
+### Prompt 31 (11:48)
+
+> lijkt te zien. Als ik even naar de vorm van alle eau de cologne flesjes kijk, die op het model te zien zijn. Als ik dat vergelijk met wat er daadwerkelijk op de foto's te zien is, dan lijken die flesjes, als ik even inzoom, die flesjes lijken wat langwerpig te zijn. En op de foto die eindigt met cutout.jpg, 1a_cutout.jpg, daar lijkt ik ook verschillende soorten flesjes te zien. Hè? Bij de opvangkolom rechts, dat zijn een soort hogere flesjes, zeg maar, slank toelopend. En ik meen dat te zien dat de flesjes links, die vooraan op de etalage staan, dus links in de linkerhoek van het platte deel van de etalage, dat glazen flesjes lijken of zo, iets doorzichtiger, die gaan een andere vorm. Moet lager dan de flesjes aan de rechterkant. Dat kan natuurlijk, want die fabriek verkocht verschillende soorten flessen. Ik kan verder inzoomen op andere. Ja, dus ik zie inderdaad. En de flesjes bij die kommen, heb je 2 rijen met flesjes, 2 levels. Die flesjes op het onderste level die lijken wat groter dan die op het bovenste level. Dus het bovenste level is dan het niveau van onder de opvangpotten aan de rechterkant. Terwijl links, de flesjes links kijkt, bij de opvangkolom aan de linksvoor, zeg maar, die lijken anders van vorm, die lijken van glas. En die flesjes op de bovenste en onderste etage onder die linker opvangkom, die lijkt op hetzelfde qua grootte. Dus die nuance die moet je nog wel ook aanbrengen in het model. Dat je de verschillende soorten flesjes modelleert. De ene van glas, denk ik dat ik 3 verschillende of 4 verschillende soorten flesjes zie. Bij de rechter opvangkom rechtsvoor zie je hoge stapstoellopende flesjes in 2 verschillende groottes. Dan zien we linksvoor glazen flesjes. En onder de kom zien we 2 rijen met glazen flesjes. Die lijken ook wat vierkantig te zijn of zo. De flesjes rechtsvoor die lijken rond en de flesjes linksvoor die lijken wat vierkantig of zo, met een vierkant etiket, maar dat weet ik niet zeker. Er zit een zekerheid in. Terwijl de flesjes op linksachter, zeg maar, bij die kom, die lijken zo te zien op de flesjes die ook rechtsvoor staan. Dus ja, kijk daarna en doe je best om het zo goed mogelijk te reconstrueren.
+
+
+**Claude** (11:49)
+
+Goed gezien. Ik heb foto en lijntekening uitvergroot naast elkaar gezet, en ik zie **vier soorten flesjes**. De lijntekening laat dat nog duidelijker zien dan de foto.
+
+| Soort | Waar |
+|---|---|
+| **A. Hoog, rond en slank toelopend**, licht van kleur | Kom rechtsvoor en kom linksachter: onderop groot, bovenop kleiner. Ook rechts op de toonbank, en daar zijn ze het hoogst |
+| **B. Slank, donker of helder glas**, met licht etiket en stop | Kom linksvoor, op beide etages ongeveer even groot |
+| **C. Vierkant glas**, met rechthoekig etiket en brede stop | Toonbank linksvoor, ook om de hoek |
+| **D. Klein en bolrond glas**, op een voetje | Toonbank vooraan, in het midden |
+
+Je zag het dus goed, ook dat linksachter dezelfde flessen staan als rechtsvoor. De vierkante flessen met vierkant etiket zijn op de lijntekening duidelijk te herkennen.
+
+**Er stonden ook veel meer flessen.** Vooral links op de toonbank staan ze meerdere rijen dik. Daarmee verdwijnt een deel van dat kale gouden vlak. Voor de achterkant en rechterzijde hebben we geen beeld, dus daar vul ik de rijen op gevoel aan.
+
+**Voor de print:** elke groep blijft één stevige ring of plaat, zoals je wilde. De glazen flesjes kunnen in doorzichtig filament, maar gewoon filament kan ook. Ik maak ze slanker, maar niet zo dun dat ze afbreken.
+
+Ik doe eerst de ridders die de schaal dragen en daarna de flesjes. Dan volgen de printbestanden en tekeningen.
+
+
+### Prompt 32 (11:52)
+
+> *[afbeelding]*
+>
+> net zei over die flesjes, als je kijkt naar de folder Cuba D103 documentatie, dus dat zijn die lijntekeningen. Als je dan helemaal inzoomen op de foto, de lijntekening die eindigt op 434.pg. Ik denk dat dat een tekening is die gemaakt is naar aanleiding van die foto. Ik zal even een screenshotje inplakken, zodat we zeker weten dat we het over hetzelfde hebben. Deze. Kijk, als je daar kijkt, dan zie je inderdaad dat de flesjes linksvoor anders zijn dan de flesjes rechts, het boek rechts op de twee etages die er staan. Net zei de flesjes rechts, die zijn een beetje hoog en langwerpiger. De flesjes rechts links voor, die zijn kort en van glas en wat rechthoekig. Ik denk dat die foto getekend is, of deze tekening gemaakt is aan die foto. En je ziet op dit beeld zie je ook iets meer de randdecoratie van die schalen, van die 3 opslagschalen. Dus kijk daar ook nog eens een keer naar. Kijken of ik nog andere details kan uitzetten.
+
+
+**Claude** (11:52)
+
+Ik denk dat je gelijk hebt: **de lijntekening is waarschijnlijk naar de foto gemaakt.** Als ik de foto even groot maak als de tekening, vallen de kommen en de zuil vrijwel op dezelfde plek. Ik reken dat nog precies na.
+
+**Wat dat betekent voor de bronnen**
+- De tekening is dan geen los bewijs voor de opstelling, want ze toont wat de foto al laat zien.
+- De waterstralen en de rand van een vierde kom staan niet op de foto. Die heeft de tekenaar er dan zelf bij gemaakt.
+- De scherpe details zijn nog steeds nuttig, maar kunnen deels zijn interpretatie zijn. Bij twijfel blijft de foto dus leidend.
+
+**De flesjes:** dit beeld bevestigt de indeling. Linksvoor staan de kortere, wat rechthoekige glazen flesjes, rechts de hoge, slanke.
+
+**De schalen:** op elke schaal lijkt een andere voorstelling te staan. Ik zie iets als een schelp met blad, een krul met blad en een ronde vrucht. Dat bekijk ik nog op de close-ups, en waar het lukt krijgt elke schaal zijn eigen versiering. Ook de getrapte rand bovenaan en het richeltje onder de band neem ik mee.
+
+**De ridders dragen de schaal nu echt.** Hun rug raakt de onderkant, met een klikpen erin voor de print. Die versie staat al in het artifact. Op de uitvergrote foto's zijn geen letters op de kommen te zien, dus de sierband blijft.
+
+Ik werk nu aan de vier soorten flesjes.
+
+
+### Prompt 33 (11:53)
+
+> Ja, en echt, ik ben het wel eens met jouw analyse van de 4 verschillende soorten flesjes, A tot en met D. Leg dat ook heel goed vast in de documentatie, hè? Want dit is een verfijning op het onderzoek wat ik eerder gedaan heb. Je ziet dus inderdaad veel andere 4 soorten flesjes. En het feit dat de fontein niet symmetrisch is, zoals we al gevonden hebben, zoals jij geconstateerd hebt, dat had ik ook nog helemaal niet door in mijn onderzoek. Dus dat is een heel mooi nieuw resultaat. Ik leg dat goed vast, zodat ik dat ook weer in het boek wat ik uiteindelijk over deze fontein ga schrijven, het artikel. Dat ik dat inderdaad daar als input kan gebruiken.
+
+
+**Claude** (11:54)
+
+Vastgelegd: beide vondsten staan nu in een apart bestand, [BEVINDINGEN.md](BEVINDINGEN.md), bedoeld als bouwsteen voor je boek of artikel. Per bevinding staat erin wat er te zien is, hoe zeker het is en meestal ook wat de zwakke plekken zijn.
+
+| Bevinding | Zekerheid |
+|---|---|
+| De zuil staat niet in het midden, maar rechtsachter | Groot, met metingen op de foto |
+| Vier soorten flesjes, A tot en met D, met vorm en plek | Groot voor A en C, redelijk voor B en D |
+| Cuypers' ontwerptekening kijkt recht op een hoek | Groot |
+| De lijntekening is naar de foto gemaakt (jouw idee) | Waarschijnlijk |
+| De maagd is gespiegeld uitgevoerd | Groot |
+| Diagonaal circa 5,1 m, zijde circa 3,6 m | Schatting |
+
+**Let hierop als je het gaat publiceren**
+- **De scheve zuil** rust eigenlijk op één waarneming. De twee foto's uit 1876 zijn vanaf hetzelfde punt genomen, en de lijntekening telt waarschijnlijk niet als los bewijs. Een plattegrond of een foto van een andere kant zou het pas echt bevestigen.
+- **Flesjes B en D** herken ik vooral dankzij de lijntekening. De tekenaar kan daar vormen hebben ingevuld.
+- **Mijn metingen** zijn op digitale beelden gedaan. Controleer ze op de originelen voordat je ze overneemt.
+
+Een idee voor vervolgonderzoek: vergelijk de vier soorten met bewaard gebleven flessen, prijslijsten en advertenties van de fabriek. Misschien kun je er dan echte producten aan koppelen.
+
+Ik reken alle getallen nog een keer na. Daarna komen er afbeeldingen bij: een plattegrond, de foto met meetpunten, en de vier flesjes op foto, lijntekening en model naast elkaar. Ook nieuwe vondsten zet ik voortaan in dit bestand.
+
+
+### Prompt 34 (11:56)
+
+> We gaan nu even wat anders doen. Ga lekker door. Reken lekker verder. Als je vragen hebt, reken lekker verder. Als je vragen hebt, dan laat ze even weten. Ik ga nu eventjes weg. Spaar je vragen voor later. Als je vastloopt, laat het even weten. En dan gaat het vooral lekker door.
+
+
+**Claude** (11:56)
+
+Goed, ik werk door en bewaar mijn vragen tot je terug bent. Terwijl de flesjes en tekeningen gemaakt worden, begin ik vast aan de website.
+
+
+**Claude** (11:59)
+
+Het lichte webmodel is klaar (13 MB). Nu schrijf ik de zaal en de besturing, zodat je op ooghoogte om de fontein kunt lopen.
+
+
+**Claude** (12:01)
+
+Het draait meteen. De kleuren zijn nog te fel, dus die temper ik. Daarna test ik het lopen.
+
+
+**Claude** (12:02)
+
+Er ligt al een nagerekende camerastand van de oude foto. Daarmee kan ik op de site een schuif maken tussen de foto en het model, precies vanaf de plek van de fotograaf.
+
+
+**Claude** (12:02)
+
+Er staat al een losse testbrowser van Playwright op de computer, dus die gebruik ik.
+
+
+**Claude** (12:03)
+
+Dit klopt verrassend goed: foto en model vallen vrijwel over elkaar. Nu maak ik de pagina eromheen.
+
+
+**Claude** (12:06)
+
+De flesjes zijn klaar. Ik zet de definitieve vorm op de site en controleer het resultaat.
+
+
+**Claude** (12:11)
+
+De testserver kapt grote bestanden af. Dat ligt niet aan de site zelf. Ik probeer een verse server.
+
+
+**Claude** (12:11)
+
+Dat was het: nu laadt het bestand in 0,1 seconde.
+
+
+**Claude** (12:12)
+
+Nu de tekstpagina's: het bouwverhaal, de bevindingen en de bronnen krijgen elk een eigen pagina op de site, gemaakt uit de Markdown-bestanden.
