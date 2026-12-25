@@ -22,6 +22,7 @@ bevat hun controlegetallen.
 | [Advertentie](bronnen/aangeleverd/advertentie-het-nieuws-van-den-dag-1876-01-05.webp) in Het nieuws van den dag, [5 januari 1876, p. 2](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002), helemaal rechtsonder | De fontein in het Paleis voor Volksvlijt. Op de website hangt de advertentie groot aan de muur; dat is een toevoeging op verzoek van Olaf |
 | [Handelsmerk van de fabriek](https://commons.wikimedia.org/wiki/File:Handelmerk_Arnhemsche_Eau_de_Colognefabriek_1876.jpg), Arnhemsche Courant, 1 maart 1876, `media/Handelmerk_…_1876.jpg` | Vergeleken met het etiket, zie [bevinding 2](BEVINDINGEN.md#is-het-etiket-het-handelsmerk-van-de-fabriek). Niet in het model gebruikt |
 | Foto 1879, Gelders Archief 1583-15296 | Rug en lang haar van de maagd, knoppen in de reservoirrand |
+| Modeplaten, een japon en een kinderwagen uit de jaren 1870, en foto's van het Paleis voor Volksvlijt | Alleen voor de website: kleding van de bezoekers en het plafond. Links in [bevinding 19](BEVINDINGEN.md#19-de-bezoekers-op-de-website) |
 | Moderne tekeningen van het wapen van Keulen en het grootzegel van de Verenigde Staten | Opbouw van die twee wapens. Dit zijn **hedendaagse** versies, niet die van 1876 |
 
 Volgorde bij verschil: eerst foto 3, dan de andere foto's, dan de lijntekening, dan het ontwerp. Voor kleur gaat
@@ -77,7 +78,8 @@ de foto te leggen en kunnen enkele tientallen beeldpunten afwijken. Op de websit
 | Kast, zuiltjes, reling | foto 3: voorzijde en linkerzijde | rechterzijde en achterzijde zijn vlak gehouden; hoe ze eruitzagen is niet bekend |
 | Deuren in de kast | volgens de krant van 9 november 1875 dienden de kasten als bergplaats; foto 3 toont een rond stangetje per paneel | geen deuren in het model: scharnieren, knoppen of een slot zijn niet te zien |
 | Kommen | foto: vorm, getrapte rand, richel onder de band | zie de tabel hieronder |
-| Flessen | foto 3, zie [bevinding 2](BEVINDINGEN.md#2-zes-soorten-flessen) | achterzijde, rechterzijde, alle kleuren, het figuurtje op het rechthoekige etiket. Details fijner dan een nozzle van 0,4 mm, zoals het lint op het etiket, komen in een print mogelijk niet uit. Het donkergroen van de kegelflessen en de twee etages linksvoor geeft alleen weer dat ze donkerder zijn. De vorm van het sierglas links is vereenvoudigd |
+| Flessen | foto 3, zie [bevinding 2](BEVINDINGEN.md#2-zes-soorten-flessen) | achterzijde, rechterzijde, alle kleuren, het figuurtje op het rechthoekige etiket. Details fijner dan een nozzle van 0,4 mm, zoals het lint op het etiket, komen in een print mogelijk niet uit. Het glas van de twee etages linksvoor is op de foto donker en waarschijnlijk doorschijnend; de groengrijze tint is gekozen. De tonvorm is iets aangezet. De vorm van het sierglas links is vereenvoudigd |
+| Leeuwen op de zuiltjes | foto 3: houding, gegroefde borst, losse poten met tenen, oren, lokjes; geen manen. Zie [bevinding 7](BEVINDINGEN.md#hoe-de-leeuwen-eruitzien) | ogen, neus, hoektanden, rug, verloop van de staart |
 | Ridder links | foto 3: houding, kap, snor en puntbaard, geplooide rok, zwaardje | rug |
 | Ridder midden | foto 3: houding, gebogen hoofd in een nauwe kap met een brede zachte kraag, zwaardje | rug; het gezicht ligt op de foto in de schaduw |
 | Ridder rechts | foto 3: houding, golvend haar, volle baard, halsdoek in plooien, brede gordel | rug |

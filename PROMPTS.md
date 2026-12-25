@@ -2479,3 +2479,232 @@ Het beeld is gelijk gebleven. De meting schommelt sterk, dus ik meet nog twee ke
 **Claude** (19:35)
 
 Alles slaagt. Het draaien kost nu rond de 33 ms per beeld, tegen ongeveer 25 eerst, en dat blijft vloeiend. Ik vernieuw het vergelijkingsbeeld en zet alles online.
+
+
+**Claude** (19:36)
+
+De vernieuwde printbestanden, tekeningen en teksten zijn klaar. Ik controleer ze en neem ze op in de website.
+
+
+**Claude** (19:39)
+
+De lokale server liep vast op de zware voorpagina. Ik draai de paginacontrole los daarvan.
+
+
+**Claude** (19:42)
+
+Alles wat je vroeg staat nu [online](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). Ververs de pagina als je nog de oude versie ziet.
+
+**De zaal, naar de foto**
+- **Vloer:** ik heb de foto rechtgetrokken. De strepen op de vloer lopen evenwijdig aan de zijmuur. Dat past bij planken in de lengte van de zaal, dus die liggen er nu. Losse naden zijn niet te zien, dus "hout" blijft een interpretatie.
+- **Lambrisering:** onderaan zitten nu panelen met een dubbele rand, zoals rechts op de foto.
+- **Bovenrand:** die heeft nu meer lijnen, schaduwnaden en de kleine haakjes.
+- **Zijmuur:** het strakke ruitpatroon is vervangen door dunne haarlijnen die verspringen. Het precieze verloop is verzonnen.
+- **Boven het gordijn:** daar zitten nu de sierlijsten en een gewelf met een boog vol rozetten.
+
+**Aan de muren**
+- De berichten hangen op datum. De advertentie van 5 januari 1876 hangt tussen 31 december 1875 en 7 januari 1876.
+- De bordjes hangen gecentreerd en zijn vergeeld, met krullen. Ze zijn in de geest van 1876, niet nagemaakt.
+- Houd je de muis op een lijst of bordje, dan zie je een korte samenvatting.
+- De stereofoto en de plattegrond zijn weg. Ze staan op de backlog bij het paviljoen.
+
+**Fontein en documentatie**
+- De nieuwe ridders en flessen staan in het model. De ridders staan nog iets stijver dan op de foto.
+- De tekeningen, teksten en 57 printbestanden zijn vernieuwd. Er is nog niets geprint, dus begin met een proefstuk.
+
+**Wikimedia Commons**
+
+Er is niets geüpload. Het [controleformulier](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/commons/controle.html) staat klaar, met per bericht de uitsnede, link, pagina, plek, captions en transcriptie. Let vooral op deze punten:
+- **24 maart 1877:** dit bericht gaat over een beeldengroep en misschien niet over Cuypers' fontein.
+- **Licentie:** ik stel `PD-old-assumed-expired` voor, omdat de schrijvers onbekend zijn. Jouw voorbeeld gebruikt een andere.
+- **Je voorbeeldbestand:** daar staat 1878-04-02 als datum, maar de krant is van 4 februari 1878.
+
+Wil je het formulier nalopen en me het gedownloade bestand met je antwoorden geven?
+
+
+### Prompt 103 (20:31)
+
+> Ik zie nu dat je op deze animatie in het 3D-model, je kan nu onder de vloer lopen. Je kan dus helemaal aan de onderkant van de vloer kijken. Dat is niet de bedoeling, dat hoeft niet. Ja, en haal ook de knop om het gordijn opzij te doen. Haal die ook maar weg. Standaard het gordijn graag uitgeklapt houden. En als ik er dan achterlangs wil lopen, dat het gordijn dan verdwijnt. Dat is genoeg. Dus je hoeft het gordijn niet opzij te kunnen doen. Want zodat het gewoon steeds één kamer wordt. Zeg maar.
+
+
+**Claude** (20:33)
+
+Gordijn en knop werken zoals bedoeld. Ik test nog of je met schuiven alsnog onder de vloer komt, en draai de bestaande testen.
+
+
+### Prompt 104 (20:35)
+
+> *[afbeelding]*
+>
+> Bijvoorbeeld, op een gegeven moment, als ik zeg maar, te schuin of te dicht bij de muur kom en ik kijk langs de muur, dan verdwijnt de muur, dan wordt die wit, zoals je in de screenshot ziet. Dat wil ik niet. Ik wil gewoon dat je de muur eigenlijk blijft zien. En je kijkt steeds de muur blijft zien, dus hoe parallel je er ook aan gaat bewegen. En misschien is het ook wel aardig om niet alleen die vrouw hier af te beelden, maar ook gewoon mensen. Dus mensen die dus in 1875, 1876, dus je moet even zeg maar wat vrouwen, wat mannen, kinderen misschien, stelletjes met klederdracht uit die tijd. Dus je moet onderzoek doen naar hoe zag Nederlandse klederdracht er in 1875 ongeveer uit. En aan de hand daarvan kan je dan poppetjes maken. Misschien moet je ze dan niet rondom de fontein positioneren, maar bijvoorbeeld langs de muren. Of kijkend naar de advertenties, zeg maar. Het moet wat levendiger worden, zeg maar. Misschien kan je ook een kinderwagen uit die tijd of zo modelleren, een moeder met een kind. Dus dat het wat levend, dat het paleis van Volksvrijheid wat levendiger eruit ziet. Wel mensen die naar de fontein kijken en wijzen. En ook misschien wat geroezemoes van mensen op de achtergrond. Zodat er wat leven in deze scène komt. En als ik dan, stel er staat iemand voor een advertentie aan de muur. En als ik daar dan heen loop, dan moet die persoon verdwijnen, zeg maar. Of opzij stappen in ieder geval. Maar beter kan hij gewoon denk ik verdwijnen. Dus ja, dat lijkt me een mooie toevoeging. En ik zag eerst dat er ook een stand was om de fontein aan en uit te zetten. Die lijkt verdwenen in de app. Dan zou je die terug willen brengen.
+
+
+**Claude** (20:36)
+
+De testgroep op de achtergrond is klaar. Ik bekijk de uitslag en de nieuwe muurweergave, en zoek intussen de kleding uit 1875 op.
+
+
+### Prompt 105 (20:36)
+
+> *[afbeelding]*
+>
+> Het plafond van de ruimte in de app is helemaal wit, ook vlak. Dus misschien kan je dan een eigen invulling geven aan hoe zo'n plafond er ongeveer uitgezien moet hebben. En dat dan in de app gebruiken. Even een screenshotje doen. Kijk, dan zie je dat het plafond heel wit is en geen structuur bevat. Dus misschien kan je vinden hoe dat er ongeveer uitgezien kan hebben.
+
+
+**Claude** (20:38)
+
+Gevonden: de stand om de fontein aan en uit te zetten zit alleen in de 3D Builds-versie, onder "Try it". Op de website heeft hij nooit gestaan. Ik neem de stralen en hun plek daaruit over.
+
+
+### Prompt 106 (20:38)
+
+> Dat je de leeuwtjes nog wat verder moet detailleren, want die zijn nog een beetje te rond of zo. En de flesjes op de etagère, die nu groen zijn, dus waar de vrouw nu naar kijkt, dus linksvoor zeg maar. Ik weet niet of die helemaal goed overeenkomen met de flesjes op de foto. Het lijken tonvormige flesjes, doorzichtig. En in het 3D-model zijn dat geen tonvormige flesjes, zijn ze ook niet doorzichtig, zo te zien. Dus dat moet je ook nog aanpassen.
+
+
+### Prompt 107 (20:42)
+
+> Kan je misschien iets verzinnen op we hebben nu 3 functies om te bewegen. We hebben draaien, schuiven en lopen. Ik heb niet het idee dat die optimaal samenwerken. Ik wil gewoon kunnen lopen, ik wil kunnen draaien. Schuiven misschien ook. Dus misschien kan je daar iets op verzinnen dat wat vloeiender gaat of zo. Dat het, WASD zeg je.wda zegt hij. En je moet meer zoals bijvoorbeeld in een first-person shooter, hoe je daar kan bewegen, zeg maar. Dus als ik met mijn muiswieltje scroll bijvoorbeeld, dan wil ik vooruit kunnen gaan, zeg maar. Niet, moet ik dat even kijken. Dus misschien wel, misschien niet, ik weet het niet. Maar ja, kijken wat de typische interactie is bij een first-person shooter en het daar dan op modelleren.
+
+
+**Claude** (20:44)
+
+Het plafond staat: cassettes met rozetten en een glaskap, zoals in het echte Paleis voor Volksvlijt. Nu de beweging.
+
+
+### Prompt 108 (20:44)
+
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> Wat er nu gebeurt, je hebt nu 3 panes voor de fontein als je een object aanklikt. Maar het is nu eigenlijk wel raar dat wanneer je een krantenartikel aan de muur aanklikt, je dit krijgt. En dus dit. Terwijl je zou ook dat krantenartikel kunnen tonen in de middelste pane. En dan de uitleg die nu onder het krantenartikel staat, in de rechterpane kunnen tonen. Dus dat je de krantenartikelen aan de muur en de objecten van de fontein gelijkwaardig behandeld zijn. Natuurlijk kan je die krantenartikelen niet 3D roteren, uiteraard niet, maar ik wil eigenlijk een soort unified interface hebben. Dus of je nou op een krantenartikel klikt, of op een eau de cologne fontein onderdeel, of op een plaatje van de fontein op de andere muur, dat moet eigenlijk hetzelfde triggeren als wanneer je op een fontein onderdeel klikt. Zou je dat zo kunnen bouwen?
+
+
+### Prompt 109 (20:45)
+
+> En dan de beschrijving van de krantenartikelen en een eigen interpretatie, gewoon een korte samenvatting. Die moet dan ook in de rechtopeen komen uiteraard. Hè? In de rechterdeel van het stuk.
+
+
+### Prompt 110 (20:47)
+
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> Hier zien we een screenshot van die slider, zeg maar. Die schuif. En je ziet daar dat dan het net niet klopt. Weet je wel, je ziet een wandelisering bijvoorbeeld op de foto en op de 3D-rendering, die zie je niet aansluiten. Dat is wel de bedoeling is natuurlijk. En je ziet bijvoorbeeld ook dat de maagd lijkt te verspringen als ik er met een schuifje overheen ga. En ook de linkerkant van de fontein, die lijkt wat veranderd. En wat ik ook zie, ik ga even een screenshotje doen nog. Kijk, dat gordijn in het 3D-model, dat kan echt wel stukken mooier of realistischer geanimeerd worden. Het gaat nu toch niet meer open en dicht, dat hebben we uitgezet. Dus je kan het veel realistischer animeren. Dus zou je goed willen kijken of je inderdaad wel het model, dat heel goed de originele foto volgt. Misschien moet de camerastand iets aanpassen van het model. Maar ik wil dat het echt vrijwel naadloos in elkaar overgaat, zeg maar.
+
+
+**Claude** (20:48)
+
+Eerst herstel ik de fout die deze test vond, daarna leg ik foto en model op elkaar.
+
+
+**Claude** (20:51)
+
+Ik meet nu per vlakje van de foto hoeveel het model ernaast ligt en bereken daaruit de camerastand opnieuw.
+
+
+**Claude** (20:56)
+
+Muur en lambrisering vallen nu samen; de zuil staat nog te hoog. Ik neem de maagd en meer punten mee en pas de camera opnieuw in.
+
+
+**Claude** (21:00)
+
+Gordijn, maagd en zuilen vallen nu vrijwel samen. Ik kijk nog van dichtbij naar de boog, de lijst en de linkerkant.
+
+
+**Claude** (21:04)
+
+Zaal en gordijn kloppen nu met de foto. Nu maak ik het water en de bezoekers.
+
+
+**Claude** (21:05)
+
+Water en bezoekers staan klaar als vorm. Nu koppel ik ze aan de zaal.
+
+
+### Prompt 111 (21:06)
+
+> *[afbeelding]*
+>
+> Als ik nu terug naar de fontein klik en ik sta in een krantenartikel, dan zou ik verwachten dat ik terug ga naar het vooraanzicht van het krantenartikel op de muur. Maar ik ga nu terug naar de hele fontein, dus dat is niet zo logisch.
+
+
+**Claude** (21:06)
+
+Sluiten van een bericht zet je straks recht voor dat bericht, en de knop heet dan 'Terug naar de zaal'. Dat bouw ik meteen in, samen met water, bezoekers en geluid.
+
+
+**Claude** (21:08)
+
+De zaal leeft. Nu bekijk ik de figuren, de wagen en het water van dichtbij, en test ik het terugkeren naar een bericht.
+
+
+### Prompt 112 (21:09)
+
+> De manier van navigeren is het lastig om achter de fontein te komen. Klopt dat? Zeg maar rechts en links van de fontein, dat is nu lastig om daar te komen. Kan je dat toch mogelijk maken?
+
+
+**Claude** (21:10)
+
+Je krijgt knoppen om direct voor, links, achter of rechts van de fontein te gaan staan, en een klik op het gordijn brengt je erachter. Meteen ook wat gebreken aan de kleding weg.
+
+
+### Prompt 113 (21:11)
+
+> Kun je mij nu horen? Ja. Oké. Hey, die witte vrouw waarmee we begonnen zijn, met die witte jurk, kan je die als echt mens maken, zeg maar. Wel diezelfde jurk, zeg maar. Want nu is het een soort, ja, die passen niet tussen de andere mensen. Dus kan je kijken of zij een echt persoon kan worden, zeg maar. Je moet daar wel kunnen aanklikken, ze moet op een of andere manier wel uitspringen. Misschien dat zij veel gedetailleerder moet dan de rest. En de andere personen, daar moeten we niet op klikken. Dat zijn visueel.
+
+
+**Claude** (21:12)
+
+De witte vrouw krijgt kleur en detail. Eerst kijk ik hoe ze op Cuypers' tekening staat en hoe het model er van dichtbij uitziet.
+
+
+**Claude** (21:13)
+
+Server werkt weer. Beide controles opnieuw, na elkaar.
+
+
+**Claude** (21:14)
+
+De vrouw bouw ik opnieuw op, naar Cuypers' tekening: opgestoken krullen, sluier, kraagje, geplooide mouwen, gekruiste armen en strikken op de rok.
+
+
+**Claude** (21:18)
+
+Zij is nu een echt mens met dezelfde jurk, en de vier kanten en het terugkeren naar een bericht werken. Nu het schuifbeeld, de snelheid, de telefoon en het geluid.
+
+
+**Claude** (21:24)
+
+Dat scheelt ongeveer de helft van de rekentijd. Nu de bestaande tests, in delen naast elkaar.
+
+
+**Claude** (21:28)
+
+Alles sluit nu aan bij de foto. Terwijl de leeuwtjes en flesjes worden afgerond, leg ik de bronnen vast en test ik Firefox.
+
+
+**Claude** (21:29)
+
+Firefox werkt. Nu de overige bronlinks, en de laatste tests met de nieuwste versie.
+
+
+**Claude** (21:31)
+
+De leeuwen lijken nu goed op die van de foto. De flesjes op de onderste etage lopen nog in elkaar over tot één plak glas. Dat ligt aan mijn manier van tekenen, dus dat herstel ik.
+
+
+**Claude** (21:33)
+
+Bijna alles van deze ronde werkt, maar het staat **nog niet online**. Ik wacht op de laatste onderdelen van het model: een vergelijkingsbeeld van de leeuwen en de bijgewerkte 3D Builds-versie. Daarna zet ik alles in één keer online en meld ik me weer.
+
+Dit is klaar en getest in Chrome en Firefox. De telefoonweergave en het terugkeren naar een bericht heb ik alleen in Chrome getest:
+- **Bericht sluiten:** je staat daarna weer recht voor dat bericht.
+- **Rondom de fontein:** met de knoppen Voor, Links, Achter en Rechts loop je er zo naartoe.
+- **De vrouw in het wit:** ze is nu een echt mens in dezelfde jurk en je kunt haar aanklikken. De andere bezoekers reageren niet op een klik.
+- **Leeuwtjes en flesjes:** de leeuwtjes zijn slanker en scherper, zoals op de foto. De flesjes linksvoor zijn doorzichtig. Alleen de onderste etage is tonvormig, want de bovenste flesjes zijn op de foto recht.
+- **Snelheid:** de zaal tekent nu een stuk sneller dan eerder vandaag.
+
+Het geroezemoes geeft geluid, maar ik kan het zelf niet beluisteren. Of het echt klinkt, hoor jij straks als eerste.

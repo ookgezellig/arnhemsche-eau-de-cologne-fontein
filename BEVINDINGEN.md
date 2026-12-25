@@ -38,7 +38,7 @@ gelden steeds gezien vanaf het standpunt van de fotograaf.
 - de lijntekening waarschijnlijk naar de foto is gemaakt;
 - de wapens per tentoonstelling wisselden (1876: Nederland, Keulen en de Verenigde Staten; 1879:
   Nederland, Arnhem en Brazilië);
-- de kegelflessen een ovaal in het glas hebben, en de vatvormige flessen geen wit etiket;
+- de kegelflessen een ovaal in het glas hebben, en de tonvormige flessen geen wit etiket;
 - er zonder pomp een reservoir boven de spuiters moet zijn geweest, en een opvangvat eronder;
 - de koppen aan het reservoir leeuwen met een open bek zijn;
 - het etiket op de flessen het handelsmerk van de fabriek zou kunnen zijn;
@@ -134,16 +134,27 @@ Een eerdere versie telde vier soorten, op grond van foto 1 en de lijntekening. F
 | Soort | Wat er te zien is | Plek |
 |---|---|---|
 | **1** | Hoog en rond, licht van kleur. Lage donkere etiketband met daarop lichte versiering, een dunne lijn en een lichte voet. Kapje met een ring eronder | Kom rechtsvoor en kom linksachter (twee maten) en rechts op de toonbank (de grootste, met een slankere schouder) |
-| **2** | Vatvormig, van donker glas. Boven en onder staande ribben, in het midden een gladde brede band. Lichte omwikkelde hals met een dichtgebonden kapje. **Geen etiket** | Onderste etage linksvoor |
-| **3** | Vierkant en donker, met een licht etiket dat grillig is uitgeknipt en een grote lichte geplooide kap | Bovenste etage linksvoor |
+| **2** | Tonvormig: de buik is breder dan de voet en de schouder. Donker glas dat doorschijnend lijkt. Boven en onder staande ribben, in het midden een gladde brede band. Lichte omwikkelde hals met een dichtgebonden kapje. **Geen etiket** | Onderste etage linksvoor |
+| **3** | Vierkant met rechte zijden, van donker glas, met een licht etiket dat grillig is uitgeknipt en een grote lichte geplooide kap | Bovenste etage linksvoor |
 | **4** | Rechthoekig, helder glas, schuine hoeken, getrapte voet. Hoog smal etiket met een lichte lijst, een licht ovaal bovenaan en een donker veld | Toonbank linksvoor |
 | **5** | Rond en afgeknot kegelvormig, helder glas, met een ovaal in het glas zelf | Toonbank vooraan in het midden |
 | **6** | Groter sierglas, waaronder een fles met een stop als een figuurtje en een groot vat met ruiten | Toonbank links, om de hoek |
 
 ![De flessen op foto 3 naast het model](beelden/onderzoek/03-zes-soorten-flessen.jpg)
 
-**Twee correcties.** De vatvormige flessen hadden in het model eerst een wit etiket. Olaf Janssen wees erop dat dit niet
+**Correcties.** De tonvormige flessen hadden in het model eerst een wit etiket. Olaf Janssen wees erop dat dit niet
 klopte: de lichte plekken op de foto zijn spiegelingen op het glas. En de kegelflessen waren eerst vierkant; ze zijn rond.
+
+Later zag Olaf dat de flesjes linksvoor in het model geen tonnetjes waren en niet doorzichtig. De foto geeft hem voor de
+onderste etage gelijk. Op ware beeldpunten:
+
+- **Onderste etage: een ton.** De zijkanten lopen van de gladde band naar boven en naar onder smaller toe. Het lichaam is
+  bij de band circa 29 van de 85 beeldpunten breed, aan de voet circa 23. In het model is dat verschil iets groter gemaakt, zodat je de vorm van een afstand herkent.
+- **Bovenste etage: geen ton.** De zijkanten zijn recht en staan evenwijdig. Deze flesjes blijven dus vierkant.
+- **Doorzichtig: waarschijnlijk.** Het glas is donker, met scherpe spiegelingen en grijze randen langs de zijkant, zoals bij glas met
+  een donkere inhoud of achtergrond. Je kunt er op de foto niet duidelijk doorheen kijken. De kap op de bovenste flesjes kan ook een geslepen glazen stop zijn: in enkele kappen rechts zijn donkere, doorzichtige vlakken te zien. In het model is het nog een geplooide kap.
+
+De groengrijze tint van het glas is ingevuld; de foto is zwart-wit.
 
 **Zekerheid.** Soort 1 tot en met 5 zijn op foto 3 los van elkaar te herkennen. Soort 6 is vaag: dat het
 om afwijkend, groter glas gaat is redelijk zeker, de vormen zijn dat niet.
@@ -290,6 +301,25 @@ beide blokken van de voet passen daar met circa 5 beeldpunten afwijking op, en o
 De voet staat vrijwel gelijk met de achterrand van het voetstuk, waardoor het lijkt of hij ernaast staat.
 
 In het model zijn de rechterzijde en de achterzijde vlak. Hoe ze er echt uitzagen, is niet bekend.
+
+### Hoe de leeuwen eruitzien
+
+Olaf vond de leeuwen in het model te rond. Op foto 3 zijn ze inderdaad slanker en hoekiger.
+
+![Vijf leeuwen op foto 3, met eronder het model](beelden/onderzoek/09-leeuwen-op-de-zuiltjes.jpg)
+
+| Onderdeel | Op foto 3 te zien | Ingevuld in het model |
+|---|---|---|
+| Houding | Zittend en rechtop, met een lange nek. Deze houding klopte al | |
+| Manen | **Geen manen.** De nek is glad. Wel puntige lokjes onder de kaak en korte schuine lokken op de flank | het aantal lokken |
+| Borst | Twee gladde spierbanden met een diepe groef ertussen | |
+| Poten | Rechte, losse voorpoten met een knik bij de elleboog; lange, gespreide tenen, ook aan de achterpoten | vier tenen per voorpoot, drie per achterpoot |
+| Dij | Hoekig, met een onderbeen dat schuin naar de hiel loopt | |
+| Kop | Plat van boven, zware wenkbrauwen, spitse oren schuin naar achteren, stang tussen de kaken | ogen, neus en hoektanden |
+| Staart | Bij de achterpoot is een krul te zien, waarschijnlijk de staart | het verloop en de kwast |
+
+Dat er geen manen te zien zijn, is opvallend voor een leeuw. We noemen de dieren leeuwen omdat de
+presentatietekening ze zo toont; op de foto lijken ze ook op katten of honden.
 
 ## 8. De stereofoto: van welke kant, en een tweede wapenschild
 
@@ -534,8 +564,8 @@ Op foto 3 is boven het gordijn een deel van de zaal te zien. De website toont di
 | Daarboven een tweede lijst met een tandlijst, met panelen ertussen | De patronen in detail, en alle kleuren |
 | Een gewelf met een gordelboog met ronde rozetten | Het verloop van het tongewelf over de hele zaal, en twee herhaalde gordelbogen |
 | Een lichte boog in de hoek bij het gordijn | De kraagstenen |
-| Fries: stijlen op circa 1,78 m van elkaar (geschat), donkere schaduwnaden en kleine haakjes op de lijst | Dat de fries langs alle muren doorloopt |
-| Lambrisering: een geprofileerde bovenlijst met meerdere lijnen, en rechts een paneel met een dubbele bies | De herhaling om de 1,78 m, gelijk met de stijlen in de fries |
+| Fries: stijlen op circa 1,88 m van elkaar (geschat), donkere schaduwnaden en kleine haakjes op de lijst | Dat de fries langs alle muren doorloopt |
+| Lambrisering: een geprofileerde bovenlijst met meerdere lijnen, en rechts een paneel met een dubbele bies | De herhaling om de 1,88 m, gelijk met de stijlen in de fries |
 | Zijmuur: dunne, lichte, getrapte lijnen, horizontaal en verticaal, ongeveer een halve meter uit elkaar | Het exacte verloop van de lijnen, en dezelfde afwerking op de andere muren |
 | Vloer: licht en vlekkerig, met strepen en krassen evenwijdig aan de rechterzijmuur | Planken van 19 cm breed en 3,6 m lang, de kleur, de nerf en het vuil |
 
@@ -549,6 +579,46 @@ Of dit het Paleis voor Volksvlijt is, staat niet op de foto. Vergelijken met and
 
 **Geen reconstructie** zijn de ingelijste berichten aan de muur, de indeling ervan en de bordjes eronder. Die zijn voor de website bedacht. De
 bordjes zijn vrij ontworpen in de geest van 1876, met het lettertype Old Standard (licentie OFL).
+
+## 18. Foto en model op elkaar gelegd
+
+De schuif op de website liet zien dat foto 3 en het model niet goed op elkaar aansloten. De camera is
+daarom opnieuw berekend, met 60 met de hand aangewezen punten op de fontein en op de zaal samen. De maten van de zaal zijn daarna bijgesteld: de fries,
+de lambrisering, het gewelf en de boog zitten nu op de hoogte die uit de foto volgt.
+
+- **Wat er overbleef.** De punten op de fontein lagen gemiddeld nog 12,6 beeldpunten naast de foto, op een beeld van 1368 breed. Het grootste verschil was 28.
+- **Wat dat waarschijnlijk betekent.** Met deze camera is de middenzuil van het model op ware grootte circa 8 tot 10 cm te hoog. De etages staan 2 tot 6 cm te ver
+  naar rechts. Het kan ook deels aan de lens liggen. Het model zelf is hier niet op aangepast.
+- **In de vergelijking op de website is het beeld bijgetrokken.** De computer schuift het beeld van het model plaatselijk iets op, tot het op de foto past. Gemiddeld
+  blijft dan nog 1,8 beeldpunt verschil over. De schuif toont dus de overeenkomst in vorm en detail, en is **geen bewijs** dat alle maten kloppen. Bij het rondlopen wordt niets bijgetrokken.
+
+**Het gordijn** op de website is van de foto afgeleid: de bovenrand, de plooien en de tekening van de stof. Achter de fontein en links van de foto is het
+met hetzelfde patroon aangevuld. De rode kleur is een keuze, want de foto is eenkleurig. Dat het gordijn licht beweegt, is bedacht.
+
+## 19. De bezoekers op de website
+
+De mensen in de zaal zijn bedacht. Er is geen foto of verslag dat laat zien wie er kwamen kijken. Hun kleding volgt bronnen uit 1875 en 1876.
+
+| Uit bronnen | Ingevuld |
+|---|---|
+| Vrouwen: nauw lijfje tot over de heup, rok van voren recht en achter vol en laag, opgenomen overrok, geplooide stroken, kleine sleep, hoedje met veer | Kleuren, precieze snit, gezichten |
+| Mannen: geklede jas of korter colbert, vest, hoge hoed of bolhoed, vaak een baard | Kleuren, houding |
+| Meisjes: korte jurk met sjerp en laarsjes. Jongens: kniebroek en matrozenkraag | De lengte van de rok per leeftijd |
+| Kinderwagen: drie wielen, vouwkap, duwstang | De kleur en de vorm van de bak |
+
+Gebruikt zijn modeplaten in het Rijksmuseum: [De Gracieuse 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-OB-103.070), [Il Monitore della Moda, 30 oktober 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-2009-2858),
+[Journal des Chapeliers, januari 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-2009-3652) en [La Mode Illustrée 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-2009-3640). Verder een [japon in het Centraal Museum](https://www.centraalmuseum.nl/en/collection/4468-001-002-tweedelige-japon-bestaande-uit-lijfje-en-rok-anoniem), de
+[kinderwagen in het Science Museum](https://collection.sciencemuseumgroup.org.uk/objects/co25484/victorian-three-wheeled-double-childs-perambulator) en de overzichten van het [Fashion Institute of Technology](https://fashionhistory.fitnyc.edu/1876-2/) en [FamilySearch](https://www.familysearch.org/en/blog/1870s-fashion-how-men-women-children-dressed).
+Dit is mode voor mensen met geld. Over de kleding van Nederlandse arbeiders en streekdracht in deze zaal is geen bron gevonden.
+
+**De vrouw in het wit** is een andere: haar tekende Cuypers zelf, links op zijn ontwerp. Te zien op de tekening zijn de gekruiste armen, het opgeheven hoofd, de krullen, de doek aan
+het achterhoofd, de kraag, de strookjes op de mouwen, de strikken en de drie geplooide banden onder aan de rok. Haar gezicht, haar handen en de kleur van huid, haar en ogen zijn
+ingevuld. De jurk is wit gelaten, omdat Cuypers haar niet inkleurde. Op de website is ze fijner uitgewerkt dan in het printmodel.
+
+**De waterstralen** lopen van de tuiten van het model naar de kommen, zoals op de lijntekening. Kracht, dikte en kleur zijn gekozen; zie ook bevinding 13. **Het geluid** is door de computer berekend. Het is geen opname.
+
+**Het plafond** buiten het beeld van foto 3 is ingevuld: cassettes met rozetten, een glaskap en een halfrond venster. De glaskap volgt foto's van de grote zaal van het Paleis voor Volksvlijt, zoals
+[RP-F-F01712-B](https://commons.wikimedia.org/w/index.php?search=RP-F-F01712-B) in het Rijksmuseum. Of de fontein in die zaal stond, is niet zeker.
 
 ## Hoe dit tot stand kwam
 

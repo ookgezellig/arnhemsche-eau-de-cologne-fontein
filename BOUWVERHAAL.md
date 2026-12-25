@@ -75,9 +75,12 @@ naar circa **1:12,8**. Zie [bevinding 12](BEVINDINGEN.md#12-past-het-model-van-3
 ## 5. Zes soorten flessen
 
 Eerst stonden overal dezelfde flesjes. Olaf zoomde in en zag verschillen. Het werden er vier, en met foto 3 zes. Onderweg gingen er twee
-dingen mis: de vatvormige flessen kregen een wit etiket dat er niet was, en de ronde kegelflessen werden vierkant. Olaf haalde beide eruit.
+dingen mis: de tonvormige flessen kregen een wit etiket dat er niet was, en de ronde kegelflessen werden vierkant. Olaf haalde beide eruit.
 
 ![Zes soorten flessen](beelden/onderzoek/03-zes-soorten-flessen.jpg)
+
+Later zag Olaf dat de flesjes linksvoor nog geen tonnetjes waren en niet doorzichtig. De onderste etage kreeg toen een duidelijke
+tonvorm, en beide etages kregen doorschijnend glas. De bovenste flesjes bleven vierkant, omdat de foto dat laat zien.
 
 Daarna vroeg Olaf of het etiket het handelsmerk van de fabriek kon zijn. Dat is [niet te bewijzen](BEVINDINGEN.md#is-het-etiket-het-handelsmerk-van-de-fabriek).
 
@@ -114,7 +117,8 @@ keer. De delen liggen in printstand.
 | buizen van de waterloop | dun en lang; druk ze liggend in de stand van het 3MF-bestand |
 | zuiltjes | 112 mm hoog op een voetje van circa 81 mm²; gebruik een brim |
 | flessen | hals van circa 2 mm dik; langzaam printen, met koeling |
-| glazen flesjes | doorschijnend filament lijkt het meest op glas, dekkend werkt ook |
+| glazen flesjes | twee doorschijnende kleuren: lichtgroen voor de toonbank, donkergroen voor de etages linksvoor. Heb je die niet, print dan dezelfde vormen in gewoon filament, bijvoorbeeld het donkergroen dat je al gebruikt |
+| leeuwen | tenen, oren en lokken zijn 0,4 tot 0,8 mm dik; fijne punten kunnen in een print wegvallen |
 | reling | geen print: messing rondstaf van 2 mm: twee stukken van 242 mm en één kort stuk van 25,4 mm |
 
 De bouwvolgorde:
@@ -173,8 +177,8 @@ De berekening staat in [bevinding 14](BEVINDINGEN.md#14-hoe-het-water-liep).
 
 ## 11. De website
 
-Op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) kun je de fontein draaien, verschuiven en uit elkaar trekken, en
-hem massief, doorschijnend of als skelet bekijken. Tik op een onderdeel en je ziet het los, met het stukje van de bron waar het vandaan
+Op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) kun je om de fontein heen lopen, hem uit elkaar trekken, en hem
+massief, doorschijnend of als skelet bekijken. Tik op een onderdeel en je ziet het los, met het stukje van de bron waar het vandaan
 komt. In het uit-elkaar-beeld schuiven de schuine afvoerbuizen schuin naar buiten.
 
 De fontein staat in een zaal naar foto 3, met de sierlijsten en het gewelf boven het gordijn. De zaal oogde eerst te schoon. Op aanwijzing van
@@ -183,3 +187,15 @@ in [bevinding 17](BEVINDINGEN.md#17-de-zaal-achter-de-fontein). Aan de muur hang
 9 november 1875 tot 25 augustus 1879, elk met een link naar de originele pagina. Links hangen het ontwerp, de prent en de foto. De stereofoto en de
 plattegrond hangen er bewust niet: die horen bij het paviljoen in Philadelphia, en dat staat nog op de [lijst met plannen](BACKLOG.md).
 De lijsten, de bordjes en de hele hangindeling zijn een toevoeging van nu.
+
+Eerst had je op de website aparte knoppen voor draaien, schuiven en lopen. Olaf vond dat onhandig: het moest werken als een spel waarin je door je eigen ogen
+kijkt. Nu loop je met W, A, S en D, en zit alles in één beweging. Met vier knoppen loop je naar de voorkant, links, de achterkant of rechts van de fontein. Een bericht aan de
+muur opent op dezelfde manier als een onderdeel, met links de zaal, in het midden de krant en rechts een samenvatting met onze duiding. Sluit je het, dan sta je weer voor dat bericht.
+
+Op de schuif tussen foto en model zag Olaf dat de lambrisering, de maagd en de linkerkant versprongen. De camera is daarna opnieuw berekend en de zaal is
+bijgesteld. Voor de laatste kleine verschillen wordt alleen in dat ene beeld de weergave iets bijgetrokken. Hoeveel, staat in
+[bevinding 18](BEVINDINGEN.md#18-foto-en-model-op-elkaar-gelegd). Ook het gordijn is nu uit de foto gehaald, plooi voor plooi.
+
+De zaal is niet meer leeg. Er staan bezoekers in de kleding van 1876, er is geroezemoes en de fontein spuit. Kom je dichtbij, dan maken de bezoekers plaats. Alleen de vrouw in het
+wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar aanklikken. Wat uit bronnen komt en wat is bedacht, staat in
+[bevinding 19](BEVINDINGEN.md#19-de-bezoekers-op-de-website).

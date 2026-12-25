@@ -112,22 +112,26 @@ def eenvoudA(L,P,H,d,lab):   # de binnenste rijen, die van buiten niet te zien z
 def trap(L,k,naam,z,d0,d1,h,vorm,n=3):   # schuine wand in een paar treden; sneller en even goed op deze schaal
     for i in range(n):L.cil(k,naam,z+h*i/n,h/n,vorm(d0+(d1-d0)*(i+.5)/n))
     return z+h
+DGLAS="#4b5c57"   # donker, doorschijnend glas; de tint is gekozen, de foto is zwart-wit
 def soortB1(L,P,H,d,R):
-    """vatvormige fles van donker glas (foto 3, onderste ring linksvoor): staande ribben boven en onder, een gladde bolle band in het midden,
-    een lichte omwikkelde hals en een dichtgebonden kapje. Geen etiket: de lichte plekken op de foto zijn spiegelingen. De kleur is gekozen"""
+    """tonvormige fles van donker, doorschijnend glas (foto 3, onderste ring linksvoor): de buik is breder dan voet en schouder, staande ribben boven
+    en onder, een gladde bolle band in het midden, een lichte omwikkelde hals en een dichtgebonden kapje. Geen etiket: de lichte plekken op de foto zijn spiegelingen"""
     r=lambda p:math.hypot(*p);A=[p for p in P if r(p)>R-.5];B=[p for p in P if R-12<r(p)<=R-.5];C=[p for p in P if r(p)<=R-12];K=[(1.45,.3),(.95,1.15),(.1,1.0),(-.75,1.3),(-1.4,.5),(-1.2,-.55),(-.35,-1.2),(.5,-1.0),(1.25,-.75)];q=d/5
+    z1,z2,z3=.255*H,.435*H,.615*H   # ribben onder, gladde band, ribben boven
     for Q,ruw in((A,1),(B,0)):
-        w=lambda x:duig(x,Q,7,.32) if ruw else rond(x,Q)
-        if ruw:L.cil('groen','onder',0,.11*H,w(d*.83));L.cil('groen','onder2',.11*H,.1*H,w(d*.93));L.cil('groen','band',.21*H,.19*H,rond(d*1.04,Q));L.cil('groen','boven',.4*H,.09*H,w(d*.93));L.cil('groen','boven2',.49*H,.09*H,w(d*.83));L.cil('groen','schouder',.58*H,.04*H,rond(d*.64,Q))
-        else:L.cil('groen','onder',0,.5*H,rond(d*.93,Q));L.cil('groen','schouder',.5*H,.12*H,rond(d*.8,Q))
-        L.cil('creme','hals',.62*H,.25*H,rond(d*.49,Q));L.cil('creme','plooi',.7*H,.03*H,rond(d*.55,Q)) if ruw else None
-        L.cil('creme','touw',.87*H,.03*H,rond(d*.42,Q));L.cil('creme','kapje',.9*H,.07*H,bij_([(x*q,y*q) for x,y in K],Q));L.cil('creme','kapjetop',.97*H,.03*H,bij_([(x*q*.75+.15,y*q*.7) for x,y in K],Q))
-    L.cil('groen','binnenrij',0,.62*H,rond(d,C));L.cil('creme','binnenhals',.62*H,.38*H,rond(d*.58,C))
+        w=(lambda x:duig(x,Q,8,.34)) if ruw else (lambda x:veel(x,Q,10))
+        schuin=lambda a,b,h:round(math.degrees(math.atan((a-b)/2/h)),2)
+        L.cil('glas','onder',round(z1,3),round(z1-1.4,3),w(d*.97),schuin(d*.97,d*.77,z1-1.4),True)
+        L.cil('glas','band',round(z1,3),round(z2-z1,3),veel(d*1.04,Q,20 if ruw else 10))
+        L.cil('glas','boven',round(z2,3),round(z3-z2,3),w(d*.97),schuin(d*.97,d*.81,z3-z2))
+        L.cil('creme','hals',.61*H,.26*H,veel(d*.5,Q,12 if ruw else 8));L.cil('creme','plooi',.7*H,.03*H,veel(d*.57,Q,12)) if ruw else None
+        L.cil('creme','touw',.87*H,.03*H,veel(d*.42,Q,8));L.cil('creme','kapje',.9*H,.07*H,bij_([(x*q,y*q) for x,y in K],Q));L.cil('creme','kapjetop',.97*H,.03*H,bij_([(x*q*.75+.15,y*q*.7) for x,y in K],Q))
+    L.cil('glas','binnenrij',0,.615*H,veel(d*.9,C,8));L.cil('creme','binnenhals',.615*H,.385*H,rond(d*.5,C))
 def soortB2(L,P,H,w,voor):
-    """vierkante donkere flacon met een licht, onregelmatig uitgeknipt etiket en een grote lichte geplooide kap (foto 3, bovenste ring linksvoor)"""
+    """vierkante flacon van donker, doorschijnend glas met een licht, onregelmatig uitgeknipt etiket en een grote lichte geplooide kap (foto 3, bovenste ring linksvoor)"""
     h=w/2;c=.6;V=[(h,c-h),(h,h-c),(h-c,h),(c-h,h),(-h,h-c),(-h,c-h),(c-h,-h),(h-c,-h)];v=lambda x:rond(x,P);b=.46*H
     B=[p for p in P if p not in voor]   # alleen de buitenste rij is gedraaid en heeft een etiket
-    ged(L,'groen','voet',0,b,V,voor);ged(L,'groen','schouder',b,.45,[(x*.8,y*.8) for x,y in V],voor);L.cil('groen','binnenrij',0,b+.45,afgeschuind(w-.7,B));L.cil('creme','kraag',b+.45,.08*H,v(w*.56))
+    ged(L,'glas','voet',0,b,V,voor);ged(L,'glas','schouder',b,.45,[(x*.8,y*.8) for x,y in V],voor);L.cil('glas','binnenrij',0,b+.45,afgeschuind(w-.7,B));L.cil('creme','kraag',b+.45,.08*H,v(w*.56))
     z=b+.45+.08*H;top=H-z
     for i,(q,t) in enumerate(((.62,.16),(.9,.22),(1.01,.3),(.84,.2),(.52,.12))):   # geplooide kap: een onregelmatige ster, per laag gedraaid
         S=[((h*q*(1 if k%2 else .72)*(1+.1*math.sin(2.3*k+i)))*math.cos(math.pi*k/7+.25*i),(h*q*(1 if k%2 else .72)*(1+.1*math.sin(2.3*k+i)))*math.sin(math.pi*k/7+.25*i)) for k in range(14)]
@@ -195,7 +199,7 @@ def groep(fn,titel,L,plaat,plaatkleur):
     for k in volg:
         s=''.join(L.k.get(k,[]))
         if k==plaatkleur:s='  // Alle flessen staan samen op een plaat: een stevig onderdeel\n'+f'  sketch plaat_plan on xy {{ p = {plaat} }}\n  plaat = extrude(plaat_plan, 1.4 mm)\n'+s
-        part(f'{fn}_{k}',f'{titel}, {KL[k][1]}',s+O+(bed('plaat.bottom') if k==plaatkleur else ''),KL[k][0],3,40,fn.replace('_',''))
+        part(f'{fn}_{k}',f'{titel}, {KL[k][1]}',s+O+(bed('plaat.bottom') if k==plaatkleur else ''),DGLAS if k=='glas' and fn.startswith('ring_b') else KL[k][0],3,40,fn.replace('_',''))
 def kring(R,steek,tel,r0=0):
     P=[]
     for j in range(tel):
@@ -205,8 +209,8 @@ def ringplaat(a,b):return f'circle(r: {a} mm) - circle(r: {b} mm)'
 BU=lambda K,R:[q for q in K if math.hypot(*q)>R-.5]
 L=Laag();KA=kring(41.6,(6.2,6),4,-math.pi/2);soortA(L,BU(KA,41.6),15.7,5.3,'groen',BU(KA,41.6),True);eenvoudA(L,[q for q in KA if math.hypot(*q)<41],15.7,5.3,'groen');groep('ring_a_onder','Flessenring, grote slanke flessen',L,ringplaat(44.6,14.6),'creme')
 L=Laag();KA=kring(38.6,(5,4.9),5,-math.pi/2);soortA(L,BU(KA,38.6),13.5,4.6,'rood',BU(KA,38.6),True);eenvoudA(L,[q for q in KA if math.hypot(*q)<38],13.5,4.6,'rood');groep('ring_a_boven','Flessenring, kleine slanke flessen',L,ringplaat(41.2,12.1),'creme')
-L=Laag('groen');soortB1(L,kring(42,(5,5),5),14.2,4.6,42);groep('ring_b_onder','Flessenring, vatvormige flessen van donker glas',L,ringplaat(44.6,14.6),'groen')
-KB=kring(38,(5.7,5.5),5,-math.pi/2);L=Laag('groen');soortB2(L,KB,13.4,4.6,BU(KB,38));groep('ring_b_boven','Flessenring, vierkante flacons met geplooide kap',L,ringplaat(41.2,12.1),'groen')
+L=Laag();soortB1(L,kring(42,(5.6,5.4),5),14.2,4.8,42);groep('ring_b_onder','Flessenring, tonvormige flessen van donker glas',L,ringplaat(44.6,14.6),'creme')
+KB=kring(38,(5.7,5.5),5,-math.pi/2);L=Laag();soortB2(L,KB,13.4,4.6,BU(KB,38));groep('ring_b_boven','Flessenring, vierkante flacons met geplooide kap',L,ringplaat(41.2,12.1),'creme')
 # toonbank: vier L-vormige bladen, nul = midden van de toonbank
 def rij(x0,x1,st):n=int((x1-x0)/st+1e-6)+1;return [round(x0+(x1-x0)*i/max(1,n-1),2) for i in range(n)]
 def Lplaat(P):return 'polygon(['+', '.join(f'[{x} mm, {y} mm]' for x,y in P)+'], corner: 1 mm)'

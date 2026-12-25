@@ -31,15 +31,51 @@ PLEK = ['onder het midden in de tweede kolom, daarna bovenaan in de derde', 'rec
  'rechtsonder op pagina 2, daarna linksonder op pagina 3', 'onderaan, in het midden', 'helemaal rechtsboven', 'tweede kolom, iets boven het midden', 'helemaal rechtsonder',
  'in het midden, net onder de helft', 'rechts van het midden, in de bovenste helft']
 assert len(PLEK) == len(B)
+# Voor het rechterdeel van de kijker: wat er staat, en apart daarvan de eigen duiding. Op volgorde van B; gelezen in de uitsneden.
+UITLEG = [
+ ('De krant zag de etalage in aanbouw in de zinkfabriek van Van der Made. De fontein is ongeveer zes meter hoog, het voetstuk met de drie bekkens ruim vijf meter breed. Drie bekken zitten verborgen tussen groen en spuiten naar drie kommen, ongeveer twee el verderop. Het reservoir bevat 300 liter, genoeg voor een dag. Het voetstuk vangt het reukwater weer op en dient ook als bergkast. Dames krijgen gratis flesjes.',
+  'Dit is de belangrijkste tekst over hoe de fontein werkte. De breedte klopt niet met de plattegrond uit Philadelphia, waarop het voetstuk ongeveer 3,5 meter breed is.'),
+ ('Arnhem wil in Philadelphia met Keulen wedijveren. Daarvoor wordt naar een tekening van Cuypers een fontein van zink gemaakt, zes meter hoog en vijf meter breed. Er gaat 300 liter in het reservoir. Om de kommen staan gevulde flessen.',
+  'Het bericht lijkt een samenvatting van het stuk in de Arnhemsche Courant van een dag eerder. Nieuw is dat het materiaal er met zoveel woorden bij staat: zink.'),
+ ('De krant in Batavia neemt het stuk van de Arnhemsche Courant van 9 november bijna letterlijk over, met de maten, de drie stralen, de 300 liter en de gratis flesjes.',
+  'Er staat niets nieuws in over de fontein zelf. Het laat wel zien hoe ver het nieuws reisde, en dat zes weken na het eerste bericht.'),
+ ('Wie niet naar Philadelphia kan, ziet de inzending nu in een van de zalen van het Paleis voor Volksvlijt. Op een beschilderd en versierd vierkant staan flacons in allerlei maten en vormen, met een fontein erop. Daaraan zitten de wapens van Nederland, Keulen en Amerika. Vier beelden dragen het geheel. Bovenop maakt een vrouw haar hoofd nat met reukwater, en draken spuiten.',
+  'Deze ooggetuige telt vier beelden, terwijl er op de foto maar drie te zien zijn. Daarom heeft het model een vierde ridder. De zin ‘een der zalen’ past bij de zaal op de foto, maar bewijst niet dat het dezelfde is.'),
+ ('In het Paleis voor Volksvlijt kan het publiek nu zelf oordelen. De etalage rust op vier beelden en draagt een fontein met drie wapens, met daaromheen sierlijke flacons. Bovenop staat een vrij grote vrouwenfiguur die haar hoofd met het reukwater bevochtigt.',
+  'De beschrijving lijkt sterk op die van een dag eerder in Het nieuws van den dag, ook in het aantal beelden. Het is dus misschien geen tweede, onafhankelijke telling.'),
+ ('De Amsterdamse kranten zijn vol lof over de etalage. De Arnhemse krant zag de fontein eerder in onaffe staat in de zinkfabriek van Van der Made en vindt dat ze de verwachting waarmaakt.',
+  'Dit bevestigt dat de fontein in Arnhem is gemaakt en in december 1875 af was.'),
+ ('In het Paleis voor Volksvlijt is de ‘Monster-Etalage’ een paar dagen te zien, van 12 tot 4 uur. Ze is ontworpen door P.J.H. Cuypers en bestemd voor Philadelphia. De toegang kost 25 cent.',
+  '‘Monster’ betekent hier waarschijnlijk: reusachtig. De advertentie laat zien dat de fontein al vóór de reis een bezienswaardigheid was waar mensen voor betaalden.'),
+ ('Een lezer in Goes leest hetzelfde verslag uit het Paleis voor Volksvlijt: vier beelden, drie wapens, flacons in allerlei grootte en de vrouw bovenop. Nieuw is de laatste zin: het reukwater is binnenkort te koop bij A.C. de Jonge SJz. in Goes.',
+  'Het verslag is overgenomen, de laatste zin is plaatselijk. Nieuws en reclame lopen hier in elkaar over.'),
+ ('Een verslaggever loopt door de Nederlandse afdeling en somt op wat hij ziet: onderwijs, tekeningen van bruggen, kleden uit Deventer en Delft, wollen dekens, en de fontein van Eau de Cologne van Arnhem. In een kiosk van de boekverkopers staat nog niet alles op zijn plaats.',
+  'De fontein stond er dus al kort na de opening op 10 mei 1876. Over hoe ze eruitzag of werkte zegt de verslaggever niets.'),
+ ('De etalage staat voor het bureau van de Nederlandse Hoofdcommissie, volgens de schrijver geen al te gunstige plek. Uit drie slangenkoppen spuit het water in drie vazen. Bezoeksters mogen hun zakdoek laten bevochtigen. Vertegenwoordiger P.M. Starke mag er ook verkopen en biedt de keizerin van Brazilië een etui met reukwater aan.',
+  'Draken, slangen of bekken: het gaat steeds om dezelfde drie spuiters. De plek past bij de plattegrond van de Nederlandse afdeling. De naam van de architect is hier verhaspeld tot ‘Kuipers, van Haarlem’.'),
+ ('In het Paleis voor Volksvlijt vonden sommigen de etalage tussen de ‘naakte wanden’ te bont van kleur. In Philadelphia, naast de nog bontere balustrade van Brazilië, staat ze uitstekend. De geur trekt veel dames. De laatste tijd komt er geen reukwater meer uit, maar gewoon water uit Philadelphia.',
+  'Een zeldzame opmerking over kleur: de fontein was fel beschilderd. En reukwater was blijkbaar te kostbaar, of niet meer op voorraad, om een hele zomer mee door te gaan. Die reden staat er niet bij.'),
+ ('De schrijver komt terug in het Nederlandse paviljoen en hoort dat de heer Starke van de Eau de Cologne-fontein dood en begraven is. Hij noemt hem een trouwe, onvermoeibare jongeman en wijt zijn dood aan de verschrikkelijke hitte.',
+  'Het bericht zegt niets over de fontein zelf, maar geeft de man erachter een gezicht. Wie Starke opvolgde, staat er niet bij.'),
+ ('De Nutszaal in Arnhem is omgetoverd tot een tuin. In het midden staat een kolossale vergulde beeldengroep uit de etalage van Philadelphia. Links ontspringt een eau de cologne-fontein uit een rotsje tussen het groen.',
+  'De beeldengroep komt van de fontein, maar welke beelden het waren staat er niet. De fontein links lijkt een ander, kleiner stuk. Het bericht wijst er wel op dat de beelden verguld waren.'),
+ ('De schrijver prijst de fabriek, maar vindt de etalage smakeloos. Hij ziet Griekse vazen met Arabische versiering, een vaas op middeleeuwse beelden en oud-Hollandse leeuwen op een balustrade. Alles is hard rood en lelijk groen geverfd. De commissie zette er nog een blauw schot met oranje doek omheen. Dat Cuypers dit ontwierp kan hij nauwelijks geloven.',
+  'Voor de reconstructie is deze mopperaar een zegen: rood en groen passen bij de presentatietekening, en de ridders en leeuwen waren er in Parijs dus nog. Hij beschrijft wel de opstelling van 1878, niet die van 1876.'),
+ ('Bij de inzending staan twee heren en een jonge dame. De schrijver vindt de etalage niet mooi. Er staan weinig flacons en uit de fontein komen een paar dunne straaltjes water. De dame giet eau de cologne op zakdoeken, volgens hem van matige kwaliteit. De heren verkopen kleine flesjes voor een hoge prijs.',
+  'De ‘dunne straaltjes’ zijn een aanwijzing voor hoe het water eruitzag. In de zaal zijn de stralen daarom dun gehouden.'),
+ ('Op de tentoonstelling in Arnhem vindt de schrijver het voetstuk verbazend plomp. De springende fonteinen, de drie bassins, de talloze kristallen flacons op étagères en de fontein op beelden maken toch een verrassende indruk. Hij stelt voor het reukwater eau d’Arnhem te noemen.',
+  'De ‘kristallen flacons op sierlijke étagères’ steunen helder glas op de etages. Het voetstuk was in 1879 misschien veranderd. De foto van achteren hoort bij deze tentoonstelling.'),
+]
+assert len(UITLEG) == len(B)
 def main():
     UIT.mkdir(parents=True, exist_ok=True); L = []
-    for (f, krant, datum, p, url, noot, tekst), plek in zip(B, PLEK):
+    for (f, krant, datum, p, url, noot, tekst), plek, (staat, duiding) in zip(B, PLEK, UITLEG):
         if f:
             im = Image.open(BRON / (f + '.jpg')).convert('RGB'); src, wand = f'site/beelden/kranten/{f}.jpg', f'site/beelden/kranten/{f}-muur.jpg'
             im.save(W / src, quality=82, optimize=True, progressive=True)
             k = im.resize((640, round(im.height * 640 / im.width)), 3); k.save(W / wand, quality=80, optimize=True)
         else: src = wand = 'site/beelden/bronnen/advertentie-1876.jpg'; im = Image.open(W / src)
-        L.append({'src': src, 'wand': wand, 'maat': im.size, 'titel': f'{krant}, {datum}', 'kaart': [datum, krant.split(':')[0]], 'tekst': tekst, 'plek': plek, 'url': url, 'bij': f'p. {p}, ' + ('Collectie Zeeland' if 'hdl.handle.net' in url else 'Delpher')})
+        L.append({'src': src, 'wand': wand, 'maat': im.size, 'titel': f'{krant}, {datum}', 'kaart': [datum, krant.split(':')[0]], 'tekst': tekst, 'staat': staat, 'duiding': duiding, 'plek': plek, 'url': url, 'bij': f'p. {p}, ' + ('Collectie Zeeland' if 'hdl.handle.net' in url else 'Delpher')})
     (W / 'site/berichten.js').write_text('// Gemaakt door scripts/website/maak_berichten.py\nexport const BERICHTEN = ' + json.dumps(L, ensure_ascii=False, indent=1) + ';\n', 'utf-8')
     print(len(L), 'berichten,', sum(p.stat().st_size for p in UIT.glob('*-muur.jpg')) // 1024, 'kB op de muur,', sum(p.stat().st_size for p in UIT.glob('*.jpg')) // 1024, 'kB samen')
 def tabel():

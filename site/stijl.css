@@ -41,7 +41,6 @@ figcaption{font-size:1.05rem;margin-top:.6em;max-width:62ch}
 .deel h2{margin-top:.5rem}
 .toneel canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;outline-offset:-5px}
 .toneel canvas:active{cursor:grabbing}
-.toneel.schuiven canvas{touch-action:none;cursor:move}
 .balk{padding:.7rem 1rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
 :is(.balk,.deel) button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;padding:.75em 1em;min-height:44px;cursor:pointer}
 .balk button:hover{background:#fff}
@@ -52,8 +51,8 @@ figcaption{font-size:1.05rem;margin-top:.6em;max-width:62ch}
 .uitleg{background:rgb(42 18 15/.82);color:#f4e6cf;padding:.55em .9em;font-size:1.05rem;line-height:1.3}
 .wijzer{position:absolute;outline:3px solid #ff1f8f;box-shadow:0 0 0 5px #fff;pointer-events:none}
 .toneel [hidden]{display:none!important}
-.drie .deelknoppen #deeldicht{display:none}
-.drie .deelknoppen{grid-template-columns:1fr 1fr auto}
+.drie:not(.metblad) .deelknoppen #deeldicht{display:none}
+.drie:not(.metblad) .deelknoppen{grid-template-columns:1fr 1fr auto}
 .deel.dicht{display:none}
 .greep{position:relative;z-index:2;flex:none;width:12px;margin:0 -6px;cursor:col-resize;touch-action:none}
 .greep::before{content:"";position:absolute;inset:0 5px;background:var(--goud)}
@@ -180,13 +179,19 @@ footer a:hover{color:var(--goud)}
 .lb-wissel{min-width:10.5em!important}
 @media (max-width:520px){.lb-boven{flex-wrap:wrap;gap:.5rem}.lb-zoom{order:3;width:100%}.lb-wissel{flex:1}}
 .lb-lijst i{position:absolute;outline:4px solid #ff1f8f;box-shadow:0 0 0 6px #fff}
-#loop{align-items:center}
-#loop button:disabled{opacity:.45;cursor:default}
-#looptel{color:#f6ecd9;font:700 1.05rem/1 "Alegreya Sans",sans-serif;min-width:4.6em;text-align:center}
 .lb-onder a{display:inline-block;margin-top:.15rem;color:#ffd98a;font-weight:700}
 .lb-onder em{display:block;font-style:normal;font-size:1.05rem;opacity:.85}
 .lb-onder em:empty{display:none}
-.toneel.lopen canvas{touch-action:none}
+.toneel canvas:focus{touch-action:none}
+.prent{position:absolute;inset:0;overflow:hidden;background:#ece8df;touch-action:none;cursor:grab;user-select:none}
+.prent:active{cursor:grabbing}
+.drie .prent{left:var(--grens)}
+.prent:focus-visible{outline:3px solid #ff1f8f;outline-offset:-3px}
+.prent img{position:absolute;left:0;top:0;max-width:none;box-shadow:0 2px 14px rgb(40 25 10/.3)}
+.prentknoppen{position:absolute;right:12px;bottom:12px;display:flex;gap:2px}
+.prentknoppen button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;box-shadow:0 0 0 1px var(--goud);padding:.75em 1em;min-width:44px;min-height:44px;cursor:pointer}
+.prentknoppen button:hover{background:var(--goud)}
+#stuur button{touch-action:none;user-select:none}
 .stok{position:absolute;right:1.2rem;bottom:1.2rem;width:116px;height:116px;border-radius:50%;background:rgb(246 236 217/.3);border:2px solid #f6ecd9;touch-action:none;display:none}
 .stok i{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:#f6ecd9;pointer-events:none}
 @media (pointer:coarse){.toneel.lopen .stok{display:block}}

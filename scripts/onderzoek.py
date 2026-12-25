@@ -46,7 +46,7 @@ FOTO3=os.path.join(MED,'CUBAFotosFontein',[f for f in os.listdir(MED+'/CUBAFotos
 SOORTEN=[   # naam, uitsnede uit foto 3, onderdelen, midden van het beeld (mm naast de zuil, hoogte), halve breedte in mm
  ('1  Licht, met een schild op het etiket (etage)',(2230,2612,2352,2720),('ring_a','etage'),(9,124.5),10),
  ('1  Dezelfde soort, groter (toonbank)',(2182,2764,2304,2908),('blad_rv',),(6,93.9),13.2),
- ('2  Vatvormig, donker glas, zonder etiket',(1342,2634,1472,2732),('ring_b','etage'),(-141,123.8),9.5),
+ ('2  Tonvormig, donker doorschijnend glas, zonder etiket',(1342,2634,1472,2732),('ring_b','etage'),(-141,123.8),9.5),
  ('3  Vierkant, met een geplooide kap',(1366,2518,1496,2616),('ring_b','etage'),(-141,148),9.5),
  ('4  Rechthoekig, met een hoog etiket',(1342,2794,1476,2940),('blad_lv',),(-153,92.4),10.5),
  ('5  Kegelvormig, met een ovaal in het glas',(1940,2806,2110,2920),('blad_lv',),(-88,92),9.5)]
@@ -56,8 +56,21 @@ def flessen():
     for i,(t,c,wat,(cx,cz),b) in enumerate(SOORTEN):
         x,y=60+(i%2)*(w+20),170+(i//2)*(h+80);a=ImageOps.autocontrast(f3.crop(c),1).convert('RGB');a=a.resize((round(a.width*h/a.height),h),3)
         v=dict(W=2*h,H=2*h,o=[66,75-1110,163],r=[1,0,0],u=[0,0,1],f=[0,1,0],k=h/b*1110,cx=h-cx*h/b,cy=h+(cz-163)*h/b,persp=True,clip=None)
-        V.put(a,x,y);V.put(kleurbeeld(scene(lambda n:n.startswith(wat)),v,ss=1,bg=(60,48,42)).resize((h,h),1),x+a.width+8,y);V.d.text((x,y+h+22),t,font=F(24,1),fill=INK,anchor='lm')
+        beeld=lambda q:kleurbeeld(scene(q),v,ss=1,bg=(60,48,42)).resize((h,h),1);m=beeld(lambda n:n.startswith(wat))
+        if 'ring_b' in wat:m=Image.blend(beeld(lambda n:n.startswith(wat) and '_glas' not in n),m,.72)   # doorzichtig glas: het beeld met en zonder glas gemengd
+        V.put(a,x,y);V.put(m,x+a.width+8,y);V.d.text((x,y+h+22),t,font=F(24,1),fill=INK,anchor='lm')
     V.noot(['Alle kleuren zijn ingevuld, net als de vorm van het figuurtje op etiket 4. Letters of tekens zijn op geen enkel etiket te lezen.']);V.im.save(ON+'/03-zes-soorten-flessen.jpg',quality=90)
+LEEUWEN=[('v2',(1755,2740,1905,3040)),('v3',(2265,2730,2405,3010)),('v4',(2725,2730,2865,3000)),('l3',(975,2710,1115,2980)),('l2',(895,2690,1025,2930))]   # uitsneden uit foto 3
+def leeuwen():
+    """Vijf leeuwen op de zuiltjes: boven foto 3, onder het model, gezien van de kant van de fotograaf"""
+    f3=ImageOps.exif_transpose(Image.open(FOTO3)).convert('L')
+    M=scene(lambda n:n.startswith(('leeuw_','stang','zuil','blad','ring','etage')));P={m['naam']:np.array(m['m'])[:,3] for m in M};w=420;V=Vel(5*(w+16)+120,1760,'De leeuwen op de zuiltjes: foto en model','Boven uitsneden uit foto 3, onder dezelfde leeuw in het model. Van links naar rechts: drie van de voorkant, twee van de linkerkant.')
+    a=np.radians(20.1);fw=np.array([np.sin(a),np.cos(a),0]);r=np.array([np.cos(a),-np.sin(a),0]);c=np.array([66,75,163])-1110*fw
+    for i,(n,u) in enumerate(LEEUWEN):
+        x=60+i*(w+16);b=ImageOps.autocontrast(f3.crop(u),1).convert('RGB');b=ImageOps.fit(b.resize((w,round(b.height*w/b.width)),3),(w,740),3);V.put(b,x,170)
+        q=np.array([*P['leeuw_'+n][:2],102.])-c;d=q@fw;k=2*w/22*d;W_,H_=2*w,1480
+        v=dict(W=W_,H=H_,o=c.tolist(),r=r.tolist(),u=[0,0,1],f=fw.tolist(),k=k,cx=W_/2-(q@r)/d*k,cy=H_/2+q[2]/d*k,persp=True,clip=None);V.put(kleurbeeld(M,v,ss=1,bg=(60,48,42)).resize((w,740),1),x,926)
+    V.noot(['Op de foto te zien: houding, gegroefde borst, losse poten met tenen, oren, lokken bij de kaak en op de flank. Ingevuld: ogen, neus, tanden en de rug.']);V.im.save(ON+'/09-leeuwen-op-de-zuiltjes.jpg',quality=90)
 def etiket():
     """Het handelsmerk naast het etiket van een lichte fles op de toonbank, van voren en van opzij"""
     f3=ImageOps.exif_transpose(Image.open(FOTO3)).convert('L');m=Image.open(MED+'/Handelmerk_Arnhemsche_Eau_de_Colognefabriek_1876.jpg').convert('RGB');s=600;V=Vel(3*s+180,960,'Is het etiket het handelsmerk?','Het handelsmerk uit de Arnhemsche Courant van 1 maart 1876, en twee keer het etiket op foto 3.')
@@ -102,4 +115,4 @@ def renders():
         L=scene(q);f,r,u=blik(az,8);A=np.array([0,0]);mid={'dame':(-178,-80),'flessen-linksvoor':(-75,-85),'flessen-rechtsvoor':(75,-85)}.get(nm,(66,75));d=r[0]*mid[0]+r[1]*mid[1];zc=(b[2]+b[3])/2;h=np.array([*mid,zc])@u-zc
         kleurbeeld(L,ortho_view(az,(b[0]+d,b[1]+d,b[2]+h,b[3]+h),900/(b[1]-b[0]),el=8)).save(f'{RE}/{nm}.jpg',quality=92)
 if __name__=='__main__':
-    for f in sys.argv[1:] or('meetpunten','plattegrond','flessen','etiket','vierde','prent','hoek','naast','renders'):globals()[f]()
+    for f in sys.argv[1:] or('meetpunten','plattegrond','flessen','leeuwen','etiket','vierde','prent','hoek','naast','renders'):globals()[f]()

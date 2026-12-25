@@ -80,9 +80,10 @@ def uiteen():
         for i,q in enumerate(r):V.d.text((1295,y+i*28),q,font=F(21,1),fill=DIM,anchor='lm')
         y0=y+28*(len(r)-1)
     V.im.save(UIT+'/03-uit-elkaar-getrokken.png')
-def delen():
+def delen(alleen=''):
     P=json.load(open(os.path.join(HOOFD,'3d-modellen','onderdelen.json')));os.makedirs(UIT+'/delen',exist_ok=True)
     for nr,(g,ex) in enumerate(groepen(P).items(),1):
+        if alleen and not g.startswith(tuple(alleen.split(','))):continue
         L=next(iter(ex.values()));H=np.array(L[0]['m']);Hi=np.linalg.inv(H[:,:3]);M=[];lo=np.full(3,1e9);hi=-lo
         # rechtop tekenen zoals het in de fontein staat, met de voorkant naar voren
         Q=np.eye(3)
@@ -112,4 +113,5 @@ def delen():
         T.im.save(f'{UIT}/delen/{nr:02d}-{g}.png')
 def m1(x):return f'{nl(x,1)} mm\n{nl(x*SCHAAL/10)} cm'
 if __name__=='__main__':
-    for f in sys.argv[1:] or('aanzicht','doorsnede','uiteen','delen'):globals()[f]()
+    for a in sys.argv[1:] or('aanzicht','doorsnede','uiteen','delen'):   # bijvoorbeeld: delen:zuiltje,flessenring_glas
+        f,_,x=a.partition(':');globals()[f](*([x] if x else []))

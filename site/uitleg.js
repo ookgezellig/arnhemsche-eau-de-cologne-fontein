@@ -64,7 +64,7 @@ const TEKST = [
   [/^platform/, 'De voetplaat', 'De plaat waar alles op staat. In het echt was die ongeveer 3,5 meter breed, in dit model 27 centimeter.', 'De breedte is gemeten op een plattegrond van de tentoonstelling.'],
   [/^koppel/, 'Verbindingsstukjes', 'Hiermee worden de vier delen van de voetplaat aan elkaar geklikt.', 'Deze stukjes horen bij het printmodel en zaten niet in de echte fontein.'],
   [/^nop/, 'Klikverbindingen', 'Met deze nopjes moeten de onderdelen in elkaar passen.', 'Ze horen bij het printmodel en zaten niet in de echte fontein.'],
-  [/^dame/, 'Bezoekster', 'Zij staat ernaast om te laten zien hoe groot de fontein was. Ze is 1,60 meter lang.', 'Cuypers tekende zelf ook een vrouw naast zijn ontwerp. Haar lengte is een aanname.'],
+  [/^dame/, 'De vrouw in het wit', 'Cuypers tekende deze vrouw zelf naast zijn ontwerp, om te laten zien hoe groot de fontein was. Hier is ze 1,60 meter lang. De andere bezoekers in de zaal zijn bedacht.', 'De jurk, de houding, de krullen en de doek volgen zijn tekening. Haar gezicht, haar lengte en de kleur van huid, haar en ogen zijn ingevuld.'],
 ];
 
 // ---------- bronbeelden

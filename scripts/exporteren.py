@@ -10,7 +10,7 @@ import json,os,re,struct,sys,zipfile,collections
 import numpy as np
 HOOFD=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STL=os.path.join(HOOFD,'3d-modellen','printen','stl');MF=os.path.join(HOOFD,'3d-modellen','printen','3mf');KIJK=os.path.join(HOOFD,'3d-modellen','bekijken');LIJST=os.path.join(HOOFD,'3d-modellen','onderdelen.json')
-KLEURNAAM={(185,146,63):'goud',(143,151,155):'zinkgrijs',(163,58,48):'steenrood',(47,93,76):'donkergroen',(239,230,207):'creme',(44,44,48):'zwart',(29,77,102):'donkerblauw',(157,191,182):'doorschijnend lichtgroen',(201,162,74):'messing'}
+KLEURNAAM={(185,146,63):'goud',(143,151,155):'zinkgrijs',(163,58,48):'steenrood',(47,93,76):'donkergroen',(239,230,207):'creme',(44,44,48):'zwart',(29,77,102):'donkerblauw',(157,191,182):'doorschijnend lichtgroen',(75,92,87):'doorschijnend donkergroen',(201,162,74):'messing'}
 OM=np.diag([1.,-1.,-1.]);RUG=np.array([[1.,0,0],[0,0,1],[0,-1,0]]);BUIK=np.array([[1.,0,0],[0,0,-1],[0,1,0]])
 STAND={'blad':OM,'kern':OM,'reservoir':OM,'reservoir_band':OM,'reservoir_lijst':OM,'reservoir_rank':OM,'reservoir_rank_band':OM,'leeuwenkop':OM,'schaal':OM,'schaal_blad':OM,'afvoer_schuin_vl':OM,'afvoer_schuin_vr':OM,'afvoer_schuin_al':OM,'afvoer':BUIK,'schaal_band':OM,'schaal_sier':OM,'schaal_lijst':OM,'wand_vlak':RUG,'wand_rood':RUG,'wand_goud':RUG,'wand_groen':RUG,'opschrift':RUG,'nopje':BUIK}
 def stand(k):
@@ -115,7 +115,7 @@ def glb(P,uit,cel=0):
     lin=lambda x:round(((x/255+.055)/1.055)**2.4 if x>10 else x/255/12.92,4)
     MA=[]
     for c in mats:
-        nm=KLEURNAAM[c];g=nm in('goud','messing','zinkgrijs');MA.append(dict(name=nm,pbrMetallicRoughness=dict(baseColorFactor=[*map(lin,c),1],metallicFactor=.35 if g else 0,roughnessFactor=.45 if g else .25 if 'door' in nm else .6)))
+        nm=KLEURNAAM[c];g=nm in('goud','messing','zinkgrijs');MA.append(dict(name=nm,pbrMetallicRoughness=dict(baseColorFactor=[*map(lin,c),.72 if 'door' in nm else 1],metallicFactor=.35 if g else 0,roughnessFactor=.45 if g else .25 if 'door' in nm else .6),**(dict(alphaMode='BLEND') if 'door' in nm else {})))
     J=dict(asset=dict(version='2.0',generator='exporteren.py'),extensionsUsed=['KHR_mesh_quantization'],extensionsRequired=['KHR_mesh_quantization'],scene=0,scenes=[dict(nodes=[n])],nodes=NO,meshes=ME,materials=MA,accessors=AC,bufferViews=BV,buffers=[dict(byteLength=pos)])
     j=json.dumps(J,separators=(',',':')).encode();j+=b' '*(-len(j)%4);b=b''.join(B);open(os.path.join(KIJK,uit),'wb').write(struct.pack('<4sII',b'glTF',2,28+len(j)+len(b))+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(b),b'BIN\0')+b);print(uit,round((len(j)+len(b))/1e6,1),'MB,',tel,'driehoeken')
 if __name__=='__main__':

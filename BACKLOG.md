@@ -4,8 +4,7 @@ Ideeën van Olaf Janssen voor later. Hier wordt nu niet aan gewerkt.
 
 ## 1. Geanimeerde fontein
 
-De fontein laten werken op de website, met een dunne straal reukwater die nooit ophoudt. De
-lijntekening toont hoe de stralen van de koppen naar de drie kommen lopen.
+**Gedaan.** Op de website lopen de stralen naar de drie kommen. Je kunt ze aan- en uitzetten.
 
 ## 2. De fontein in het Nederlandse paviljoen in Philadelphia
 

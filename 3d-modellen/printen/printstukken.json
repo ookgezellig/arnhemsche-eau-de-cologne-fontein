@@ -183,7 +183,7 @@
   "maat_mm": [
    12.8,
    13.6,
-   112.4
+   113.2
   ]
  },
  {
@@ -196,7 +196,7 @@
   "maat_mm": [
    12.8,
    13.6,
-   112.4
+   113.2
   ]
  },
  {
@@ -209,7 +209,7 @@
   "maat_mm": [
    12.8,
    13.6,
-   112.4
+   113.2
   ]
  },
  {
@@ -252,8 +252,8 @@
   "naam": "flessenring_glas_onder",
   "aantal": 1,
   "kleuren": [
-   "donkergroen",
-   "creme"
+   "creme",
+   "doorschijnend donkergroen"
   ],
   "maat_mm": [
    89.2,
@@ -265,8 +265,8 @@
   "naam": "flessenring_glas_boven",
   "aantal": 1,
   "kleuren": [
-   "donkergroen",
-   "creme"
+   "creme",
+   "doorschijnend donkergroen"
   ],
   "maat_mm": [
    82.4,

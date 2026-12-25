@@ -104,8 +104,6 @@
     "ridderbasis_band.part",
     "schaal_band.part",
     "reservoir_band.part",
-    "ring_b_onder_groen.part",
-    "ring_b_boven_groen.part",
     "ring_a_onder_groen.part",
     "blad_lv_groen.part",
     "blad_rv_groen.part",
@@ -155,6 +153,17 @@
     "blad_la_glas.part"
    ],
    "note": "Voor de glazen flesjes: ongeveer {parts.mass as mass}. Doorschijnend filament lijkt het meest op glas, maar gewoon dekkend filament werkt ook.",
+   "inputs": [
+    "material = PETG"
+   ]
+  },
+  {
+   "name": "{material} filament, doorschijnend donkergroen",
+   "parts": [
+    "ring_b_onder_glas.part",
+    "ring_b_boven_glas.part"
+   ],
+   "note": "Voor de donkere flesjes op de etage linksvoor: ongeveer {parts.mass as mass}. Heb je dit niet, print ze dan in gewoon donkergroen: de vorm en de passing blijven gelijk.",
    "inputs": [
     "material = PETG"
    ]
@@ -358,8 +367,8 @@
   "wapen_keulen_rood",
   "wapen_keulen_creme",
   "wapen_keulen_zwart",
-  "ring_b_onder_creme_vl",
-  "ring_b_boven_creme_vl",
+  "ring_b_onder_glas_vl",
+  "ring_b_boven_glas_vl",
   "ring_a_onder_groen_vr",
   "ring_a_onder_krans_vr",
   "ring_a_onder_rood_vr",
@@ -955,8 +964,8 @@
     },
     {
      "add": [
-      "ring_b_onder_groen_vl",
-      "ring_b_onder_creme_vl"
+      "ring_b_onder_creme_vl",
+      "ring_b_onder_glas_vl"
      ],
      "on": "etage_onder_vl",
      "from": "+z",
@@ -978,8 +987,8 @@
     },
     {
      "add": [
-      "ring_b_boven_groen_vl",
-      "ring_b_boven_creme_vl"
+      "ring_b_boven_creme_vl",
+      "ring_b_boven_glas_vl"
      ],
      "on": "etage_boven_vl",
      "from": "+z",

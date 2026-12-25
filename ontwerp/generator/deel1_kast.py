@@ -244,24 +244,7 @@ part('zuil_goud','Zuiltje, gouden spiraal en kapiteel',"""
     ball([0, -5.2 mm, 76.4 mm], d: 2.4 mm, spin: 4)
   ], blend: 0.2 mm, detail: 0.3 mm)
 """+O,GOUD,4,60,'zuil')
-LEEUW="""
-  // Zittende leeuw, slank en rechtop, kijkend naar buiten (-y), met de stang in de bek (foto 3)
-  leeuw = sculpt([
-    slab(rect(10.5 mm, 10.5 mm, corner: 1 mm), 1.6 mm, on: xy, round: 0.3 mm, at: [0, 0, 79.7 mm]),
-    limb([[0, 2.4 mm, 83 mm], [0, 1.4 mm, 87.6 mm], [0, -0.6 mm, 92.4 mm], [0, 0.4 mm, 97 mm], [0, 0.2 mm, 100.6 mm], [0, -0.8 mm, 103 mm]], d: [[8 mm, 6.6 mm, 6 mm], [6.6 mm, 6.2 mm, 6 mm], [6.6 mm, 6.8 mm, 6.4 mm], [4.8 mm, 5.2 mm, 5 mm], [4.2 mm, 4.6 mm, 5 mm], [4.6 mm, 5 mm, 4 mm]], blend: 0.8 mm),
-    limb([[1.7 mm, -2.8 mm, 92.6 mm], [1.4 mm, -3.7 mm, 87 mm], [1.3 mm, -3.6 mm, 81.4 mm]], d: [3.6 mm, 2.5 mm, 2.4 mm], pair: true, blend: 0.6 mm),
-    ball([1.4 mm, -4.6 mm, 81 mm], d: [2.7 mm, 3.4 mm, 1.8 mm], pair: true, blend: 0.4 mm),
-    limb([[3.2 mm, 2.8 mm, 85.4 mm], [3.9 mm, -0.2 mm, 84.2 mm], [3.8 mm, 0.8 mm, 81.6 mm]], d: [4.8 mm, 4.4 mm, 2.6 mm], pair: true, blend: 0.8 mm),
-    ball([3.9 mm, -2.4 mm, 81 mm], d: [2.4 mm, 4.2 mm, 1.8 mm], pair: true, blend: 0.4 mm),
-    ball([0, -1.4 mm, 104.6 mm], d: [5.8 mm, 6 mm, 5 mm], blend: 0.6 mm),
-    slab(rect(5 mm, 4.6 mm, corner: 1.2 mm), 2.4 mm, on: xy, round: 0.8 mm, at: [0, -4.6 mm, 104.9 mm], blend: 0.5 mm),
-    slab(rect(4.2 mm, 4.4 mm, corner: 1.2 mm), 1.9 mm, on: xy, round: 0.7 mm, at: [0, -4 mm, 100.7 mm], blend: 0.4 mm),
-    ball([0, -6.4 mm, 105.5 mm], d: [2.6 mm, 1.6 mm, 1.6 mm], blend: 0.2 mm),
-    limb([[2.1 mm, -0.2 mm, 106 mm], [2.5 mm, 1.2 mm, 106.7 mm], [2.5 mm, 2.3 mm, 106.7 mm]], d: [2.2 mm, 1.9 mm, 1.1 mm], pair: true, blend: 0.25 mm),
-    ball([1.5 mm, -2.8 mm, 106.3 mm], d: [1.6 mm, 1.6 mm, 1.2 mm], pair: true, blend: 0.25 mm),
-    limb([[0, 4.8 mm, 82 mm], [2 mm, 5.2 mm, 86 mm], [0.4 mm, 4.4 mm, 90 mm]], d: [2 mm, 1.8 mm, 1.6 mm], blend: 0.4 mm)
-  ], blend: 1.2 mm, detail: 0.3 mm)
-"""
+from leeuw_zuiltje import LEEUW
 LSTANG="""  // Doorgang voor de messing stang van 2 mm, tussen de kaken
   sketch stang_plan on yz { p = circle(d: 2.3 mm, center: [-4 mm, 102.6 mm]) }
   bekgat = cut(stang_plan)
