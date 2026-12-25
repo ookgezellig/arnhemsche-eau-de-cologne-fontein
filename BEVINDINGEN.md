@@ -534,6 +534,16 @@ Op foto 3 is boven het gordijn een deel van de zaal te zien. De website toont di
 | Daarboven een tweede lijst met een tandlijst, met panelen ertussen | De patronen in detail, en alle kleuren |
 | Een gewelf met een gordelboog met ronde rozetten | Het verloop van het tongewelf over de hele zaal, en twee herhaalde gordelbogen |
 | Een lichte boog in de hoek bij het gordijn | De kraagstenen |
+| Fries: stijlen op circa 1,78 m van elkaar (geschat), donkere schaduwnaden en kleine haakjes op de lijst | Dat de fries langs alle muren doorloopt |
+| Lambrisering: een geprofileerde bovenlijst met meerdere lijnen, en rechts een paneel met een dubbele bies | De herhaling om de 1,78 m, gelijk met de stijlen in de fries |
+| Zijmuur: dunne, lichte, getrapte lijnen, horizontaal en verticaal, ongeveer een halve meter uit elkaar | Het exacte verloop van de lijnen, en dezelfde afwerking op de andere muren |
+| Vloer: licht en vlekkerig, met strepen en krassen evenwijdig aan de rechterzijmuur | Planken van 19 cm breed en 3,6 m lang, de kleur, de nerf en het vuil |
+
+**De vloer** was waarschijnlijk van hout, met planken in de lengte van de zaal. Dat is een interpretatie: losse naden zijn niet te zien. De strepen lopen
+niet naar de camera toe en zijn dus geen vertekening van de foto.
+
+**De zijmuur** had mogelijk een oude wandbespanning, of pleister met scheuren. Welke van de twee is onzeker. Olaf Janssen merkte op dat het patroon
+gekarteld en verouderd is, en geen strak ruitpatroon.
 
 Of dit het Paleis voor Volksvlijt is, staat niet op de foto. Vergelijken met andere foto's van dat gebouw kan dat uitwijzen.
 

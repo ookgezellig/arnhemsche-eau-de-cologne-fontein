@@ -177,7 +177,8 @@ Op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/
 hem massief, doorschijnend of als skelet bekijken. Tik op een onderdeel en je ziet het los, met het stukje van de bron waar het vandaan
 komt. In het uit-elkaar-beeld schuiven de schuine afvoerbuizen schuin naar buiten.
 
-De fontein staat in een zaal naar foto 3, met de sierlijsten en het gewelf boven het gordijn. Wat daarvan te zien is en wat is ingevuld, staat
+De fontein staat in een zaal naar foto 3, met de sierlijsten en het gewelf boven het gordijn. De zaal oogde eerst te schoon. Op aanwijzing van
+Olaf kreeg ze een houten vloer, panelen in de lambrisering en een verouderde muur. Wat daarvan te zien is en wat is ingevuld, staat
 in [bevinding 17](BEVINDINGEN.md#17-de-zaal-achter-de-fontein). Aan de muur hangen zestien krantenberichten op volgorde van datum, van
 9 november 1875 tot 25 augustus 1879, elk met een link naar de originele pagina. Links hangen het ontwerp, de prent en de foto. De stereofoto en de
 plattegrond hangen er bewust niet: die horen bij het paviljoen in Philadelphia, en dat staat nog op de [lijst met plannen](BACKLOG.md).
