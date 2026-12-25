@@ -1,8 +1,8 @@
-// Toont de fontein in de zaal en laat de bezoeker eromheen draaien of lopen.
+// Toont de fontein in de zaal en laat de bezoeker eromheen draaien.
 // Zelfstandig WebGL2, zonder bibliotheken. Maten in meters, y omhoog, midden van de fontein in (0,0,0).
 import { schuif, randen } from './delen.js';
 import { deel, uitleg } from './uitleg.js';
-const HOOG = 1.6, KAMER = { x0: -14.7, x1: 3.62, z0: -12.1, z1: 14, h: 8.7 }, DOEK = -2.02;
+const KAMER = { x0: -14.7, x1: 3.62, z0: -12.1, z1: 14, h: 8.7 }, DOEK = -2.02;
 
 // Stand van de fotograaf bij CUBA_ph103.1a.jpg, teruggerekend uit de foto. raam = uitsnede in fotopixels.
 export const FOTO = {"o": [-3.08797, 1.79014, 8.5346], "r": [0.93915, -0.02301, 0.34273], "u": [0.00071, 0.99788, 0.06505], "f": [0.3435, 0.06085, -0.93718], "k": 972.9, "cx": 456, "cy": 575, "raam": [122, 99, 806, 994]};
@@ -139,9 +139,9 @@ export async function start(doek, opties = {}) {
   }
   schaduw(false);
 
-  // ---------- camera: draaien of lopen
-  const s = { wijze: 'draaien', a: -.42, b: .16, r: 10.6, doel: [.1, 2.2, 0], x: -4.2, z: 6.2, kijk: 0, op: .12 };
-  const toets = new Set(), stok = { x: 0, y: 0 }; let vuil = true, laatst = 0;
+  // ---------- camera
+  const s = { wijze: 'draaien', a: -.42, b: .16, r: 10.6, doel: [.1, 2.2, 0] }, BEGIN = { a: s.a, b: s.b, r: s.r, doel: [...s.doel] };
+  let vuil = true, laatst = 0;
   // weergave: dekkend, transparant of skelet; uiteen loopt van 0 (dicht) tot 1 (uit elkaar)
   const zicht = { stijl: 'dekkend', uiteen: 0, doel: 0 }, kaal = () => los || zicht.stijl !== 'dekkend' || zicht.uiteen > 0 || zicht.doel > 0;
   function schuifNaar(v) {
@@ -159,15 +159,6 @@ export async function start(doek, opties = {}) {
     }
     lijnenKlaar = true; vuil = true;
   }
-  function vrij(x, z) {
-    const m = .32; if (x < K.x0 + m || x > K.x1 - m - .1 || z > K.z1 - m || z < K.z0 + m) return false;
-    if (Math.abs(x) < 1.8 + m && Math.abs(z) < 1.8 + m) return false;
-    if (Math.hypot(x - s.dame[0], z - s.dame[1]) < .62) return false;
-    if (Math.abs(z - DOEK + .25) < .45 && (!open || x < K.x0 + 2.7)) return false;
-    return true;
-  }
-  s.dame = dm ? [dm.M[12], dm.M[14]] : [99, 99];
-  const naarFontein = () => { s.kijk = Math.atan2(-s.x, s.z); s.op = .1 };
   function fotobeeld() {
     const { o, r, u, f, k, cx, cy, raam: [l, b, x1, y1] } = FOTO, n = .08, v = 60;
     // De hele foto blijft in beeld; op een ander formaat scherm komt er zaal bij, zodat niets wordt uitgerekt
@@ -177,18 +168,11 @@ export async function start(doek, opties = {}) {
   }
   function camera() {
     if (s.wijze === 'foto') return [FOTO.o, [0, 0, 0]];
-    if (s.wijze === 'lopen') { const c = Math.cos(s.op), o = [s.x, HOOG, s.z]; return [o, [s.x + Math.sin(s.kijk) * c, HOOG + Math.sin(s.op), s.z - Math.cos(s.kijk) * c]] }
     const c = Math.cos(s.b), o = [s.doel[0] + s.r * Math.sin(s.a) * c, s.doel[1] + s.r * Math.sin(s.b), s.doel[2] + s.r * Math.cos(s.a) * c]; return [o, s.doel];
   }
   function beeld(nu) {
     requestAnimationFrame(beeld);
     const dt = Math.min(.05, (nu - laatst) / 1000 || 0); laatst = nu;
-    if (s.wijze === 'lopen') {
-      const h = k => toets.has(k) ? 1 : 0;
-      const draai = h('arrowright') - h('arrowleft'); if (draai) { s.kijk += draai * dt * 1.5; vuil = true }
-      let v = h('w') + h('arrowup') - h('s') - h('arrowdown') - stok.y, z = h('d') - h('a') + stok.x; const l = Math.hypot(v, z);
-      if (l > .05) { const q = 1.5 * dt * Math.min(1, l) / l * (toets.has('shift') ? 2 : 1), dx = (Math.sin(s.kijk) * v + Math.cos(s.kijk) * z) * q, dz = (-Math.cos(s.kijk) * v + Math.sin(s.kijk) * z) * q; if (vrij(s.x + dx, s.z)) s.x += dx; if (vrij(s.x, s.z + dz)) s.z += dz; vuil = true }
-    }
     if (zicht.uiteen !== zicht.doel) {
       const stap = matchMedia('(prefers-reduced-motion:reduce)').matches ? 1 : dt / 1.3, v = zicht.doel > zicht.uiteen ? Math.min(1, zicht.uiteen + stap) : Math.max(0, zicht.uiteen - stap);
       schuifNaar(v); if (v === zicht.doel) schaduw(false);
@@ -198,7 +182,7 @@ export async function start(doek, opties = {}) {
     if (!vuil || !b || !ho) return; vuil = false; nuTekenen();
   }
   function camerabeeld() {
-    const b = doek.width, ho = doek.height, [o, d] = camera(), v = b / ho, basis = s.wijze === 'lopen' ? 1.05 : .62;
+    const b = doek.width, ho = doek.height, [o, d] = camera(), v = b / ho, basis = .62;
     const hoek = v < 1 ? 2 * Math.atan(Math.tan(basis / 2) / Math.max(v, .55)) : basis, PV = s.wijze === 'foto' ? fotobeeld() : maal(lens(hoek, v, los ? .01 : .08, 60), kijk(o, d)); return [PV, o];
   }
   function nuTekenen() {
@@ -230,17 +214,26 @@ export async function start(doek, opties = {}) {
   const groepen = [...new Set(dingen.map(d => d.deel))];
   // Welk onderdeel staat er op deze plek? Teken elk onderdeel in een eigen kleur en lees de kleur rond het punt terug.
   let pb = null;
-  function prik(x, y) {
-    const b = doek.width, h = doek.height, q = b / doek.clientWidth, R = Math.round(7 * q), W = 2 * R + 1, px = Math.round(x * q) - R, py = h - Math.round(y * q) - R;
+  function nummers(px, py, W, H) {
+    const b = doek.width, h = doek.height;
     if (!pb || pb.b !== b || pb.h !== h) {
       if (pb) { gl.deleteFramebuffer(pb.f); pb.l.forEach(l => gl.deleteRenderbuffer(l)) }
       pb = { b, h, f: gl.createFramebuffer(), l: [gl.createRenderbuffer(), gl.createRenderbuffer()] }; gl.bindFramebuffer(gl.FRAMEBUFFER, pb.f);
       [[gl.RGBA8, gl.COLOR_ATTACHMENT0], [gl.DEPTH_COMPONENT24, gl.DEPTH_ATTACHMENT]].forEach(([f, a], i) => { gl.bindRenderbuffer(gl.RENDERBUFFER, pb.l[i]); gl.renderbufferStorage(gl.RENDERBUFFER, f, b, h); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, a, gl.RENDERBUFFER, pb.l[i]) });
     }
-    gl.bindFramebuffer(gl.FRAMEBUFFER, pb.f); gl.viewport(0, 0, b, h); gl.enable(gl.SCISSOR_TEST); gl.scissor(px, py, W, W); gl.disable(gl.BLEND); gl.enable(gl.DEPTH_TEST); gl.enable(gl.CULL_FACE); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, pb.f); gl.viewport(0, 0, b, h); gl.enable(gl.SCISSOR_TEST); gl.scissor(px, py, W, H); gl.disable(gl.BLEND); gl.enable(gl.DEPTH_TEST); gl.enable(gl.CULL_FACE); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.useProgram(trek.p); gl.uniformMatrix4fv(trek.u.PV, false, camerabeeld()[0]);
-    for (const d of dingen) { gl.uniformMatrix4fv(trek.u.M, false, d.M); gl.uniform4f(trek.u.lijn, (groepen.indexOf(d.deel) + 1) / 255, 0, 0, 1); teken(d) }
-    const uit = new Uint8Array(W * W * 4); gl.readPixels(px, py, W, W, gl.RGBA, gl.UNSIGNED_BYTE, uit); gl.disable(gl.SCISSOR_TEST); gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    for (const d of dingen) { if (s.wijze === 'foto' && d === dm) continue; gl.uniformMatrix4fv(trek.u.M, false, d.M); gl.uniform4f(trek.u.lijn, (groepen.indexOf(d.deel) + 1) / 255, 0, 0, 1); teken(d) }
+    const uit = new Uint8Array(W * H * 4); gl.readPixels(px, py, W, H, gl.RGBA, gl.UNSIGNED_BYTE, uit); gl.disable(gl.SCISSOR_TEST); gl.bindFramebuffer(gl.FRAMEBUFFER, null); return uit;
+  }
+  // Voor scripts/website/maak_bronuitsneden.py: het zichtbare vlak van elk onderdeel, als [x0, y0, x1, y1, aantal beeldpunten]
+  function omvang() {
+    const b = doek.width, h = doek.height, u = nummers(0, 0, b, h), r = {};
+    for (let y = 0; y < h; y++) for (let x = 0; x < b; x++) { const n = u[(y * b + x) * 4]; if (!n) continue; const g = groepen[n - 1], q = r[g] ||= [b, h, 0, 0, 0], Y = h - 1 - y; q[0] = Math.min(q[0], x); q[1] = Math.min(q[1], Y); q[2] = Math.max(q[2], x); q[3] = Math.max(q[3], Y); q[4]++ }
+    return { b, h, groepen, r };
+  }
+  function prik(x, y) {
+    const q = doek.width / doek.clientWidth, R = Math.round(7 * q), W = 2 * R + 1, uit = nummers(Math.round(x * q) - R, doek.height - Math.round(y * q) - R, W, W);
     let best = null, af = 1e9; for (let i = 0; i < W * W; i++) if (uit[i * 4]) { const a = Math.hypot(i % W - R, Math.floor(i / W) - R); if (a < af && a <= R) { af = a; best = groepen[uit[i * 4] - 1] } }
     return best;
   }
@@ -251,7 +244,12 @@ export async function start(doek, opties = {}) {
     s.doel = lo.map((v, i) => (v + hi[i]) / 2); los.maat = Math.hypot(...hi.map((v, i) => v - lo[i])); s.r = los.maat * 1.6; s.b = .22;
     // begin aan de buitenkant van het onderdeel
     const zijde = groep.match(/_([vlra])\d$/)?.[1]; s.a = zijde ? { v: -.35, l: -1.2, r: 1.2, a: 2.8 }[zijde] : /^wapen_|^drakenkop|^leeuwenkop|^ridder_/.test(groep) ? buiten(groep) : -.42;
-    schaduw(false); vuil = true; opties.gekozen?.(uitleg(groep));
+    const u = uitleg(groep);
+    if (u.opFoto) { // zelfde kijkrichting als op de foto, zodat model en bron te vergelijken zijn
+      const v = FOTO.o.map((q, i) => q - s.doel[i]), w = dingen.filter(d => d.deel === groep)[0], t = zicht.uiteen ** 2 * (3 - 2 * zicht.uiteen); for (let i = 0; i < 3; i++) v[i] += w.weg[i] * t;
+      s.a = Math.atan2(v[0], v[2]); s.b = Math.atan2(v[1], Math.hypot(v[0], v[2]));
+    }
+    schaduw(false); vuil = true; opties.gekozen?.(u);
   }
   function buiten(groep) { // richting vanaf de zuil naar buiten, in de dichte stand
     const d = dingen.filter(q => q.deel === groep), as = dingen.find(q => /^schacht/.test(q.naam)), m = [0, 2].map(i => d.reduce((t, q) => t + q.M0[12 + i], 0) / d.length - as.M0[12 + i]); return Math.atan2(m[0], m[1]) + .3;
@@ -260,8 +258,15 @@ export async function start(doek, opties = {}) {
     if (rij) return rij; const h = g => Math.max(...dingen.filter(d => d.deel === g).map(d => d.M0[13] + Math.max(0, d.V.doos[1][2]) * d.M0[9])), gezien = new Set();
     return rij = groepen.map(g => [g, h(g)]).sort((a, b) => b[1] - a[1]).filter(([g]) => { const t = uitleg(g).titel; return !gezien.has(t) && gezien.add(t) }).map(q => q[0]);
   };
-  const vingers = new Map(); let knijp = 0, tik = null;
-  doek.addEventListener('pointerdown', e => { tik = vingers.size || e.button ? null : [e.clientX, e.clientY, performance.now()]; vingers.set(e.pointerId, [e.clientX, e.clientY]); try { doek.setPointerCapture(e.pointerId) } catch { } knijp = 0 });
+  // Het beeld verschuiven: het punt waar de kijker omheen draait gaat mee met de vinger of muis.
+  function pan(dx, dy) {
+    const [o, d] = camera(), z = norm(vmin(o, d)), x = norm(kruis([0, 1, 0], z)), y = kruis(z, x), v = doek.clientWidth / doek.clientHeight, t = Math.tan(.31) / (v < 1 ? Math.max(v, .55) : 1), m = 2 * s.r * t / doek.clientHeight;
+    for (let i = 0; i < 3; i++) s.doel[i] += (-dx * x[i] + dy * y[i]) * m;
+    const g = los ? null : [[-4, 4], [-.3, 5.6 + 5 * zicht.uiteen], [-4, 4]]; if (g) g.forEach(([a, b], i) => s.doel[i] = klem(s.doel[i], a, b));
+  }
+  const vingers = new Map(); let knijp = 0, midden = null, schuift = false, tik = null;
+  doek.addEventListener('contextmenu', e => e.preventDefault());
+  doek.addEventListener('pointerdown', e => { schuift = s.schuiven || e.button === 2 || e.button === 1 || e.shiftKey; midden = null; if (e.button === 1) e.preventDefault(); tik = vingers.size || e.button ? null : [e.clientX, e.clientY, performance.now()]; vingers.set(e.pointerId, [e.clientX, e.clientY]); try { doek.setPointerCapture(e.pointerId) } catch { } knijp = 0 });
   const laat = e => { vingers.delete(e.pointerId); knijp = 0 }; doek.addEventListener('pointerup', e => {
     if (tik && s.wijze === 'draaien' && !los && zicht.uiteen === zicht.doel && Math.hypot(e.clientX - tik[0], e.clientY - tik[1]) < 7 && performance.now() - tik[2] < 600) { const k = doek.getBoundingClientRect(), g = prik(e.clientX - k.left, e.clientY - k.top); if (g) toonLos(g) }
     tik = null; laat(e);
@@ -269,31 +274,32 @@ export async function start(doek, opties = {}) {
   const begrens = () => { if (los) { s.r = klem(s.r, los.maat * .7, los.maat * 4); s.b = klem(s.b, -1.45, 1.45); return } s.r = klem(s.r, 1.6, kaal() ? 26 : 13); s.b = klem(s.b, -.12, 1.25) };
   doek.addEventListener('pointermove', e => {
     const q = vingers.get(e.pointerId); if (!q) return; const dx = e.clientX - q[0], dy = e.clientY - q[1]; vingers.set(e.pointerId, [e.clientX, e.clientY]);
-    if (vingers.size === 2) { const [a, b] = [...vingers.values()], l = Math.hypot(a[0] - b[0], a[1] - b[1]); if (knijp && s.wijze === 'draaien') s.r *= knijp / l; knijp = l }
-    else if (s.wijze === 'lopen') { s.kijk -= dx * .0042; s.op = klem(s.op + dy * .0035, -.9, 1.1) }
-    else { s.a -= dx * .006; s.b += dy * .005 }
+    if (vingers.size === 2) { const [a, b] = [...vingers.values()], l = Math.hypot(a[0] - b[0], a[1] - b[1]), q = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; if (knijp && s.wijze === 'draaien') { s.r *= knijp / l; if (midden) pan(q[0] - midden[0], q[1] - midden[1]) } knijp = l; midden = q }
+    else if (s.wijze === 'draaien') {
+      if (schuift) pan(dx, dy); else { s.a -= dx * .006; s.b += dy * .005 }
+    }
     begrens(); vuil = true;
   });
   doek.addEventListener('wheel', e => { if (s.wijze !== 'draaien' || !(e.ctrlKey || document.activeElement === doek)) return; e.preventDefault(); s.r *= Math.exp(e.deltaY * .001); begrens(); vuil = true }, { passive: false });
-  const LOOP = ['w', 'a', 's', 'd', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright', 'shift'];
   doek.addEventListener('keydown', e => {
     const k = e.key.toLowerCase(); if (k === 'escape' && los) return toonLos(null); if (k === 'enter' && s.wijze === 'draaien' && !los) return toonLos(volgorde()[0]); if (e.ctrlKey || e.metaKey || e.altKey) return;
-    if (s.wijze === 'lopen') { if (LOOP.includes(k)) { toets.add(k); if (k !== 'shift') e.preventDefault() } }
+    if (s.wijze !== 'draaien') return; const P = { arrowleft: [40, 0], arrowright: [-40, 0], arrowup: [0, 40], arrowdown: [0, -40] }[k];
+    if (P && (e.shiftKey || s.schuiven)) { pan(...P); vuil = true; e.preventDefault() }
     else { const m = { arrowleft: [-.1, 0, 1], arrowright: [.1, 0, 1], arrowup: [0, .07, 1], arrowdown: [0, -.07, 1], '+': [0, 0, .9], '=': [0, 0, .9], '-': [0, 0, 1.1] }[k]; if (m) { s.a += m[0]; s.b += m[1]; s.r *= m[2]; begrens(); vuil = true; e.preventDefault() } }
   });
-  doek.addEventListener('keyup', e => toets.delete(e.key.toLowerCase())); doek.addEventListener('blur', () => toets.clear());
   requestAnimationFrame(beeld);
 
   return {
-    wijze(w) { toonLos(null); if (w !== 'draaien') { zicht.stijl = 'dekkend'; if (zicht.uiteen) { zicht.doel = 0; schuifNaar(0); schaduw(false) } zicht.doel = 0 } if (w === 'lopen' && s.wijze !== 'lopen') naarFontein(); if ((w === 'foto') !== (s.wijze === 'foto')) schaduw(w === 'foto'); s.wijze = w; toets.clear(); vuil = true },
-    gordijn(v) { open = v; doeken[0].uit = v; doeken[1].uit = !v; if (!v && s.z < DOEK + .3) { s.x = -4.2; s.z = 6.2; naarFontein() } vuil = true },
+    wijze(w) { toonLos(null); if (w !== 'draaien') { zicht.stijl = 'dekkend'; if (zicht.uiteen) { zicht.doel = 0; schuifNaar(0); schaduw(false) } zicht.doel = 0 } if ((w === 'foto') !== (s.wijze === 'foto')) schaduw(w === 'foto'); s.wijze = w; vuil = true },
+    gordijn(v) { open = v; doeken[0].uit = v; doeken[1].uit = !v; vuil = true },
     async stijl(v) { zicht.stijl = v; vuil = true; if (v !== 'dekkend' && !lijnenKlaar) await maakLijnen() },
     uiteen(v) { toonLos(null); zicht.doel = v ? 1 : 0; vuil = true }, zicht,
     kies: toonLos, get los() { return los?.groep }, prik,
     // volgende of vorige soort onderdeel, van boven naar beneden
     stap(n) { const l = volgorde(), t = los && uitleg(los.groep).titel, i = l.findIndex(g => uitleg(g).titel === t); toonLos(l[(i + n + l.length) % l.length]) },
-    stok(x, y) { stok.x = x; stok.y = y }, zoom(f) { s.r *= f; begrens(); vuil = true },
-    stand(o) { Object.assign(s, o); vuil = true }, vrij, nuTekenen, staat: s, delen: dingen.length,
+    schuiven(v) { s.schuiven = v }, begin() { toonLos(null); const f = zicht.uiteen ** 2 * (3 - 2 * zicht.uiteen); s.a = BEGIN.a; s.b = BEGIN.b; s.r = BEGIN.r * (1 + 1.05 * f); s.doel = [...BEGIN.doel]; s.doel[1] += 2.5 * f; vuil = true },
+    omvang, zoom(f) { s.r *= f; begrens(); vuil = true },
+    stand(o) { Object.assign(s, o); vuil = true }, nuTekenen, staat: s, delen: dingen.length, groepen,
   };
 }
 async function haal(url, voortgang) {

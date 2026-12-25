@@ -1684,3 +1684,86 @@ Het werkt op computer en telefoon. Nu nog Firefox en de gewone controles, dan ga
 ### Prompt 65 (16:06)
 
 > En wat je ook nog op de backlog mag zetten, als extraatje, er stond al een geanimeerde fontein en het reconstructie van het Nederlands paviljoen in Philadelphia in 1876. Maar ik zou ook graag willen weten of ik een Lego model van deze fontein zou kunnen maken. Dus dat alle dingen die wel enigszins in detail met Lego nagebouwd kunnen worden. Misschien zelfs op ware grootte. Zou je daar eens kunnen zoeken wat je dan nodig zou hebben aan Lego onderdelen? Er zijn vast open catalogi met alle beschikbare Lego onderdelen. Open catalogussen, met alle Lego onderdelen. En dus ik zou benieuwd zijn of je dit ding in Lego zou kunnen nabouwen. En als je dan helemaal bont wil maken, maak dan ook een explosiediagram. Of een soort stappenplan wat ik allemaal aan Lego zou moeten kopen. En hoe ik het allemaal in elkaar zou moeten zetten. En misschien is het dan ook wel aardig om een soort Lego doos te modelleren. Gewoon als mop-up. Een hele grote Lego doos, een soort technisch Lego. Waarin je dus die fontein kan nabouwen. En ook hoeveel onderdelen er dan in die doos zouden zitten en hoeveel zakken. Dus maak daar een soort mock-up van. Je moet bijvoorbeeld kijken naar de Lego dozen van de Eiffeltoren, of ik zag nu ook de Sagrada Familia als Lego, of de Houses of Parliament in Londen, die zijn ook als Lego. Dat zijn allemaal van die grote Lego bouwdozen. En dat zou me heel erg leuk lijken, dat gaan we niet doen, maar het is leuk om dat wel te zien, in digitaal te kunnen zien. Hoe wij of we zo'n Lego doos zouden kunnen vormen.
+
+
+**Claude** (16:07)
+
+Ook in Firefox werkt het aantikken. Ik zet LEGO op de backlog en publiceer dit.
+
+
+**Claude** (16:09)
+
+Je kunt nu op elk onderdeel van de fontein tikken, en dat staat al [online](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). Ververs de pagina even.
+
+**Zo werkt het**
+- Kies **Uit elkaar** en tik op een onderdeel. Het komt dan los in beeld, en je kunt het in 3D draaien en vergroten.
+- Ernaast staat wat het is. Onder een streepje staat wat de foto of krant laat zien, en wat ik heb ingevuld.
+- Met **Vorige** en **Volgende** ga je langs alle 32 soorten onderdelen.
+- Het werkt ook als de fontein dicht is. Ik heb het getest in Firefox, in Chrome en op telefoonformaat.
+
+De losse onderdelen zijn nog van het huidige model. De buis achter de nek van de ridders zie je dus nog, tot ik het nieuwe model erop zet.
+
+**Eén ding over het bijvullen**
+
+Jij denkt dat het opvangvat meerdere keren per dag geleegd moest worden. In je artikel staat dat 300 liter "naar verluid voldoende voor een dag spuiten" was. Dat kan kloppen als de stralen heel dun waren, en in 1879 schreef een krant ook over een "dunne straal".
+
+Ik reken uit hoe dun ze dan moesten zijn, en of 300 liter in de vliegende schotel past. Zo niet, dan zat er misschien ook reukwater in het rode deel eronder, zoals jij denkt. Beide mogelijkheden komen in de bevindingen.
+
+**Waar ik nu aan werk**
+1. Ridders, sokkels, brede schaal, leeuwenkoppen en ronde flesjes verfijnen. Dat nieuwe model zet ik eerst online.
+2. Daarna het watersysteem: afvoergaatjes, buizen, opvangvat, aftapkraan en vulopening.
+3. Als laatste het explosiediagram, de printbestanden en de teksten.
+
+Het LEGO-model staat op de [backlog](BACKLOG.md), met onderdelenlijst, stappenplan, doos en een berekening voor ware grootte.
+
+
+### Prompt 66 (16:12)
+
+> Dat je nu op de localhost, dat je nu elk onderdeel kan aanklikken en dat er uitleg bij is. Het zou ook wel leuk zijn als je dan per onderdeel ook als je dat op de foto kunt vinden of op de tekeningen, dat je dat ernaast zet. Dus bijvoorbeeld zo'n ridder, als je daarop klikt, dan zie ik een 3D-modelletje van die ridder. Wat op dit moment trouwens nog niet helemaal verfijnd is, en hij heeft ook nog wat rare dingen in zijn nek. Maar ook een foto van de fontein waar de ridder op staat. Dus dat uitsneden van de foto. Zodat we dus dat je snapt van dit beeldje is gemodelleerd op dit stukje van de foto. En zodat je ook kan zien of dat modelleren een beetje goed gelukt is. Ik weet niet of je elk onderdeeltje dan moet kunnen aanklikken, bijvoorbeeld het plateau voor de flesjes, dat is nu een soort grijze schijf. Ja, en de voet van de middenzaal bijvoorbeeld, dat is nu een soort rode cilinder, daar moet ook veel meer detail in. En bijvoorbeeld als er geen beeldje is van een bepaald onderdeel, bijvoorbeeld dat wapen van Keulen. Dan, ja, dat heb ik ooit ingeplakt, deze foto. Ik heb dat online gezocht, waar dat op geïnspireerd is, zeg maar. Dus je moet altijd een soort visuele bron kunnen aantonen, waarop dit stukje, dit onderdeel gebaseerd is. En dan de ornamentering rond dat wapen van Keulen, ja, dat is wel vrij geïnterpreteerd, zeg maar. Dus ik weet dat opvangvat niet, hè. En wat ik trouwens wil kunnen in het model, in het 3D-model, in de website, kan het nu niet, zeg maar, als de onderkant valt snel uit beeld. Dan kan het nou niet oppakken en slepen, zeg maar. Dus ik wil, als ik nu met het handje klik, dan krijg ik alleen draaien, zeg maar. Ik wil het ook naar boven kunnen slepen, zodat ik die onderkant van die kast beter kan bekijken. Dus misschien kan je dan dat onder de rechter muisknop zetten. Of een toggeltje maken. Een knopje van dat je het draaien of slepen. Dat lopen trouwens. De knop lopen in de website. Waarmee je dus die zaal van het Paleis van Volksvrijheid kan rondkijken. Laat die maar weg. Die vind ik niet echt wat toevoegen. Ik wil gewoon om die fontein heen kunnen bewegen en ik wil ook van alle kanten kunnen bekijken. Maar de hele zaal zien, al lopend, dat hoeft niet. Dat gordijn opzij behoudt dat wel, dat vind ik wel aardig. Maar ik hoef dus niet te kunnen lopen. Ja, dat is.
+
+
+**Claude** (16:12)
+
+Goed idee: zo kan iedereen het model naast de bron leggen. Ik kijk eerst welke beelden we per onderdeel hebben, ook jouw plaatje van het Keulse wapen.
+
+
+**Claude** (16:13)
+
+Mooi detail: op het gekleurde ontwerp van Cuypers zitten óók leeuwenkoppen op het reservoir. Dat steunt jouw lezing. Ik maak de uitsneden nu automatisch, met de berekende plek van de fotograaf.
+
+
+**Claude** (16:13)
+
+Jouw leeuw is nu zo goed als zeker: op Cuypers' ontwerp heeft zo'n knop duidelijk ogen, een snuit en manen. Nu bouw ik het in.
+
+
+**Claude** (16:15)
+
+Dit werkt goed: bijna elk onderdeel krijgt vanzelf het juiste stukje foto. Een paar kies ik beter met de hand, zoals de kleine koppen en het Keulse schild.
+
+
+**Claude** (16:16)
+
+Precies wat je bedoelde: het onderdeel staat meteen in dezelfde kijkrichting als op de foto. De bronbeelden zet ik nog bovenaan, direct onder de titel, en ik maak de bestanden kleiner.
+
+
+### Prompt 67 (16:17)
+
+> *[afbeelding]*
+>
+> hier dat deksel. Het gaat even om die twee plaatjes rechts, dus die foto en die tekening. Als je er nu op klikt, dan opent hij voor mij een nieuwe tab. Maar ik wil dat in een lightbox code. Dat komt. Dus dat je een overlay krijgt en dat je dan het originele foto in die lightbox ziet. En dan wil ik ook, als er twee foto's zijn, dat je ook op het niveau van die lightbox kunt doorklikken naar de volgende foto. En dan wil ik ook in die lightbox een onderschrift hebben bij elk van die foto's. Ik zie nu nog bijvoorbeeld in het 3D-model van die deksel dat het grijs is, zeg maar. Dat ziet er nog heel erg plasticachtig uit. Ik wil uiteindelijk natuurlijk moet het echt op zink gaan lijken, of iets wat daarop lijkt. Maar dat komt in de volgende iteratie wel. Maar ik wil nu wel die lightbox dat die wel snel geïmplementeerd wordt.
+
+
+**Claude** (16:17)
+
+Eerst de lightbox. In het originele beeld zet ik ook een kader om het onderdeel, zodat je meteen ziet waar het zit.
+
+
+**Claude** (16:20)
+
+De pagina mist nog een lijst die het script zelf moet maken. Ik haal die kip-en-ei-afhankelijkheid eruit.
+
+
+**Claude** (16:20)
+
+De lightbox werkt op computer en telefoon. Ik zet alles online.

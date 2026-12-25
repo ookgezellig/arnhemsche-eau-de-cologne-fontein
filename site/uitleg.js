@@ -1,3 +1,5 @@
+import * as uitsneden from './bronuitsneden.js';
+const { FOTO_DEEL = [], PLEK_IN_BRON = {} } = uitsneden; // het script dat deze lijst maakt heeft de pagina zelf nodig, ook als de lijst nog leeg is
 // Uitleg per onderdeel. deel(naam) geeft de groep waar een vorm uit het model bij hoort; uitleg(groep) geeft de tekst.
 // bron: wat de foto of een andere bron laat zien, en wat is ingevuld. Naamgeving van de vormen: zie site/fontein.glb.
 const PLEK = { vl: 'linksvoor', vr: 'rechtsvoor', al: 'linksachter', ar: 'rechtsachter', lv: 'linksvoor', rv: 'rechtsvoor', la: 'linksachter', ra: 'rechtsachter' };
@@ -38,7 +40,7 @@ const TEKST = [
   [/^etage_/, 'Plateau voor flesjes', 'Onder elke opvangkom stonden twee ronde plateaus boven elkaar, vol flesjes eau de cologne.', 'De plateaus zijn op de foto te zien en staan in de krantenberichten.'],
   [/^reservoir/, 'Het reservoir', 'Hierin zat het reukwater: zo’n 300 liter. Volgens berichten van toen was dat genoeg om een hele dag te spuiten.', kleur + ' De 300 liter staat in krantenberichten.'],
   [/^deksel/, 'Het deksel van het reservoir', 'Het deksel sluit het reservoir af. Daarbovenop staat de maagd.', kleur],
-  [/^leeuwenkop/, 'Sierkop op het reservoir', 'Rond het reservoir zitten zulke kopjes. Het lijken leeuwen met manen en een open bek.', 'De manen en de donkere bek zijn op de foto te zien, de ogen niet zeker. Aan de achterkant zijn dezelfde koppen aangenomen.'],
+  [/^leeuwenkop/, 'Leeuwenkop op het reservoir', 'Rond het reservoir zitten zulke kopjes. Het zijn leeuwen met manen en een open bek.', 'De manen en de donkere bek zijn op de foto te zien. Het ontwerp van Cuypers laat ook de ogen en de snuit zien. Aan de achterkant zijn dezelfde koppen aangenomen.'],
   [/^drakenkop/, 'Spuitende dierenkop', 'Drie slangen- of drakenkoppen spoten het reukwater naar de drie opvangkommen. Ze zaten verborgen tussen groene planten.', 'De koppen zijn op de foto te zien. Dat ze precies op de kommen gericht zijn, is een keuze in dit model.'],
   [/^maagd/, 'De maagd', 'Het vergulde beeld bovenop. De vrouw houdt een spons met reukwater boven haar hoofd, om zich ermee te bevochtigen.', 'De houding volgt de foto. Ze heft haar linkerarm; op het ontwerp van Cuypers was dat haar rechterarm.'],
   [/^ridder_/, 'Ridder', 'Middeleeuwse ridders dragen het bovenstuk, zo lijkt het. Ze staan gebogen, met de handen in de zij.', 'Op de foto zijn er drie te zien. De krant noemt er vier, daarom heeft het model er vier.'],
@@ -59,8 +61,48 @@ const TEKST = [
   [/^dame/, 'Bezoekster', 'Zij staat ernaast om te laten zien hoe groot de fontein was. Ze is 1,60 meter lang.', 'Cuypers tekende zelf ook een vrouw naast zijn ontwerp. Haar lengte is een aanname.'],
 ];
 
+// ---------- bronbeelden
+const FOTO = 'bronnen/foto-koninklijke-verzamelingen.jpg', ONTWERP = 'bronnen/ontwerp-cuypers.jpg', PLAN = 'bronnen/plattegrond-1876.jpg';
+// uitsneden die met de hand zijn gekozen, zie scripts/website/maak_bronuitsneden.py
+const EXTRA = [
+  [/^wapen_nl/, ['ontwerp-wapen', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^wapen_keulen/, ['stereo-schild', 'Tweede schild op de stereofoto uit 1876', 'bronnen/philadelphia-1876.jpg'], ['wapen-keulen', 'Voorbeeld: hedendaags wapen van Keulen']],
+  [/^wapenkern/, ['foto-wapen_nl', 'Op de foto zit dit deel achter de wapens', FOTO]],
+  [/^blad_ar/, ['foto-blad_vr', 'Niet zichtbaar op de foto. De flessen rechtsvoor waren het voorbeeld', FOTO]],
+  [/^wapen_vs/, ['wapen-vs', 'Voorbeeld: hedendaags wapen van de Verenigde Staten']],
+  [/^ring|^etage/, ['ontwerp-etage', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^blad/, ['ontwerp-flessen', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^kom/, ['ontwerp-kom', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^(reservoir|deksel)/, ['ontwerp-reservoir', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^leeuwenkop/, ['ontwerp-leeuwenkop', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^drakenkop/, ['ontwerp-drakenkop', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^maagd/, ['ontwerp-maagd', 'Ontwerp van Cuypers', 'bronnen/ontwerp-maagd.jpg']],
+  [/^ridder_/, ['ontwerp-ridder', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^schaal/, ['ontwerp-schaal', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^(leeuw_|stang)/, ['ontwerp-leeuw', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^zuil_/, ['ontwerp-zuil', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^wand_[vl]/, ['ontwerp-paneel', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^(wand_[ra]|hoekstijl_ar|platform|trommel)/, ['plan-fontein', 'De fontein op de plattegrond uit 1876', PLAN]],
+  [/^dame/, ['ontwerp-dame', 'Ontwerp van Cuypers', ONTWERP]],
+];
+const HERKOMST = {
+  [FOTO]: 'Foto van de hele fontein, 1875 of 1876. Koninklijke Verzamelingen, fotograaf onbekend.',
+  [ONTWERP]: 'Gekleurde ontwerptekening van P.J.H. Cuypers. De uitgevoerde fontein week op punten af.',
+  [PLAN]: 'Plattegrond van de Nederlandse afdeling in Philadelphia. De fontein is nummer 120.',
+  'bronnen/philadelphia-1876.jpg': 'Stereofoto van de Nederlandse afdeling in Philadelphia, 1876. De fontein staat linksachter.',
+  'bronnen/ontwerp-maagd.jpg': 'Detail van de gekleurde ontwerptekening van P.J.H. Cuypers.',
+};
+function beelden(groep) {
+  const uit = [], soort = groep.replace(/_(?:[a-z]{2}|[vlra]?\d)$/, ''), pad = n => `site/beelden/delen/${n}.jpg`;
+  if (FOTO_DEEL.includes(groep)) uit.push({ src: pad('foto-' + groep), bij: 'Dit onderdeel op de foto uit 1875 of 1876', naar: 'site/beelden/' + FOTO });
+  else if (!/^(wand|hoekstijl_ar|platform|wapen|kern|blad_ar|koppel|nop|dame)/.test(groep)) { const g = FOTO_DEEL.find(f => f.startsWith(soort + '_')); if (g) uit.push({ src: pad('foto-' + g), bij: 'Niet zichtbaar op de foto. Dit is een soortgelijk onderdeel', naar: 'site/beelden/' + FOTO }) }
+  for (const [n, bij, naar] of (EXTRA.find(e => e[0].test(groep)) || []).slice(1)) uit.push({ src: pad(n), bij, naar: naar && 'site/beelden/' + naar });
+  // voor de vergroting: de hele bron, waar die uit komt en waar de uitsnede zit
+  return uit.map(b => ({ ...b, groot: b.naar || b.src, herkomst: HERKOMST[b.naar?.replace('site/beelden/', '')] || 'Moderne tekening, gebruikt als voorbeeld voor de vorm en de kleuren.', vak: PLEK_IN_BRON[b.src.match(/([^/]+)\.jpg$/)[1]] }));
+}
+
 export function uitleg(groep) {
   const [, titel, tekst, bron] = TEKST.find(t => t[0].test(groep)) || [0, 'Onderdeel', 'Een onderdeel van de fontein.', ''];
   const p = groep.match(/_(vl|vr|al|ar)$/), w = groep.match(/^wand_([vlra])\d$/);
-  return { groep, titel, tekst: tekst.replace(/\u00ad/g, ''), bron, plek: p ? PLEK[p[1]] : w ? ZIJDE[w[1]] : '' };
+  return { groep, titel, tekst: tekst.replace(/\u00ad/g, ''), bron, opFoto: FOTO_DEEL.includes(groep), beelden: beelden(groep), plek: p ? PLEK[p[1]] : w ? ZIJDE[w[1]] : '' };
 }
