@@ -36,7 +36,9 @@ figcaption{font-size:1.05rem;margin-top:.6em;max-width:62ch}
 .deel .plek{margin-top:.2rem}
 .deel .plek::first-letter{text-transform:uppercase}
 .deel .bron{border-top:1px solid var(--goud);padding-top:.7rem;margin-bottom:1.3rem;font-size:1.1rem}
-.deel .keuze{margin-top:auto}
+.deelknoppen{position:sticky;top:-1.4rem;z-index:1;align-self:stretch;display:grid;grid-template-columns:auto 1fr auto;gap:2px;margin:-1.4rem -1.6rem 0;padding:1.4rem 1.6rem .7rem;background:var(--wit)}
+.deel .deelknoppen button{padding-inline:.7em;font-size:1.05rem}
+.deel h2{margin-top:.5rem}
 .toneel canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;outline-offset:-5px}
 .toneel canvas:active{cursor:grabbing}
 .toneel.schuiven canvas{touch-action:none;cursor:move}
@@ -120,7 +122,8 @@ footer a:hover{color:var(--goud)}
  .scherm{height:auto;min-height:0;grid-template-rows:auto auto}
  .podium{flex-direction:column}
  .deel{width:auto;padding:1.1rem 1.25rem 1.3rem}
- .deel h2{font-size:1.6rem;margin-top:.9rem}
+ .deel h2{font-size:1.6rem}
+ .deelknoppen{position:static;margin:-1.1rem -1.25rem 0;padding:1.1rem 1.25rem .5rem}
  .vak{flex:none;height:62svh;min-height:340px}
  .kop{padding:1.3rem 0 1.1rem}
  .verhaal{gap:2rem;padding-top:2rem}
@@ -147,7 +150,13 @@ footer a:hover{color:var(--goud)}
 .lb-onder{justify-content:center}
 .lb-onder p{margin:0;max-width:62ch;flex:0 1 62ch;font-size:1.15rem;line-height:1.35}
 .lb-onder strong{display:block}
-.lb-beeld{display:grid;place-items:center;min-height:0;overflow:hidden}
-.lb-lijst{position:relative}
-.lb-lijst img{max-width:none}
-.lb-lijst i{position:absolute;outline:3px solid var(--goud);box-shadow:0 0 0 5px rgb(42 26 22/.75)}
+.lb-beeld{position:relative;min-height:0;overflow:hidden;touch-action:none;cursor:grab;user-select:none}
+.lb-beeld:active{cursor:grabbing}
+.lb-lijst{position:absolute;left:0;top:0}
+.lb-lijst.glijdt{transition:width .35s,height .35s,transform .35s}
+@media (prefers-reduced-motion:reduce){.lb-lijst.glijdt{transition:none}}
+.lb-lijst img{display:block;width:100%;height:100%;max-width:none}
+.lb-zoom{display:flex;gap:2px}
+.lb-wissel{min-width:10.5em!important}
+@media (max-width:520px){.lb-boven{flex-wrap:wrap;gap:.5rem}.lb-zoom{order:3;width:100%}.lb-wissel{flex:1}}
+.lb-lijst i{position:absolute;outline:4px solid #ff1f8f;box-shadow:0 0 0 6px #fff}

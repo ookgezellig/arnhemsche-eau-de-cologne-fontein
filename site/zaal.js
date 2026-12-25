@@ -38,9 +38,13 @@ void main(){
     vec3 k=pow(abs(normalize(wn)),vec3(4.)); k/=k.x+k.y+k.z; vec3 q=w*9.;
     float wolk=k.x*(glad(q.zy)*.55+glad(q.zy*3.3)*.45)+k.y*(glad(q.xz)*.55+glad(q.xz*3.3)*.45)+k.z*(glad(q.xy)*.55+glad(q.xy*3.3)*.45);
     float streep=glad(vec2(w.y*260.,(w.x+w.z)*9.))*(1.-k.y)+glad(vec2(w.x*260.,w.z*9.))*k.y;
-    if(zink){ // gewalst zink: wolkige, blauwgrijze huid met doffe plekken
-      b=mix(vec3(.25,.275,.3),vec3(.33,.355,.375),smoothstep(.15,.9,wolk))*(.95+.1*streep); mt=.95; R0=clamp(.27+.16*(wolk-.5)+.1*(streep-.5),.12,.6);
-      N=normalize(N+.045*(vec3(glad(q.zy*.7),glad(q.xz*.7),glad(q.xy*.7))-.5)+.025*(streep-.5));
+    if(zink){ // handwerk uit 1875: plaatzink dat licht golft van het uitkloppen, met doffe aanslag
+      float hol=1.-smoothstep(-.7,.5,N.y);
+      b=mix(vec3(.25,.265,.275),vec3(.32,.335,.345),smoothstep(.2,.85,wolk)); b*=mix(1.,.86,hol*.6);
+      mt=.9; R0=clamp(.36+.22*(wolk-.5),.24,.6);
+      vec3 g=w*21., e=vec3(.35,0.,0.); // helling van een zachte ruis: ondiepe deukjes van enkele centimeters
+      #define KLOP(p) (glad((p).xy+(p).z*.61)+glad((p).zy*.93+(p).x*.57+7.))
+      float k0=KLOP(g); vec3 dg=vec3(KLOP(g+e.xyy)-k0,KLOP(g+e.yxy)-k0,KLOP(g+e.yyx)-k0); N=normalize(N-.09*(dg-N*dot(dg,N)));
     } else { b*=.86+.26*wolk; mt=.78; R0=clamp(.33+.2*(wolk-.5),.2,.5); }
   }
   vec3 h=s.xyz/s.w*.5+.5; float licht=0.;
@@ -267,7 +271,7 @@ export async function start(doek, opties = {}) {
       const v = FOTO.o.map((q, i) => q - s.doel[i]), w = dingen.filter(d => d.deel === groep)[0], t = zicht.uiteen ** 2 * (3 - 2 * zicht.uiteen); for (let i = 0; i < 3; i++) v[i] += w.weg[i] * t;
       s.a = Math.atan2(v[0], v[2]); s.b = Math.atan2(v[1], Math.hypot(v[0], v[2]));
     }
-    schaduw(false); vuil = true; opties.gekozen?.(u);
+    schaduw(false); vuil = true; const rj = volgorde(), nr = rj.findIndex(q => uitleg(q).titel === u.titel); opties.gekozen?.({ ...u, vorige: nr > 0, volgende: nr < rj.length - 1 });
   }
   function buiten(groep) { // richting vanaf de zuil naar buiten, in de dichte stand
     const d = dingen.filter(q => q.deel === groep), as = dingen.find(q => /^schacht/.test(q.naam)), m = [0, 2].map(i => d.reduce((t, q) => t + q.M0[12 + i], 0) / d.length - as.M0[12 + i]); return Math.atan2(m[0], m[1]) + .3;
@@ -314,7 +318,7 @@ export async function start(doek, opties = {}) {
     uiteen(v) { toonLos(null); zicht.doel = v ? 1 : 0; vuil = true }, zicht,
     kies: toonLos, get los() { return los?.groep }, prik,
     // volgende of vorige soort onderdeel, van boven naar beneden
-    stap(n) { const l = volgorde(), t = los && uitleg(los.groep).titel, i = l.findIndex(g => uitleg(g).titel === t); toonLos(l[(i + n + l.length) % l.length]) },
+    stap(n) { const l = volgorde(), t = los && uitleg(los.groep).titel, g = l[l.findIndex(q => uitleg(q).titel === t) + n]; if (g) toonLos(g) },
     schuiven(v) { s.schuiven = v }, begin() { toonLos(null); const f = zicht.uiteen ** 2 * (3 - 2 * zicht.uiteen); s.a = BEGIN.a; s.b = BEGIN.b; s.r = BEGIN.r * (1 + 1.05 * f); s.doel = [...BEGIN.doel]; s.doel[1] += 2.5 * f; vuil = true },
     omvang, zoom(f) { s.r *= f; begrens(); vuil = true },
     stand(o) { Object.assign(s, o); vuil = true }, nuTekenen, staat: s, delen: dingen.length, groepen,

@@ -26,13 +26,12 @@
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  </div>
  <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
-  <button type="button" id="deeldicht">Terug naar de fontein</button>
+  <div class="deelknoppen"><button type="button" data-deel="-1">Vorige</button><button type="button" id="deeldicht">Terug naar de fontein</button><button type="button" data-deel="1">Volgende</button></div>
   <h2 id="deeltitel" tabindex="-1"></h2>
   <p class="plek" id="deelplek"></p>
   <div class="bronbeeld" id="bronbeeld"></div>
   <p id="deeltekst"></p>
   <p class="bron" id="deelbron"></p>
-  <div class="keuze"><button type="button" data-deel="-1">Vorige</button><button type="button" data-deel="1">Volgende</button></div>
  </aside>
  </div>
  <div class="balk" id="balk" hidden>
@@ -161,7 +160,7 @@
   <p><strong>Nog niet getest:</strong> er is nog niets geprint. Begin met een klikpen en een klein onderdeel, en kijk of ze goed passen.</p>
   <p><a href="bouwverhaal.html">Lees het bouwverhaal en de printaanwijzingen</a><br>
   <a href="beelden/bouwtekeningen/02-doorsneden.png">Bekijk de doorsneden</a><br>
-  <a href="site/fontein.glb" download>Download het model van deze site, GLB (18 MB)</a></p>
+  <a href="site/fontein.glb" download>Download het model van deze site, GLB (24 MB)</a></p>
  </div>
  <a href="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2240" alt="Alle delen van het model boven elkaar, uit elkaar getrokken"></a>
 </div></section>
@@ -189,7 +188,7 @@
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
 // De bronnen in de carrousel openen in dezelfde vergroting
-const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent }));
+const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent }));
 document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(bladen, n) });
 const $ = i => document.getElementById(i), toneel = $('toneel');
 const vinger = matchMedia('(pointer:coarse)').matches, TEKST = { draaien: `Sleep om te draaien${vinger ? '' : ', met de rechtermuisknop om te schuiven'}. Tik op een onderdeel voor uitleg.`, schuiven: 'Sleep om het beeld te verschuiven.', foto: 'Dit is het beeld van de oude foto.' };
@@ -202,9 +201,11 @@ const gekozen = d => {
   const was = !$('deel').hidden; $('deel').hidden = !d; $('uitleg').textContent = d && wijze === 'draaien' ? 'Sleep om het onderdeel te draaien.' : TEKST[wijze];
   if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
   $('deeltitel').textContent = d.titel; $('deelplek').textContent = d.plek; $('deelplek').hidden = !d.plek; $('deeltekst').innerHTML = d.tekst; $('deelbron').textContent = d.bron;
-  const lijst = d.beelden.map(b => ({ src: b.groot, vak: b.vak, titel: `${d.titel}. ${b.bij}`, tekst: b.herkomst }));
+  const lijst = d.beelden.map(b => ({ src: b.groot, scherp: b.scherp, vak: b.vak, titel: `${d.titel}. ${b.bij}`, tekst: b.herkomst }));
   $('bronbeeld').replaceChildren(...d.beelden.map((b, n) => { const f = document.createElement('figure'), k = document.createElement('button'), i = new Image(), c = document.createElement('figcaption'); i.src = b.src; i.alt = `${d.titel}. ${b.bij}`; k.type = 'button'; k.title = 'Vergroot de bron'; k.append(i); k.onclick = () => vergroot(lijst, n); c.textContent = b.bij; f.append(k, c); return f }));
   $('deel').scrollTop = 0;
+  // aan het begin en het eind valt een knop weg, maar de andere blijven op hun plek
+  document.querySelectorAll('[data-deel]').forEach(k => { const uit = !(k.dataset.deel < 0 ? d.vorige : d.volgende); if (uit && document.activeElement === k) $('deeltitel').focus({ preventScroll: true }); k.style.visibility = uit ? 'hidden' : '' });
   if (!was) $('deeltitel').focus({ preventScroll: true });
 };
 try {

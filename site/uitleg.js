@@ -28,7 +28,7 @@ const TEKST = [
   [/^wapen_nl/, 'Het wapen van Nederland', 'Een gouden leeuw op blauw, met een koninklijke kroon. Op het lint eronder staat de spreuk <i>Je maintiendrai</i>: ik zal handhaven.', 'Dit schild is op de foto goed te zien. De kleuren zijn die van het echte rijkswapen.'],
   [/^wapen_vs/, 'Het wapen van de Verenigde Staten', 'Het wapen van het gastland. De wereldtentoonstelling van 1876 in Philadelphia vierde dat de Verenigde Staten honderd jaar onafhankelijk waren.', 'Dat dit wapen erop zat, staat in krantenberichten van toen. De plek op de fontein en de vorm zijn ingevuld.'],
   [/^wapen_keulen/, 'Het wapen van Keulen', 'Drie kronen boven elf zwarte vlammen. Keulen was de stad van het beroemde reukwater waarmee de Arnhemse fabriek wilde wedijveren.', 'Dat dit wapen erop zat, staat in krantenberichten. Op een stereofoto uit Philadelphia is een tweede schild te zien, waarschijnlijk dit. Bewezen is dat niet.'],
-  [/^wapenkern/, 'De kern achter de wapens', 'Dit blok draagt de drie wapenschilden en het reservoir erboven.', 'Dit deel zit verstopt. Het is bedacht om het model stevig in elkaar te kunnen zetten.'],
+  [/^wapenkern/, 'De buis achter de wapens', 'Hieraan zitten de drie wapenschilden vast. Er kan ook reukwater in hebben gezeten: de buis ligt boven de spuitmonden, dus het water kon er vanzelf uitlopen.', 'Dat hier reukwater in zat, is een vermoeden. De buis zit op de foto grotendeels achter de wapens.'],
   [/^ring_b_onder/, 'Buikige flesjes', 'Flesjes eau de cologne met een donkere inhoud, een licht etiket en een bolle stop. Ze stonden in een kring onder de opvangkom.', 'De vorm is op de foto te zien. De kleuren en het etiket zijn ingevuld.'],
   [/^ring_b_boven/, 'Flesjes met een glazen stop', 'Kleine flesjes eau de cologne met een grote, geslepen stop. Ze stonden op de bovenste ring, vlak onder de opvangkom.', 'De vorm is op de foto te zien. De kleuren zijn ingevuld.'],
   [/^ring_a/, 'Slanke flesjes', 'Hoge, ronde flesjes eau de cologne met een breed etiket. De fabriek liet zo zien wat er te koop was.', 'De vorm is op de foto te zien. De kleuren en het etiket zijn ingevuld.'],
@@ -38,7 +38,7 @@ const TEKST = [
   [/^kom_/, 'Opvangkom', 'In deze kom werd de eau de cologne opgevangen die de fontein spoot. Het gebruikte reukwater werd daarna verzameld in het voetstuk. Volgens de krant waren de drie kommen geëmailleerd en versierd met groen en bloemen.', kleur + ' Het zink aan de binnenkant is een keuze.'],
   [/^etagevoet/, 'Voet onder de flesjes', 'Deze voet draagt de ronde plateaus met flesjes en de opvangkom.', 'De voet gaat op de foto grotendeels schuil achter de flessen. De vorm is ingevuld.'],
   [/^etage_/, 'Plateau voor flesjes', 'Onder elke opvangkom stonden twee ronde plateaus boven elkaar, vol flesjes eau de cologne.', 'De plateaus zijn op de foto te zien en staan in de krantenberichten.'],
-  [/^reservoir/, 'Het reservoir', 'Hierin zat het reukwater: zo’n 300 liter. Volgens berichten van toen was dat genoeg om een hele dag te spuiten.', kleur + ' De 300 liter staat in krantenberichten.'],
+  [/^reservoir/, 'Het reservoir', 'Hierin zat het reukwater: zo’n 300 liter. Volgens berichten van toen was dat genoeg om een hele dag te spuiten. Een pomp was niet nodig: het reservoir staat hoger dan de spuitmonden.', kleur + ' De 300 liter staat in krantenberichten. Dat er geen pomp was, is een aanname.'],
   [/^deksel/, 'Het deksel van het reservoir', 'Het deksel sluit het reservoir af. Daarbovenop staat de maagd.', kleur],
   [/^leeuwenkop/, 'Leeuwenkop op het reservoir', 'Rond het reservoir zitten zulke kopjes. Het zijn leeuwen met manen en een open bek.', 'De manen en de donkere bek zijn op de foto te zien. Het ontwerp van Cuypers laat ook de ogen en de snuit zien. Aan de achterkant zijn dezelfde koppen aangenomen.'],
   [/^drakenkop/, 'Spuitende dierenkop', 'Drie slangen- of drakenkoppen spoten het reukwater naar de drie opvangkommen. Ze zaten verborgen tussen groene planten.', 'De koppen zijn op de foto te zien. Dat ze precies op de kommen gericht zijn, is een keuze in dit model.'],
@@ -85,6 +85,7 @@ const EXTRA = [
   [/^(wand_[ra]|hoekstijl_ar|platform|trommel)/, ['plan-fontein', 'De fontein op de plattegrond uit 1876', PLAN]],
   [/^dame/, ['ontwerp-dame', 'Ontwerp van Cuypers', ONTWERP]],
 ];
+const SCHERP = [FOTO, ONTWERP].map(f => 'site/beelden/' + f); // hiervan is een grotere versie om op in te zoomen
 const HERKOMST = {
   [FOTO]: 'Foto van de hele fontein, 1875 of 1876. Koninklijke Verzamelingen, fotograaf onbekend.',
   [ONTWERP]: 'Gekleurde ontwerptekening van P.J.H. Cuypers. De uitgevoerde fontein week op punten af.',
@@ -98,7 +99,7 @@ function beelden(groep) {
   else if (!/^(wand|hoekstijl_ar|platform|wapen|kern|blad_ar|koppel|nop|dame)/.test(groep)) { const g = FOTO_DEEL.find(f => f.startsWith(soort + '_')); if (g) uit.push({ src: pad('foto-' + g), bij: 'Niet zichtbaar op de foto. Dit is een soortgelijk onderdeel', naar: 'site/beelden/' + FOTO }) }
   for (const [n, bij, naar] of (EXTRA.find(e => e[0].test(groep)) || []).slice(1)) uit.push({ src: pad(n), bij, naar: naar && 'site/beelden/' + naar });
   // voor de vergroting: de hele bron, waar die uit komt en waar de uitsnede zit
-  return uit.map(b => ({ ...b, groot: b.naar || b.src, herkomst: HERKOMST[b.naar?.replace('site/beelden/', '')] || 'Moderne tekening, gebruikt als voorbeeld voor de vorm en de kleuren.', vak: PLEK_IN_BRON[b.src.match(/([^/]+)\.jpg$/)[1]] }));
+  return uit.map(b => ({ ...b, groot: b.naar || b.src, scherp: SCHERP.includes(b.naar) ? b.naar.replace('bronnen/', 'bronnen/groot/') : undefined, herkomst: HERKOMST[b.naar?.replace('site/beelden/', '')] || 'Moderne tekening, gebruikt als voorbeeld voor de vorm en de kleuren.', vak: PLEK_IN_BRON[b.src.match(/([^/]+)\.jpg$/)[1]] }));
 }
 
 export function uitleg(groep) {

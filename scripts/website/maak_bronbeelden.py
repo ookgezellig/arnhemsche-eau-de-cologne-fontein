@@ -41,6 +41,10 @@ if __name__ == '__main__':
         v = v.convert('L'); v = v.point([round(255 * (i / 255) ** 1.7) for i in range(256)]) if naam == 'e' else ImageOps.autocontrast(v, cutoff=.3)
         v.save(UIT / f'fles-{naam}.jpg', quality=84)
     bewaar(f3, 'bronnen/foto-koninklijke-verzamelingen.jpg')
+    # scherpe versies voor het inzoomen in de vergroting
+    (UIT / 'bronnen/groot').mkdir(exist_ok=True)
+    f3.save(UIT / 'bronnen/groot/foto-koninklijke-verzamelingen.jpg', quality=70, optimize=True, progressive=True)
+    lees(M / 'ontwerpCuypersHiRes.jpg').save(UIT / 'bronnen/groot/ontwerp-cuypers.jpg', quality=80, optimize=True, progressive=True)
     bewaar(lees(M / 'CUBAd103 documentatie/20180223_121434.jpg').crop((30, 830, 1806, 2920)), 'bronnen/lijntekening.jpg')
     bewaar(lees(M / 'ontwerpCuypersHiRes.jpg'), 'bronnen/ontwerp-cuypers.jpg')
     bewaar(lees(M / 'CUBAt103 Presentatietekening/20180223_120437.jpg'), 'bronnen/ontwerp-maagd.jpg')

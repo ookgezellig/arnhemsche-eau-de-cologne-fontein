@@ -1833,3 +1833,52 @@ Het goud is al veel beter, maar het zink lijkt nu op marmer: de vlekken zijn te 
 **Claude** (16:26)
 
 Dit leest als echt metaal. Nog de gewone controles, ook in Firefox, en dan online.
+
+
+### Prompt 70 (16:26)
+
+> Re: Wat ertegen pleit: de spuitkoppen zitten bóven de ridders. Zonder pomp kan water dat lager staat er niet meer uit. Ja, nu je dit inderdaad zegt, want die spuitkoppen zitten boven de widgets, dat betekent dus dat het opvangvat nooit de buis achter de ridders heeft kunnen zijn. En alle eau de cologne moest of in die vliegende schotel zitten, of in die buis en kom waar de schilden aan bevestigd zijn. Maar ja, nee, alleen in die buis en die vliegende schotel, want die spuitmonden die moeten natuurlijk lager staan dan het totaal van het vloeistofniveau in het reservoir. Dus het reservoir inderdaad, dat is alleen de bovenste schotel waar de deksel op zit en potentieel ook de buis waar de schilden tegenaan.
+
+
+**Claude** (16:27)
+
+Goed nieuws: de verfijnde versie is klaar om te beoordelen. Ik vergelijk die eerst met de foto.
+
+
+### Prompt 71 (16:28)
+
+> *[afbeelding]*
+>
+> Als je nu in die lightbox gedaan hebt, dus dat je met een kader het detail van de foto aangeeft, dat vind ik echt super goed. Alleen de randkleur van dat kader is misschien wat te flats. Dat zou je meer helder geel moeten doen of zo, of misschien roze of rood, in ieder geval een opvallende kleur. Maar dat je op elke foto inderdaad even uitlicht van wat zien we, waar staat het, in middel van een kader, dat vind ik echt super goed.
+
+
+**Claude** (16:28)
+
+Het kader maak ik fel roze: dat springt eruit op het bruin van de foto én op het geel van de tekening. En het nieuwe model is een grote stap vooruit, dus dat gaat ook op de site.
+
+
+**Claude** (16:29)
+
+Dat lijkt echt veel meer op de foto. Ik test het zwaardere model en zet het online.
+
+
+### Prompt 72 (16:29)
+
+> *[afbeelding]*
+>
+> met dit knopje of dit screenshotje bedoel. Misschien kan je die 3 knopjes bovenaan zetten als het past. Eerst vorige, dan terug naar de fontein en dan volgende. Of 3 naast elkaar. Dus als er geen volgende vorige zijn, dan moet je die knopjes niet tonen. En die knopjes moeten dus altijd op dezelfde plek blijven staan, zodat je er vlot doorheen kan klikken. Je hebt nu zie ik sync gemodelleerd. Ja, dit is uit 1875 dit ding gemaakt, dus ik weet niet of de smeedtechnieken toen al dermate goed waren om te smeden, om dat sync te maken, dat het allemaal zo heel glad was. Dus misschien moet het iets, ja wat zeg je, ambachtelijker of zo, of Victoriaanser uitzien. Dat weet ik wat goed van makelij is. Misschien kan je dat zien.
+
+
+### Prompt 73 (16:31)
+
+> Misschien als je nou in die lightbox zit, en hier zien we de hele afbeelding met dan het kader of een detail uit te lichten. Maar misschien als het mogelijk is, kan je ook helemaal ingezoomd in de lightbox beginnen. Zodat je bijvoorbeeld met het scrollwieltje van de muis of door het pinchen met je vingers op een touchscreen, dat je de foto kan uitzoeken. Maar dat je altijd redelijk ingezoomd begint op het detail in de lightbox. En daarna de mogelijkheid hebt om het grotere beeld op te roepen in de context van het detail in die lightbox.
+
+
+**Claude** (16:31)
+
+Het zink oogt nu ambachtelijker, maar iets te vlekkerig. Dat verfijn ik, en ik maak de lightbox die ingezoomd begint.
+
+
+**Claude** (16:33)
+
+Dit is precies goed: hij opent haarscherp op de ridders, met het roze kader. Alles online zetten.

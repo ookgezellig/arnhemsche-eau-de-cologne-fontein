@@ -1,31 +1,62 @@
-// Vergroting van een bronbeeld over de pagina heen, met onderschrift en doorbladeren.
-// lijst: [{ src, titel, tekst, vak }]; vak is de plek van een onderdeel als [x, y, breed, hoog], elk van 0 tot 1.
-let bak, lijst = [], nr = 0;
+// Vergroting van een bronbeeld over de pagina heen. Begint ingezoomd op het onderdeel; daarna kan de kijker zoomen,
+// schuiven, de hele afbeelding oproepen en doorbladeren.
+// lijst: [{ src, scherp, titel, tekst, vak }]; vak is de plek van het onderdeel als [x, y, breed, hoog], elk van 0 tot 1.
+// scherp is een grotere versie van hetzelfde beeld, die pas wordt geladen als de vergroting opengaat.
+let bak, vlak, plaat, img, hok, lijst = [], nr = 0;
+let nb = 1, nh = 1, B = 1, x = 0, y = 0, scherpte = 1; // vorm van het beeld; getoonde breedte en plek; breedte van de scherpste versie
+const klem = (v, a, b) => Math.min(b, Math.max(a, v)), q = s => bak.querySelector(s);
+const heel = () => Math.min(vlak.clientWidth, vlak.clientHeight * nb / nh, scherpte * 2), grootst = () => Math.max(heel() * 2, scherpte * 4);
+
 function maak() {
   bak = document.createElement('dialog'); bak.className = 'lichtbak'; bak.setAttribute('aria-label', 'Vergroting van de bron');
-  bak.innerHTML = `<div class="lb-boven"><span class="lb-tel" aria-live="polite"></span><button type="button" class="lb-dicht">Sluiten</button></div>
-   <div class="lb-beeld"><div class="lb-lijst"><img alt=""><i></i></div></div>
+  bak.innerHTML = `<div class="lb-boven"><span class="lb-tel" aria-live="polite"></span><div class="lb-zoom"><button type="button" class="lb-wissel"></button><button type="button" data-z="1.5" aria-label="Inzoomen">+</button><button type="button" data-z=".667" aria-label="Uitzoomen">−</button></div><button type="button" class="lb-dicht">Sluiten</button></div>
+   <div class="lb-beeld"><div class="lb-lijst"><img alt="" draggable="false"><i></i></div></div>
    <div class="lb-onder"><button type="button" data-lb="-1" aria-label="Vorig beeld">←</button><p><strong></strong><span></span></p><button type="button" data-lb="1" aria-label="Volgend beeld">→</button></div>`;
-  document.body.append(bak);
-  bak.querySelector('.lb-dicht').onclick = () => bak.close();
+  document.body.append(bak); vlak = q('.lb-beeld'); plaat = q('.lb-lijst'); img = q('img'); hok = q('.lb-lijst i');
+  q('.lb-dicht').onclick = () => bak.close();
   bak.querySelectorAll('[data-lb]').forEach(k => k.onclick = () => toon(nr + +k.dataset.lb));
-  bak.addEventListener('click', e => { if (e.target === bak || e.target.matches('.lb-beeld')) bak.close() });
-  bak.addEventListener('keydown', e => { const s = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (s && lijst.length > 1) { e.preventDefault(); toon(nr + s) } e.stopPropagation() });
-  let x0 = null; const v = bak.querySelector('.lb-beeld');
-  v.addEventListener('touchstart', e => x0 = e.touches.length === 1 ? e.touches[0].clientX : null, { passive: true });
-  v.addEventListener('touchend', e => { if (x0 === null || lijst.length < 2) return; const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) toon(nr + (d < 0 ? 1 : -1)); x0 = null });
-  const i = bak.querySelector('img'); i.onload = pas; addEventListener('resize', () => bak.open && pas());
+  bak.querySelectorAll('[data-z]').forEach(k => k.onclick = () => zoom(+k.dataset.z, vlak.clientWidth / 2, vlak.clientHeight / 2, true));
+  q('.lb-wissel').onclick = () => isHeel() ? naarDetail(true) : naarHeel(true);
+  bak.addEventListener('keydown', e => {
+    const s = { ArrowLeft: -1, ArrowRight: 1 }[e.key], z = { '+': 1.5, '=': 1.5, '-': .667 }[e.key];
+    if (s && lijst.length > 1) { e.preventDefault(); toon(nr + s) } else if (z && !e.ctrlKey && !e.metaKey) zoom(z, vlak.clientWidth / 2, vlak.clientHeight / 2, true); else if (e.key === '0' && !e.ctrlKey && !e.metaKey) naarHeel(true);
+    e.stopPropagation();
+  });
+  vlak.addEventListener('wheel', e => { e.preventDefault(); const r = vlak.getBoundingClientRect(); zoom(Math.exp(-e.deltaY * (e.deltaMode ? .05 : e.ctrlKey ? .01 : .0018)), e.clientX - r.left, e.clientY - r.top) }, { passive: false });
+  // slepen en knijpen
+  const v = new Map(); let ver = 0;
+  vlak.addEventListener('pointerdown', e => { if (e.button) return; if (!v.size) ver = 0; v.set(e.pointerId, [e.clientX, e.clientY]); vlak.setPointerCapture(e.pointerId); plaat.classList.remove('glijdt') });
+  vlak.addEventListener('pointermove', e => {
+    const oud = v.get(e.pointerId); if (!oud) return; const nieuw = [e.clientX, e.clientY], ander = [...v].find(([i]) => i !== e.pointerId)?.[1], r = vlak.getBoundingClientRect(); v.set(e.pointerId, nieuw);
+    const f = ander ? .5 : 1; x += (nieuw[0] - oud[0]) * f; y += (nieuw[1] - oud[1]) * f; ver += Math.hypot(nieuw[0] - oud[0], nieuw[1] - oud[1]);
+    if (ander) { const a = Math.hypot(oud[0] - ander[0], oud[1] - ander[1]), b = Math.hypot(nieuw[0] - ander[0], nieuw[1] - ander[1]); zoom(b / (a || 1), (nieuw[0] + ander[0]) / 2 - r.left, (nieuw[1] + ander[1]) / 2 - r.top) } else zet();
+  });
+  const los = e => { const laatste = v.size === 1 && v.has(e.pointerId); v.delete(e.pointerId); if (laatste && e.type === 'pointerup' && ver < 6) { const r = vlak.getBoundingClientRect(), a = e.clientX - r.left, b = e.clientY - r.top; if (a < x || a > x + B || b < y || b > y + B * nh / nb) bak.close() } };
+  vlak.addEventListener('pointerup', los); vlak.addEventListener('pointercancel', los);
+  vlak.addEventListener('dblclick', e => { const r = vlak.getBoundingClientRect(); zoom(2, e.clientX - r.left, e.clientY - r.top, true) });
+  addEventListener('resize', () => { if (bak.open) naarDetail() });
 }
-// het beeld zo groot mogelijk, zonder uitrekken; kleine bronnen hooguit twee keer vergroot
-function pas() {
-  const i = bak.querySelector('img'), v = bak.querySelector('.lb-beeld'), k = Math.min(v.clientWidth / i.naturalWidth, v.clientHeight / i.naturalHeight, 2);
-  if (!i.naturalWidth) return; i.style.width = Math.floor(i.naturalWidth * k) + 'px'; i.style.height = Math.floor(i.naturalHeight * k) + 'px'; i.style.visibility = ''; kader();
+const isHeel = () => B <= heel() * 1.02;
+function zet(glij) {
+  const b = vlak.clientWidth, h = vlak.clientHeight, H = B * nh / nb; plaat.classList.toggle('glijdt', !!glij);
+  x = B <= b ? (b - B) / 2 : klem(x, b - B, 0); y = H <= h ? (h - H) / 2 : klem(y, h - H, 0);
+  plaat.style.width = B + 'px'; plaat.style.height = H + 'px'; plaat.style.transform = `translate(${x}px,${y}px)`;
+  const w = q('.lb-wissel'); w.textContent = isHeel() ? 'Naar het detail' : 'Hele afbeelding'; w.style.visibility = isHeel() && !lijst[nr].vak ? 'hidden' : '';
 }
-function kader() { const q = bak.querySelector('.lb-lijst i'), v = lijst[nr].vak; q.hidden = !v; if (v) ['left', 'top', 'width', 'height'].forEach((s, n) => q.style[s] = v[n] * 100 + '%') }
-function toon(n) {
-  nr = (n + lijst.length) % lijst.length; const b = lijst[nr], i = bak.querySelector('img');
-  bak.querySelector('.lb-lijst i').hidden = true; i.style.visibility = 'hidden'; i.alt = b.titel; i.src = b.src; if (i.complete) pas();
-  bak.querySelector('strong').textContent = b.titel; bak.querySelector('.lb-onder span').textContent = b.tekst;
-  bak.querySelector('.lb-tel').textContent = lijst.length > 1 ? `${nr + 1} van ${lijst.length}` : ''; bak.querySelectorAll('[data-lb]').forEach(k => k.hidden = lijst.length < 2);
+function zoom(f, px, py, glij) { const n = klem(B * f, heel(), grootst()); f = n / B; x = px - (px - x) * f; y = py - (py - y) * f; B = n; zet(glij) }
+function naarHeel(glij) { B = heel(); zet(glij) }
+function naarDetail(glij) {
+  const v = lijst[nr].vak; if (!v) return naarHeel(glij); const b = vlak.clientWidth, h = vlak.clientHeight;
+  B = klem(Math.min(.62 * b / v[2], .62 * h / (v[3] * nh / nb)), heel(), grootst()); x = b / 2 - (v[0] + v[2] / 2) * B; y = h / 2 - (v[1] + v[3] / 2) * B * nh / nb; zet(glij);
+}
+async function toon(n) {
+  nr = (n + lijst.length) % lijst.length; const b = lijst[nr], ik = nr; plaat.style.visibility = 'hidden'; img.alt = b.titel;
+  q('strong').textContent = b.titel; q('.lb-onder span').textContent = b.tekst; q('.lb-tel').textContent = lijst.length > 1 ? `${nr + 1} van ${lijst.length}` : ''; bak.querySelectorAll('[data-lb]').forEach(k => k.hidden = lijst.length < 2);
+  hok.hidden = !b.vak; if (b.vak) ['left', 'top', 'width', 'height'].forEach((s, i) => hok.style[s] = b.vak[i] * 100 + '%');
+  const laad = async s => { const i = new Image(); i.src = s; await i.decode(); return i }, geldt = () => bak.open && lijst[nr] === b && nr === ik;
+  try {
+    const i = await laad(b.src); if (!geldt()) return; nb = i.naturalWidth; nh = i.naturalHeight; scherpte = nb * (b.scherp ? 2 : 1); img.src = b.src; naarDetail(); plaat.style.visibility = '';
+    if (b.scherp) { const g = await laad(b.scherp); if (geldt()) { scherpte = g.naturalWidth; img.src = b.scherp } }
+  } catch (e) { if (geldt()) q('.lb-onder span').textContent = 'Dit beeld kan niet worden geladen.' }
 }
 export function vergroot(l, n = 0) { if (!bak) maak(); lijst = l; bak.showModal(); toon(n) }
