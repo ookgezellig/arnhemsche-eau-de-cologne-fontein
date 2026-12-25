@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Krantenberichten controleren voor Wikimedia Commons</title>
+<meta name="robots" content="noindex"><link rel="stylesheet" href="../site/stijl.css">
+<style>
+body{background:var(--wit);color:var(--inkt)}
+main{max-width:78rem;margin:0 auto;padding:2rem 1.2rem 7rem}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;margin:0 0 .6rem;text-wrap:balance}
+.inleiding p{max-width:62ch;margin:.4rem 0}
+.bericht{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.8rem;padding:2.2rem 0;border-top:2px solid var(--inkt);margin-top:2rem}
+.bericht h2{margin:0 0 .5rem;font-size:1.7rem;line-height:1.15}
+.beeld img{display:block;width:100%;height:auto;border:1px solid #0003}
+.beeld a{display:block;max-height:78vh;overflow:auto}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.2rem 1rem;margin:.6rem 0}dt{font-weight:700}dd{margin:0}
+.links a{display:inline-block;margin:.2rem 1rem .2rem 0;font-weight:700}
+label{display:block;font-weight:700;margin:.9rem 0 .25rem}
+.vink label,.keus label{font-weight:400;display:flex;gap:.6rem;align-items:center;margin:0;padding:.35rem 0;min-height:44px}
+input[type=text],textarea{width:100%;box-sizing:border-box;font:inherit;font-size:1.05rem;padding:.5rem;border:1px solid #0006;background:#fff;color:inherit;border-radius:0}
+textarea{resize:vertical;min-height:4.5rem}textarea.lang{min-height:16rem}
+input[type=checkbox],input[type=radio]{width:1.35rem;height:1.35rem;flex:none;accent-color:#5b2a23}
+fieldset{border:0;padding:0;margin:.8rem 0 0}legend{font-weight:700;padding:0}
+.keus{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.twijfel{background:#f3dca2;padding:.6rem .8rem;margin:.6rem 0}
+.onder{position:fixed;inset:auto 0 0;background:#2a120f;color:#f4e6cf;padding:.7rem 1.2rem;display:flex;flex-wrap:wrap;gap:.7rem 1.2rem;align-items:center;z-index:5}
+.onder button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;background:var(--goud);color:var(--inkt);border:0;padding:.75em 1em;min-height:44px;cursor:pointer}
+@media (max-width:760px){.bericht{grid-template-columns:minmax(0,1fr)}.beeld a{max-height:60vh}}
+</style></head><body><main>
+<div class="inleiding"><h1>Krantenberichten controleren voor Wikimedia Commons</h1>
+<p>Er is nog niets geüpload. Open bij elk bericht de krant, kijk of het op de genoemde plek staat en kies wat ermee moet gebeuren. Je kunt de teksten hier aanpassen.</p>
+<p>Je antwoorden blijven bewaard in deze browser. Klik onderaan op ‘Antwoorden downloaden’ of ‘kopiëren’ en geef het resultaat aan Claude.</p></div>
+<div id="lijst"></div></main>
+<div class="onder"><span id="stand" aria-live="polite"></span><button type="button" id="download">Antwoorden downloaden</button><button type="button" id="kopieer">Antwoorden kopiëren</button></div>
+<script>
+const D = /*DATA*/;
+const S = 'commons-controle', V = (() => { try { return JSON.parse(localStorage.getItem(S)) || {} } catch { return {} } })();
+const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) n in e && n !== 'list' ? e[n] = v : e.setAttribute(n, v); e.append(...k); return e };
+const bewaar = () => { try { localStorage.setItem(S, JSON.stringify(V)) } catch { } stand() };
+const stand = () => { const k = D.map(d => V[d.id]?.keuze), t = w => k.filter(q => q === w).length; document.getElementById('stand').textContent = `${k.filter(Boolean).length} van ${D.length} beoordeeld: ${t('plaatsen')} plaatsen, ${t('niet')} niet, ${t('later')} later` };
+const VINK = [['pagina', 'De link opent de juiste krant en pagina'], ['plek', 'Het bericht staat op de genoemde plek'], ['tekst', 'De overgetypte tekst klopt']];
+const VELD = [['naam', 'Bestandsnaam op Commons'], ['caption_nl', 'Caption, Nederlands (hooguit 250 tekens)'], ['caption_en', 'Caption, Engels (hooguit 250 tekens)'], ['beschrijving', 'Beschrijving'], ['transcriptie', 'Overgetypte tekst, komt onder de beschrijving']];
+document.getElementById('lijst').append(...D.map((d, n) => {
+  const v = V[d.id] ||= {}, i = d.id;
+  const rij = (t, w) => [el('dt', {}, t), el('dd', {}, w)];
+  return el('section', { className: 'bericht', id: 'b' + i },
+    el('div', { className: 'beeld' }, el('a', { href: '../' + d.bestand, target: '_blank', rel: 'noopener', tabIndex: 0 }, el('img', { src: '../' + d.bestand, loading: 'lazy', width: d.maat[0], height: d.maat[1], alt: `Uitsnede: ${d.krant}, ${d.datum_tekst}` })), el('p', {}, `${d.maat[0]} bij ${d.maat[1]} beeldpunten. Klik voor het beeld op ware grootte.`)),
+    el('div', {}, el('h2', {}, `${n + 1}. ${d.krant}, ${d.datum_tekst}`),
+      el('dl', {}, ...rij('Pagina', d.pagina), ...rij('Plek op de pagina', d.plek[0].toUpperCase() + d.plek.slice(1)), ...rij('Noot in deel 1', d.noot || 'niet genoemd, nieuw gevonden'), ...rij('Categorieën', d.categorieen.join(' · '))),
+      el('p', { className: 'links' }, el('a', { href: d.pagina_link, target: '_blank', rel: 'noopener' }, 'Open de krantenpagina'), ...(d.delpher ? d.bronnen.map((b, k) => el('a', { href: b, target: '_blank', rel: 'noopener' }, d.bronnen.length > 1 ? `Open het artikel, deel ${k + 1}` : 'Open het artikel')) : [])),
+      el('p', { className: d.oordeel.startsWith('Twijfel') ? 'twijfel' : '' }, d.oordeel),
+      el('fieldset', { className: 'vink' }, el('legend', {}, 'Gecontroleerd'), ...VINK.map(([k, t]) => el('label', {}, el('input', { type: 'checkbox', checked: !!v[k], onchange: e => { v[k] = e.target.checked; bewaar() } }), t))),
+      ...VELD.flatMap(([k, t]) => { const lang = k === 'transcriptie', x = el(k === 'naam' ? 'input' : 'textarea', { id: `${k}-${i}`, value: v[k] ?? d[k], className: lang ? 'lang' : '', oninput: e => { if (e.target.value === d[k]) delete v[k]; else v[k] = e.target.value; bewaar() } }); if (k === 'naam') x.type = 'text'; if (k.startsWith('caption')) x.maxLength = 250; return [el('label', { htmlFor: `${k}-${i}` }, t), x] }),
+      el('fieldset', { className: 'keus' }, el('legend', {}, 'Wat moet ermee gebeuren?'), ...[['plaatsen', 'Plaatsen op Commons'], ['niet', 'Niet plaatsen'], ['later', 'Later beslissen']].map(([w, t]) => el('label', {}, el('input', { type: 'radio', name: 'k' + i, checked: v.keuze === w, onchange: () => { v.keuze = w; bewaar() } }), t))),
+      el('label', { htmlFor: 'op-' + i }, 'Opmerking'), el('textarea', { id: 'op-' + i, value: v.opmerking || '', oninput: e => { v.opmerking = e.target.value; bewaar() } })));
+}));
+const uit = () => JSON.stringify({ gemaakt: new Date().toISOString().slice(0, 10), berichten: V }, null, 1);
+document.getElementById('download').onclick = () => { const a = el('a', { href: URL.createObjectURL(new Blob([uit()], { type: 'application/json' })), download: 'commons-akkoord.json' }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000) };
+document.getElementById('kopieer').onclick = async e => { const k = e.currentTarget; try { await navigator.clipboard.writeText(uit()); k.textContent = 'Gekopieerd' } catch { k.textContent = 'Kopiëren lukt niet, gebruik downloaden' } setTimeout(() => k.textContent = 'Antwoorden kopiëren', 2500) };
+stand();
+</script></body></html>

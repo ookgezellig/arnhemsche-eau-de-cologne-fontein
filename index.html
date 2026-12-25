@@ -24,6 +24,8 @@
  <div class="vak">
  <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Sleep of gebruik de pijltjestoetsen om te bewegen."></canvas>
  <div class="wijzer" id="wijzer" hidden></div>
+ <div class="tip" id="tip" role="tooltip" hidden><strong></strong><span></span></div>
+ <div class="stok" id="stok" aria-hidden="true"><i></i></div>
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  </div>
  <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
@@ -39,15 +41,16 @@
   <div class="keuze" role="group" aria-label="Manier van kijken">
    <button type="button" data-wijze="draaien" aria-pressed="true">Draaien</button>
    <button type="button" data-wijze="schuiven" aria-pressed="false">Schuiven</button>
+   <button type="button" data-wijze="lopen" aria-pressed="false">Lopen</button>
    <button type="button" data-wijze="foto" aria-pressed="false">Plek van de fotograaf</button>
-   <button type="button" data-wijze="kranten" aria-pressed="false">Langs de kranten</button>
+   <button type="button" data-wijze="kranten" aria-pressed="false">Langs de muren</button>
   </div>
   <div class="keuze" role="group" aria-label="Weergave">
    <button type="button" data-stijl="dekkend" aria-pressed="true">Dekkend</button>
    <button type="button" data-stijl="transparant" aria-pressed="false">Transparant</button>
    <button type="button" data-stijl="skelet" aria-pressed="false">Skelet</button>
   </div>
-  <div class="keuze" id="loop" role="group" aria-label="Langs de kranten lopen" hidden><button type="button" data-loop="-1">Vorig bericht</button><span id="looptel" aria-live="polite"></span><button type="button" data-loop="1">Volgend bericht</button></div>
+  <div class="keuze" id="loop" role="group" aria-label="Langs de muren lopen" hidden><button type="button" data-loop="-1">Vorige</button><span id="looptel" aria-live="polite"></span><button type="button" data-loop="1">Volgende</button></div>
   <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button>
   <button type="button" id="gordijn" aria-pressed="false">Gordijn opzij</button>
   <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button><button type="button" id="begin">Beginstand</button></div>
@@ -85,7 +88,7 @@
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/advertentie-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/advertentie-1876.jpg" width="1731" height="433" alt="Krantenadvertentie: Paleis voor Volksvlijt. Ter bezichtiging gesteld voor slechts weinige dagen van ’s morgens 12 tot 4 ure: De Monster-Etalage van de Arnhemsche Eau-de-Cologne-Fabriek, vervaardigd door den architect P.J.H. Cuypers en bestemd voor de Internationale Tentoonstelling te Philadelphia. Entrée 25 ct."></a>
-   <div><h3>Advertentie, 5 januari 1876</h3><p>Voor een kwartje kon je de fontein een paar dagen bekijken in het Paleis voor Volksvlijt in Amsterdam, voordat hij naar Philadelphia ging. In het 3D-model hangt deze advertentie groot op de muur, met vijftien andere krantenberichten ernaast. Dat is een toevoeging, geen reconstructie van de zaal.</p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002">Het nieuws van den dag: kleine courant, 5 januari 1876, p. 2</a>, helemaal rechtsonder op de pagina, via Delpher.</p></div>
+   <div><h3>Advertentie, 5 januari 1876</h3><p>Voor een kwartje kon je de fontein een paar dagen bekijken in het Paleis voor Volksvlijt in Amsterdam, voordat hij naar Philadelphia ging. In het 3D-model hangt deze advertentie op de muur, met vijftien andere krantenberichten, ontwerptekeningen en foto's ernaast. Dat is een toevoeging, geen reconstructie van de zaal.</p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002">Het nieuws van den dag: kleine courant, 5 januari 1876, p. 2</a>, helemaal rechtsonder op de pagina, via Delpher.</p></div>
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/philadelphia-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/philadelphia-1876.jpg" width="2000" height="1221" alt="Nederlandse afdeling op de wereldtentoonstelling, met linksachter de fontein"></a>
@@ -197,15 +200,17 @@ import { vergroot } from './site/lichtbak.js';
 import { panelen } from './site/panelen.js';
 import { BERICHTEN } from './site/berichten.js';
 // De bronnen in de carrousel openen in dezelfde vergroting
-const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent, ...(/advertentie/.test(l.querySelector('a.blad').href) ? { url: BERICHTEN[0].url, bij: BERICHTEN[0].bij, plek: BERICHTEN[0].plek } : {}) }));
+const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent, herkomst: l.querySelector('.herkomst').textContent, ...(/advertentie/.test(l.querySelector('a.blad').href) ? (({ url, bij, plek }) => ({ url, bij, plek }))(BERICHTEN.find(b => b.src.includes('advertentie'))) : l.querySelector('.herkomst a') ? { url: l.querySelector('.herkomst a').href, bij: l.querySelector('.herkomst a').textContent } : {}) }));
+// aan de linkermuur van de zaal: het ontwerp, de prent en de foto, uit dezelfde lijst als de carrousel
+const WAND = [...BERICHTEN, ...[['ontwerp-cuypers', 'Ontwerp van P.J.H. Cuypers'], ['lijntekening', 'Prent van de fontein'], ['foto-koninklijke', 'Foto, 1875 of 1876']].map(([n, kaart]) => { const b = bladen.find(b => b.src.includes(n)), i = document.querySelector(`#bladen img[src="${b.src}"]`); return { ...b, wand: b.src, maat: [+i.getAttribute('width'), +i.getAttribute('height')], galerij: true, kaart: [kaart, { 'ontwerp-cuypers': 'De bron voor de kleuren', lijntekening: 'Met werkende waterstralen', 'foto-koninklijke': 'De maat voor de vorm' }[n]] } })];
 document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(bladen, n) });
 const $ = i => document.getElementById(i), toneel = $('toneel');
-const vinger = matchMedia('(pointer:coarse)').matches, TEKST = { draaien: `Sleep om te draaien${vinger ? '' : ', met de rechtermuisknop om te schuiven'}. Tik op een onderdeel voor uitleg.`, schuiven: 'Sleep om het beeld te verschuiven.', foto: 'Dit is het beeld van de oude foto.', kranten: 'Loop langs de berichten. Tik op een bericht om het te lezen.' };
+const vinger = matchMedia('(pointer:coarse)').matches, TEKST = { draaien: `Sleep om te draaien${vinger ? '' : ', met de rechtermuisknop om te schuiven'}. Tik op een onderdeel voor uitleg.`, schuiven: 'Sleep om het beeld te verschuiven.', foto: 'Dit is het beeld van de oude foto.', lopen: vinger ? 'Loop met de knop rechts, sleep om rond te kijken, of tik op de vloer of naast een lijst om erheen te lopen.' : 'Loop met W A S D of de pijltjes, sleep om rond te kijken, of klik op de vloer of naast een lijst om erheen te lopen. Klik op een lijst voor een vergroting.', kranten: 'Kranten, tekeningen en foto\'s op een rij. Tik erop voor een vergroting en de bron.' };
 let wijze = 'draaien';
 const druk = (k, a) => k.setAttribute('aria-pressed', a);
 const zicht = () => { const z = F.zicht; document.querySelectorAll('[data-stijl]').forEach(k => druk(k, k.dataset.stijl === z.stijl)); druk($('uiteen'), !!z.doel); $('gordijn').hidden = z.stijl !== 'dekkend' || !!z.doel };
 const langs = n => { F.bericht(n); const k = F.gang; $('looptel').textContent = `${k + 1} van ${F.berichten}`; document.querySelector('[data-loop="-1"]').disabled = k === 0; document.querySelector('[data-loop="1"]').disabled = k === F.berichten - 1; zicht() };
-const kies = w => { const was = wijze; wijze = w; F.wijze(w === 'foto' ? w : 'draaien'); $('loop').hidden = w !== 'kranten'; if (w === 'kranten') langs(0); else if (was === 'kranten') F.begin(); F.schuiven(w === 'schuiven'); toneel.classList.toggle('schuiven', w === 'schuiven'); $('zoom').hidden = w === 'foto'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
+const kies = w => { const was = wijze; wijze = w; F.wijze(w === 'foto' || w === 'lopen' ? w : 'draaien'); $('loop').hidden = w !== 'kranten'; if (w === 'kranten') langs(0); else if (was === 'kranten') F.begin(); F.schuiven(w === 'schuiven'); toneel.classList.toggle('schuiven', w === 'schuiven'); toneel.classList.toggle('lopen', w === 'lopen'); $('zoom').hidden = w === 'foto' || w === 'lopen'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
 let F, indeling;
 // het kader om het gekozen onderdeel in de hele fontein, op een breed scherm
 const plek = (gesplitst, k) => {
@@ -225,10 +230,13 @@ const gekozen = d => {
   if (!was) $('deeltitel').focus({ preventScroll: true });
 };
 try {
-  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek, berichten: BERICHTEN, bericht: n => { if (wijze === 'kranten') langs(n); vergroot(BERICHTEN, n) } });
+  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek, berichten: WAND, bericht: n => { if (wijze === 'kranten') langs(n); vergroot(WAND, n) }, wijst: (n, x, y) => { // korte uitleg bij de muis
+    const t = $('tip'); t.hidden = !(n >= 0); if (t.hidden) return; t.firstElementChild.textContent = WAND[n].titel; t.lastElementChild.textContent = WAND[n].tekst; const z = $('zaal'), b = t.offsetWidth, h = t.offsetHeight;
+    t.style.left = `${Math.max(8, Math.min(x + 18, z.clientWidth - b - 8))}px`; t.style.top = `${y + 22 + h > z.clientHeight - 8 ? Math.max(8, y - h - 14) : y + 22}px`;
+  } });
   indeling = panelen(toneel, F.verdeel);
   $('laad').remove(); $('balk').hidden = false; kies('draaien');
-  document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => kies(k.dataset.wijze));
+  document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => { kies(k.dataset.wijze); if (wijze === 'lopen') $('zaal').focus({ preventScroll: true }) });
   const los = () => { if (wijze !== 'draaien') kies('draaien') };
   document.querySelectorAll('[data-stijl]').forEach(k => k.onclick = async () => { if (k.dataset.stijl !== 'dekkend') los(); const p = F.stijl(k.dataset.stijl); zicht(); await p });
   $('uiteen').onclick = () => { const a = !F.zicht.doel; if (a) los(); F.uiteen(a); zicht() };
@@ -236,6 +244,9 @@ try {
   $('deeldicht').onclick = () => F.kies(null); $('deel').onkeydown = e => { if (e.key === 'Escape') F.kies(null) };
   document.querySelectorAll('[data-deel]').forEach(k => k.onclick = () => F.stap(+k.dataset.deel));
   $('gordijn').onclick = e => { const a = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', a); F.gordijn(a); };
+  const st = $('stok'), kn = st.firstElementChild, zet = (x, y) => { const l = Math.max(1, Math.hypot(x, y)); x /= l; y /= l; kn.style.transform = `translate(${x * 34}px,${y * 34}px)`; F.stok(x, y) };
+  const lees = e => { const r = st.getBoundingClientRect(); zet((e.clientX - r.left - r.width / 2) / 45, (e.clientY - r.top - r.height / 2) / 45) };
+  st.onpointerdown = e => { st.setPointerCapture(e.pointerId); lees(e) }; st.onpointermove = e => { if (st.hasPointerCapture(e.pointerId)) lees(e) }; st.onpointerup = st.onpointercancel = () => zet(0, 0);
   $('begin').onclick = () => { if (wijze === 'kranten') kies('draaien'); else F.begin() };
   document.querySelectorAll('[data-loop]').forEach(k => k.onclick = () => langs(F.gang + +k.dataset.loop));
 } catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Bekijk de vergelijking met de foto hieronder.</p>' }

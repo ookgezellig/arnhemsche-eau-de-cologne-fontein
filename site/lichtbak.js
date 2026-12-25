@@ -52,7 +52,7 @@ function naarDetail(glij) {
 }
 async function toon(n) {
   nr = (n + lijst.length) % lijst.length; const b = lijst[nr], ik = nr; plaat.style.visibility = 'hidden'; img.alt = b.titel;
-  q('strong').textContent = b.titel; q('.lb-onder span').textContent = b.tekst; const a = q('.lb-onder a'); a.hidden = !b.url; if (b.url) { a.href = b.url; a.textContent = `Bekijk de bron: ${b.bij}` } q('.lb-onder em').textContent = b.plek ? `Kijk op die pagina ${b.plek}.` : ''; q('.lb-tel').textContent = lijst.length > 1 ? `${nr + 1} van ${lijst.length}` : ''; bak.querySelectorAll('[data-lb]').forEach(k => k.hidden = lijst.length < 2);
+  q('strong').textContent = b.titel; q('.lb-onder span').textContent = b.tekst; const a = q('.lb-onder a'); a.hidden = !b.url; if (b.url) { a.href = b.url; a.textContent = `Bekijk de bron: ${b.bij}` } q('.lb-onder em').textContent = b.plek ? `Kijk op die pagina ${b.plek}.` : b.herkomst || ''; q('.lb-tel').textContent = lijst.length > 1 ? `${nr + 1} van ${lijst.length}` : ''; bak.querySelectorAll('[data-lb]').forEach(k => k.hidden = lijst.length < 2);
   hok.hidden = !b.vak; if (b.vak) ['left', 'top', 'width', 'height'].forEach((s, i) => hok.style[s] = b.vak[i] * 100 + '%');
   const laad = async s => { const i = new Image(); i.src = s; await i.decode(); return i }, geldt = () => bak.open && lijst[nr] === b && nr === ik;
   try {

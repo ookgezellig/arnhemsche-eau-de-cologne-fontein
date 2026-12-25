@@ -2224,3 +2224,210 @@ Ik doe dit meteen voor alle berichten: overal komt erbij te staan waar op de pag
 **Claude** (18:40)
 
 De tip werkt. Ik wacht op de snelheidsmeting en zet dan alles online.
+
+
+### Prompt 91 (18:40)
+
+> Je hebt de klantenbericht te vinden in de repo op de base-schijf. Waar kan ik die vinden, die uitgeknipte klantenberichten? Uitgeknipte klantenberichten.
+
+
+**Claude** (18:42)
+
+**De krantenberichten hangen aan de muur en staan online.** Klik onder [het 3D-model](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) op **Langs de kranten** en loop met **Volgend bericht** de zaal door. Klik je op een bericht, dan zie je het groot, met een link naar de krant en waar het op de pagina staat.
+
+| Noot | Krant | Gelukt? |
+|---|---|---|
+| 35 | Het Nieuws van den Dag, 5 januari 1876, p. 2 | Ja, hing er al |
+| 36, 38 | Arnhemsche Courant, 9 november 1875, p. 1 | Ja |
+| 37 | Arnhemsche Courant, 31 december 1875, p. 2 (zinkfabriek Van der Made) | Ja |
+| 38 | Het Nieuws van den Dag, 28 december 1875, p. 3 | Ja |
+| 34, 38 | Nieuwe Goessche Courant, 7 januari 1876, p. 1 | Ja, met jouw twee stukken |
+| 38, 39, 52 | Het Nieuws van den Dag, 25 juli 1876, p. 2-3 ("vrouwelijk hart") | Ja |
+| 38 | Rotterdamsch Nieuwsblad, 31 juli 1878, p. 5 | Ja |
+| 38 | Rotterdamsch Nieuwsblad, 25 augustus 1879, p. 5 | Ja |
+| 63 | Het Nieuws van den Dag, 22 september 1876, p. 2 (dood van Starke) | Ja |
+| 38 | De Tijd, 24 december 1958, p. 16 | Gevonden, alleen link |
+| 38 | Nieuwsblad van het Noorden, 21 januari 1972, p. 31 | Gevonden, alleen link |
+
+Van de laatste twee staat alleen de link in de tabel, omdat er nog auteursrecht op kan rusten. De tabel met alle links staat in [README.md](bronnen/kranten/README.md).
+
+Daarnaast vond ik zeven berichten die niet in de noten van deel 1 staan. Dit is het opvallendst voor je boek of artikel:
+- **Kleur:** in Parijs was de fontein in 1878 "hard rood en leelijk groen geverfd". Dat past bij de ontwerptekening, al kan hij na 1876 zijn overgeschilderd.
+- **Water:** in Philadelphia was het reukwater volgens een bericht van 4 september 1876 vervangen door gewoon water.
+- **Na Philadelphia:** in maart 1877 stond een "kolossale vergulde beeldengroep" uit de etalage op een tentoonstelling in Arnhem.
+
+De permanente link van Goes verwijst door naar Collectie Zeeland. De pagina achter de captcha heb ik niet zelf geopend.
+
+De nieuwe flesjes, de ridders, de leeuwen met open bek en het watersysteem staan ook online. Ik werk nu verder aan de voeten van twee ridders en de tonvormige flesjes. Daarna volgen de printbestanden, de tekeningen en de teksten, waarin ook deze vondsten komen.
+
+
+### Prompt 92 (18:45)
+
+> https://commons.wikimedia.org/wiki/Category:Arnhemse_Eau_de_Cologne_fontein die uitgeknipt hebt, ten opzichte prima uit. Ja, dat zijn allemaal uit aparte kranten te vinden. Zou jij al deze krantenadvertenties op Wikimedia Commons kunnen plaatsen? Het gaan allemaal over de fontein. Dat moet je zelf nog even beoordelen. Dus in ieder geval de Arnhemsche eau de cologne fontein in het artikel genoemd wordt. En zou je dan willen allemaal willen toevoegen aan die categorie in Wikimedia Commons? Kijk even hoe andere krantenadvertenties, bijvoorbeeld deze.https://commons.wikimedia.org/wiki/File:Aankondiging_bezichtiging_reukwaterfontein_van_Cuypers_in_het_Nutsgebouw_in_Arnhem,_Arnhemsche_courant_04-02-1878.jpg Hoe die gemaakt, hoe die in elkaar zit. En ja, bekijk dat. En zoek ook de permanente URL, de resolver.kw.nl URL op van dat krantenartikel. Dat is ook in de readme in het info wel opgezocht. Even kijken. Ja, die heb ik al opgezocht, zie ik. Nou, wacht, weet je, zet dit maar even in de backlog. Dat doen we later wel. Ik ga even in de backlog. Want ik moet nog wel eventjes een en ander controleren met de hand. Maar misschien kan je al wel wat scripts aanmaken. Dus een soort voorstudie doen van hoe de advertentie die ik net noemde, hoe die in elkaar zit op Wikimedia Commons. En hoe je dan de beelden, de advertenties die je net gevonden hebt, kunt toevoegen. Daarbij wil ik dan ook een stukje data captions hebben. En ik wil ook dat de tekst die in de krantenadvertentie te lezen is, dat die ook getranscribeerd wordt naar de description field van de tekst. En natuurlijk moet de goede categorie worden toegekend. Dus de categorie wordt dan Arnhemsche eau de cologne fontein. Dus kan je dat wel vast voorbereiden. En het ziet er wel goed uit. Nou, bereid het zoveel mogelijk voor en vraag me toch nog eventjes om te checken of ik het ermee eens ben. Maak even een formuliertje. Dus dat je dat advertentietje neerzet en een link naar die advertentie, dus de permalink die je gevonden hebt, de resolver.kw.nl, zodat ik zelf even kan checken of het goed is. Dus zet in het formuliertje ook even de metadata neer van de krant, dus de krantentitel, de datum en zo, de paginanummer, zodat ik zelf inderdaad kan controleren of die advertentie op de beweerde pagina staat. Dus ja, nu ga dat allemaal doen.
+
+
+**Claude** (18:46)
+
+Ik ga het voorbereiden, zonder iets te uploaden. Eerst kijk ik hoe je voorbeeld en de rest van de categorie op Commons in elkaar zitten.
+
+
+**Claude** (18:46)
+
+Het voorbeeld is duidelijk. Nu controleer ik de sjablonen en krantencategorieën op Commons, de echte scanresolutie en de links per artikel. Ook zet ik de uitsneden groot klaar om over te typen.
+
+
+**Claude** (18:48)
+
+Nuttig om te weten: de scans zijn van zichzelf minder breed dan de 6000 pixels die ik opvroeg. Voor Commons knip ik ze daarom op ware resolutie uit, zonder oprekken. Nu lees ik de teksten.
+
+
+### Prompt 93 (18:48)
+
+> *[afbeelding]*
+>
+> bij de reconstructie wel nice zijn als je de advertenties in chronologische volgorde zou hangen. In die hal van het paleis van het volksgelijk. Dus laat die eerste maar staan, hè, die allereerste advertentie. En de advertenties daarna, die zijn denk ik wel handig om chronologisch te doen. En zet in de lightbox, zeg maar, of in dit schermpje als dit, ik zal het even inplakken. Dus in dit scherm. Op basis van de tekst in de advertentie maak ik ook even een kleine samenvatting waar dit artikel dan over gaat. Hè. Misschien heb je dat al gedaan. Ja, en je hebt ook gezegd waar op de pagina die advertentie te vinden is. Heel goed, dat is heel fijn. Doe dat ook voor alle beelden. Hè. En in die tabel, of dat formulier dat je van mij gaat maken, die tabel, zet dat ook de locatie van de advertentie binnen de pagina neer. Dus ik vind dat wel leuk om dat ook te controleren. Dus doe dat alvast. Dus in het formulier dan moet dus checken of inderdaad de advertenties staan waar je zegt dat ze staan en de pagina.
+
+
+**Claude** (18:48)
+
+Goed idee: volgorde, samenvatting en plek pak ik meteen mee. Eerst kijk ik hoe de berichten nu precies hangen en zoek ik de permanente link per artikel op, zoals in jouw voorbeeld.
+
+
+### Prompt 94 (18:49)
+
+> Eerder hebben wij de loop-functie uitgezet in de 3D-animatie op de website. Ik zei, je kan alleen maar te draaien, maar om nu naar die advertenties aan de muur te navigeren, is het wel heel handig om nu wel weer te kunnen gaan lopen. Dus zet de loopfunctie maar weer terug.
+
+
+**Claude** (18:50)
+
+Voor bijna alle berichten is de artikellink gevonden. Nu eerst "Lopen" terug: ik kijk hoe dat eruit is gehaald.
+
+
+**Claude** (18:51)
+
+Lopen zit er weer in. Voor de overgetypte teksten wil ik nog zien waar vijf uitsneden midden in een zin beginnen of eindigen, zodat ik ze voor Commons op een heel zinsdeel kan knippen.
+
+
+### Prompt 95 (18:51)
+
+> Nice is, denk ik, om aan de muur, wat ook wel mooi is om te doen, om aan de muur van het Paleis van Volksgeleid ook de ontwerptekeningen en zo te hangen. Dus de ontwerptekeningen van Kuipers, die lijntekening, de foto's zeg maar ook van de fontein, de hoge resolutie, misschien ook de fontein in Arnhem in 1879. Ja, dat zijn natuurlijk ook dus meer bronmaterialen zeg maar. En dan nog meer. Om die ook aan de muur te hangen, en zodat we die dus ook in dat je daar ook kan klikken en dat je dan extra uitleg krijgt. Hè? En ook die stereofoto van in Philadelphia is misschien wel nice. De plattegrond in Philadelphia. Ja, dus ook beeld, niet alleen krantenadvertenties over de fontein. Maar ook beelden. Doet te zeggen, ja, laat de fontein in Arnhem trouwens maar weg. Dus die moet zich echt richten alleen op de fontein in het Paleis van Volksgeleid. En ook de fontein in de tentoonstelling in Philadelphia. Dus dat wil ik aan de muur hebben. En niet de fontein in Arnhem of in Parijs.
+
+
+**Claude** (18:52)
+
+Dat past mooi: de lange muur links in de zaal is nog leeg en sluit aan op de laatste krant. Ik kijk welke beelden er zijn en hoe die muur eruitziet.
+
+
+**Claude** (18:53)
+
+Aan de linkermuur is precies genoeg ruimte. Ik hang daar zes beelden op, in dezelfde looproute, en geef alles een kaartje. De uitsneden die midden in een zin begonnen, maak ik meteen heel.
+
+
+### Prompt 96 (18:53)
+
+> Ik zou verwachten dan, als ik in de loopfunctie sta van de app, dat ik dan een paar keer kan klikken op bijvoorbeeld de vloer of zo, of op de muur, naast een artikel. En dat ik dan zeg maar naar dat krantenartikel op de muur toe loop. Dat zie ik nou niet gebeuren. Als ik nu op het artikel op de muur klik, dan krijg ik wel de in de viewer, maar ik kan er nog niet zeg maar als een soort heen lopen. Misschien is het ook wel aardig om die advertenties ook als een soort, ja, met een lijst of zo eromheen. Nu hangen ze zeg maar kaal aan de muur, maar misschien kan je ze inlijsten of zo, of er een kadertje omheen doen. Net alsof het ja, schilderijen zijn die aan de muur hangen of zo. Waar mensen kunnen kijken, zeg maar. Even kijken, als we het gordijn opzij doen, dan hebben we nog een lege zaal. Ja, laten we maar leeg verlopen.
+
+
+**Claude** (18:54)
+
+Ik bouw de zaal nu in één keer af: beelden op de linkermuur, lijsten, naamkaartjes en klikken om ergens heen te lopen. Eerst zie ik nog twee randjes bij de nieuwe uitsneden, die haal ik er ook af.
+
+
+**Claude** (18:55)
+
+De aanpassing is op één regel afgebroken, dus dit is nog de oude zaal. Ik herstel die regel en voer dezelfde wijziging opnieuw uit.
+
+
+**Claude** (18:57)
+
+Klikken om te lopen werkt, ook om de fontein heen. Nu het beeld zelf, en de telefoon.
+
+
+**Claude** (18:58)
+
+Mooi resultaat. Nog bijstellen: iets meer afstand houden, zodat je niet zo schuin omhoog kijkt en het kaartje in beeld blijft. Op de telefoon steekt ook iets 16 pixels buiten beeld.
+
+
+**Claude** (18:59)
+
+De schilderijenzaal klopt, ook op de telefoon. De knoppenrij laat ik daar over twee regels lopen. Nu de voorbereiding voor Commons: de overgetypte teksten, captions en het uploadscript.
+
+
+**Claude** (19:00)
+
+Het overtypen is klaar; de zetfouten uit 1875 heb ik bewust laten staan. Nu de uitsneden op ware scanresolutie, het controleformulier en het uploadscript.
+
+
+### Prompt 97 (19:01)
+
+> *[afbeelding]*
+>
+> Denk me net. Aan de muur hangen nu ook die stereofoto van Philadelphia en de plattegrond van het Nederlandse paviljoen. Haal die maar weg. Die kunnen we beter in de reconstructie van het paviljoen, wat nog op de backlog staat. Nee. Dus dit moet alleen gaan over de fontein, zoals die afgebeeld is. Ja, dit is. Even kijken, als ik daar opklik. Ja, nee, dat snappen mensen niet. Laat die foto, die laatste twee maar weg, inderdaad. Dus die stereofoto van Philadelphia en het Nederlands paviljoen. Dat is inderdaad goed. Hey, en ik zie ook in het model, als je op die hoge resolutiefoto kijkt, van de fotografische opname, dan zie je eigenlijk boven bij het gordijn, zie je, ik zal even kijken, daar zie je een soort een fotootje maken. Een shotje. Er is een soort ornamentering daarachter, op de zijmuur of zo, daar zie je wat meer detail. Hier zo. Ik zou ook graag dat in het 3D-model opgenomen zien worden.
+
+
+### Prompt 98 (19:03)
+
+> *[afbeelding]*
+>
+> Wat ook wel handig is als je zo voor zo'n advertentie staat, hè, in die hal, dat als je dan met de muis als je met je muis er overheen gaat, dat je dan al even een korte uitleg krijgt. Of misschien ook alleen over dat bordje of zo. Wat je, zeg maar, een soort samenvatting van die advertentie. Wat je zo al ziet. Waar de advertentie in kernachtige beschrijving over gaat. Dus eigenlijk wat je ook al in de overlay, zeg maar, doet als je die advertentie verder zelf bespreekt. Dus even kort, want anders moet je helemaal openklikken. Want je wil snel kunnen beoordelen. Ja, vind ik dit interessant om te lezen. Even een kleine mouse over erbij.
+
+
+**Claude** (19:04)
+
+Stereofoto en plattegrond gaan eraf, het kaartje bij de muis komt erbij. Ik maak eerst het Commons-voorstel af en bekijk de versiering op de foto van dichtbij.
+
+
+### Prompt 99 (19:04)
+
+> *[afbeelding]*
+>
+> woordjes. Die vind ik ook niet helemaal in 1876 stijl, zeg maar. Dan mag wat historisch correcter, zeg maar. Dat moet meer aansluiten bij de stijl, de vormgeving van pak een beetje 1876. Dus hoe dat in het Paleis van Volksgeleid ongeveer uitgevoerd zou kunnen hebben. Dat waren misschien, ik vind de grootte van de bordjes wel goed, alleen de rand of zo en misschien een beetje, ja, licht vergeeld of zo, ik weet het niet. Iets ouder. En misschien ook met een soort sier elementje eromheen, een krulletje of zo.
+
+
+**Claude** (19:05)
+
+Zo zie ik het goed: boven het gordijn een boog met ronde rozetten, daarnaast een lijst met blad- en eierlijstwerk. Ik leg het fotobeeld van het 3D-model ernaast.
+
+
+**Claude** (19:05)
+
+De bestaande lijsten zitten al op de goede plek; wat mist is het reliëf en alles daarboven. Ik reken uit de foto terug waar de tweede lijst en de boog met rozetten in de ruimte zitten.
+
+
+**Claude** (19:09)
+
+Het formulier en de proefupload werken. De ridders staan nu duidelijk beter op hun voeten. Ik zet dit model op de site en draai alle controles.
+
+
+### Prompt 100 (19:10)
+
+> *[afbeelding]*
+>
+> Deze advertentie die is van begin 1876, terwijl andere advertenties uit 1875 al zijn. Dus ik wil toch dat deze in chronologische volgorde komt te staan. Die moet gewoon netjes tussen alle andere advertenties. Dus dat die advertenties van 1875 toch eerst gaan.
+
+
+**Claude** (19:11)
+
+De advertentie gaat op zijn plek in de tijd. Rechts komen dan de zes berichten uit 1875, en achterin begint 1876 met deze advertentie, een maat breder dan de rest.
+
+
+**Claude** (19:12)
+
+Dat is alleen mijn test: die klik valt nu precies op een lijst, en opent dus terecht de vergroting. Ik pas de testen aan en kijk opnieuw.
+
+
+**Claude** (19:14)
+
+De rij klopt nu: rechts 9 november tot 31 december 1875, achterin vanaf 5 januari 1876. Nu de rest van de controles, met het nieuwe model erin.
+
+
+### Prompt 101 (19:16)
+
+> *[afbeelding]*
+>
+> Het is wel mooi om de bordjes wel gecentreerd onder de lijsten te hangen. Dus in het midden van de lijst. De verticale afstand tussen lijst en bordje is wel mooi. Alleen het bordje moet dus wel gecentreerd zijn op het midden van de lijst.
+
+
+**Claude** (19:20)
+
+Het nieuwe model klopt, ook uit elkaar. Nu vastleggen en online zetten.

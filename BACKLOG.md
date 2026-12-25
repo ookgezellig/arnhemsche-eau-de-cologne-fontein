@@ -17,6 +17,7 @@ Building binnenloopt.
   Het zijn twee opnamen naast elkaar. Daaruit is in principe diepte te berekenen.
 - **Plattegrond:** [Plattegrond-NLAfdeling.pdf](bronnen/media/PlattegrondPhiladelphia1876/Plattegrond-NLAfdeling.pdf), met schaalbalk en een lijst van alle inzenders. De fontein is nummer 120.
 - **Nodig van Olaf:** zijn andere foto's, teksten en verslagen over het paviljoen. Die deelt hij als we hieraan beginnen.
+- **Aan de muur:** de stereofoto en de plattegrond horen bij deze reconstructie en hangen daarom niet in de zaal met de fontein.
 - **Vooraf uitzoeken:** hoogten en kleuren, want die staan niet op de plattegrond.
 
 ## 3. De andere voorwerpen in het paviljoen
@@ -52,3 +53,19 @@ Idee van Olaf Janssen, 25 december 2026. Een digitaal ontwerp, niet bedoeld om u
 - Een digitale mock-up van de doos, met het aantal onderdelen en zakken. Er moet duidelijk op staan dat
   het geen officieel LEGO-product is.
 - Uitrekenen wat een versie op ware grootte zou vragen: aantal stenen, gewicht en kosten.
+
+## 7. Krantenberichten op Wikimedia Commons
+
+Voorbereid op 25 december 2026, nog niet geüpload. Eerst controleert Olaf Janssen alles met de hand.
+
+- **Controleren:** open [commons/controle.html](commons/controle.html) in de browser. Per bericht staan daar de
+  uitsnede, de link, de pagina, de plek op de pagina, de captions en de overgetypte tekst.
+- **Bestanden:** de zestien uitsneden staan in [commons/bestanden/](commons/bestanden), op de resolutie van de scan.
+  De gegevens staan in [commons/voorstel.json](commons/voorstel.json).
+- **Voorbeeld:** opgezet zoals de [aankondiging van 4 februari 1878](https://commons.wikimedia.org/wiki/File:Aankondiging_bezichtiging_reukwaterfontein_van_Cuypers_in_het_Nutsgebouw_in_Arnhem,_Arnhemsche_courant_04-02-1878.jpg).
+  In dat bestand staat bij de datum 1878-04-02; dat moet 1878-02-04 zijn.
+- **Categorie:** `Arnhemse Eau de Cologne fontein`, plus de categorie van de krant als die bestaat.
+- **Licentie:** voorstel is `PD-old-assumed-expired`, omdat de schrijvers onbekend zijn en de berichten ouder dan 120 jaar.
+  Het voorbeeld gebruikt `PD-old-70-1923`.
+- **Uploaden:** `python scripts/commons/upload.py commons-akkoord.json` is een proef. Met `--echt` wordt er geüpload,
+  na inloggen door Olaf.

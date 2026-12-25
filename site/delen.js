@@ -31,6 +31,7 @@ export function schuif(naam, [x, y, z]) {
   // het watersysteem: voorraad en toevoer schuiven mee met de zuil, de afvoer met de kommen, het vat blijft bij het voetstuk
   if (is(/^toevoer/)) return zuil(308);
   if (is(/^vuldop/)) return zuil(428);
+  if (is(/^afvoer_.._schuin/)) { const k = HOEK[naam.slice(7, 9)]; return [k[0] * 90, k[1] * 90, 150] }
   if (is(/^afvoer/) && h) return [h[0] * 120, h[1] * 120, 230];
   if (is(/^(afvoer|opvangvat|aftapkraan)/)) return [0, 0, 118];
   if (is(/^trommel/)) return zuil(172);
