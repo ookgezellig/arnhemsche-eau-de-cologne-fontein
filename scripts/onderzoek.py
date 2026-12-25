@@ -31,31 +31,39 @@ def meetpunten():
     V.im.save(ON+'/01-foto-1-met-meetpunten.jpg',quality=90)
 def plattegrond():
     M=scene(ZON);k=1.9;v=ortho_view(0,(-160,160,-160,160),k,top=True);b=lijn(run(M,[v])[0],v,kleuren=[m['kleur'] for m in M],tint=.45)
-    V=Vel(1820,1960,'Plattegrond met het standpunt van de fotograaf','Bovenaanzicht, 1:12. De camera is berekend uit foto 1. Ware maten zijn schattingen.');X,Y=700,190;V.put(b,X,Y);q=lambda x,y:(X+(x+160)*k,Y+(160-y)*k);D=V.d;BL=(40,110,220)
+    V=Vel(1820,1960,'Plattegrond met het standpunt van de fotograaf','Bovenaanzicht, circa 1:12,8. De camera is berekend uit foto 1. Ware maten zijn schattingen.');X,Y=700,190;V.put(b,X,Y);q=lambda x,y:(X+(x+160)*k,Y+(160-y)*k);D=V.d;BL=(40,110,220)
     cx,cy=q(o[0],o[1])
     for P,t in(((-75,75),'kom linksachter'),((-75,-75),'kom linksvoor'),((75,-75),'kom rechtsvoor'),((66,75),'middenzuil')):
         D.line((cx,cy,*q(*P)),fill=DIM,width=2);a=q(*P);D.ellipse((a[0]-7,a[1]-7,a[0]+7,a[1]+7),fill=DIM)
     for P in((-75,75),(-75,-75),(75,-75),(75,75)):pass
     D.polygon([q(-75,75),q(-75,-75),q(75,-75),q(75,75)],outline=BL,width=3);a=q(0,0);D.line((cx,cy,*a),fill=BL,width=2);D.ellipse((a[0]-9,a[1]-9,a[0]+9,a[1]+9),outline=BL,width=4);D.text((a[0]+16,a[1]+4),'midden',font=F(22,1),fill=BL,anchor='lm')
-    D.polygon([(cx-16,cy+18),(cx+16,cy+18),(cx,cy-14)],fill=INK);dd=np.hypot(o[0],o[1]);print('camera',o,'afstand tot midden',dd,'mm =',dd*.012,'m; hoogte',o[2]*.012,'m; hoek',np.degrees(np.arctan2(-o[0],-o[1])))
-    for i,l in enumerate(['Camera',f'{nl(dd*.012,1)} m van het midden',f'lens circa {nl(o[2]*.012,1)} m hoog',f'{nl(np.degrees(np.arctan2(-o[0],-o[1])))} graden links van recht vooruit']):D.text((cx+40,cy-24+i*30),l,font=F(23,1 if i==0 else 0),fill=INK,anchor='lm')
+    D.polygon([(cx-16,cy+18),(cx+16,cy+18),(cx,cy-14)],fill=INK);dd=np.hypot(o[0],o[1]);print('camera',o,'afstand tot midden',dd,'mm =',dd*.0128,'m; hoogte',o[2]*.0128,'m; hoek',np.degrees(np.arctan2(-o[0],-o[1])))
+    for i,l in enumerate(['Camera',f'{nl(dd*.0128,1)} m van het midden',f'lens circa {nl(o[2]*.0128,1)} m hoog',f'{nl(np.degrees(np.arctan2(-o[0],-o[1])))} graden links van recht vooruit']):D.text((cx+40,cy-24+i*30),l,font=F(23,1 if i==0 else 0),fill=INK,anchor='lm')
     T=['Rood: gemeten zichtlijnen.','Blauw: vierkant door de drie kommen, met het midden.','','De zuil staat op een zichtlijn rechts van het midden. Hoe diep','zij op die lijn staat, is vanaf een enkel standpunt niet te','meten. Een berekening die de grootte van de schalen meeweegt','zet haar op 66 mm rechts en 81 mm achter het midden;','het model gebruikt 66 en 75 mm. Een zuil precies in het midden,','met een vierde kom rechtsachter, past even goed op de assen.','Van die vierde kom is op de foto niets te zien (beeld 04).']
     for i,l in enumerate(T):D.text((1090,960+i*36),l,font=F(23),fill=INK)
     V.im.save(ON+'/02-plattegrond-met-standpunt.png')
+FOTO3=os.path.join(MED,'CUBAFotosFontein',[f for f in os.listdir(MED+'/CUBAFotosFontein') if f.startswith('Etalage')][0])
+SOORTEN=[   # naam, uitsnede uit foto 3, onderdelen, midden van het beeld (mm naast de zuil, hoogte), halve breedte in mm
+ ('1  Licht, met een schild op het etiket (etage)',(2230,2612,2352,2720),('ring_a','etage'),(9,124.5),10),
+ ('1  Dezelfde soort, groter (toonbank)',(2182,2764,2304,2908),('blad_rv',),(6,93.9),13.2),
+ ('2  Vatvormig, donker glas, zonder etiket',(1342,2634,1472,2732),('ring_b','etage'),(-141,123.8),9.5),
+ ('3  Vierkant, met een geplooide kap',(1366,2518,1496,2616),('ring_b','etage'),(-141,148),9.5),
+ ('4  Rechthoekig, met een hoog etiket',(1342,2794,1476,2940),('blad_lv',),(-153,92.4),10.5),
+ ('5  Kegelvormig, met een ovaal in het glas',(1940,2806,2110,2920),('blad_lv',),(-88,92),9.5)]
+ETIKET=((2418,2868,2452,2902),(2528,2868,2562,2902))   # uitsneden uit foto 3, rechts op de toonbank
 def flessen():
-    S_=[('A','hoog, rond, slank toelopend',(524,622,662,672),(60,-75)),('B','slank glas, licht etiket, stop',(316,625,456,683),(-75,-75)),('C','vierkant glas, breed etiket',(340,688,462,728),(-85,-118)),('D','buikig flesje op een voetje',(470,686,556,718),(-6,-118))]
-    M=scene(ZON);w=640;V=Vel(2060,1960,'Vier soorten flessen: foto, lijntekening en model','Dezelfde uitsnede uit foto 1, de lijntekening en het 3D-model vanaf het berekende standpunt.');y=200
-    for i,t in enumerate(('Foto 1','Lijntekening','Model')):V.d.text((60+i*(w+20)+w/2,176),t,font=F(26,1),fill=INK,anchor='mm')
-    vs=[cam(c,2*w/(c[2]-c[0])) for *_,c,_ in S_]
-    for (l,t,c,_),v in zip(S_,vs):
-        h=round(w*(c[3]-c[1])/(c[2]-c[0]));f=ImageOps.autocontrast(FOTO.crop(c).resize((w,h),3).convert('L'),1).convert('RGB')
-        for i,b in enumerate((f,uit_prent(c,w,h),kleurbeeld(M,v,ss=2,bg=(70,55,48)).resize((w,h)))):V.put(b,60+i*(w+20),y)
-        V.d.text((60,y+h+22),f'{l}   {t}',font=F(25,1),fill=INK,anchor='lm');y+=h+58
-    k=1.55;v=ortho_view(0,(-155,155,-155,155),k,top=True);b=lijn(run(M,[v])[0],v,kleuren=[m['kleur'] for m in M],tint=.35);V.put(b,60,y);q=lambda x,z:(60+(x+155)*k,y+(155-z)*k)
-    for l,P in(('A',(75,-75)),('A',(-75,75)),('A',(80,-112)),('B',(-75,-75)),('C',(-95,-112)),('C',(-112,-40)),('D',(0,-112))):
-        a=q(*P);V.d.ellipse((a[0]-17,a[1]-17,a[0]+17,a[1]+17),fill=DIM);V.d.text(a,l,font=F(23,1),fill=PAP,anchor='mm')
-    for i,l in enumerate(['Plaats in de fontein, gezien van boven (voorkant onder).','','A en C zijn op de foto zelf te onderscheiden.','B: op de foto donker glas met een licht vlak; de vorm komt uit de lijntekening.','D: op de foto alleen kleine glanzende flesjes; de vorm komt uit de lijntekening.','De lijntekening is waarschijnlijk naar deze foto gemaakt en is dus geen','onafhankelijk bewijs. Zonder letter: ingevuld, want niet zichtbaar.']):V.d.text((610,y+60+i*38),l,font=F(23,1 if i==0 else 0),fill=INK)
-    V.im=V.im.crop((0,0,V.W,min(V.H,int(y+310*k+50))));V.im.save(ON+'/03-vier-soorten-flessen.jpg',quality=90);print('hoogte vel',y+310*k)
+    f3=ImageOps.exif_transpose(Image.open(FOTO3)).convert('L');h=460;w=1130;V=Vel(2*w+140,3*(h+80)+300,'Zes soorten flessen: foto en model','Links steeds een uitsnede uit foto 3, rechts dezelfde soort in het model. Soort 6, het sierglas, is te vaag om naast elkaar te zetten.')
+    for i,(t,c,wat,(cx,cz),b) in enumerate(SOORTEN):
+        x,y=60+(i%2)*(w+20),170+(i//2)*(h+80);a=ImageOps.autocontrast(f3.crop(c),1).convert('RGB');a=a.resize((round(a.width*h/a.height),h),3)
+        v=dict(W=2*h,H=2*h,o=[66,75-1110,163],r=[1,0,0],u=[0,0,1],f=[0,1,0],k=h/b*1110,cx=h-cx*h/b,cy=h+(cz-163)*h/b,persp=True,clip=None)
+        V.put(a,x,y);V.put(kleurbeeld(scene(lambda n:n.startswith(wat)),v,ss=1,bg=(60,48,42)).resize((h,h),1),x+a.width+8,y);V.d.text((x,y+h+22),t,font=F(24,1),fill=INK,anchor='lm')
+    V.noot(['Alle kleuren zijn ingevuld, net als de vorm van het figuurtje op etiket 4. Letters of tekens zijn op geen enkel etiket te lezen.']);V.im.save(ON+'/03-zes-soorten-flessen.jpg',quality=90)
+def etiket():
+    """Het handelsmerk naast het etiket van een lichte fles op de toonbank, van voren en van opzij"""
+    f3=ImageOps.exif_transpose(Image.open(FOTO3)).convert('L');m=Image.open(MED+'/Handelmerk_Arnhemsche_Eau_de_Colognefabriek_1876.jpg').convert('RGB');s=600;V=Vel(3*s+180,960,'Is het etiket het handelsmerk?','Het handelsmerk uit de Arnhemsche Courant van 1 maart 1876, en twee keer het etiket op foto 3.')
+    for i,(b,t) in enumerate(((m,'Handelsmerk: twee schilden, helm, letters'),(f3.crop(ETIKET[0]),'Foto 3, etiket van voren: een schild, een lint'),(f3.crop(ETIKET[1]),'Foto 3, etiket van opzij'))):
+        b=ImageOps.autocontrast(ImageOps.fit(b.convert('L'),(s,s),3),1).convert('RGB');V.put(b,60+i*(s+30),170);V.d.text((60+i*(s+30),170+s+26),t,font=F(24,1),fill=INK,anchor='lm')
+    V.noot(['Het soort versiering lijkt op elkaar, de indeling niet. Dat het etiket het handelsmerk toont, is niet bewezen.']);V.im.save(ON+'/08-etiket-en-handelsmerk.jpg',quality=90)
 def vierde():
     import copy
     M=scene(ZON);kol=('trommel','ridder','schacht','schaal','wapen','reservoir','deksel','leeuwenkop','drakenkop','maagd');B=[]
@@ -88,10 +96,10 @@ def naast():
 def renders():
     M=scene(lambda n:not n.startswith('nop'));N=scene(ZON)
     for nm,az,m in(('voorkant-schuin',-24,M),('achterkant-schuin',150,N),('linkerkant',-90,N),('rechterkant',62,N)):
-        v=ortho_view(az,(-235,235,-20,470),3,el=14);v['cy']+=60;kleurbeeld(m,v).save(f'{RE}/{nm}.jpg',quality=92)
+        v=ortho_view(az,(-235,235,-85,455),3,el=14);kleurbeeld(m,v).save(f'{RE}/{nm}.jpg',quality=92)
     D={'ridders':(lambda n:n.startswith(('ridder','schacht','schaal','trommel')),-32,(-64,64,118,238)),'maagd':(lambda n:n.startswith(('maagd','deksel')),-20,(-34,34,342,448)),'wapen-nederland':(lambda n:n.startswith(('wapen_nl','wapenkern')),-45,(-34,34,228,292)),'wapen-keulen':(lambda n:n.startswith(('wapen_keulen','wapenkern')),195,(-34,34,228,292)),'wapen-verenigde-staten':(lambda n:n.startswith(('wapen_vs','wapenkern')),75,(-34,34,228,292)),'dame':(lambda n:n=='dame',-20,(-32,32,-3,136)),'flessen-linksvoor':(ZON,-35,(-70,70,82,190)),'flessen-rechtsvoor':(ZON,25,(-60,80,82,190))}
     for nm,(q,az,b) in D.items():
         L=scene(q);f,r,u=blik(az,8);A=np.array([0,0]);mid={'dame':(-178,-80),'flessen-linksvoor':(-75,-85),'flessen-rechtsvoor':(75,-85)}.get(nm,(66,75));d=r[0]*mid[0]+r[1]*mid[1];zc=(b[2]+b[3])/2;h=np.array([*mid,zc])@u-zc
         kleurbeeld(L,ortho_view(az,(b[0]+d,b[1]+d,b[2]+h,b[3]+h),900/(b[1]-b[0]),el=8)).save(f'{RE}/{nm}.jpg',quality=92)
 if __name__=='__main__':
-    for f in sys.argv[1:] or('meetpunten','plattegrond','flessen','vierde','prent','hoek','naast','renders'):globals()[f]()
+    for f in sys.argv[1:] or('meetpunten','plattegrond','flessen','etiket','vierde','prent','hoek','naast','renders'):globals()[f]()

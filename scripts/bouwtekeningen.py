@@ -3,10 +3,12 @@ from teken import *
 import collections
 from exporteren import groepen,lees,KLEURNAAM
 UIT=os.path.join(HOOFD,'beelden','bouwtekeningen')
-def m2(x):return f'{nl(x)} mm\n{nl(x*12/1000,2)} m'
+SCHAAL=12.8   # circa: 270 mm voor de 3,46 m van de plattegrond uit 1876
+PLAAT=(-140,130,-146.6,123.4)
+def m2(x):return f'{nl(x)} mm\n{nl(x*SCHAAL/1000,2)} m'
 ZON=lambda n:n!='dame'
 def aanzicht():
-    M=scene(ZON);k=2.05;V=Vel(2300,2080,'Aanzichten met maten','Arnhemsche Eau de Cologne-fontein, schaal 1:12. Vet: maat van het model in mm. Dun: ware grootte in m, geschat.')
+    M=scene(ZON);k=2.05;V=Vel(2300,2080,'Aanzichten met maten','Arnhemsche Eau de Cologne-fontein, schaal circa 1:12,8. Vet: maat van het model in mm. Dun: ware grootte in m, geschat.')
     box=(-160,160,-6,452);vs=[ortho_view(0,box,k),ortho_view(-90,box,k),ortho_view(0,(-160,160,-160,160),k,top=True)];R=run(M,vs);kl=[m['kleur'] for m in M]
     B=[lijn(r,v,kleuren=kl,tint=.45) for r,v in zip(R,vs)];y0=190
     X=[250,1090];Z=lambda z:y0+(box[3]-z)*k
@@ -16,16 +18,16 @@ def aanzicht():
         V.ver(Z(z1),Z(z0),190,m2(z1-z0),x0=X[0]+20)
     V.ver(Z(444),Z(0),1050-20,m2(444),x0=c(100,0)+20)
     for z,t in((94,'toonbank'),(120,'leeuwtjes en reling'),(182,'rand kom'),(233,'leeuwenschaal'),(309,'rand reservoir'),(347,'plateau maagd'),(444,'top')):
-        x=1090+320*k+20;V.d.line((c(150,1)-10,Z(z),x+8,Z(z)),fill=DIM);V.d.text((x+14,Z(z)),f'{z} mm  ·  {nl(z*.012,2)} m   {t}',font=F(21),fill=DIM,anchor='lm')
-    V.hor(c(-150,0),c(150,0),Z(0)+44,m2(300),Z(0));V.hor(c(-123,1),c(123,1),Z(0)+44,m2(246)+' (kast)',Z(0))
+        x=1090+320*k+20;V.d.line((c(-PLAAT[2],1)+6,Z(z),x+8,Z(z)),fill=DIM);V.d.text((x+14,Z(z)),f'{z} mm  ·  {nl(z*SCHAAL/1000,2)} m   {t}',font=F(21),fill=DIM,anchor='lm')
+    V.hor(c(PLAAT[0],0),c(PLAAT[1],0),Z(0)+44,m2(270),Z(0));V.hor(c(-123,1),c(123,1),Z(0)+44,m2(246)+' (kast)',Z(0))
     V.lab(X[0]+328,Z(0)+130,'Voorzijde');V.lab(X[1]+328,Z(0)+130,'Linkerzijde','gezien van links; de zuil staat rechtsachter')
     yb=1330;V.put(B[2].resize((560,560),Image.LANCZOS),330,yb);q=560/320
     P=lambda x,y:(330+(x+160)*q,yb+(160-y)*q)
     for (x,y) in((-75,-75),(75,-75),(-75,75),(66,75)):
         a,b=P(x,y);V.d.line((a-12,b,a+12,b),fill=DIM,width=2);V.d.line((a,b-12,a,b+12),fill=DIM,width=2)
-    V.hor(P(-75,0)[0],P(75,0)[0],yb+585,'150 mm  ·  1,80 m',P(0,-75)[1]);V.ver(P(0,75)[1],P(0,-75)[1],290,m2(150),x0=P(-75,0)[0])
+    V.hor(P(-75,0)[0],P(75,0)[0],yb+585,'150 mm  ·  1,92 m',P(0,-75)[1]);V.ver(P(0,75)[1],P(0,-75)[1],290,m2(150),x0=P(-75,0)[0])
     V.lab(610,yb+680,'Bovenaanzicht','voorkant onder')
-    T=['Drie kommen staan op de hoeken van een vierkant van 150 x 150 mm (1,80 m).','De middenzuil staat rechtsachter: 66 mm naar rechts en 75 mm naar achteren','vanaf het midden (0,79 en 0,90 m). Berekend uit foto 1 en 2; zie BEVINDINGEN.md.','','Buitenmaat voetplaat: 300 x 300 mm (3,60 x 3,60 m); diagonaal 424 mm (5,09 m).','Zuiltjes met leeuwen: 16 stuks, vier per zijde. Reling: messing staaf van 2 mm.','','Ware maten zijn schattingen: ze gaan uit van een vrouw van 1,60 m op de','presentatietekening. Alleen de verhoudingen zijn op de foto gemeten.','De achterzijde en de rechterzijde staan op geen enkele foto.']
+    T=['Drie kommen staan op de hoeken van een vierkant van 150 x 150 mm (1,92 m).','De middenzuil staat rechtsachter: 66 mm naar rechts en 75 mm naar achteren','vanaf het midden (0,84 en 0,96 m). De plattegrond van 1876 bevestigt de plek rechtsachter.','','Buitenmaat voetplaat: 270 x 270 mm (3,46 x 3,46 m); diagonaal 382 mm (4,89 m).','De plaat steekt links 17 mm en voor 24 mm voorbij de kast, rechts 7 mm.','Zuiltjes met leeuwen: vier voor en vier links. Reling: messing staaf van 2 mm.','','Ware maten zijn schattingen, naar de voet van circa 3,46 m op de plattegrond','van 1876. De hoogten zijn minder zeker dan de plaat.','De achterzijde en de rechterzijde van de kast zijn ingevuld.']
     for i,l in enumerate(T):V.d.text((1010,yb+60+i*36),l,font=F(23),fill=INK)
     V.im.save(UIT+'/01-aanzichten-met-maten.png')
 def doorsnede():
@@ -34,7 +36,7 @@ def doorsnede():
     for m in M:
         if any(q in m['key'] for q in('_band','_groen','_sier')):m['m'][1][3]+=.06;m['m'][0][3]+=.06
         if m['key'] in('kern','schacht'):m['m'][2][3]+=.05
-    V=Vel(2300,2130,'Doorsneden','Schaal 1:12. Gearceerd is massief of gesneden materiaal; de printer vult dat van binnen met een raster. Vet: mm model. Dun: ware grootte, geschat.')
+    V=Vel(2300,2130,'Doorsneden','Schaal circa 1:12,8. Gearceerd is massief of gesneden materiaal; de printer vult dat van binnen met een raster. Vet: mm model. Dun: ware grootte, geschat.')
     vs=[ortho_view(0,(-155,155,-4,448),k,clip=75.3),ortho_view(0,(-155,155,-4,200),k,clip=-75.3),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-60),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-200)]
     R=run(M,vs);B=[lijn(r,v,cut=True,kleuren=kl) for r,v in zip(R,vs)]
     Z=lambda z:180+(448-z)*k;X=lambda x:180+(x+155)*k
@@ -44,14 +46,14 @@ def doorsnede():
     V.hor(X(-75),X(66),Z(0)+130,m2(141),Z(0)+110)
     x1=1200;V.put(B[1],x1,300);V.lab(x1+356,300+204*k+52,'B-B: over de twee voorste kommen','vlak op 75 mm voor het midden')
     yb=1500
-    for i,(b,t,s) in enumerate(zip(B[2:],('C-C: plattegrond op 60 mm hoogte','D-D: plattegrond op 200 mm hoogte'),('de kast is hol; de kern steunt de toonbank in het midden','de vier ridders om de schacht'))):V.put(b,300+i*980,yb);V.lab(300+i*980+266,yb+533+12,t,s)
+    for i,(b,t,s) in enumerate(zip(B[2:],('C-C: plattegrond op 60 mm hoogte','D-D: plattegrond op 200 mm hoogte'),('kern in het midden; opvangvat rechtsachter (reconstructie)','de vier ridders om de schacht'))):V.put(b,300+i*980,yb);V.lab(300+i*980+266,yb+533+12,t,s)
     V.im.save(UIT+'/02-doorsneden.png')
 def uiteen():
     """Alles uit elkaar, gezien van linksvoor: daar staan de acht zuiltjes en de drie stangen."""
     import re
     W={'v':(0,-1),'r':(1,0),'a':(0,1),'l':(-1,0)};HK={'vl':(-1,-1),'vr':(1,-1),'ar':(1,1),'al':(-1,1)}
     WAPEN={'nl':(-23,-23),'keulen':(-23,23),'vs':(23,-23)};DRAAK={'1':(-30,-30),'2':(-30,0),'3':(0,-30)}
-    HOOG=(('etagevoet',160),('etage_onder',192),('ring_a_onder',220),('ring_b_onder',220),('etage_boven',256),('ring_a_boven',284),('ring_b_boven',284),('kom_',318),('trommel',160),('ridderbasis',200),('schacht',240),('ridder_',240),('schaal',300),('drakenkop',326),('wapenkern',350),('wapen_',350),('reservoir',400),('leeuwenkop',400),('deksel',445),('maagd',490))
+    HOOG=(('etagevoet',232),('etage_onder',264),('ring_a_onder',292),('ring_b_onder',292),('etage_boven',328),('ring_a_boven',356),('ring_b_boven',356),('kom_',390),('trommel',232),('ridderbasis',272),('schacht',312),('ridder_',312),('schaal',372),('drakenkop',398),('wapenkern',422),('wapen_',422),('reservoir',472),('leeuwenkop',472),('deksel',517),('maagd',562),('toevoer',398),('vuldop',560))
     def sh(n,k):
         m=re.match(r'(wand_[a-z]+|opschrift)_([vral])\d$',n);z=re.match(r'(zuil_rood|zuil_goud|leeuw|stang)_([vl])\d?$',n)
         if n.startswith('platform'):return (*[14*c for c in HK[n[-2:]]],-75)
@@ -60,16 +62,18 @@ def uiteen():
         if n=='stang_hoek':return -115,-150,75
         if z:return W[z[2]][0]*115,W[z[2]][1]*115,(60 if z[1]=='stang' else 0)
         if n.startswith('hoekstijl'):return (*[38*c for c in HK[n[-2:]]],0)
-        if k=='blad':return (*[10*c for c in HK[n[-2:]]],62)
-        if n.startswith('blad_'):return (*[10*c for c in {'lv':(-1,-1),'rv':(1,-1),'la':(-1,1),'ra':(1,1)}[n[5:7]]],108)
+        if k=='blad':return (*[10*c for c in HK[n[-2:]]],134)
+        if re.match(r'(opvangvat|aftapkraan|afvoer_.._schuin)',n):return 0,0,102
+        if n.startswith('afvoer_'):return (*[62*c for c in HK[n[-2:]]],252)
+        if n.startswith('blad_'):return (*[10*c for c in {'lv':(-1,-1),'rv':(1,-1),'la':(-1,1),'ra':(1,1)}[n[5:7]]],180)
         for a,h in HOOG:
             if n.startswith(a):
                 x,y=WAPEN[n.split('_')[1]] if a=='wapen_' else DRAAK[n[-1]] if a=='drakenkop' else (0,0);return x,y,h
         return 0,0,0
-    M=[m for m in scene(ZON,sh) if not m['key'].startswith('nopje')];k=1.75;v=ortho_view(-28,(-330,330,-190,960),k,el=22)
-    b=kleurbeeld(M,v,schaduw=False,bg=PAP);V=Vel(1700,2240,'Uit elkaar getrokken','Alle printstukken in volgorde van bouwen, van onder naar boven, gezien van linksvoor. De klikpennen (nopjes) zijn weggelaten.');V.put(b,60,150)
-    P=lambda x,y,z:(np.array([x,y,z])@np.array(v['r']),(960-np.array([x,y,z])@np.array(v['u']))*k+150)
-    L=[P(*p)[1:]+(t,) for p,t in(((66,75,885),'maagd met spons'),((66,75,775),'deksel en plateau'),((66,75,702),'reservoir'),((66,75,610),'drie wapens en drakenkoppen'),((66,75,522),'leeuwenschaal'),((66,75,420),'schacht en vier ridders'),((66,75,332),'ridderbasis'),((66,75,265),'trommel'),((75,-75,505),'drie kommen, zink van binnen'),((75,-75,420),'flessenringen op etagères'),((110,-110,212),'vier flessenbladen'),((120,-120,156),'toonbank in vier delen'),((120,-165,60),'wanden: links en voor met deurtjes,\nrechts en achter vlak'),((122,-255,60),'acht leeuwenzuiltjes:\nvier voor, vier links'),((122,-258,170),'drie messing stangen'),((130,-150,-71),'voetplaat in vier delen'))]
+    M=[m for m in scene(ZON,sh) if not m['key'].startswith('nopje')];k=1.75;v=ortho_view(-28,(-330,330,-190,1035),k,el=22)
+    b=kleurbeeld(M,v,schaduw=False,bg=PAP);V=Vel(1700,2375,'Uit elkaar getrokken','Alle printstukken in volgorde van bouwen, van onder naar boven, gezien van linksvoor. De klikpennen (nopjes) zijn weggelaten.');V.put(b,60,150)
+    P=lambda x,y,z:(np.array([x,y,z])@np.array(v['r']),(1035-np.array([x,y,z])@np.array(v['u']))*k+150)
+    L=[P(*p)[1:]+(t,) for p,t in(((66,75,957),'maagd met spons'),((77,106,886),'vuldop (reconstructie)'),((66,75,847),'deksel en plateau'),((66,75,774),'reservoir, hol'),((66,75,682),'drie wapens en drie dierenkoppen,\nwapenkern van binnen hol'),((66,40,629),'aanvoer naar de koppen\n(reconstructie)'),((66,75,594),'leeuwenschaal'),((66,75,492),'schacht en vier ridders'),((66,75,404),'ridderbasis'),((66,75,337),'trommel'),((75,-75,577),'drie kommen, zink van binnen,\nmet afvoergaatjes (reconstructie)'),((75,-75,492),'flessenringen op etag\u00e8res'),((137,-137,360),'drie afvoerbuizen (reconstructie)'),((110,-110,284),'vier flessenbladen'),((120,-120,228),'toonbank in vier delen'),((66,64,150),'opvangvat met kraan en drie schuine\nbuizen in de kast (reconstructie)'),((120,-165,60),'wanden: links en voor met panelen,\nrechts en achter vlak'),((122,-255,60),'acht leeuwenzuiltjes:\nvier voor, vier links'),((122,-258,170),'drie messing stangen'),((130,-150,-71),'voetplaat in vier delen'))]
     L.sort();y0=0
     for c,t in L:
         y=max(c,y0+44);V.d.line((1185,c,1215,c,1250,y,1285,y),fill=DIM,width=2);r=t.split('\n')
@@ -99,13 +103,13 @@ def delen():
             if '_band' in m['key'] or '_sier' in m['key'] or '_groen' in m['key']:m['m'][1][3]+=.05
         r=run(M,vs+[hol]);B=[lijn(a,v,kleuren=kl,tint=.4) for a,v in zip(r[:3],vs)]+[lijn(r[3],hol,cut=True,kleuren=kl)]
         dg=np.linalg.norm([sx,sy,sz])*.56;kk=300/dg;iso=ortho_view(-32,(-dg,dg,-dg,dg),kk,el=26);mid=[{**m,'m':[[*m['m'][0]],[*m['m'][1]],[*m['m'][2][:3],m['m'][2][3]-sz/2]]} for m in M];K=kleurbeeld(mid,iso,schaduw=False,bg=PAP)
-        T=Vel(2060,1590,f'{nr:02d}  {g.replace("_"," ")}',f'{len(ex)} keer printen  ·  kleuren: '+', '.join(dict.fromkeys(KLEURNAAM[tuple(q)] for q in kl)) if g!='stang' else '4 stuks messing staaf van 2 mm rond, niet geprint')
+        T=Vel(2060,1590,f'{nr:02d}  {g.replace("_"," ")}',f'{len(ex)} keer printen  ·  kleuren: '+', '.join(dict.fromkeys(KLEURNAAM[tuple(q)] for q in kl)) if not g.startswith('stang') else 'messing staaf van 2 mm rond, niet geprint: '+('een kort stukje op de hoek' if g=='stang_hoek' else '2 stuks'))
         def zet(b,cx,y,t):T.put(b,cx-b.width/2,y);T.lab(cx,y+b.height+(90 if t in('Voorzijde','Rechterzijde') else 30),t);return cx-b.width/2
         y=200;x=zet(B[0],430,y,'Voorzijde');e=m_*k;T.hor(x+e,x+B[0].width-e,y+B[0].height+22,m1(sx),y+B[0].height-e);T.ver(y+e,y+B[0].height-e,max(x-6,150),m1(sz),x0=x+e)
         x=zet(B[1],1130,y,'Rechterzijde');T.hor(x+e,x+B[1].width-e,y+B[1].height+22,m1(sy),y+B[1].height-e)
         y=890;x=zet(B[2],430,y,'Bovenzijde');zet(B[3],1130,y,'Doorsnede door het midden');T.put(K,1420,480);T.lab(1720,1110,'Zoals het gemonteerd zit')
-        T.noot(['Vet: mm op modelschaal 1:12. Dun: ware grootte in cm, geschat. Printbestand: 3d-modellen/printen/3mf/'+f'{g}_{len(ex)}x.3mf' if g!='stang' else 'Vet: mm op modelschaal 1:12. Zaag op maat na passen; de staaf schuift door de leeuwtjes.'])
+        T.noot(['Vet: mm op modelschaal, circa 1:12,8. Dun: ware grootte in cm, geschat. Printbestand: 3d-modellen/printen/3mf/'+f'{g}_{len(ex)}x.3mf' if not g.startswith('stang') else 'Vet: mm op modelschaal, circa 1:12,8. Zaag op maat na passen; de staaf schuift door de leeuwtjes.'])
         T.im.save(f'{UIT}/delen/{nr:02d}-{g}.png')
-def m1(x):return f'{nl(x,1)} mm\n{nl(x*1.2)} cm'
+def m1(x):return f'{nl(x,1)} mm\n{nl(x*SCHAAL/10)} cm'
 if __name__=='__main__':
     for f in sys.argv[1:] or('aanzicht','doorsnede','uiteen','delen'):globals()[f]()
