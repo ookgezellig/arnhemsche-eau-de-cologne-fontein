@@ -36,7 +36,7 @@ figcaption{font-size:1.05rem;margin-top:.6em;max-width:62ch}
 .deel .plek{margin-top:.2rem}
 .deel .plek::first-letter{text-transform:uppercase}
 .deel .bron{border-top:1px solid var(--goud);padding-top:.7rem;margin-bottom:1.3rem;font-size:1.1rem}
-.deelknoppen{position:sticky;top:-1.4rem;z-index:1;align-self:stretch;display:grid;grid-template-columns:auto 1fr auto;gap:2px;margin:-1.4rem -1.6rem 0;padding:1.4rem 1.6rem .7rem;background:var(--wit)}
+.deelknoppen{position:sticky;top:-1.4rem;z-index:1;align-self:stretch;display:grid;grid-template-columns:auto 1fr auto auto;gap:2px;margin:-1.4rem -1.6rem 0;padding:1.4rem 1.6rem .7rem;background:var(--wit)}
 .deel .deelknoppen button{padding-inline:.7em;font-size:1.05rem}
 .deel h2{margin-top:.5rem}
 .toneel canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;outline-offset:-5px}
@@ -50,6 +50,25 @@ figcaption{font-size:1.05rem;margin-top:.6em;max-width:62ch}
 .keuze{display:flex;gap:2px}
 [hidden]{display:none!important}
 .uitleg{background:rgb(42 18 15/.82);color:#f4e6cf;padding:.55em .9em;font-size:1.05rem;line-height:1.3}
+.wijzer{position:absolute;outline:3px solid #ff1f8f;box-shadow:0 0 0 5px #fff;pointer-events:none}
+.toneel [hidden]{display:none!important}
+.drie .deelknoppen #deeldicht{display:none}
+.drie .deelknoppen{grid-template-columns:1fr 1fr auto}
+.deel.dicht{display:none}
+.greep{position:relative;z-index:2;flex:none;width:12px;margin:0 -6px;cursor:col-resize;touch-action:none}
+.greep::before{content:"";position:absolute;inset:0 5px;background:var(--goud)}
+.greep::after{content:"";position:absolute;left:0;top:calc(50% - 24px);width:12px;height:48px;border-radius:6px;background:linear-gradient(90deg,transparent 4px,var(--gordijn) 4px 5px,transparent 5px 7px,var(--gordijn) 7px 8px,transparent 8px),var(--goud)}
+.greep:hover::before,.sleept .greep:focus::before{inset:0 4px}
+.greep:focus-visible{outline:3px solid #ff1f8f}
+.greep-midden{position:absolute;top:0;bottom:0;left:var(--grens)}
+.sleept{user-select:none;cursor:col-resize}.sleept .deel{pointer-events:none}
+.toneel .klap,.toneel .deur{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;cursor:pointer;min-height:44px}
+.toneel .klap:hover,.toneel .deur:hover{background:var(--goud)}
+.klap{min-width:44px;padding:0!important;display:grid;place-items:center}
+.vak .klap{box-shadow:0 0 0 1px var(--goud);position:absolute;top:12px;left:16px;z-index:1}
+.vak .klap+.klap{left:calc(var(--grens) + 16px)}
+.deur{flex:none;width:48px;display:flex;flex-direction:column;align-items:center;gap:.8rem;padding:12px 0;border-inline:1px solid var(--goud)!important}
+.deur span{writing-mode:vertical-rl}
 .laad{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#f4e6cf;pointer-events:none}
 .laad progress{width:14rem;accent-color:var(--goud)}
 .bronbeeld{display:flex;flex-wrap:wrap;gap:1rem;width:100%;margin:1rem 0 .4rem}
@@ -124,6 +143,7 @@ footer a:hover{color:var(--goud)}
  .deel{width:auto;padding:1.1rem 1.25rem 1.3rem}
  .deel h2{font-size:1.6rem}
  .deelknoppen{position:static;margin:-1.1rem -1.25rem 0;padding:1.1rem 1.25rem .5rem}
+ .deelknoppen{grid-template-columns:auto 1fr auto}
  .vak{flex:none;height:62svh;min-height:340px}
  .kop{padding:1.3rem 0 1.1rem}
  .verhaal{gap:2rem;padding-top:2rem}

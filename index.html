@@ -23,6 +23,7 @@
  <div class="podium">
  <div class="vak">
  <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Sleep of gebruik de pijltjestoetsen om te bewegen."></canvas>
+ <div class="wijzer" id="wijzer" hidden></div>
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  </div>
  <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
@@ -187,6 +188,7 @@
 <script type="module">
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
+import { panelen } from './site/panelen.js';
 // De bronnen in de carrousel openen in dezelfde vergroting
 const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent }));
 document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(bladen, n) });
@@ -196,9 +198,15 @@ let wijze = 'draaien';
 const druk = (k, a) => k.setAttribute('aria-pressed', a);
 const zicht = () => { const z = F.zicht; document.querySelectorAll('[data-stijl]').forEach(k => druk(k, k.dataset.stijl === z.stijl)); druk($('uiteen'), !!z.doel); $('gordijn').hidden = z.stijl !== 'dekkend' || !!z.doel };
 const kies = w => { wijze = w; F.wijze(w === 'foto' ? w : 'draaien'); F.schuiven(w === 'schuiven'); toneel.classList.toggle('schuiven', w === 'schuiven'); $('zoom').hidden = w === 'foto'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
-let F;
+let F, indeling;
+// het kader om het gekozen onderdeel in de hele fontein, op een breed scherm
+const plek = (gesplitst, k) => {
+  toneel.classList.toggle('gesplitst', gesplitst); $('uitleg').textContent = $('deel').hidden || wijze !== 'draaien' ? TEKST[wijze] : gesplitst ? 'Sleep in elk beeld om te draaien. Tik links op een ander onderdeel.' : k ? 'Sleep om de fontein te draaien. Tik op een ander onderdeel.' : 'Sleep om het onderdeel te draaien.';
+  const w = $('wijzer'); w.hidden = !k || k[2] * k[3] > .3; if (!k) return;
+  const r = 6, b = $('zaal').clientWidth, h = $('zaal').clientHeight; w.style.cssText = `left:${k[0] * b - r}px;top:${k[1] * h - r}px;width:${k[2] * b + 2 * r}px;height:${k[3] * h + 2 * r}px`;
+};
 const gekozen = d => {
-  const was = !$('deel').hidden; $('deel').hidden = !d; $('uitleg').textContent = d && wijze === 'draaien' ? 'Sleep om het onderdeel te draaien.' : TEKST[wijze];
+  const was = !$('deel').hidden; $('deel').hidden = !d; indeling?.();
   if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
   $('deeltitel').textContent = d.titel; $('deelplek').textContent = d.plek; $('deelplek').hidden = !d.plek; $('deeltekst').innerHTML = d.tekst; $('deelbron').textContent = d.bron;
   const lijst = d.beelden.map(b => ({ src: b.groot, scherp: b.scherp, vak: b.vak, titel: `${d.titel}. ${b.bij}`, tekst: b.herkomst }));
@@ -209,7 +217,8 @@ const gekozen = d => {
   if (!was) $('deeltitel').focus({ preventScroll: true });
 };
 try {
-  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen });
+  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek });
+  indeling = panelen(toneel, F.verdeel);
   $('laad').remove(); $('balk').hidden = false; kies('draaien');
   document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => kies(k.dataset.wijze));
   const los = () => { if (wijze === 'foto') kies('draaien') };

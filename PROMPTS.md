@@ -1882,3 +1882,69 @@ Het zink oogt nu ambachtelijker, maar iets te vlekkerig. Dat verfijn ik, en ik m
 **Claude** (16:33)
 
 Dit is precies goed: hij opent haarscherp op de ridders, met het roze kader. Alles online zetten.
+
+
+### Prompt 74 (16:35)
+
+> *[afbeelding]*
+>
+> aardig zou zijn om, als we nu een detail bekijken, even een screenshot, dat je ook links even de hele fontein ziet en dan even een kadertje of zo, of een highlight zeg maar, of een maskertje om het object wat we op dat moment aan het bekijken zijn. Dat is denk ik wel nice om dat te hebben, zodat je altijd weet waar dit object in context te zien is. En dat geeft ook veel meer houvast dan nu, als je nu op een onderdeel klikt, dan krijg je eigenlijk een nieuw scherm. En je moet nu dan ook op de knop terug naar de fontein klikken om dan weer terug te gaan. Als het kan, zou je dan ook een 3D beweegbare fontein, eigenlijk ook de hele fontein, naast dat voorwerp. Dus je krijgt dan een scherm met 3 delen, je krijgt de hele fontein die bewegen is, dan krijg je het individueel gekozen voorwerp. En daarna rechts de uitleg over het voorwerp. Ik weet niet of dat gaat passen op mobiel. Misschien moet je het alleen doen als het scherm breed genoeg is. Ja, doe het zo, maar als het scherm breed genoeg is, dus typisch in de browser, doe dan zo'n doe dan 3 delen, hè, dus de fontein van het 3D-model, het losse onderdeel wat je bekijkt, en dan de uitleg erbij met de afbeeldingen en een lightbox. En dan kan die knop terug naar de fontein kan dan weg. En als het scherm smaller wordt, dan doe dan 2 delen. Dus alleen het individuele voorwerp wat je dan in 3D kan bekijken en de uitleg rechts. En dan bovenaan de uitleg rechts komt dan wel de knop terug naar de fontein te stellen.
+
+
+**Claude** (16:35)
+
+Goed idee, dat geeft veel meer houvast. Ik splits het beeld op brede schermen: links de hele beweegbare fontein met het onderdeel uitgelicht, in het midden het losse onderdeel, rechts de uitleg.
+
+
+**Claude** (16:39)
+
+De hulptekst klopt nu. De twee `deel.py`-fouten komen doordat de test nog op knoppen klikt die nu bewust verborgen zijn. De lightboxfout ken ik nog niet, dus die draai ik apart.
+
+
+**Claude** (16:41)
+
+Op een breed scherm reageert het beeld in deze test helemaal niet meer op klikken en slepen. Dat kan een echte fout zijn, dus ik zoek het uit voordat er iets online gaat.
+
+
+### Prompt 75 (16:41)
+
+> *[afbeelding]*
+>
+> Wat hier goed aan is, die opvangkom, als ik de binnenkant bekijk, dan lijkt het een beetje gehobbeld en zing en een beetje gepatineerd, zeg maar. En als ik dan bijvoorbeeld de buitenkant bekijk, die vergulde zijde, die is dan heel glad. Het lijkt wel echt op veel kunstige plastic. Dus daar moet je nog wel aan werken. Dus dat dat ook dezelfde bolderige, licht, ambachtelijke uitstraling krijgt als de binnenkant van het opvangpak. En dat geldt natuurlijk voor alle andere onderdelen voor de fontein ook. Hè.
+
+
+**Claude** (16:42)
+
+Slepen werkt los getest wel, dus ik kijk wat er in die ene volgorde anders is. Tegelijk pak ik het goud en de verf aan.
+
+
+**Claude** (16:45)
+
+Snelheid is opgelost: 20 ms per beeld, sneller dan wat nu online staat. De maagd oogt nu echt als verguld metaal. Nu het kader strakker, een close-up van de kom vanuit jouw hoek, en alle tests.
+
+
+### Prompt 76 (16:47)
+
+> *[afbeelding]*
+>
+> Dan zou je ook, als er 2 of 3 gedeeltes zijn in dit scherm, zou het leuk zijn als je dan de grenzen tussen die secties zou kunnen verslepen. Dus dat er verticale slepers komen. En ook dat je bepaalde één of meerdere van die panes kan inklappen met zo'n inklapsymbool. Dus dat het dan dichtklapt, zeg maar. Dus stel ik wil alleen het 3D-beeldje in het midden zien en de uitleg rechts. Dat ik dan het 3D-model wat helemaal links staat, dat ik dat kan inklappen, zeg maar. Of ik wil alleen het 3D-model zien en de uitleg rechts, dat ik het middenste deel kan dichtklappen. Dat er een smalle verticale balkje komt of zo, waarin dan dat beeldje, dat middenste stuk dichtgeklapt is. Dus het zijn een soort folding panes die je dan
+
+
+**Claude** (16:47)
+
+Het goud is nu echt verguld metaal, en het kader zit strak. Nu de versleepbare en inklapbare delen. Eerst kijk ik hoe de indeling in elkaar zit.
+
+
+**Claude** (16:48)
+
+Dit werkt precies zoals je beschreef: slepen, inklappen tot een balkje en weer openen. Het inklapknopje op de lichte achtergrond krijgt nog een randje. Daarna de hele testronde, en dan online.
+
+
+### Prompt 77 (16:50)
+
+> Ik zie op die hoge resolutie foto uit de prijs van de slide. Ik zie dat die flesjes die hebben etiketten. Die zijn niet heel goed te zien hoor. Even kijken even. Ja, er is wel enig detail in die etiketten te zien, met name die flesjes rechts. Daar lijkt een soort krans op te staan of zo. Een soort middenstukje. Dit zou ik wel graag gemodelleerd hebben in het model. Het is niet helemaal accuraat natuurlijk, maar wel. Nu zijn het gewoon wikkels of zo. Er zit geen enkel detail in de huidige etikettering. Dat zou ik wel willen, ja. Omdat dat iets van herkenning in zit. En de tonvormige flesjes die we onder de opvangbank links voorzien, die zijn in het model ook nog niet accuraat genoeg. Er zit dus in het model, dat zijn nou de groene flesjes met een wit label. Ja, die zijn ook nog niet goed genoeg, zeg maar. Dus daar moet je ook nog aan werken, al kijkend naar deze hoge resolutie.
+
+
+**Claude** (16:51)
+
+De fout zat inderdaad in de test: die mat de plek terwijl de pagina nog aan het scrollen was. De kijker zelf klopt. Terwijl de laatste tests lopen, bekijk ik de flesjes op de hogeresolutiefoto.
