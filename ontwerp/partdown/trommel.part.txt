@@ -1,11 +1,14 @@
 partdown 3
-part "Middenzuil, trommel" {
+part "Middenzuil, gladde trommel" {
   material "PETG"
-  color "#a33a30"
+  color "#8f979b"
   made by print(walls: 3, infill: 15)
 
-  sketch trommel_profiel on xz { helft = polygon([[0 mm, 0 mm], [29.4 mm, 0 mm], [29.4 mm, 24 mm], [0 mm, 24 mm]]) }
+  sketch trommel_profiel on xz { helft = polygon([[0 mm, 0 mm], [37 mm, 0 mm], [37 mm, 1.4 mm], [36.2 mm, 2 mm], [36.2 mm, 22.6 mm], [36.8 mm, 23 mm], [36.8 mm, 24 mm], [0 mm, 24 mm]]) }
   trommel = revolve(trommel_profiel, axis: y)
+  // Staande naad in de zinkplaat
+  sketch naad_plan on xy(22.4 mm) { p = rect(1.4 mm, 0.5 mm, center: [7.09 mm, -35.5 mm], turn: -78.7 deg) }
+  naad = cut(naad_plan, depth: 20.2 mm)
   // Gat met klikgroef voor een nopje
   onder = hole(trommel.bottom, at: [[6.36 mm, 6.36 mm], [19.09 mm, -6.36 mm], [-6.36 mm, -6.36 mm], [6.36 mm, -19.09 mm]], d: 5.3 mm, depth: 10.5 mm)
   sketch onder_groef_vorm on trommel.bottom { ring = repeat(circle(d: 5.9 mm), at: [[6.36 mm, 6.36 mm], [19.09 mm, -6.36 mm], [-6.36 mm, -6.36 mm], [6.36 mm, -19.09 mm]]) }

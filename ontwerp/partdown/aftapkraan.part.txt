@@ -1,0 +1,22 @@
+partdown 3
+part "Aftapkraan" {
+  material "PETG"
+  color "#8f979b"
+  made by print(walls: 4, infill: 100)
+
+  // Reconstructie: hiervan is geen afbeelding of beschrijving bekend
+  // Kraantje met een plat handvat; de pen steekt in het opvangvat
+  sketch pen_vorm on xz { p = circle(d: 2.8 mm) }
+  pen = extrude(pen_vorm, 1.7 mm)
+  sketch huis_vorm on xz(1.6 mm) { p = circle(d: 4.4 mm) }
+  huis = extrude(huis_vorm, 5 mm)
+  sketch tuit_plan on xy(-3.6 mm) { p = circle(d: 2.8 mm, center: [0, -5 mm]) }
+  tuit = extrude(tuit_plan, 3.6 mm)
+  sketch steel_plan on xy { p = circle(d: 2 mm, center: [0, -4 mm]) }
+  steel = extrude(steel_plan, 4 mm)
+  sketch greep_plan on xy(3.6 mm) { p = rect(6.4 mm, 1.8 mm, center: [0, -4 mm], corner: 0.6 mm) }
+  greep = extrude(greep_plan, 1.4 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(tuit.bottom, at: [0, 0])
+}

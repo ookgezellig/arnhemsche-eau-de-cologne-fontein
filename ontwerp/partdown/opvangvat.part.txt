@@ -1,0 +1,16 @@
+partdown 3
+part "Opvangvat in de kast" {
+  material "PETG"
+  color "#8f979b"
+  made by print(walls: 3, infill: 40)
+
+  // Reconstructie: hiervan is geen afbeelding of beschrijving bekend
+  sketch vat_profiel on xz { helft = polygon([[0 mm, 0 mm], [33.4 mm, 0 mm], [34 mm, 0.6 mm], [34 mm, 14 mm], [34.8 mm, 14.8 mm], [34.8 mm, 15.4 mm], [34 mm, 16.2 mm], [34 mm, 35 mm], [34.8 mm, 35.8 mm], [34.8 mm, 36.4 mm], [34 mm, 37.2 mm], [34 mm, 49 mm], [35.2 mm, 50.2 mm], [35.2 mm, 51.6 mm], [34.8 mm, 52 mm], [32.4 mm, 52 mm], [32.4 mm, 2.4 mm], [31.6 mm, 1.6 mm], [0 mm, 1.6 mm]]) }
+  vat = revolve(vat_profiel, axis: y)
+  // Gat voor de aftapkraan, laag aan de achterkant
+  sketch kraan_vorm on xz(-30 mm) { p = circle(d: 3 mm, center: [0, 5 mm]) }
+  kraangat = cut(kraan_vorm, depth: 6 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(vat.bottom, at: [0, 0])
+}

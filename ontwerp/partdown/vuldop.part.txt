@@ -1,0 +1,17 @@
+partdown 3
+part "Vuldop in het deksel" {
+  material "PETG"
+  color "#8f979b"
+  made by print(walls: 3, infill: 60)
+
+  // Reconstructie: hiervan is geen afbeelding of beschrijving bekend
+  sketch dop_plan on xy { p = circle(d: 8 mm) }
+  dop = extrude(dop_plan, 1.6 mm)
+  sketch greep_plan on xy(1.4 mm) { p = rect(6.4 mm, 1.8 mm, corner: 0.6 mm) }
+  greep = extrude(greep_plan, 2.6 mm)
+  sketch steel_plan on xy(-5 mm) { p = circle(d: 4.5 mm) }
+  steel = extrude(steel_plan, 5.2 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(steel.bottom, at: [0, 0])
+}

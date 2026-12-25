@@ -1,7 +1,7 @@
 partdown 3
 part "Wapen van de Verenigde Staten" {
   material "PETG"
-  color "#d2a63c"
+  color "#b9923f"
   made by print(walls: 4, infill: 60, multicolor: true, piece: "wapen_vs")
 
   sketch voet_plan on xy { p = rect(52 mm, 12 mm, center: [0, -7 mm], corner: 1 mm) }

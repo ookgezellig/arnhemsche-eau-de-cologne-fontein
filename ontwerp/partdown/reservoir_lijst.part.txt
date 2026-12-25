@@ -1,0 +1,15 @@
+partdown 3
+part "Reservoir, vergulde rand met fijne parels" {
+  material "PETG"
+  color "#b9923f"
+  made by print(walls: 3, infill: 40, multicolor: true, piece: "reservoir")
+
+  sketch p on xz { q = polygon([[52.4 mm, 16.45 mm], [54.2 mm, 16.45 mm], [54.4 mm, 16.45 mm], [54.747 mm, 16.571 mm], [55.025 mm, 16.911 mm], [55.18 mm, 17.402 mm], [55.18 mm, 17.948 mm], [55.025 mm, 18.439 mm], [54.747 mm, 18.779 mm], [54.4 mm, 18.9 mm], [52.4 mm, 18.9 mm]]) }
+  ring = revolve(p, axis: y)
+  // 160 fijne parels
+  sketch kraal_vorm on xz(54 mm) { p = circle(d: 1.2 mm, center: [0, 16.9 mm]) + circle(d: 1.2 mm, center: [2.16 mm, 16.9 mm]) }
+  kraal = extrude(kraal_vorm, 1.7 mm)
+  kralen = spin(kraal, count: 80, about: z)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

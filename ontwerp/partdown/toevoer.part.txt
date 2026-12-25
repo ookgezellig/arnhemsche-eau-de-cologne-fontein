@@ -1,0 +1,20 @@
+partdown 3
+part "Aanvoer naar de drie spuitkoppen" {
+  material "PETG"
+  color "#8f979b"
+  made by print(walls: 4, infill: 60)
+
+  // Reconstructie: hiervan is geen afbeelding of beschrijving bekend
+  // Ligt verzonken in de schaal: een stam, een boog en drie goten, met een tuit die in de wapenkern steekt
+  sketch plan on xy { p = ((circle(r: 23.5 mm) - circle(r: 20.5 mm)) & polygon([[0 mm, 0 mm], [-40 mm, -40 mm], [0 mm, -60 mm], [40 mm, -40 mm]])) + rect(48.4 mm, 3 mm, center: [0.0 mm, -24.2 mm], turn: -90 deg) + rect(27.4 mm, 3 mm, center: [24.54 mm, -24.54 mm], turn: -45 deg) + rect(27.4 mm, 3 mm, center: [-24.54 mm, -24.54 mm], turn: -135 deg) + circle(r: 4 mm) }
+  goot = extrude(plan, 2.8 mm)
+  sketch tuit_plan on xy(2.6 mm) { p = circle(d: 4.6 mm) }
+  tuit = extrude(tuit_plan, 7 mm)
+  sketch geul_plan on xy(2.8 mm) { p = ((circle(r: 22.7 mm) - circle(r: 21.3 mm)) & polygon([[0 mm, 0 mm], [-40 mm, -40 mm], [0 mm, -60 mm], [40 mm, -40 mm]])) + rect(47.4 mm, 1.4 mm, center: [0.0 mm, -23.7 mm], turn: -90 deg) + rect(26.4 mm, 1.4 mm, center: [24.18 mm, -24.18 mm], turn: -45 deg) + rect(26.4 mm, 1.4 mm, center: [-24.18 mm, -24.18 mm], turn: -135 deg) }
+  geul = cut(geul_plan, depth: 1.5 mm)
+  sketch gat_plan on xy(9.6 mm) { p = circle(d: 2.4 mm) }
+  gat = cut(gat_plan, depth: 8.3 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(goot.bottom, at: [0, 0])
+}

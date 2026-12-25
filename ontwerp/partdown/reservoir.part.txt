@@ -1,15 +1,19 @@
 partdown 3
-part "Reservoir" {
+part "Reservoir, hol" {
   material "PETG"
-  color "#d2a63c"
+  color "#8f979b"
   made by print(walls: 3, infill: 15, multicolor: true, piece: "reservoir")
 
-  sketch reservoir_profiel on xz { helft = polygon([[0 mm, 0 mm], [22 mm, 0 mm], [26 mm, 0.5 mm], [33.6 mm, 2.9 mm], [39 mm, 5.8 mm], [45 mm, 9.2 mm], [50 mm, 12.4 mm], [53.4 mm, 15.2 mm], [55 mm, 16.8 mm], [55.4 mm, 17.6 mm], [55 mm, 18.4 mm], [54.2 mm, 18.8 mm], [50.4 mm, 22 mm], [50.4 mm, 25 mm], [0 mm, 25 mm]]) }
+  sketch reservoir_profiel on xz { helft = polygon([[0 mm, 0 mm], [22 mm, 0 mm], [26 mm, 0.5 mm], [33.6 mm, 2.9 mm], [39 mm, 5.45 mm], [46.8 mm, 8.5 mm], [46.321 mm, 9.378 mm], [48.459 mm, 10.541 mm], [50.336 mm, 11.947 mm], [51.811 mm, 13.514 mm], [52.922 mm, 15.279 mm], [53.4 mm, 16.2 mm], [52.35 mm, 16.4 mm], [52.35 mm, 18.9 mm], [50.4 mm, 18.9 mm], [50.4 mm, 25 mm], [0 mm, 25 mm]]) }
   reservoir = revolve(reservoir_profiel, axis: y)
-  // Kraalrand onder de groef
-  sketch kraal_vorm on xz(54 mm) { p = circle(d: 1.8 mm, center: [0, 17.6 mm]) }
-  kraal = extrude(kraal_vorm, 2 mm)
-  kralen = spin(kraal, count: 88, about: z)
+  // De ruimte voor het water is open aan de bovenkant; het deksel sluit haar af. Het midden blijft vol voor de klikpennen
+  sketch holte_vorm on xz { p = polygon([[15.6 mm, 3.4 mm], [33 mm, 6.2 mm], [47.8 mm, 19.5 mm], [47.8 mm, 25.1 mm], [15.6 mm, 25.1 mm]]) }
+  holte = cut(holte_vorm, axis: y)
+  // Vier geulen naar de buis in het midden, die in de wapenkern uitkomt
+  sketch geul_plan on xy(7.2 mm) { p = rect(36 mm, 3 mm) + rect(3 mm, 36 mm) }
+  geulen = cut(geul_plan, depth: 3.9 mm)
+  sketch buis_plan on xy(7.2 mm) { p = circle(d: 6 mm) }
+  buis = cut(buis_plan, depth: 7.3 mm)
   // Gat met klikgroef voor een nopje
   onder = hole(reservoir.bottom, at: [[8 mm, -8 mm], [-8 mm, 8 mm]], d: 5.3 mm, depth: 10.5 mm)
   sketch onder_groef_vorm on reservoir.bottom { ring = repeat(circle(d: 5.9 mm), at: [[8 mm, -8 mm], [-8 mm, 8 mm]]) }

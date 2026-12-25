@@ -1,0 +1,11 @@
+partdown 3
+part "Leeuwenschaal, dubbele vergulde rand" {
+  material "PETG"
+  color "#b9923f"
+  made by print(walls: 3, infill: 40, multicolor: true, piece: "schaal")
+
+  sketch p on xz { q = polygon([[55.4 mm, 19.2 mm], [57.1 mm, 19.2 mm], [57.629 mm, 19.391 mm], [57.956 mm, 19.891 mm], [57.956 mm, 20.509 mm], [57.629 mm, 21.009 mm], [57.1 mm, 21.2 mm], [58.3 mm, 21.388 mm], [58.739 mm, 21.9 mm], [58.9 mm, 22.6 mm], [58.739 mm, 23.3 mm], [58.3 mm, 23.812 mm], [57.7 mm, 24.0 mm], [55.4 mm, 24 mm]]) }
+  ring = revolve(p, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

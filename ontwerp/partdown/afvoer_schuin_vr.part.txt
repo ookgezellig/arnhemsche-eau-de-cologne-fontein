@@ -1,0 +1,20 @@
+partdown 3
+part "Schuine buis van de kom rechtsvoor" {
+  material "PETG"
+  color "#8f979b"
+  made by print(walls: 3, infill: 60)
+
+  // Reconstructie: hiervan is geen afbeelding of beschrijving bekend
+  // Massief: een lange kromme holte is niet goed te printen. De beker vangt de afvoerbuis op
+  figuur = sculpt([
+    limb([[0 mm, 0 mm, 71.5 mm], [0 mm, 45 mm, 69 mm], [-1 mm, 95 mm, 65.8 mm], [-2 mm, 113 mm, 64.4 mm]], d: [4.6 mm, 4.6 mm, 4.6 mm, 4.6 mm], blend: 0.6 mm),
+    limb([[-2 mm, 113 mm, 64.4 mm], [-2.78 mm, 115.9 mm, 63.8 mm], [-3.2 mm, 117.44 mm, 58.4 mm]], d: [4.6 mm, 4.6 mm, 4.4 mm], blend: 0.6 mm)
+  ], blend: 0.6 mm, detail: 0.4 mm)
+  sketch beker_plan on xy(69 mm) { p = circle(d: 9 mm) }
+  beker = extrude(beker_plan, 9 mm)
+  sketch beker_gat on xy(78 mm) { p = circle(d: 5.6 mm) }
+  bekerholte = cut(beker_gat, depth: 6 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(beker.top, at: [0, 0])
+}

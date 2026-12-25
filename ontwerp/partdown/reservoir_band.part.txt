@@ -1,10 +1,10 @@
 partdown 3
-part "Reservoir, groene band" {
+part "Reservoir, donkere groef" {
   material "PETG"
   color "#2f5d4c"
   made by print(walls: 3, infill: 30, multicolor: true, piece: "reservoir")
 
-  sketch p on xz { q = polygon([[50.4 mm, 22 mm], [51.2 mm, 21.33 mm], [51.2 mm, 24.9 mm], [50.4 mm, 24.9 mm]]) }
+  sketch p on xz { q = polygon([[50.4 mm, 18.9 mm], [51.2 mm, 18.9 mm], [51.2 mm, 24.9 mm], [50.4 mm, 24.9 mm]]) }
   ring = revolve(p, axis: y)
   // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
   frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

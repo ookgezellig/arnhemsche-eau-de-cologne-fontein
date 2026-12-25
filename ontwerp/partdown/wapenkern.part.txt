@@ -1,14 +1,18 @@
 partdown 3
-part "Wapenkern" {
+part "Wapenkern, hol" {
   material "PETG"
-  color "#a33a30"
+  color "#8f979b"
   made by print(walls: 3, infill: 20)
 
   sketch kern_profiel on xz { helft = polygon([[0 mm, 0 mm], [27 mm, 0 mm], [27 mm, 3 mm], [24 mm, 8 mm], [21 mm, 30 mm], [20.5 mm, 45 mm], [24 mm, 48 mm], [24 mm, 51 mm], [0 mm, 51 mm]]) }
   kern = revolve(kern_profiel, axis: y)
-  // Drie steunblokken voor de wapenschilden
-  sketch blok_plan on xy(12 mm) { b = spin(rect(25 mm, 14 mm, center: [0, -20.5 mm]), count: 3) }
-  blokken = extrude(blok_plan, 16 mm)
+  // Drie ronde steunkegels voor de wapenschilden, van voren niet te zien
+  sketch steun_vorm on xz(14 mm) { c = circle(d: 31 mm, center: [0, 20 mm]) }
+  steun = extrude(steun_vorm, 13.5 mm, draft: 35 deg)
+  steunen = spin(steun, count: 3, about: z)
+  // Holte voor het water, met schuine wanden die zonder steun te printen zijn
+  sketch holte_vorm on xz { p = polygon([[0, -0.1 mm], [2.5 mm, -0.1 mm], [2.5 mm, 12 mm], [6 mm, 12.6 mm], [13.4 mm, 16 mm], [13.4 mm, 28 mm], [3 mm, 39 mm], [3 mm, 51.1 mm], [0, 51.1 mm]]) }
+  holte = cut(holte_vorm, axis: y)
   // Liggende klikgaten voor de drie wapens
   sketch zij_vorm on xz(27.5 mm) { c = circle(d: 5.3 mm, center: [0, 20 mm]) }
   zij = cut(zij_vorm, depth: 10.5 mm)

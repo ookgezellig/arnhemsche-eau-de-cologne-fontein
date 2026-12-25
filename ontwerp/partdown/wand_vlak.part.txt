@@ -1,0 +1,31 @@
+partdown 3
+part "Wandpaneel, vlak (niet zichtbare zijde)" {
+  material "PETG"
+  color "#a33a30"
+  made by print(walls: 3, infill: 20)
+
+  param vak: count = 0 in 0..2 "Vak: 0 links, 1 midden, 2 rechts"
+  // Het middenvak is breder, zodat de zuiltjes voor de naden staan
+  let breed = [67.4 mm, 82.9 mm, 67.4 mm][vak]
+  let paneel = breed / 2 - 6 mm
+  let midden = [breed / 4 + 0.5 mm, breed * 3 / 4 - 0.5 mm]
+
+  sketch vlak on xz { p = rect(breed, 83.2 mm, center: [breed / 2, 39.1 mm]) }
+  wand = extrude(vlak, 8 mm, down: true)
+  // Twee treden plint
+  sketch plint_laag on xz { p = rect(breed, 10 mm, center: [breed / 2, 5 mm]) }
+  plint1 = extrude(plint_laag, 4 mm)
+  sketch plint_hoog on xz { p = rect(breed, 7 mm, center: [breed / 2, 13.4 mm]) }
+  plint2 = extrude(plint_hoog, 2 mm)
+  // Ondiepe panelen; hoe deze zijden eruitzagen, is niet bekend
+  sketch panelen on xz { p = repeat(rect(paneel, 48 mm), at: [[midden[0], 43 mm], [midden[1], 43 mm]]) }
+  paneelvakken = cut(panelen, depth: 1.2 mm)
+  // Halfhoutse naden: de rechterkant valt achter het volgende deel
+  sketch sponning_vorm on wand.back { p = rect(4.2 mm, 83.2 mm, center: [-2.1 mm, 39.1 mm]) }
+  sponning = cut(sponning_vorm, depth: 4.2 mm)
+  sketch lip_vorm on xz(-4.1 mm) { p = rect(4 mm + 1 mm, 83.2 mm, center: [breed + 1.5 mm, 39.1 mm]) }
+  lip = extrude(lip_vorm, 3.9 mm, down: true)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(wand.back, at: [0, 0])
+}

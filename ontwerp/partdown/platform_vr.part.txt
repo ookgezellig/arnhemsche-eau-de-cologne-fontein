@@ -1,0 +1,25 @@
+partdown 3
+part "Platform, kwart rechtsvoor" {
+  material "PETG"
+  color "#2c2c30"
+  made by print(walls: 3, infill: 15)
+
+  sketch plan on xy { p = rect(129.95 mm, 146.55 mm, center: [65.03 mm, -73.33 mm]) }
+  plaat = extrude(plan, 8 mm)
+  rand = chamfer(edges(plaat.top, plaat.front + plaat.right), 0.6 mm)
+  // Vakken waar de leeuwenzuiltjes in staan
+  sketch zuilvakken on xy(8 mm) { v = repeat(rect(7.7 mm, 7.7 mm), at: [[42 mm, -139 mm], [122 mm, -139 mm]]) }
+  zuilgaten = cut(zuilvakken, depth: 5 mm)
+  // Sleuf waar de wanden en de hoekstijl in zakken
+  sketch wandsleuf on xy(8 mm) { s = polygon([[-1 mm, -119.2 mm], [119.2 mm, -119.2 mm], [119.2 mm, 1 mm], [110.8 mm, 1 mm], [110.8 mm, -110.8 mm], [-1 mm, -110.8 mm]]) + rect(12 mm, 12 mm, center: [113.2 mm, -113.2 mm]) }
+  wandgroef = cut(wandsleuf, depth: 2.7 mm)
+  // De kernkolom houdt de vier kwarten in het midden bij elkaar
+  sketch kernvak on xy(8 mm) { k = rect(8.3 mm, 8.3 mm, center: [14 mm, -14 mm]) }
+  kerngat = cut(kernvak, depth: 5 mm)
+  // Halve vlinder-uitsparingen in de onderkant voor de koppelstukken
+  sketch vlinders on plaat.bottom { h = polygon([[90 mm, -1 mm], [90 mm, 0 mm], [94.2 mm, 0 mm], [97.2 mm, 10.2 mm], [76.8 mm, 10.2 mm], [79.8 mm, 0 mm], [84 mm, 0 mm], [84 mm, -1 mm]]) + polygon([[-1 mm, 90 mm], [0 mm, 94.2 mm], [10.2 mm, 97.2 mm], [10.2 mm, 76.8 mm], [0 mm, 79.8 mm], [-1 mm, 84 mm]]) }
+  vlindergaten = cut(vlinders, depth: 4.4 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(plaat.bottom, at: [0, 0])
+}

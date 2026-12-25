@@ -1,7 +1,7 @@
 partdown 3
 part "Wapen van Keulen" {
   material "PETG"
-  color "#d2a63c"
+  color "#b9923f"
   made by print(walls: 4, infill: 40, multicolor: true, piece: "wapen_keulen")
 
   sketch voet_plan on xy { p = rect(52 mm, 12 mm, center: [0, -7 mm], corner: 1 mm) }
@@ -19,6 +19,21 @@ part "Wapen van Keulen" {
   ], blend: 1 mm, detail: 0.5 mm)
   sketch kronen_plan on xz(11.5 mm) { k = repeat(polygon([[-2.79 mm, -3.44 mm], [2.79 mm, -3.44 mm], [2.91 mm, -1.42 mm], [3.2 mm, 1.54 mm], [2.67 mm, 1.07 mm], [2.55 mm, 0.12 mm], [1.84 mm, 0.24 mm], [1.84 mm, -0.36 mm], [2.37 mm, -0.59 mm], [2.02 mm, -1.54 mm], [1.54 mm, -1.72 mm], [0.95 mm, -1.42 mm], [0.65 mm, -0.59 mm], [1.25 mm, -0.36 mm], [1.25 mm, 0.24 mm], [0.47 mm, 0.59 mm], [0.55 mm, 1.19 mm], [0.0 mm, 1.9 mm], [-0.55 mm, 1.19 mm], [-0.47 mm, 0.59 mm], [-1.25 mm, 0.24 mm], [-1.25 mm, -0.36 mm], [-0.65 mm, -0.59 mm], [-0.95 mm, -1.42 mm], [-1.54 mm, -1.72 mm], [-2.02 mm, -1.54 mm], [-2.37 mm, -0.59 mm], [-1.84 mm, -0.36 mm], [-1.84 mm, 0.24 mm], [-2.55 mm, 0.12 mm], [-2.67 mm, 1.07 mm], [-3.2 mm, 1.54 mm], [-2.91 mm, -1.42 mm]]), at: [[-8.3 mm, 34.0 mm], [0.0 mm, 34.0 mm], [8.3 mm, 34.0 mm]]) }
   kronen = extrude(kronen_plan, 1.4 mm)
+  helm = sculpt([
+    limb([[-14 mm, -9.4 mm, 42.6 mm], [14 mm, -9.4 mm, 42.6 mm]], d: [[2 mm, 3 mm, 2.8 mm], [2 mm, 3 mm, 2.8 mm]], blend: 0.2 mm),
+    limb([[0 mm, -8.6 mm, 43 mm], [0 mm, -9.4 mm, 47 mm], [0 mm, -9.2 mm, 51.4 mm], [0 mm, -9.4 mm, 54.4 mm]], d: [4.4 mm, [5 mm, 3.6 mm, 5 mm], [3.4 mm, 3 mm, 4 mm], 1.6 mm], blend: 0.5 mm),
+    limb([[-2.4 mm, -9.4 mm, 45 mm], [-3.6 mm, -10 mm, 49.6 mm], [-5.2 mm, -10 mm, 51 mm]], d: [1.8 mm, 2.2 mm, 1.2 mm], pair: true, blend: 0.3 mm),
+    limb([[3 mm, -7.6 mm, 46 mm], [8 mm, -8.4 mm, 49 mm], [13 mm, -8.8 mm, 48.6 mm], [16 mm, -8.8 mm, 45.4 mm], [14.4 mm, -9.6 mm, 43.4 mm]], d: [4 mm, 3.4 mm, 3 mm, 2.6 mm, 2 mm], blend: 0.5 mm),
+    limb([[3.4 mm, -7.4 mm, 43.6 mm], [9 mm, -8.2 mm, 43.6 mm], [14 mm, -8.4 mm, 41 mm], [18.4 mm, -8.6 mm, 40 mm], [20 mm, -9.4 mm, 43 mm]], d: [4 mm, 3.4 mm, 3 mm, 2.6 mm, 1.9 mm], blend: 0.5 mm),
+    limb([[12 mm, -7.8 mm, 42 mm], [17 mm, -8 mm, 37.4 mm], [18 mm, -8.2 mm, 32 mm], [21 mm, -8.8 mm, 30 mm]], d: [3.4 mm, 3 mm, 2.6 mm, 1.9 mm], blend: 0.5 mm),
+    limb([[16 mm, -7.4 mm, 34 mm], [16.8 mm, -7.8 mm, 28 mm], [19.4 mm, -8.4 mm, 25 mm]], d: [2.8 mm, 2.6 mm, 1.8 mm], blend: 0.5 mm),
+    limb([[6 mm, -8 mm, 47.6 mm], [7 mm, -9.4 mm, 51.4 mm], [10 mm, -9.6 mm, 52 mm]], d: [2.6 mm, 2.2 mm, 1.6 mm], blend: 0.5 mm),
+    limb([[-3 mm, -7.6 mm, 46 mm], [-8 mm, -8.4 mm, 49 mm], [-13 mm, -8.8 mm, 48.6 mm], [-16 mm, -8.8 mm, 45.4 mm], [-14.4 mm, -9.6 mm, 43.4 mm]], d: [4 mm, 3.4 mm, 3 mm, 2.6 mm, 2 mm], blend: 0.5 mm),
+    limb([[-3.4 mm, -7.4 mm, 43.6 mm], [-9 mm, -8.2 mm, 43.6 mm], [-14 mm, -8.4 mm, 41 mm], [-18.4 mm, -8.6 mm, 40 mm], [-20 mm, -9.4 mm, 43 mm]], d: [4 mm, 3.4 mm, 3 mm, 2.6 mm, 1.9 mm], blend: 0.5 mm),
+    limb([[-12 mm, -7.8 mm, 42 mm], [-17 mm, -8 mm, 37.4 mm], [-18 mm, -8.2 mm, 32 mm], [-21 mm, -8.8 mm, 30 mm]], d: [3.4 mm, 3 mm, 2.6 mm, 1.9 mm], blend: 0.5 mm),
+    limb([[-16 mm, -7.4 mm, 34 mm], [-16.8 mm, -7.8 mm, 28 mm], [-19.4 mm, -8.4 mm, 25 mm]], d: [2.8 mm, 2.6 mm, 1.8 mm], blend: 0.5 mm),
+    limb([[-6 mm, -8 mm, 47.6 mm], [-7 mm, -9.4 mm, 51.4 mm], [-10 mm, -9.6 mm, 52 mm]], d: [2.6 mm, 2.2 mm, 1.6 mm], blend: 0.5 mm)
+  ], blend: 0.5 mm, detail: 0.35 mm)
   // Liggend klikgat in de rug
   sketch klikgat_vorm on xz(10.5 mm) { c = circle(d: 5.3 mm, center: [0, 20 mm]) }
   klikgat = cut(klikgat_vorm, depth: 10.5 mm)

@@ -5,20 +5,29 @@ part "Zuiltje, rode schacht" {
   made by print(walls: 4, infill: 60, multicolor: true, piece: "zuil")
 
   // De pen onderaan staat 4,7 mm in het platform
-  sketch pen_plan on xy(-4.7 mm) { p = rect(9 mm, 9 mm) }
+  sketch pen_plan on xy(-4.7 mm) { p = rect(7.3 mm, 7.3 mm) }
   pen = extrude(pen_plan, 5 mm)
-  sketch voet1 on xy { p = rect(14 mm, 14 mm) }
-  sokkel = extrude(voet1, 7 mm)
-  sketch voet2a on xy(6.9 mm) { p = rect(14 mm, 14 mm) }
-  sketch voet2b on xy(9 mm) { p = rect(11 mm, 11 mm) }
-  helling = loft([voet2a, voet2b])
-  sketch voet3 on xy(8.9 mm) { p = rect(11 mm, 11 mm) }
-  blok = extrude(voet3, 6.1 mm)
-  sketch schacht_plan on xy(14.9 mm) { p = circle(d: 7 mm) }
-  schacht = extrude(schacht_plan, 59.2 mm)
+  // Twee blokken met afgeschuinde randen
+  sketch voet1 on xy { p = rect(11 mm, 11 mm) }
+  sokkel = extrude(voet1, 6.6 mm)
+  sketch voet2 on xy(6.5 mm) { p = rect(11 mm, 11 mm) }
+  helling = extrude(voet2, 1.5 mm, draft: 40 deg)
+  sketch voet3 on xy(7.8 mm) { p = rect(8.8 mm, 8.8 mm) }
+  blok = extrude(voet3, 5.4 mm)
+  sketch voet4 on xy(13.1 mm) { p = rect(8.8 mm, 8.8 mm) }
+  helling2 = extrude(voet4, 1.2 mm, draft: 40 deg)
+  sketch achtkant on xy(14.1 mm) { p = rect(7 mm, 7 mm) & rect(7 mm, 7 mm, turn: 45 deg) }
+  nek = extrude(achtkant, 4 mm)
+  // Kleine piramides op de hoeken
+  sketch punt_plan on xy(14.1 mm) { p = repeat(polygon([[-1 mm, -1 mm], [1 mm, -1 mm], [1 mm, 1 mm], [-1 mm, 1 mm]]), at: [[2.6 mm, 2.6 mm], [-2.6 mm, 2.6 mm], [2.6 mm, -2.6 mm], [-2.6 mm, -2.6 mm]]) }
+  punten = extrude(punt_plan, 2.6 mm, draft: 18 deg)
+  sketch schacht_plan on xy(18 mm) { p = circle(d: 7 mm) }
+  schacht = extrude(schacht_plan, 56.1 mm)
   // Groef voor de gouden spiraal
   sketch band on xz { p = rect(2 mm, 2.4 mm, center: [3.4 mm, 22 mm]) }
   spiraal = cut(band, along: helix(pitch: 6.8 mm, turns: 7.2))
+  sketch ringgroef on xz { p = rect(4 mm, 1.2 mm, center: [5 mm, 18.6 mm]) + rect(4 mm, 1 mm, center: [5 mm, 20.6 mm]) + rect(4 mm, 1 mm, center: [5 mm, 73.6 mm]) }
+  ringgroeven = cut(ringgroef, axis: y)
   // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
   frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame print_bed = place(pen.bottom, at: [0, 0])

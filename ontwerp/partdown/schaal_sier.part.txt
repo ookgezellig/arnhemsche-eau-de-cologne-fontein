@@ -1,20 +1,19 @@
 partdown 3
-part "Leeuwenschaal, driehoeken en parels" {
+part "Leeuwenschaal, knoppen op stelen" {
   material "PETG"
-  color "#d2a63c"
+  color "#efe6cf"
   made by print(walls: 3, infill: 60, multicolor: true, piece: "schaal")
 
-  // Driehoeken en parels om en om, naar de gravure
-  sketch punt_vorm on xz(50 mm) { p = polygon([[-2.2 mm, 12.5 mm], [2.2 mm, 12.5 mm], [0.5 mm, 18.4 mm], [-0.5 mm, 18.4 mm]]) }
-  punt = extrude(punt_vorm, 10 mm)
-  punten = spin(punt, count: 36, about: z)
-  sketch parel_vorm on xz(50 mm) { p = circle(d: 2.8 mm, center: [4.85 mm, 16.8 mm]) }
-  parel = extrude(parel_vorm, 10 mm)
-  parels = spin(parel, count: 36, about: z)
-  sketch binnen on xz { p = polygon([[0, 10 mm], [53.8 mm, 10 mm], [58.8 mm, 21 mm], [0, 21 mm]]) }
+  // Ronde knoppen op een dun steeltje tussen de bladeren, 44 rondom (telling op foto 3)
+  sketch knop_vorm on xz(38 mm) { p = ellipse(2.5 mm, 3.4 mm, center: [2.95 mm, 17.2 mm]) + ellipse(2.5 mm, 3.4 mm, center: [-2.95 mm, 17.2 mm]) + polygon([[2.7 mm, 16 mm], [2.8 mm, 14.6 mm], [3.2 mm, 13 mm], [3.7 mm, 11.6 mm], [3.9 mm, 10.6 mm], [4.5 mm, 10.6 mm], [4.3 mm, 11.6 mm], [3.8 mm, 13 mm], [3.4 mm, 14.6 mm], [3.3 mm, 16 mm]]) + polygon([[-3.9 mm, 10.6 mm], [-3.7 mm, 11.6 mm], [-3.2 mm, 13 mm], [-2.8 mm, 14.6 mm], [-2.7 mm, 16 mm], [-3.3 mm, 16 mm], [-3.4 mm, 14.6 mm], [-3.8 mm, 13 mm], [-4.3 mm, 11.6 mm], [-4.5 mm, 10.6 mm]]) }
+  knop = extrude(knop_vorm, 22 mm)
+  knoppen = spin(knop, count: 22, about: z)
+  sketch binnen on xz { p = polygon([[0 mm, 0 mm], [45.112 mm, 0 mm], [45.112 mm, 6.967 mm], [47.052 mm, 7.215 mm], [48.785 mm, 7.642 mm], [50.36 mm, 8.241 mm], [51.786 mm, 9.003 mm], [53.064 mm, 9.917 mm], [54.189 mm, 10.97 mm], [55.154 mm, 12.145 mm], [55.954 mm, 13.425 mm], [56.583 mm, 14.792 mm], [57.036 mm, 16.224 mm], [57.309 mm, 17.701 mm], [57.4 mm, 19.2 mm], [57.4 mm, 30 mm], [0 mm, 30 mm]]) }
   vrij = cut(binnen, axis: y)
-  sketch buiten on xz { p = polygon([[54.6 mm, 10 mm], [59.6 mm, 21 mm], [70 mm, 21 mm], [70 mm, 10 mm]]) }
+  sketch buiten on xz { p = polygon([[45.207 mm, 6.223 mm], [47.188 mm, 6.477 mm], [49.007 mm, 6.926 mm], [50.67 mm, 7.558 mm], [52.181 mm, 8.366 mm], [53.539 mm, 9.337 mm], [54.736 mm, 10.457 mm], [55.763 mm, 11.707 mm], [56.614 mm, 13.069 mm], [57.283 mm, 14.522 mm], [57.764 mm, 16.042 mm], [58.053 mm, 17.61 mm], [58.149 mm, 19.155 mm], [58.15 mm, 30 mm], [80 mm, 30 mm], [80 mm, 0 mm], [45.207 mm, 0 mm]]) }
   glad = cut(buiten, axis: y)
+  sketch boven on xz { p = rect(80 mm, 20 mm, center: [40 mm, 29.1 mm]) + rect(80 mm, 8 mm, center: [40 mm, 4 mm]) }
+  randen = cut(boven, axis: y)
   // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
   frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

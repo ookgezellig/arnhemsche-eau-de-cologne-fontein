@@ -1,0 +1,16 @@
+partdown 3
+part "Afvoerbuis door de etagère" {
+  material "PETG"
+  color "#8f979b"
+  made by print(walls: 4, infill: 100)
+
+  // Reconstructie: hiervan is geen afbeelding of beschrijving bekend
+  // Loopt door het hart van de etagere en houdt de kom op zijn plaats
+  sketch buis_plan on xy { p = circle(d: 5 mm) - circle(d: 2.4 mm) }
+  buis = extrude(buis_plan, 91.6 mm)
+  // Een platte kant om hem liggend te printen
+  plat = cut(above: xz(2.2 mm))
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(origin: [0, -2.2 mm, 45.8 mm], z: [0, -1, 0], x: [1, 0, 0])
+}

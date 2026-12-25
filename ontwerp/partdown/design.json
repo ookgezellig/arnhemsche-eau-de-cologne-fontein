@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T10:30:00Z"
+ },
+ "title": "Arnhemsche Eau de Cologne-fontein",
+ "units": "metric",
+ "couldInjure": false,
+ "hideNote": true,
+ "risks": [],
+ "suggest": [
+  {
+   "title": "Try it",
+   "about": "Loop om de fontein in de zaal"
+  },
+  {
+   "title": "Build it",
+   "about": "Printen en in elkaar klikken"
+  },
+  {
+   "title": "Test clicks",
+   "about": "Schatting: klemt het nopje goed?"
+  }
+ ]
+}

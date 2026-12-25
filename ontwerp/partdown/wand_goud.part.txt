@@ -1,7 +1,7 @@
 partdown 3
 part "Wandpaneel, goudwerk" {
   material "PETG"
-  color "#d2a63c"
+  color "#b9923f"
   made by print(walls: 3, infill: 20, multicolor: true, piece: "wand")
 
   param vak: count = 0 in 0..2 "Vak: 0 links, 1 midden, 2 rechts"
@@ -17,11 +17,19 @@ part "Wandpaneel, goudwerk" {
     p = repeat(vouw, at: [[midden[0], 43 mm], [midden[1], 43 mm]])
   }
   vouwen = extrude(vouw_plan, 1 mm)
-  // Opstaande plooien
-  sketch plooi_plan on xz(-1 mm) {
-    p = repeat(rect(1.2 mm, 36 mm, center: [-b * 0.72, 0]) + rect(1.2 mm, 28 mm, center: [-b * 0.3, 0]) + rect(1.2 mm, 28 mm, center: [b * 0.3, 0]) + rect(1.2 mm, 36 mm, center: [b * 0.72, 0]), at: [[midden[0], 43 mm], [midden[1], 43 mm]])
+  // Dunne ribben met een bolletje boven en onder (foto 3)
+  sketch rib_plan on xz(-2 mm) {
+    p = repeat(rect(1 mm, 41 mm, center: [-b * 0.66, 0]) + rect(1 mm, 41 mm) + rect(1 mm, 41 mm, center: [b * 0.5, 0]) + circle(d: 2.4 mm, center: [-b * 0.66, 20.5 mm]) + circle(d: 2.4 mm, center: [-b * 0.66, -20.5 mm]) + circle(d: 2.4 mm, center: [0, 20.5 mm]) + circle(d: 2.4 mm, center: [0, -20.5 mm]) + circle(d: 2.4 mm, center: [b * 0.5, 20.5 mm]) + circle(d: 2.4 mm, center: [b * 0.5, -20.5 mm]), at: [[midden[0], 43 mm], [midden[1], 43 mm]])
   }
-  plooien = extrude(plooi_plan, 0.9 mm)
+  ribben = extrude(rib_plan, 1.9 mm)
+  // Rond stangetje met spitse voet, rechts in elk paneel
+  sketch stang_plan on xz(-2 mm) {
+    p = repeat(polygon([[b * 0.88 - 0.8 mm, 22 mm], [b * 0.88 - 0.8 mm, -17 mm], [b * 0.88, -20.4 mm], [b * 0.88 + 0.8 mm, -17 mm], [b * 0.88 + 0.8 mm, 22 mm]]) + rect(2.4 mm, 1.2 mm, center: [b * 0.88, -16 mm]) + rect(2.4 mm, 1.2 mm, center: [b * 0.88, 19 mm]), at: [[midden[0], 43 mm], [midden[1], 43 mm]])
+  }
+  stangen = extrude(stang_plan, 2.6 mm)
+  // Slank zuiltje met spitse voet op de naad met het volgende vak
+  sketch naad_plan on xz { p = polygon([[breed - 2.6 mm, 68 mm], [breed - 2.6 mm, 24 mm], [breed - 1.6 mm, 19.5 mm], [breed - 0.6 mm, 24 mm], [breed - 0.6 mm, 68 mm]]) + rect(2.8 mm, 1.4 mm, center: [breed - 1.6 mm, 68 mm]) + rect(2.8 mm, 1.2 mm, center: [breed - 1.6 mm, 26 mm]) }
+  naadzuil = extrude(naad_plan, 1 mm)
   // Lijst om elk paneel
   sketch lijst_plan on xz(-2 mm) { p = repeat(rect(paneel, 48 mm) - rect(paneel - 1.8 mm, 46.2 mm), at: [[midden[0], 43 mm], [midden[1], 43 mm]]) }
   lijsten = extrude(lijst_plan, 2 mm)

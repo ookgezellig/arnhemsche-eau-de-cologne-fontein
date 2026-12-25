@@ -15,11 +15,11 @@
   "walls": {
    "x": [
     "-1228.17 mm",
-    "platform_vr.xmax + 152.29 mm"
+    "platform_vr.xmax + 172.29 mm"
    ],
    "y": [
     "-1166.76 mm",
-    "platform_al.ymax + 859.72 mm"
+    "platform_al.ymax + 886.32 mm"
    ],
    "high": "727.08 mm",
    "material": "plaster",
@@ -29,21 +29,21 @@
  "design": {
   "fixed": true,
   "hollow": [
-   "kom_goud_vl",
-   "kom_goud_vr",
-   "kom_goud_al"
+   "kom_zink_vl",
+   "kom_zink_vr",
+   "kom_zink_al"
   ]
  },
  "vessels": {
-  "kom_goud_vl": {
+  "kom_zink_vl": {
    "volume": "6 ml",
    "color": "#f0dc9a"
   },
-  "kom_goud_vr": {
+  "kom_zink_vr": {
    "volume": "6 ml",
    "color": "#f0dc9a"
   },
-  "kom_goud_al": {
+  "kom_zink_al": {
    "volume": "6 ml",
    "color": "#f0dc9a"
   }
@@ -60,9 +60,8 @@
     -0.6517,
     0.4681
    ],
-   "d": "2.6 mm",
-   "rate": "5.12 ml/s * aan",
-   "source": "kom_goud_vl",
+   "d": "1.5 mm",
+   "rate": "1.70 ml/s * aan",
    "color": "#f0dc9a"
   },
   "straal_vr": {
@@ -76,9 +75,8 @@
     -0.7551,
     0.6512
    ],
-   "d": "2.6 mm",
-   "rate": "3.68 ml/s * aan",
-   "source": "kom_goud_vr",
+   "d": "1.5 mm",
+   "rate": "1.22 ml/s * aan",
    "color": "#f0dc9a"
   },
   "straal_al": {
@@ -92,9 +90,8 @@
     -0.0,
     0.6923
    ],
-   "d": "2.6 mm",
-   "rate": "3.46 ml/s * aan",
-   "source": "kom_goud_al",
+   "d": "1.5 mm",
+   "rate": "1.15 ml/s * aan",
    "color": "#f0dc9a"
   }
  },
@@ -1398,7 +1395,7 @@
   },
   "plint": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
+    "platform_vr.xmax + 172.29 mm",
     "-122.82 mm",
     0
    ],
@@ -1443,7 +1440,7 @@
   },
   "fries": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
+    "platform_vr.xmax + 172.29 mm",
     "-122.82 mm",
     0
    ],
@@ -1484,7 +1481,7 @@
   },
   "kroonlijst": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
+    "platform_vr.xmax + 172.29 mm",
     "-122.82 mm",
     0
    ],
@@ -1541,7 +1538,7 @@
   },
   "koof": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
+    "platform_vr.xmax + 172.29 mm",
     "-122.82 mm",
     0
    ],
@@ -1599,7 +1596,7 @@
   "plint_achter": {
    "at": [
     "-429.86 mm",
-    "platform_al.ymax + 859.72 mm",
+    "platform_al.ymax + 886.32 mm",
     0
    ],
    "turn": [
@@ -1749,7 +1746,7 @@
   "fries_achter": {
    "at": [
     "-429.86 mm",
-    "platform_al.ymax + 859.72 mm",
+    "platform_al.ymax + 886.32 mm",
     0
    ],
    "turn": [
@@ -1887,7 +1884,7 @@
   "kroonlijst_achter": {
    "at": [
     "-429.86 mm",
-    "platform_al.ymax + 859.72 mm",
+    "platform_al.ymax + 886.32 mm",
     0
    ],
    "turn": [
@@ -2072,7 +2069,7 @@
   },
   "friesvakken": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
+    "platform_vr.xmax + 172.29 mm",
     "-122.82 mm",
     "480.21 mm"
    ],
@@ -2277,7 +2274,7 @@
   },
   "behang": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
+    "platform_vr.xmax + 172.29 mm",
     "-122.82 mm",
     0
    ],
@@ -2716,8 +2713,8 @@
   },
   "pilaster": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
-    "platform_al.ymax + 17.19 mm",
+    "platform_vr.xmax + 172.29 mm",
+    "platform_al.ymax + 43.79 mm",
     0
    ],
    "material": "plaster",
@@ -2740,8 +2737,8 @@
   },
   "boog": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
-    "platform_al.ymax + 17.19 mm",
+    "platform_vr.xmax + 172.29 mm",
+    "platform_al.ymax + 43.79 mm",
     0
    ],
    "material": "plaster",
@@ -2829,8 +2826,8 @@
   },
   "plafond": {
    "at": [
-    "platform_vr.xmax + 152.29 mm",
-    "platform_al.ymax + 282.48 mm",
+    "platform_vr.xmax + 172.29 mm",
+    "platform_al.ymax + 309.08 mm",
     0
    ],
    "material": "plaster",
@@ -4133,8 +4130,8 @@
   },
   "gordijn_r": {
    "at": [
-    "platform_vr.xmax + 152.29 mm - 14.74 mm",
-    "platform_al.ymax + 17.19 mm",
+    "platform_vr.xmax + 172.29 mm - 14.74 mm",
+    "platform_al.ymax + 43.79 mm",
     "1.23 mm"
    ],
    "material": "fabric",
@@ -4524,8 +4521,8 @@
   },
   "gordijn_l": {
    "at": [
-    "platform_vr.xmax + 152.29 mm - 1328.88 mm",
-    "platform_al.ymax + 17.19 mm",
+    "platform_vr.xmax + 172.29 mm - 1328.88 mm",
+    "platform_al.ymax + 43.79 mm",
     "1.23 mm"
    ],
    "material": "fabric",
@@ -4932,16 +4929,16 @@
    "duration": "30 s",
    "expect": [
     "design stays upright",
-    "volume of kom_goud_vl over 3 ml",
-    "volume of kom_goud_vr over 3 ml",
-    "volume of kom_goud_al over 3 ml"
+    "volume of kom_zink_vl over 3 ml",
+    "volume of kom_zink_vr over 3 ml",
+    "volume of kom_zink_al over 3 ml"
    ],
    "inputs": [
-    "290 mm <= platform_vr.xmax * 2 <= 330 mm",
+    "250 mm <= platform_vr.xmax * 2 <= 290 mm",
     "225 mm <= schaal.zmax <= 240 mm",
     "112 mm <= schaal.xsize <= 124 mm",
-    "177 mm <= kom_goud_vl.zmax <= 187 mm",
-    "kom_goud_vl.xsize >= 56 mm"
+    "177 mm <= kom_zink_vl.zmax <= 187 mm",
+    "kom_zink_vl.xsize >= 56 mm"
    ],
    "steps": [
     {

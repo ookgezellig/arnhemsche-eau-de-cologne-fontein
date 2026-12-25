@@ -1,11 +1,14 @@
 partdown 3
 part "Opschrift FABRIEK" {
   material "PETG"
-  color "#d2a63c"
+  color "#b9923f"
   made by print(walls: 3, infill: 20, multicolor: true, piece: "wand")
 
   // Gouden letters op het groene fries; per zijde drie vakken, als op de foto
-  sketch letters on xz(-0.8 mm) { t = text("FABRIEK", height: 4.6 mm, font: bold, at: [33.7 mm, 73.2 mm], align: center) }
+  sketch letters on xz(-0.8 mm) { t = text("FABRIEK", height: 4.6 mm, font: serif, at: [33.7 mm, 73.2 mm], align: center) }
+  // Bladversiering links en rechts van het woord (foto 3)
+  sketch blad_vorm on xz(-0.8 mm) { b = rect(5.4 mm, 0.8 mm, center: [61.3 mm, 75.5 mm]) + circle(d: 1.7 mm, center: [64.2 mm, 75.5 mm]) + polygon([[59.4 mm, 75.5 mm], [59.9 mm, 77.4 mm], [61.3 mm, 78.2 mm], [61.3 mm, 76.7 mm], [60.7 mm, 75.5 mm]]) + polygon([[60.7 mm, 75.5 mm], [61.3 mm, 74.3 mm], [61.3 mm, 72.8 mm], [59.9 mm, 73.6 mm], [59.4 mm, 75.5 mm]]) + polygon([[61.8 mm, 75.5 mm], [62.3 mm, 77.4 mm], [63.7 mm, 78.2 mm], [63.7 mm, 76.7 mm], [63.1 mm, 75.5 mm]]) + polygon([[63.1 mm, 75.5 mm], [63.7 mm, 74.3 mm], [63.7 mm, 72.8 mm], [62.3 mm, 73.6 mm], [61.8 mm, 75.5 mm]]) + rect(5.4 mm, 0.8 mm, center: [6.1 mm, 75.5 mm]) + circle(d: 1.7 mm, center: [3.2 mm, 75.5 mm]) + polygon([[6.7 mm, 75.5 mm], [6.1 mm, 76.7 mm], [6.1 mm, 78.2 mm], [7.5 mm, 77.4 mm], [8.0 mm, 75.5 mm]]) + polygon([[8.0 mm, 75.5 mm], [7.5 mm, 73.6 mm], [6.1 mm, 72.8 mm], [6.1 mm, 74.3 mm], [6.7 mm, 75.5 mm]]) + polygon([[4.3 mm, 75.5 mm], [3.7 mm, 76.7 mm], [3.7 mm, 78.2 mm], [5.1 mm, 77.4 mm], [5.6 mm, 75.5 mm]]) + polygon([[5.6 mm, 75.5 mm], [5.1 mm, 73.6 mm], [3.7 mm, 72.8 mm], [3.7 mm, 74.3 mm], [4.3 mm, 75.5 mm]]) }
+  bladwerk = extrude(blad_vorm, 0.8 mm)
   opschrift = extrude(letters, 0.8 mm)
   // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
   frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

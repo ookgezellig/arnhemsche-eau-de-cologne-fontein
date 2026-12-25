@@ -1,13 +1,49 @@
 [
  {
-  "naam": "platform",
-  "aantal": 4,
+  "naam": "platform_vl",
+  "aantal": 1,
   "kleuren": [
    "zwart"
   ],
   "maat_mm": [
-   149.9,
-   149.9,
+   140.0,
+   146.6,
+   8.0
+  ]
+ },
+ {
+  "naam": "platform_vr",
+  "aantal": 1,
+  "kleuren": [
+   "zwart"
+  ],
+  "maat_mm": [
+   130.0,
+   146.6,
+   8.0
+  ]
+ },
+ {
+  "naam": "platform_ar",
+  "aantal": 1,
+  "kleuren": [
+   "zwart"
+  ],
+  "maat_mm": [
+   130.0,
+   123.3,
+   8.0
+  ]
+ },
+ {
+  "naam": "platform_al",
+  "aantal": 1,
+  "kleuren": [
+   "zwart"
+  ],
+  "maat_mm": [
+   140.0,
+   123.3,
    8.0
   ]
  },
@@ -37,7 +73,7 @@
  },
  {
   "naam": "wandpaneel_arnhemsche",
-  "aantal": 4,
+  "aantal": 2,
   "kleuren": [
    "steenrood",
    "goud",
@@ -51,7 +87,7 @@
  },
  {
   "naam": "wandpaneel_eau-de-cologne",
-  "aantal": 4,
+  "aantal": 2,
   "kleuren": [
    "steenrood",
    "goud",
@@ -65,11 +101,47 @@
  },
  {
   "naam": "wandpaneel_fabriek",
-  "aantal": 4,
+  "aantal": 2,
   "kleuren": [
    "steenrood",
    "goud",
    "donkergroen"
+  ],
+  "maat_mm": [
+   71.4,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "wandpaneel_vlak_links",
+  "aantal": 2,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   71.4,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "wandpaneel_vlak_midden",
+  "aantal": 2,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   86.9,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "wandpaneel_vlak_rechts",
+  "aantal": 2,
+  "kleuren": [
+   "steenrood"
   ],
   "maat_mm": [
    71.4,
@@ -93,7 +165,7 @@
   "naam": "toonbankblad",
   "aantal": 4,
   "kleuren": [
-   "goud"
+   "zinkgrijs"
   ],
   "maat_mm": [
    123.9,
@@ -102,16 +174,42 @@
   ]
  },
  {
-  "naam": "zuiltje",
-  "aantal": 16,
+  "naam": "zuiltje_hoek_voor",
+  "aantal": 1,
   "kleuren": [
    "steenrood",
    "goud"
   ],
   "maat_mm": [
-   14.0,
-   14.0,
-   112.0
+   12.8,
+   13.6,
+   112.4
+  ]
+ },
+ {
+  "naam": "zuiltje",
+  "aantal": 6,
+  "kleuren": [
+   "steenrood",
+   "goud"
+  ],
+  "maat_mm": [
+   12.8,
+   13.6,
+   112.4
+  ]
+ },
+ {
+  "naam": "zuiltje_hoek_links",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood",
+   "goud"
+  ],
+  "maat_mm": [
+   12.8,
+   13.6,
+   112.4
   ]
  },
  {
@@ -121,8 +219,8 @@
    "steenrood"
   ],
   "maat_mm": [
-   38.0,
-   38.0,
+   41.2,
+   41.2,
    24.0
   ]
  },
@@ -130,11 +228,11 @@
   "naam": "etage_onder",
   "aantal": 3,
   "kleuren": [
-   "goud"
+   "zinkgrijs"
   ],
   "maat_mm": [
-   92.0,
-   92.0,
+   92.2,
+   92.2,
    20.0
   ]
  },
@@ -142,11 +240,11 @@
   "naam": "etage_boven",
   "aantal": 3,
   "kleuren": [
-   "goud"
+   "zinkgrijs"
   ],
   "maat_mm": [
-   85.0,
-   85.0,
+   85.2,
+   85.2,
    17.0
   ]
  },
@@ -154,26 +252,26 @@
   "naam": "flessenring_glas_onder",
   "aantal": 1,
   "kleuren": [
-   "doorschijnend lichtgroen",
+   "donkergroen",
    "creme"
   ],
   "maat_mm": [
    89.2,
    89.2,
-   13.8
+   14.2
   ]
  },
  {
   "naam": "flessenring_glas_boven",
   "aantal": 1,
   "kleuren": [
-   "doorschijnend lichtgroen",
+   "donkergroen",
    "creme"
   ],
   "maat_mm": [
    82.4,
    82.4,
-   13.0
+   13.4
   ]
  },
  {
@@ -182,6 +280,7 @@
   "kleuren": [
    "goud",
    "donkergroen",
+   "zinkgrijs",
    "creme"
   ],
   "maat_mm": [
@@ -223,6 +322,7 @@
   "kleuren": [
    "goud",
    "donkergroen",
+   "zinkgrijs",
    "creme"
   ],
   "maat_mm": [
@@ -237,6 +337,7 @@
   "kleuren": [
    "goud",
    "donkergroen",
+   "zinkgrijs",
    "creme"
   ],
   "maat_mm": [
@@ -250,12 +351,13 @@
   "aantal": 1,
   "kleuren": [
    "doorschijnend lichtgroen",
-   "creme"
+   "creme",
+   "donkergroen"
   ],
   "maat_mm": [
    121.0,
    121.0,
-   15.4
+   22.0
   ]
  },
  {
@@ -306,11 +408,11 @@
   "naam": "trommel",
   "aantal": 1,
   "kleuren": [
-   "steenrood"
+   "zinkgrijs"
   ],
   "maat_mm": [
-   58.8,
-   58.8,
+   74.0,
+   74.0,
    24.0
   ]
  },
@@ -322,8 +424,8 @@
    "donkergroen"
   ],
   "maat_mm": [
-   78.4,
-   78.0,
+   80.5,
+   89.9,
    26.0
   ]
  },
@@ -331,11 +433,11 @@
   "naam": "schacht",
   "aantal": 1,
   "kleuren": [
-   "steenrood"
+   "zinkgrijs"
   ],
   "maat_mm": [
-   40.0,
-   40.0,
+   74.8,
+   74.8,
    65.0
   ]
  },
@@ -343,25 +445,15 @@
   "naam": "leeuwenschaal",
   "aantal": 1,
   "kleuren": [
+   "zinkgrijs",
+   "donkergroen",
    "goud",
-   "donkergroen"
+   "creme"
   ],
   "maat_mm": [
-   117.6,
-   117.6,
+   117.7,
+   117.8,
    24.0
-  ]
- },
- {
-  "naam": "wapenkern",
-  "aantal": 1,
-  "kleuren": [
-   "steenrood"
-  ],
-  "maat_mm": [
-   60.1,
-   54.5,
-   51.0
   ]
  },
  {
@@ -369,19 +461,33 @@
   "aantal": 1,
   "kleuren": [
    "goud",
-   "donkergroen"
+   "donkergroen",
+   "creme",
+   "zinkgrijs"
   ],
   "maat_mm": [
-   112.0,
-   112.4,
+   111.5,
+   114.8,
    25.0
+  ]
+ },
+ {
+  "naam": "wapenkern",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   54.0,
+   54.5,
+   51.0
   ]
  },
  {
   "naam": "deksel",
   "aantal": 1,
   "kleuren": [
-   "goud"
+   "zinkgrijs"
   ],
   "maat_mm": [
    111.2,
@@ -396,9 +502,9 @@
    "goud"
   ],
   "maat_mm": [
-   28.7,
-   26.7,
-   72.3
+   28.2,
+   31.7,
+   74.3
   ]
  },
  {
@@ -408,9 +514,9 @@
    "goud"
   ],
   "maat_mm": [
-   26.3,
-   25.3,
-   72.0
+   28.0,
+   29.2,
+   73.8
   ]
  },
  {
@@ -420,9 +526,9 @@
    "goud"
   ],
   "maat_mm": [
-   25.1,
-   30.3,
-   71.8
+   26.7,
+   28.8,
+   73.6
   ]
  },
  {
@@ -432,9 +538,9 @@
    "goud"
   ],
   "maat_mm": [
-   27.1,
-   27.8,
-   72.1
+   27.5,
+   29.5,
+   73.7
   ]
  },
  {
@@ -446,14 +552,14 @@
    "steenrood"
   ],
   "maat_mm": [
-   58.2,
-   16.8,
-   55.0
+   64.6,
+   17.4,
+   56.2
   ]
  },
  {
   "naam": "nopje",
-  "aantal": 45,
+  "aantal": 42,
   "kleuren": [
    "zwart"
   ],
@@ -490,7 +596,7 @@
   "maat_mm": [
    55.1,
    13.0,
-   45.0
+   55.2
   ]
  },
  {
@@ -500,9 +606,9 @@
    "goud"
   ],
   "maat_mm": [
-   8.0,
-   11.9,
-   18.8
+   8.3,
+   12.1,
+   17.3
   ]
  },
  {
@@ -512,7 +618,7 @@
    "goud"
   ],
   "maat_mm": [
-   28.2,
+   28.4,
    27.0,
    97.1
   ]
@@ -524,9 +630,105 @@
    "creme"
   ],
   "maat_mm": [
-   44.7,
-   54.3,
-   132.2
+   42.2,
+   51.4,
+   125.1
+  ]
+ },
+ {
+  "naam": "toevoer",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   70.6,
+   52.4,
+   9.6
+  ]
+ },
+ {
+  "naam": "vuldop",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   8.0,
+   8.0,
+   9.0
+  ]
+ },
+ {
+  "naam": "afvoer",
+  "aantal": 3,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   5.0,
+   91.6,
+   4.7
+  ]
+ },
+ {
+  "naam": "afvoer_schuin_vl",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   138.8,
+   127.8,
+   22.0
+  ]
+ },
+ {
+  "naam": "afvoer_schuin_vr",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   9.9,
+   124.2,
+   21.8
+  ]
+ },
+ {
+  "naam": "afvoer_schuin_al",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   122.3,
+   13.5,
+   21.8
+  ]
+ },
+ {
+  "naam": "opvangvat",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   70.4,
+   70.4,
+   52.0
+  ]
+ },
+ {
+  "naam": "aftapkraan",
+  "aantal": 1,
+  "kleuren": [
+   "zinkgrijs"
+  ],
+  "maat_mm": [
+   6.4,
+   6.6,
+   8.6
   ]
  }
 ]

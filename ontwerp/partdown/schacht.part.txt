@@ -1,10 +1,10 @@
 partdown 3
 part "Middenzuil, schacht" {
   material "PETG"
-  color "#a33a30"
+  color "#8f979b"
   made by print(walls: 3, infill: 20)
 
-  sketch schacht_profiel on xz { helft = polygon([[0 mm, 0 mm], [17 mm, 0 mm], [17 mm, 2 mm], [15.5 mm, 4 mm], [15.5 mm, 58 mm], [18 mm, 61 mm], [20 mm, 63.5 mm], [20 mm, 65 mm], [0 mm, 65 mm]]) }
+  sketch schacht_profiel on xz { helft = polygon([[0 mm, 0 mm], [21.6 mm, 0 mm], [21.6 mm, 1.4 mm], [20.5 mm, 2.4 mm], [20.5 mm, 48.6 mm], [21.7 mm, 48.6 mm], [22.229 mm, 48.772 mm], [22.556 mm, 49.222 mm], [22.556 mm, 49.778 mm], [22.229 mm, 50.228 mm], [21.7 mm, 50.4 mm], [21.8 mm, 50.6 mm], [21.8 mm, 54.6 mm], [22.6 mm, 54.8 mm], [23.07 mm, 54.953 mm], [23.361 mm, 55.353 mm], [23.361 mm, 55.847 mm], [23.07 mm, 56.247 mm], [22.6 mm, 56.4 mm], [23.0 mm, 56.6 mm], [23.21 mm, 57.82 mm], [23.84 mm, 58.99 mm], [24.88 mm, 60.1 mm], [26.28 mm, 61.1 mm], [28.0 mm, 61.96 mm], [30.0 mm, 62.66 mm], [32.21 mm, 63.18 mm], [34.57 mm, 63.49 mm], [37.0 mm, 63.6 mm], [37.4 mm, 63.6 mm], [37.4 mm, 65 mm], [0 mm, 65 mm]]) }
   schacht = revolve(schacht_profiel, axis: y)
   // Gat met klikgroef voor een nopje
   onder = hole(schacht.bottom, at: [[8 mm, 8 mm], [-8 mm, -8 mm]], d: 5.3 mm, depth: 10.5 mm)

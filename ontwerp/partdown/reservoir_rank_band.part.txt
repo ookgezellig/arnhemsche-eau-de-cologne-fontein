@@ -1,0 +1,11 @@
+partdown 3
+part "Reservoir, donkere band onder de groef" {
+  material "PETG"
+  color "#2f5d4c"
+  made by print(walls: 3, infill: 30, multicolor: true, piece: "reservoir")
+
+  sketch p on xz { q = polygon([[46.8 mm, 8.5 mm], [49 mm, 9.7 mm], [51 mm, 11.2 mm], [52.6 mm, 12.9 mm], [53.8 mm, 14.8 mm], [54.4 mm, 16.2 mm], [53.4 mm, 16.2 mm], [52.922 mm, 15.279 mm], [51.811 mm, 13.514 mm], [50.336 mm, 11.947 mm], [48.459 mm, 10.541 mm], [46.321 mm, 9.378 mm]]) }
+  ring = revolve(p, axis: y)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,11 +1,16 @@
 partdown 3
-part "Middenzuil, groene band" {
+part "Middenzuil, donkere band, vloer en kern" {
   material "PETG"
   color "#2f5d4c"
   made by print(walls: 3, infill: 30, multicolor: true, piece: "ridderbasis")
 
-  sketch p on xz { q = rect(1 mm, 3.6 mm, center: [32.5 mm, 4.2 mm]) }
+  // Gladde, licht hellende vloer met een smalle, teruggelegen kern
+  sketch p on xz { q = polygon([[15 mm, 1.6 mm], [36.8 mm, 1.6 mm], [36.8 mm, 7.4 mm], [36.4 mm, 8 mm], [35.4 mm, 8.3 mm], [17 mm, 9.6 mm], [17 mm, 26 mm], [15 mm, 26 mm]]) }
   ring = revolve(p, axis: y)
+  sketch rug_plan on xy(9 mm) { p = rect(14.0 mm, 4.4 mm, center: [-1.23 mm, -23.47 mm], turn: -93 deg) + rect(14.0 mm, 4.4 mm, center: [17.74 mm, -15.42 mm], turn: -41 deg) + rect(14.0 mm, 4.4 mm, center: [-19.01 mm, -13.81 mm], turn: -144 deg) + rect(14.0 mm, 4.4 mm, center: [0.0 mm, 23.5 mm], turn: 90 deg) }
+  ruggen = extrude(rug_plan, 12.4 mm)
+  sketch arm_plan on xy(22.7 mm) { p = rect(14 mm, 5 mm, center: [-0.99 mm, -18.97 mm], turn: -93 deg) + rect(14 mm, 5 mm, center: [14.34 mm, -12.47 mm], turn: -41 deg) + rect(14 mm, 5 mm, center: [-15.37 mm, -11.17 mm], turn: -144 deg) + rect(14 mm, 5 mm, center: [0.0 mm, 19.0 mm], turn: 90 deg) }
+  armen = cut(arm_plan, depth: 1.3 mm)
   // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
   frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

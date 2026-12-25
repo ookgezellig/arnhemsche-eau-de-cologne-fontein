@@ -1,17 +1,50 @@
 partdown 3
-part "Leeuwenkop in de groef van het reservoir" {
+part "Leeuwenkop met open bek, in de groef van het reservoir" {
   material "PETG"
-  color "#d2a63c"
+  color "#b9923f"
   made by print(walls: 4, infill: 100, multicolor: true, piece: "reservoir")
 
   figuur = sculpt([
-    ball([0 mm, -51.6 mm, 21.9 mm], d: [6.2 mm, 4 mm, 6.2 mm], blend: 0.2 mm),
-    raise(ball([0 mm, -51.6 mm, 21.9 mm], d: [7.2 mm, 5 mm, 7.2 mm]), by: 0.4 mm, rough: 1.4 mm, blend: 0.2 mm),
-    ball([0 mm, -53.4 mm, 21.9 mm], d: [4.4 mm, 3.4 mm, 4.4 mm], blend: 0.5 mm),
-    ball([0 mm, -55 mm, 21.2 mm], d: [2.6 mm, 2.4 mm, 2.2 mm], blend: 0.5 mm),
-    ball([1.1 mm, -54.8 mm, 22.7 mm], d: [1.1 mm, 0.8 mm, 0.9 mm], pair: true, blend: 0.2 mm)
-  ], blend: 0.6 mm, detail: 0.25 mm)
-  sketch binnen on xz { p = polygon([[0, 10 mm], [60 mm, 10 mm], [60 mm, 14.21 mm], [51.22 mm, 21.52 mm], [51.22 mm, 24.95 mm], [60 mm, 24.95 mm], [60 mm, 30 mm], [0, 30 mm]]) }
+    ball([0 mm, -52.6 mm, 22.1 mm], d: [6.4 mm, 5.2 mm, 6.6 mm], blend: 0.3 mm),
+    limb([[0.0 mm, -54.3 mm, 24.3 mm], [-0.19 mm, -54.1 mm, 25.12 mm], [-0.55 mm, -53.0 mm, 25.91 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-0.88 mm, -54.3 mm, 24.12 mm], [-1.37 mm, -54.1 mm, 24.81 mm], [-2.01 mm, -53.0 mm, 25.4 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-1.63 mm, -54.3 mm, 23.63 mm], [-2.34 mm, -54.1 mm, 24.07 mm], [-3.16 mm, -53.0 mm, 24.38 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-2.12 mm, -54.3 mm, 22.88 mm], [-2.95 mm, -54.1 mm, 23.02 mm], [-3.82 mm, -53.0 mm, 22.99 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-2.3 mm, -54.3 mm, 22.0 mm], [-3.12 mm, -54.1 mm, 21.81 mm], [-3.91 mm, -53.0 mm, 21.45 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-2.12 mm, -54.3 mm, 21.12 mm], [-2.81 mm, -54.1 mm, 20.63 mm], [-3.4 mm, -53.0 mm, 19.99 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-1.63 mm, -54.3 mm, 20.37 mm], [-2.07 mm, -54.1 mm, 19.66 mm], [-2.38 mm, -53.0 mm, 18.84 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-0.88 mm, -54.3 mm, 19.88 mm], [-1.02 mm, -54.1 mm, 19.05 mm], [-0.99 mm, -53.0 mm, 18.18 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-0.0 mm, -54.3 mm, 19.7 mm], [0.19 mm, -54.1 mm, 18.88 mm], [0.55 mm, -53.0 mm, 18.09 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[0.88 mm, -54.3 mm, 19.88 mm], [1.37 mm, -54.1 mm, 19.19 mm], [2.01 mm, -53.0 mm, 18.6 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[1.63 mm, -54.3 mm, 20.37 mm], [2.34 mm, -54.1 mm, 19.93 mm], [3.16 mm, -53.0 mm, 19.62 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[2.12 mm, -54.3 mm, 21.12 mm], [2.95 mm, -54.1 mm, 20.98 mm], [3.82 mm, -53.0 mm, 21.01 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[2.3 mm, -54.3 mm, 22.0 mm], [3.12 mm, -54.1 mm, 22.19 mm], [3.91 mm, -53.0 mm, 22.55 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[2.12 mm, -54.3 mm, 22.88 mm], [2.81 mm, -54.1 mm, 23.37 mm], [3.4 mm, -53.0 mm, 24.01 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[1.63 mm, -54.3 mm, 23.63 mm], [2.07 mm, -54.1 mm, 24.34 mm], [2.38 mm, -53.0 mm, 25.16 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[0.88 mm, -54.3 mm, 24.12 mm], [1.02 mm, -54.1 mm, 24.95 mm], [0.99 mm, -53.0 mm, 25.82 mm]], d: [1.7 mm, 1.53 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[1.97 mm, -54.9 mm, 21.28 mm], [2.54 mm, -54.95 mm, 21.24 mm], [3.13 mm, -54.1 mm, 21.34 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[2.1 mm, -54.9 mm, 22.07 mm], [2.64 mm, -54.95 mm, 22.25 mm], [3.15 mm, -54.1 mm, 22.56 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[1.92 mm, -54.9 mm, 22.85 mm], [2.35 mm, -54.95 mm, 23.22 mm], [2.71 mm, -54.1 mm, 23.7 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[1.46 mm, -54.9 mm, 23.51 mm], [1.72 mm, -54.95 mm, 24.01 mm], [1.88 mm, -54.1 mm, 24.59 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[0.79 mm, -54.9 mm, 23.95 mm], [0.84 mm, -54.95 mm, 24.51 mm], [0.77 mm, -54.1 mm, 25.11 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[0.0 mm, -54.9 mm, 24.1 mm], [-0.16 mm, -54.95 mm, 24.65 mm], [-0.45 mm, -54.1 mm, 25.17 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-0.79 mm, -54.9 mm, 23.95 mm], [-1.14 mm, -54.95 mm, 24.39 mm], [-1.6 mm, -54.1 mm, 24.77 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-1.46 mm, -54.9 mm, 23.51 mm], [-1.95 mm, -54.95 mm, 23.79 mm], [-2.52 mm, -54.1 mm, 23.97 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-1.92 mm, -54.9 mm, 22.85 mm], [-2.48 mm, -54.95 mm, 22.93 mm], [-3.08 mm, -54.1 mm, 22.88 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-2.1 mm, -54.9 mm, 22.07 mm], [-2.65 mm, -54.95 mm, 21.93 mm], [-3.18 mm, -54.1 mm, 21.66 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    limb([[-1.97 mm, -54.9 mm, 21.28 mm], [-2.43 mm, -54.95 mm, 20.95 mm], [-2.82 mm, -54.1 mm, 20.5 mm]], d: [1.35 mm, 1.22 mm, 0.5 mm], blend: 0.08 mm),
+    ball([0 mm, -54.4 mm, 22.3 mm], d: [4.4 mm, 3.4 mm, 4.8 mm], blend: 0.3 mm),
+    limb([[-1.9 mm, -54.9 mm, 23 mm], [-1 mm, -55.8 mm, 23.55 mm], [-0.35 mm, -55.9 mm, 23.15 mm]], d: [0.7 mm, 0.95 mm, 0.7 mm], pair: true, blend: 0.15 mm),
+    cut([ball([1 mm, -56.1 mm, 22.55 mm], d: [1.25 mm, 1.4 mm, 0.95 mm])], blend: 0.12 mm),
+    cut([ball([-1 mm, -56.1 mm, 22.55 mm], d: [1.25 mm, 1.4 mm, 0.95 mm])], blend: 0.12 mm),
+    ball([1 mm, -55.45 mm, 22.5 mm], d: 0.75 mm, pair: true, blend: 0.05 mm),
+    limb([[0 mm, -55.6 mm, 23.2 mm], [0 mm, -56.2 mm, 22.2 mm], [0 mm, -56.7 mm, 21.65 mm]], d: [0.9 mm, 1.1 mm, 1.35 mm], blend: 0.15 mm),
+    ball([0.72 mm, -56.0 mm, 21.15 mm], d: [1.6 mm, 1.7 mm, 1.15 mm], pair: true, blend: 0.15 mm),
+    cut([ball([0 mm, -56.3 mm, 19.85 mm], d: [2.7 mm, 5.6 mm, 2 mm])], blend: 0.1 mm),
+    limb([[-1.55 mm, -54.9 mm, 20.3 mm], [-0.95 mm, -55.7 mm, 19.05 mm], [0 mm, -56.0 mm, 18.7 mm], [0.95 mm, -55.7 mm, 19.05 mm], [1.55 mm, -54.9 mm, 20.3 mm]], d: [0.8 mm, 0.95 mm, 1.1 mm, 0.95 mm, 0.8 mm], blend: 0.12 mm),
+    limb([[0 mm, -55.4 mm, 18.6 mm], [0 mm, -54.8 mm, 17.7 mm]], d: [1.4 mm, 0.6 mm], blend: 0.2 mm)
+  ], blend: 0.3 mm, detail: 0.2 mm)
+  sketch binnen on xz { p = polygon([[0, 10 mm], [55.7 mm, 10 mm], [55.7 mm, 18.2 mm], [54.6 mm, 19.05 mm], [51.2 mm, 18.95 mm], [51.2 mm, 24.9 mm], [56 mm, 24.9 mm], [56 mm, 32 mm], [0, 32 mm]]) }
   vrij = cut(binnen, axis: y)
   // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
   frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

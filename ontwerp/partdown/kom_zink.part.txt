@@ -1,0 +1,14 @@
+partdown 3
+part "Kom, zinken binnenkant" {
+  material "PETG"
+  color "#8f979b"
+  made by print(walls: 3, infill: 40, multicolor: true, piece: "kom")
+
+  sketch p on xz { q = polygon([[28.2 mm, 27 mm], [25.6 mm, 23.6 mm], [22 mm, 19.4 mm], [19.5 mm, 15.5 mm], [10 mm, 13.2 mm], [3 mm, 12.7 mm], [0 mm, 12.7 mm], [0 mm, 12 mm], [10.3 mm, 12 mm], [20.2 mm, 14.7 mm], [22.8 mm, 18.9 mm], [26.3 mm, 23 mm], [29 mm, 26.6 mm], [29 mm, 27 mm]]) }
+  bak = revolve(p, axis: y)
+  // Afvoer op het laagste punt: zeven zeefgaatjes (reconstructie)
+  sketch zeef_plan on xy(13.3 mm) { p = circle(d: 0.9 mm) + spin(circle(d: 0.9 mm, center: [1.55 mm, 0]), count: 6) }
+  zeef = cut(zeef_plan, depth: 1.5 mm)
+  // De plaats in de fontein, gemeten vanaf de eigen nul van dit onderdeel
+  frame nul = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

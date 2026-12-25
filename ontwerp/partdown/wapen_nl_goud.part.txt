@@ -1,27 +1,57 @@
 partdown 3
 part "Wapen van Nederland" {
   material "PETG"
-  color "#d2a63c"
+  color "#b9923f"
   made by print(walls: 4, infill: 40, multicolor: true, piece: "wapen_nl")
 
-  sketch voet_plan on xy { p = rect(52 mm, 12 mm, center: [0, -7 mm], corner: 1 mm) }
+  sketch voet_plan on xy { p = rect(54 mm, 12 mm, center: [0, -7 mm], corner: 1 mm) }
   voet = extrude(voet_plan, 6.4 mm)
   // Het schild met een dikke rug, die op de wapenkern klikt
-  sketch schild_plan on xz(6 mm) { s = polygon([[-14 mm, 37 mm], [14 mm, 37 mm], [14 mm, 19 mm], [12.8 mm, 14.5 mm], [9.5 mm, 11 mm], [5 mm, 9 mm], [0 mm, 7 mm], [-5 mm, 9 mm], [-9.5 mm, 11 mm], [-12.8 mm, 14.5 mm], [-14 mm, 19 mm]]) }
+  sketch schild_plan on xz(6 mm) { s = polygon([[-12 mm, 37 mm], [12 mm, 37 mm], [12.2 mm, 28 mm], [12.7 mm, 22 mm], [14.4 mm, 16.6 mm], [17.6 mm, 11 mm], [18.4 mm, 9 mm], [11 mm, 7.7 mm], [0 mm, 7 mm], [-11 mm, 7.7 mm], [-18.4 mm, 9 mm], [-17.6 mm, 11 mm], [-14.4 mm, 16.6 mm], [-12.7 mm, 22 mm], [-12.2 mm, 28 mm]]) }
   schild = extrude(schild_plan, 5.6 mm)
   sketch rug_plan on xz { r = rect(14 mm, 29 mm, center: [0, 14.6 mm]) }
   rug = extrude(rug_plan, 7 mm)
-  sketch kroon_plan on xz(6 mm) { k = polygon([[-10 mm, 36.8 mm], [10 mm, 36.8 mm], [11 mm, 40.81 mm], [14.2 mm, 44.62 mm], [14 mm, 47.95 mm], [10.5 mm, 50.8 mm], [5 mm, 52.23 mm], [-5 mm, 52.23 mm], [-10.5 mm, 50.8 mm], [-14 mm, 47.95 mm], [-14.2 mm, 44.62 mm], [-11 mm, 40.81 mm]]) }
+  sketch kroon_plan on xz(6 mm) { k = polygon([[-11 mm, 36.8 mm], [11 mm, 36.8 mm], [11.4 mm, 40.6 mm], [13.6 mm, 42.4 mm], [16.6 mm, 45.4 mm], [16.6 mm, 48 mm], [13 mm, 50.6 mm], [7 mm, 52.3 mm], [1.8 mm, 52.8 mm], [-1.8 mm, 52.8 mm], [-7 mm, 52.3 mm], [-13 mm, 50.6 mm], [-16.6 mm, 48 mm], [-16.6 mm, 45.4 mm], [-13.6 mm, 42.4 mm], [-11.4 mm, 40.6 mm]]) }
   kroon = extrude(kroon_plan, 4.8 mm)
   sketch kroonband on xz(10.7 mm) {
-    kroonrand = polygon([[-10 mm, 37.0 mm], [10 mm, 37.0 mm], [11 mm, 40.81 mm], [14.2 mm, 44.62 mm], [14 mm, 47.95 mm], [10.5 mm, 50.8 mm], [5 mm, 52.23 mm], [-5 mm, 52.23 mm], [-10.5 mm, 50.8 mm], [-14 mm, 47.95 mm], [-14.2 mm, 44.62 mm], [-11 mm, 40.81 mm]])
-    kap = polygon([[1.4 mm, 41.76 mm], [8.8 mm, 41.76 mm], [12 mm, 45.0 mm], [11.8 mm, 47.28 mm], [9.4 mm, 49.19 mm], [5 mm, 50.52 mm], [1.4 mm, 50.9 mm]]) + polygon([[-1.4 mm, 50.9 mm], [-5 mm, 50.52 mm], [-9.4 mm, 49.19 mm], [-11.8 mm, 47.28 mm], [-12 mm, 45.0 mm], [-8.8 mm, 41.76 mm], [-1.4 mm, 41.76 mm]])
+    kroonrand = polygon([[-11 mm, 37 mm], [11 mm, 37 mm], [11.4 mm, 40.6 mm], [13.6 mm, 42.4 mm], [16.6 mm, 45.4 mm], [16.6 mm, 48 mm], [13 mm, 50.6 mm], [7 mm, 52.3 mm], [1.8 mm, 52.8 mm], [-1.8 mm, 52.8 mm], [-7 mm, 52.3 mm], [-13 mm, 50.6 mm], [-16.6 mm, 48 mm], [-16.6 mm, 45.4 mm], [-13.6 mm, 42.4 mm], [-11.4 mm, 40.6 mm]])
+    kap = polygon([[1.6 mm, 42.2 mm], [6.2 mm, 42.2 mm], [8.2 mm, 45.6 mm], [7.4 mm, 49.4 mm], [4 mm, 51 mm], [1.6 mm, 51.3 mm]]) + polygon([[-1.6 mm, 51.3 mm], [-4 mm, 51 mm], [-7.4 mm, 49.4 mm], [-8.2 mm, 45.6 mm], [-6.2 mm, 42.2 mm], [-1.6 mm, 42.2 mm]]) + polygon([[8.2 mm, 42.2 mm], [10.8 mm, 42.4 mm], [14.4 mm, 45.8 mm], [14.2 mm, 47.6 mm], [10 mm, 49.8 mm]]) + polygon([[-10 mm, 49.8 mm], [-14.2 mm, 47.6 mm], [-14.4 mm, 45.8 mm], [-10.8 mm, 42.4 mm], [-8.2 mm, 42.2 mm]])
     k = kroonrand - kap
   }
   kroonlijst = extrude(kroonband, 0.9 mm)
-  // Het kruis staat voor de schaal van het reservoir langs, zoals op de foto
-  sketch kruis_plan on xz(9.4 mm) { k = polygon([[-1.3 mm, 50.4 mm], [1.3 mm, 50.4 mm], [1.3 mm, 51.8 mm], [2.9 mm, 51.8 mm], [2.9 mm, 53.8 mm], [1.5 mm, 53.8 mm], [1.5 mm, 55.0 mm], [-1.5 mm, 55.0 mm], [-1.5 mm, 53.8 mm], [-2.9 mm, 53.8 mm], [-2.9 mm, 51.8 mm], [-1.3 mm, 51.8 mm]]) }
+  // Bol en kruis voor de schaal van het reservoir langs
+  sketch kruis_plan on xz(10.6 mm) { k = polygon([[-1 mm, 52 mm], [1 mm, 52 mm], [1 mm, 54.8 mm], [2.4 mm, 54.8 mm], [2.4 mm, 56.2 mm], [-2.4 mm, 56.2 mm], [-2.4 mm, 54.8 mm], [-1 mm, 54.8 mm]]) + circle(d: 4 mm, center: [0, 53.2 mm]) }
   kruis = extrude(kruis_plan, 3 mm)
+  parels = sculpt([
+    ball([7.4 mm, -12.25 mm, 44 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([9.1 mm, -12.25 mm, 46 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([7.9 mm, -12.25 mm, 49.3 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([4.6 mm, -12.25 mm, 51.1 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([12 mm, -12.25 mm, 43.2 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([15.4 mm, -12.25 mm, 45.6 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([15.4 mm, -12.25 mm, 47.9 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([11.2 mm, -12.25 mm, 50 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([7.2 mm, -12.25 mm, 51.6 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-7.4 mm, -12.25 mm, 44 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-9.1 mm, -12.25 mm, 46 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-7.9 mm, -12.25 mm, 49.3 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-4.6 mm, -12.25 mm, 51.1 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-12 mm, -12.25 mm, 43.2 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-15.4 mm, -12.25 mm, 45.6 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-15.4 mm, -12.25 mm, 47.9 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-11.2 mm, -12.25 mm, 50 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-7.2 mm, -12.25 mm, 51.6 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([0 mm, -12.25 mm, 43 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([0 mm, -12.25 mm, 45 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([0 mm, -12.25 mm, 47 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([0 mm, -12.25 mm, 49 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([0 mm, -12.25 mm, 51 mm], d: 1.7 mm, blend: 0.15 mm),
+    ball([-10 mm, -11.6 mm, 41.2 mm], d: [2.6 mm, 2 mm, 2.4 mm], blend: 0.15 mm),
+    ball([-5 mm, -11.6 mm, 41.2 mm], d: [2.6 mm, 2 mm, 2.4 mm], blend: 0.15 mm),
+    ball([0 mm, -11.6 mm, 41.2 mm], d: [2.6 mm, 2 mm, 2.4 mm], blend: 0.15 mm),
+    ball([5 mm, -11.6 mm, 41.2 mm], d: [2.6 mm, 2 mm, 2.4 mm], blend: 0.15 mm),
+    ball([10 mm, -11.6 mm, 41.2 mm], d: [2.6 mm, 2 mm, 2.4 mm], blend: 0.15 mm)
+  ], blend: 0.15 mm, detail: 0.3 mm)
   // De leeuw is nagetekend van de presentatietekening; zijn zwaard is weggelaten
   sketch leeuw_plan on xz(11.5 mm) {
     leeuw = polygon([[3.43 mm, 36.14 mm], [5.74 mm, 36.14 mm], [5.81 mm, 35.74 mm], [6.27 mm, 35.28 mm], [6.47 mm, 34.62 mm], [6.2 mm, 33.89 mm], [6.73 mm, 31.58 mm], [6.53 mm, 29.93 mm], [8.98 mm, 29.73 mm], [9.97 mm, 28.74 mm], [10.16 mm, 27.09 mm], [10.63 mm, 26.37 mm], [10.23 mm, 25.18 mm], [10.23 mm, 24.45 mm], [9.83 mm, 24.52 mm], [9.11 mm, 25.25 mm], [8.45 mm, 25.38 mm], [7.72 mm, 26.04 mm], [7.52 mm, 26.96 mm], [8.18 mm, 28.28 mm], [7.99 mm, 28.81 mm], [7.46 mm, 29.01 mm], [6.73 mm, 28.81 mm], [6.14 mm, 28.08 mm], [5.74 mm, 27.03 mm], [6.01 mm, 25.58 mm], [6.73 mm, 24.78 mm], [8.32 mm, 23.93 mm], [8.51 mm, 22.8 mm], [9.44 mm, 21.42 mm], [9.31 mm, 19.57 mm], [8.91 mm, 19.17 mm], [8.25 mm, 19.04 mm], [7.99 mm, 18.58 mm], [8.32 mm, 17.46 mm], [7.85 mm, 16.07 mm], [8.32 mm, 15.48 mm], [9.37 mm, 15.02 mm], [9.7 mm, 14.55 mm], [7.99 mm, 13.83 mm], [7.46 mm, 14.49 mm], [5.61 mm, 14.95 mm], [4.55 mm, 15.61 mm], [3.63 mm, 15.48 mm], [2.31 mm, 16.2 mm], [1.32 mm, 15.94 mm], [0.79 mm, 15.35 mm], [0.53 mm, 13.83 mm], [0.53 mm, 13.23 mm], [0.92 mm, 12.44 mm], [0.73 mm, 10.73 mm], [-0.33 mm, 10.4 mm], [-1.32 mm, 10.86 mm], [-1.39 mm, 12.84 mm], [-1.58 mm, 13.04 mm], [-2.97 mm, 13.17 mm], [-3.76 mm, 13.56 mm], [-5.21 mm, 13.5 mm], [-6.07 mm, 13.76 mm], [-6.4 mm, 14.55 mm], [-6.2 mm, 15.15 mm], [-5.48 mm, 15.54 mm], [-3.37 mm, 15.28 mm], [-2.71 mm, 14.82 mm], [-1.85 mm, 14.62 mm], [-1.12 mm, 14.75 mm], [-0.92 mm, 15.35 mm], [-1.39 mm, 17.0 mm], [-2.57 mm, 18.32 mm], [-2.51 mm, 18.84 mm], [-1.52 mm, 19.7 mm], [-0.73 mm, 19.9 mm], [0.59 mm, 19.83 mm], [1.06 mm, 20.3 mm], [-3.43 mm, 22.47 mm], [-4.16 mm, 23.0 mm], [-5.48 mm, 24.59 mm], [-5.94 mm, 24.65 mm], [-7.19 mm, 24.32 mm], [-7.59 mm, 23.86 mm], [-5.48 mm, 21.75 mm], [-5.35 mm, 21.15 mm], [-4.49 mm, 20.63 mm], [-4.49 mm, 18.98 mm], [-5.15 mm, 18.65 mm], [-5.61 mm, 18.78 mm], [-5.87 mm, 19.11 mm], [-5.81 mm, 20.23 mm], [-6.4 mm, 20.82 mm], [-7.99 mm, 20.03 mm], [-8.98 mm, 20.1 mm], [-9.24 mm, 21.29 mm], [-9.17 mm, 23.2 mm], [-9.97 mm, 23.86 mm], [-10.3 mm, 23.86 mm], [-9.9 mm, 25.64 mm], [-9.31 mm, 26.24 mm], [-10.3 mm, 27.23 mm], [-10.3 mm, 29.47 mm], [-9.9 mm, 29.73 mm], [-9.5 mm, 30.79 mm], [-5.02 mm, 30.79 mm], [-4.82 mm, 30.13 mm], [-3.43 mm, 28.68 mm], [-1.39 mm, 29.07 mm], [0.66 mm, 29.14 mm], [1.25 mm, 29.67 mm], [1.25 mm, 30.06 mm], [0.79 mm, 30.33 mm], [-0.13 mm, 30.0 mm], [-0.46 mm, 30.46 mm], [-0.33 mm, 30.86 mm], [-1.06 mm, 31.45 mm], [-0.92 mm, 31.85 mm], [0.53 mm, 31.58 mm], [-0.4 mm, 32.44 mm], [-0.59 mm, 32.9 mm], [-0.53 mm, 33.69 mm], [0.2 mm, 34.22 mm], [1.72 mm, 34.49 mm], [1.98 mm, 34.75 mm], [1.98 mm, 35.41 mm], [2.38 mm, 35.87 mm]])
@@ -32,20 +62,81 @@ part "Wapen van Nederland" {
   leeuw_vlak = extrude(leeuw_plan, 1.5 mm)
   sketch blok_plan on xz(11.5 mm) { b = repeat(rect(1.5 mm, 1.9 mm), at: [[-10.4 mm, 34.6 mm], [-2.7 mm, 32.6 mm], [10 mm, 33.4 mm], [4.2 mm, 23.4 mm], [10.6 mm, 17.6 mm], [-10.6 mm, 16.4 mm], [2.9 mm, 13.2 mm], [-5.6 mm, 19.6 mm]]) }
   blokjes = extrude(blok_plan, 1.1 mm)
-  // Twee gekroonde leeuwen houden het schild vast
+  // Twee gekroonde leeuwen met dichte manen houden het schild vast
   schildhouders = sculpt([
-    limb([[19.5 mm, -6.5 mm, 9 mm], [19.5 mm, -7 mm, 20 mm], [17.8 mm, -8 mm, 32 mm]], d: [[10 mm, 9 mm, 9 mm], [8 mm, 8 mm, 8 mm], [9 mm, 8 mm, 8 mm]], pair: true),
-    ball([19 mm, -8 mm, 36.5 mm], d: [12 mm, 10.5 mm, 14.5 mm], pair: true, blend: 1 mm),
-    raise(ball([19 mm, -8 mm, 36.5 mm], d: [13.5 mm, 12 mm, 16 mm], pair: true), by: 0.5 mm, rough: 1.8 mm, blend: 1 mm),
-    ball([18.8 mm, -11 mm, 40.5 mm], d: [7.5 mm, 7.5 mm, 7.5 mm], pair: true, blend: 0.8 mm),
-    ball([19.3 mm, -14.6 mm, 39.2 mm], d: [4.4 mm, 4.4 mm, 4 mm], pair: true, blend: 0.8 mm),
-    limb([[18.5 mm, -10 mm, 30 mm], [18 mm, -13 mm, 24 mm], [15.6 mm, -11.4 mm, 20 mm]], d: [4.4 mm, 3.6 mm, 3.4 mm], pair: true, blend: 1 mm),
-    limb([[20 mm, -7 mm, 12 mm], [23 mm, -10.5 mm, 10 mm], [21.5 mm, -9.5 mm, 5.5 mm]], d: [7 mm, 5.6 mm, 3.8 mm], pair: true, blend: 1 mm),
-    limb([[22 mm, -4 mm, 8 mm], [27 mm, -5 mm, 11 mm], [27 mm, -5.5 mm, 20 mm], [22.4 mm, -6.5 mm, 26 mm]], d: 2.6 mm, pair: true, blend: 0.8 mm),
-    slab(circle(d: 6.6 mm), 2 mm, on: xy, round: 0.4 mm, at: [18.8 mm, -9.8 mm, 44.2 mm], pair: true, blend: 0.3 mm),
-    ball([18.8 mm, -9.8 mm, 46 mm], d: [7.4 mm, 7.4 mm, 3.6 mm], pair: true, blend: 0.3 mm),
-    ball([18.8 mm, -9.8 mm, 48.2 mm], d: 1.8 mm, pair: true, blend: 0.4 mm)
-  ], blend: 1.6 mm, detail: 0.5 mm)
+    limb([[24.6 mm, -6.4 mm, 8.4 mm], [23.2 mm, -7 mm, 19 mm], [20.4 mm, -8 mm, 31 mm]], d: [[9.4 mm, 8.4 mm, 8 mm], [8 mm, 7.8 mm, 9 mm], [9.6 mm, 8.4 mm, 8 mm]]),
+    ball([20.8 mm, -8.4 mm, 36 mm], d: [12.4 mm, 11.2 mm, 13.6 mm], blend: 0.6 mm),
+    raise(ball([20.8 mm, -8.4 mm, 36 mm], d: [13.4 mm, 12.2 mm, 14.6 mm]), by: 1 mm, rough: 2 mm, blend: 0.6 mm),
+    ball([21.4 mm, -8.4 mm, 28.4 mm], d: [11.4 mm, 10.6 mm, 10.6 mm], blend: 0.6 mm),
+    raise(ball([21.4 mm, -8.4 mm, 28.4 mm], d: [12.4 mm, 11.6 mm, 11.6 mm]), by: 1 mm, rough: 2 mm, blend: 0.6 mm),
+    ball([21.8 mm, -9 mm, 23.4 mm], d: [8.4 mm, 8 mm, 7 mm], blend: 0.6 mm),
+    raise(ball([21.8 mm, -9 mm, 23.4 mm], d: [9.4 mm, 9 mm, 8 mm]), by: 0.9 mm, rough: 1.9 mm, blend: 0.6 mm),
+    ball([24.6 mm, -11 mm, 25.8 mm], d: [3.4 mm, 3.4 mm, 3.4 mm], blend: 0.4 mm),
+    ball([20.4 mm, -12 mm, 39.2 mm], d: [6.6 mm, 6.4 mm, 6.6 mm], blend: 0.6 mm),
+    ball([20.4 mm, -15.2 mm, 38 mm], d: [4.2 mm, 3.8 mm, 3.6 mm], blend: 0.6 mm),
+    ball([20.4 mm, -16.8 mm, 38.8 mm], d: [1.8 mm, 1.2 mm, 1.2 mm], blend: 0.2 mm),
+    ball([18.9 mm, -14.6 mm, 40.6 mm], d: [1.5 mm, 1.3 mm, 1.2 mm], blend: 0.2 mm),
+    ball([21.9 mm, -14.6 mm, 40.6 mm], d: [1.5 mm, 1.3 mm, 1.2 mm], blend: 0.2 mm),
+    limb([[19.6 mm, -11 mm, 30 mm], [18.4 mm, -13.4 mm, 27 mm], [14.4 mm, -13 mm, 25.6 mm]], d: [4.4 mm, 3.6 mm, 3.4 mm], blend: 0.7 mm),
+    ball([12.6 mm, -13.2 mm, 23.3 mm], d: [3 mm, 2 mm, 1.5 mm], blend: 0.15 mm),
+    ball([12.6 mm, -13.2 mm, 24.6 mm], d: [3 mm, 2 mm, 1.5 mm], blend: 0.15 mm),
+    ball([12.6 mm, -13.2 mm, 25.900000000000002 mm], d: [3 mm, 2 mm, 1.5 mm], blend: 0.15 mm),
+    limb([[18.6 mm, -10 mm, 34 mm], [14.6 mm, -12.6 mm, 35.6 mm]], d: [4 mm, 3.2 mm], blend: 0.7 mm),
+    ball([12.8 mm, -13 mm, 33.4 mm], d: [2.8 mm, 2 mm, 1.4 mm], blend: 0.15 mm),
+    ball([12.8 mm, -13 mm, 34.6 mm], d: [2.8 mm, 2 mm, 1.4 mm], blend: 0.15 mm),
+    ball([12.8 mm, -13 mm, 35.800000000000004 mm], d: [2.8 mm, 2 mm, 1.4 mm], blend: 0.15 mm),
+    limb([[25 mm, -7 mm, 12.4 mm], [28.2 mm, -10 mm, 11 mm], [25.6 mm, -10.4 mm, 6.4 mm]], d: [7.4 mm, 6 mm, 3.8 mm], blend: 0.8 mm),
+    ball([24.6 mm, -12.4 mm, 5.6 mm], d: [4.2 mm, 5 mm, 2.6 mm], blend: 0.4 mm),
+    limb([[23 mm, -7 mm, 11.4 mm], [21.8 mm, -10 mm, 9 mm], [22.6 mm, -10.8 mm, 6 mm]], d: [5.4 mm, 4 mm, 2.6 mm], blend: 0.6 mm),
+    limb([[27 mm, -4 mm, 8 mm], [30.4 mm, -5 mm, 13 mm], [29.4 mm, -5.6 mm, 21 mm], [26 mm, -6.4 mm, 27 mm]], d: [2.8 mm, 2.6 mm, 2.6 mm, 3 mm], blend: 0.6 mm),
+    ball([20.4 mm, -10 mm, 42.6 mm], d: [8 mm, 8 mm, 2.2 mm], blend: 0.2 mm),
+    ball([23.8 mm, -10.0 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([22.1 mm, -7.06 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([18.7 mm, -7.06 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([17.0 mm, -10.0 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([18.7 mm, -12.94 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([22.1 mm, -12.94 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([20.4 mm, -10 mm, 44 mm], d: [6 mm, 6 mm, 2.6 mm], blend: 0.3 mm),
+    limb([[-24.6 mm, -6.4 mm, 8.4 mm], [-23.2 mm, -7 mm, 19 mm], [-20.4 mm, -8 mm, 31 mm]], d: [[9.4 mm, 8.4 mm, 8 mm], [8 mm, 7.8 mm, 9 mm], [9.6 mm, 8.4 mm, 8 mm]]),
+    ball([-20.8 mm, -8.4 mm, 36 mm], d: [12.4 mm, 11.2 mm, 13.6 mm], blend: 0.6 mm),
+    raise(ball([-20.8 mm, -8.4 mm, 36 mm], d: [13.4 mm, 12.2 mm, 14.6 mm]), by: 1 mm, rough: 2 mm, blend: 0.6 mm),
+    ball([-21.4 mm, -8.4 mm, 28.4 mm], d: [11.4 mm, 10.6 mm, 10.6 mm], blend: 0.6 mm),
+    raise(ball([-21.4 mm, -8.4 mm, 28.4 mm], d: [12.4 mm, 11.6 mm, 11.6 mm]), by: 1 mm, rough: 2 mm, blend: 0.6 mm),
+    ball([-21.8 mm, -9 mm, 23.4 mm], d: [8.4 mm, 8 mm, 7 mm], blend: 0.6 mm),
+    raise(ball([-21.8 mm, -9 mm, 23.4 mm], d: [9.4 mm, 9 mm, 8 mm]), by: 0.9 mm, rough: 1.9 mm, blend: 0.6 mm),
+    ball([-24.6 mm, -11 mm, 25.8 mm], d: [3.4 mm, 3.4 mm, 3.4 mm], blend: 0.4 mm),
+    ball([-20.4 mm, -12 mm, 39.2 mm], d: [6.6 mm, 6.4 mm, 6.6 mm], blend: 0.6 mm),
+    ball([-20.4 mm, -15.2 mm, 38 mm], d: [4.2 mm, 3.8 mm, 3.6 mm], blend: 0.6 mm),
+    ball([-20.4 mm, -16.8 mm, 38.8 mm], d: [1.8 mm, 1.2 mm, 1.2 mm], blend: 0.2 mm),
+    ball([-18.9 mm, -14.6 mm, 40.6 mm], d: [1.5 mm, 1.3 mm, 1.2 mm], blend: 0.2 mm),
+    ball([-21.9 mm, -14.6 mm, 40.6 mm], d: [1.5 mm, 1.3 mm, 1.2 mm], blend: 0.2 mm),
+    limb([[-19.6 mm, -11 mm, 30 mm], [-18.4 mm, -13.4 mm, 27 mm], [-14.4 mm, -13 mm, 25.6 mm]], d: [4.4 mm, 3.6 mm, 3.4 mm], blend: 0.7 mm),
+    ball([-12.6 mm, -13.2 mm, 23.3 mm], d: [3 mm, 2 mm, 1.5 mm], blend: 0.15 mm),
+    ball([-12.6 mm, -13.2 mm, 24.6 mm], d: [3 mm, 2 mm, 1.5 mm], blend: 0.15 mm),
+    ball([-12.6 mm, -13.2 mm, 25.900000000000002 mm], d: [3 mm, 2 mm, 1.5 mm], blend: 0.15 mm),
+    limb([[-18.6 mm, -10 mm, 34 mm], [-14.6 mm, -12.6 mm, 35.6 mm]], d: [4 mm, 3.2 mm], blend: 0.7 mm),
+    ball([-12.8 mm, -13 mm, 33.4 mm], d: [2.8 mm, 2 mm, 1.4 mm], blend: 0.15 mm),
+    ball([-12.8 mm, -13 mm, 34.6 mm], d: [2.8 mm, 2 mm, 1.4 mm], blend: 0.15 mm),
+    ball([-12.8 mm, -13 mm, 35.800000000000004 mm], d: [2.8 mm, 2 mm, 1.4 mm], blend: 0.15 mm),
+    limb([[-25 mm, -7 mm, 12.4 mm], [-28.2 mm, -10 mm, 11 mm], [-25.6 mm, -10.4 mm, 6.4 mm]], d: [7.4 mm, 6 mm, 3.8 mm], blend: 0.8 mm),
+    ball([-24.6 mm, -12.4 mm, 5.6 mm], d: [4.2 mm, 5 mm, 2.6 mm], blend: 0.4 mm),
+    limb([[-23 mm, -7 mm, 11.4 mm], [-21.8 mm, -10 mm, 9 mm], [-22.6 mm, -10.8 mm, 6 mm]], d: [5.4 mm, 4 mm, 2.6 mm], blend: 0.6 mm),
+    limb([[-27 mm, -4 mm, 8 mm], [-30.4 mm, -5 mm, 13 mm], [-29.4 mm, -5.6 mm, 21 mm], [-26 mm, -6.4 mm, 27 mm]], d: [2.8 mm, 2.6 mm, 2.6 mm, 3 mm], blend: 0.6 mm),
+    ball([-20.4 mm, -10 mm, 42.6 mm], d: [8 mm, 8 mm, 2.2 mm], blend: 0.2 mm),
+    ball([-17.0 mm, -10.0 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([-18.7 mm, -7.06 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([-22.1 mm, -7.06 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([-23.8 mm, -10.0 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([-22.1 mm, -12.94 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([-18.7 mm, -12.94 mm, 44.6 mm], d: [1.9 mm, 1.9 mm, 2.6 mm], blend: 0.3 mm),
+    ball([-20.4 mm, -10 mm, 44 mm], d: [6 mm, 6 mm, 2.6 mm], blend: 0.3 mm)
+  ], blend: 1.2 mm, detail: 0.4 mm)
+  lint = sculpt([
+    limb([[24 mm, -12 mm, 4.4 mm], [27 mm, -13 mm, 2.6 mm], [29.4 mm, -12 mm, 2 mm], [31 mm, -10.4 mm, 3 mm]], d: [[3 mm, 2.4 mm, 5 mm], [3 mm, 2.2 mm, 4.4 mm], [3 mm, 2.2 mm, 3.6 mm], [2.4 mm, 2.4 mm, 4 mm]], blend: 0.3 mm),
+    limb([[31 mm, -10.4 mm, 3 mm], [30 mm, -8.6 mm, 4.6 mm], [28.6 mm, -8.6 mm, 3.6 mm]], d: [[2.4 mm, 2.4 mm, 4 mm], [2.6 mm, 2 mm, 3.6 mm], [2.4 mm, 2 mm, 3 mm]], blend: 0.3 mm),
+    limb([[-24 mm, -12 mm, 4.4 mm], [-27 mm, -13 mm, 2.6 mm], [-29.4 mm, -12 mm, 2 mm], [-31 mm, -10.4 mm, 3 mm]], d: [[3 mm, 2.4 mm, 5 mm], [3 mm, 2.2 mm, 4.4 mm], [3 mm, 2.2 mm, 3.6 mm], [2.4 mm, 2.4 mm, 4 mm]], blend: 0.3 mm),
+    limb([[-31 mm, -10.4 mm, 3 mm], [-30 mm, -8.6 mm, 4.6 mm], [-28.6 mm, -8.6 mm, 3.6 mm]], d: [[2.4 mm, 2.4 mm, 4 mm], [2.6 mm, 2 mm, 3.6 mm], [2.4 mm, 2 mm, 3 mm]], blend: 0.3 mm)
+  ], blend: 0.3 mm, detail: 0.35 mm)
   // Liggend klikgat in de rug
   sketch klikgat_vorm on xz(10.5 mm) { c = circle(d: 5.3 mm, center: [0, 20 mm]) }
   klikgat = cut(klikgat_vorm, depth: 10.5 mm)
