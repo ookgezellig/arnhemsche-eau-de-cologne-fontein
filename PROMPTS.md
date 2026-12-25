@@ -2909,3 +2909,69 @@ Drie nieuwe stukken voor de muur dus. Eerst stop ik een testje van mezelf dat bl
 **Claude** (22:33)
 
 Dat hangt precies zoals je vroeg, en alles past op de muren. Nu de laatste tests en dan online.
+
+
+### Prompt 121 (22:33)
+
+> *[afbeelding]*
+>
+> in de transparante stand, en ook in de skeletstand, de vrouw die wordt niet goed gerenderd. Dus daar moet je nog aan werken.
+
+
+**Claude** (22:35)
+
+Gevonden: voor de lijnen van de vrouw las de code haar punten met de verkeerde tussenstap, dus liepen de lijnen kriskras door elkaar.
+
+
+### Prompt 122 (22:35)
+
+> *[afbeelding]*
+>
+> Ik wil in het middenstuk, waar nu de artikelen zijn, wil ik ook een scrollbar hebben. Want nu moet ik, als ik het hele beeld opvraag, dan wordt de lettertype te klein. En ik moet nu echt met mijn muis zeg maar slepen om het hele artikel te kunnen lezen. En ik wil gewoon een fatsoenlijke scrollbar hebben. Zodat ik kan zien wat er staat. De scrollbar bij waar de uitleg staat aan de rechterkant is ook niet heel handig. Omdat hij tegen de scrollbar van de browser aan zit. Dus er moet echt wat meer spatiëring tussen. Dus kan je dat aanpassen.
+
+
+**Claude** (22:36)
+
+De vrouw klopt weer. In het overzicht valt ze nog weg tegen de fontein, dus daar maak ik haar steviger. Daarna de scrollbars.
+
+
+### Prompt 123 (22:37)
+
+> Misschien kan je als geluid een artikel laten voorlezen door of een vrouwenstem of een mannenstem. En elke keer als je dan de app herlaat, kan je een ander willekeurig artikel laten lezen. Misschien is het ook wel aardig om in de middenpane ook een afspeelknop te zetten. Dus als je het artikel voor je hebt, kan je rechts op de knop doen lees voor of zo. En dan wordt het artikel voorgelezen. En dan mag de gebruiker zelf kiezen of hij een man of een vrouwenstem wil hebben. Is dat te bouwen? Of ja, misschien niet het hele artikel voorlezen, alleen de eerste paar regels of zo. Dat er iets meer koppeling is tussen het geluid en de inhoud van het artikel. En natuurlijk als het een afbeelding is en geen tekst, dan moet het niet voorgelezen worden.
+
+
+**Claude** (22:37)
+
+De scrollbars werken. Nu bekijk ik de vrouw opnieuw en begin ik aan het voorlezen: eerst kijken welke artikelteksten er al zijn.
+
+
+**Claude** (22:38)
+
+De vrouw is nu in beide standen goed te zien. Nu lees ik van elk bericht de eerste regels in de scan zelf.
+
+
+### Prompt 124 (22:39)
+
+> *[afbeelding]*
+>
+> Nou, hier hoeft dat niet. Die rode PDF-iconen boven, dat hoeft niet. De titel trouwens, op het bordje, daar wil ik wel mijn naam bij hebben. Dus artikel door Olaf Jansen. En misschien, doe ook maar de titel van het artikel. En de auteur, dus dat ben ik. En ook voor dat krantenartikel, dat lange, dan wil ik ook de titel van het artikel ook op het bordje hebben. Dus kijken, wordt het dan heel groot? Ja. En op die foto van 1875 de maat voor de vorm. Dat onderschrift. Doe maar eens dat dit in het paleis van Volkskrant was. Dus loop even al die onderschriften nog na van die plaatjes. Ontwerp van P.J. Kuipers, de bron voor de kleuren. De bron voor de kleuren hoeft hij niet te melden.
+
+
+**Claude** (22:42)
+
+Ik maak de ontbrekende stemmen af en bekijk ondertussen de bordjes.
+
+
+**Claude** (22:45)
+
+De bordjes kloppen; ik maak ze nog iets breder. Nu de voorleesknop en het voorlezen in de zaal.
+
+
+**Claude** (22:46)
+
+Alleen het afdrukken van een teken in mijn test ging mis; de functie werkt.
+
+
+**Claude** (22:47)
+
+Alles werkt; alleen het slot van een fragment kon ik lokaal niet testen, dat doe ik straks online. Nu vastleggen, de overige tests en publiceren.

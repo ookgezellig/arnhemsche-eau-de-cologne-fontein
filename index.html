@@ -52,7 +52,8 @@
   <div class="keuze" id="kanten" role="group" aria-label="Naar een kant van de fontein lopen"><button type="button" data-kantvan="voor">Voor</button><button type="button" data-kantvan="links">Links</button><button type="button" data-kantvan="achter">Achter</button><button type="button" data-kantvan="rechts">Rechts</button></div>
   <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button>
   <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button><button type="button" id="begin">Beginstand</button></div>
-  <div class="keuze" role="group" aria-label="Leven in de zaal"><button type="button" id="water" aria-pressed="true" title="Zet de waterstralen aan of uit">Waterstralen</button><button type="button" id="geluid" aria-pressed="false" title="Zachte gesprekjes en het water van de fontein">Geluid</button></div>
+  <div class="keuze" role="group" aria-label="Leven in de zaal"><button type="button" id="water" aria-pressed="true" title="Zet de waterstralen aan of uit">Waterstralen</button><button type="button" id="geluid" aria-pressed="false" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen">Geluid</button></div>
+  <button type="button" id="nuvoor" class="nuvoor" hidden></button>
   <span class="uitleg" id="uitleg" aria-live="polite"></span>
  </div>
 </div>
@@ -199,10 +200,11 @@ import { panelen } from './site/panelen.js';
 import { BERICHTEN } from './site/berichten.js';
 import { prent } from './site/prent.js';
 import { ARTIKELEN } from './site/artikelen.js';
+import { VOORLEZEN } from './site/voorlezen.js';
 // De bronnen in de carrousel openen in dezelfde vergroting
 const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent, herkomst: l.querySelector('.herkomst').textContent, ...(/advertentie/.test(l.querySelector('a.blad').href) ? (({ url, bij, plek }) => ({ url, bij, plek }))(BERICHTEN.find(b => b.src.includes('advertentie'))) : l.querySelector('.herkomst a') ? { url: l.querySelector('.herkomst a').href, bij: l.querySelector('.herkomst a').textContent } : {}) }));
 // aan de linkermuur van de zaal: het ontwerp, de prent en de foto, uit dezelfde lijst als de carrousel
-const WAND = [...BERICHTEN, ...[['ontwerp-cuypers', 'Ontwerp van P.J.H. Cuypers'], ['lijntekening', 'Prent van de fontein'], ['foto-koninklijke', 'Foto, 1875 of 1876']].map(([n, kaart]) => { const b = bladen.find(b => b.src.includes(n)), i = document.querySelector(`#bladen img[src="${b.src}"]`); return { ...b, wand: b.src, maat: [+i.getAttribute('width'), +i.getAttribute('height')], galerij: true, ...{ 'ontwerp-cuypers': { staat: 'P.J.H. Cuypers tekende de fontein in kleur, als voorstel voor de opdrachtgever. De vrouw linksonder geeft de schaal aan. Rechtsonder staat zijn handtekening.', duiding: 'Dit is de bron voor de kleuren van het model. De uitgevoerde fontein wijkt op punten af. Dan gaat de foto voor.' }, lijntekening: { staat: 'Een prent van de voltooide fontein, met werkende waterstralen van de koppen naar de drie kommen.', duiding: 'Nuttig voor de loop van de stralen en voor kleine versieringen. De tekenaar heeft ook details ingevuld, dus bij verschil telt de foto.' }, 'foto-koninklijke': { staat: 'De fontein voor een gordijn in een hoge zaal, met een handgeschreven onderschrift. De fotograaf is onbekend.', duiding: 'De scherpste bron, en de maat voor de vorm van het model. Ook deze zaal is naar deze foto gemaakt. Wat buiten beeld valt, is ingevuld.' } }[n], kaart: [kaart, { 'ontwerp-cuypers': 'De bron voor de kleuren', lijntekening: 'Met werkende waterstralen', 'foto-koninklijke': 'De maat voor de vorm' }[n]] } }), ...ARTIKELEN];
+const WAND = [...BERICHTEN, ...[['ontwerp-cuypers', 'Ontwerp van P.J.H. Cuypers'], ['lijntekening', 'Prent van de fontein'], ['foto-koninklijke', 'Foto, 1875 of 1876']].map(([n, kaart]) => { const b = bladen.find(b => b.src.includes(n)), i = document.querySelector(`#bladen img[src="${b.src}"]`); return { ...b, wand: b.src, maat: [+i.getAttribute('width'), +i.getAttribute('height')], galerij: true, ...{ 'ontwerp-cuypers': { staat: 'P.J.H. Cuypers tekende de fontein in kleur, als voorstel voor de opdrachtgever. De vrouw linksonder geeft de schaal aan. Rechtsonder staat zijn handtekening.', duiding: 'Dit is de bron voor de kleuren van het model. De uitgevoerde fontein wijkt op punten af. Dan gaat de foto voor.' }, lijntekening: { staat: 'Een prent van de voltooide fontein, met werkende waterstralen van de koppen naar de drie kommen.', duiding: 'Nuttig voor de loop van de stralen en voor kleine versieringen. De tekenaar heeft ook details ingevuld, dus bij verschil telt de foto.' }, 'foto-koninklijke': { staat: 'De fontein voor een gordijn in een hoge zaal, met een handgeschreven onderschrift. De fotograaf is onbekend. Volgens Olaf Janssen is dit het Paleis voor Volksvlijt in Amsterdam; op de foto zelf staat dat niet.', duiding: 'De scherpste bron, en de maat voor de vorm van het model. Ook deze zaal is naar deze foto gemaakt. Wat buiten beeld valt, is ingevuld.' } }[n], kaart: [kaart, { 'ontwerp-cuypers': 'Tekening in kleur', lijntekening: 'Met werkende waterstralen', 'foto-koninklijke': 'Paleis voor Volksvlijt, Amsterdam' }[n]] } }), ...ARTIKELEN].map(w => { const n = w.src.match(/([^/]+)\.jpg$/)[1]; return VOORLEZEN[n] && !(w.galerij && !w.artikel) ? { ...w, stem: n } : w });
 document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(bladen, n) });
 const $ = i => document.getElementById(i), toneel = $('toneel');
 const vinger = matchMedia('(pointer:coarse)').matches, TEKST = {
@@ -213,10 +215,10 @@ const druk = (k, a) => k.setAttribute('aria-pressed', a);
 const zicht = () => { const z = F.zicht; document.querySelectorAll('[data-stijl]').forEach(k => druk(k, k.dataset.stijl === z.stijl)); druk($('uiteen'), !!z.doel) };
 const toonWijze = w => { wijze = w; toneel.classList.toggle('lopen', w === 'lopen' && $('deel').hidden); $('stuur').hidden = w !== 'lopen' || !$('deel').hidden; $('zoom').hidden = w === 'foto'; $('kanten').hidden = $('stuur').hidden && w !== 'foto'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
 const kies = w => { F.wijze(w); toonWijze(w) };
-let F, indeling, middelste;
+let F, indeling, middelste, leeshulp = () => { };
 // het kader om het gekozen onderdeel in de hele fontein, op een breed scherm
 const plek = (gesplitst, k) => {
-  toneel.classList.toggle('gesplitst', gesplitst); $('uitleg').textContent = $('deel').hidden ? TEKST[wijze] : F?.blad >= 0 ? (gesplitst ? 'Sleep of scrol in het bericht om het te lezen. Klik links op een ander bericht of een onderdeel.' : 'Sleep of scrol in het bericht om het te lezen.') : gesplitst ? 'Sleep in elk beeld om te draaien. Tik links op een ander onderdeel.' : k ? 'Sleep om de fontein te draaien. Tik op een ander onderdeel.' : 'Sleep om het onderdeel te draaien.';
+  toneel.classList.toggle('gesplitst', gesplitst); $('uitleg').textContent = $('deel').hidden ? TEKST[wijze] : F?.blad >= 0 ? (gesplitst ? 'Scrol in het bericht om het te lezen. Klik links op een ander bericht of een onderdeel.' : 'Scrol in het bericht om het te lezen.') : gesplitst ? 'Sleep in elk beeld om te draaien. Tik links op een ander onderdeel.' : k ? 'Sleep om de fontein te draaien. Tik op een ander onderdeel.' : 'Sleep om het onderdeel te draaien.';
   const w = $('wijzer'); w.hidden = !k || (k[2] * k[3] > .3 && !k[4]); if (!k) return;
   const r = 6, b = $('zaal').clientWidth, h = $('zaal').clientHeight; w.style.cssText = `left:${k[0] * b - r}px;top:${k[1] * h - r}px;width:${k[2] * b + 2 * r}px;height:${k[3] * h + 2 * r}px`;
 };
@@ -236,7 +238,7 @@ const gekozen = d => {
   if (!was) $('deeltitel').focus({ preventScroll: true });
 };
 try {
-  middelste = prent(document.querySelector('.vak'));
+  middelste = prent(document.querySelector('.vak'), ja => leeshulp(ja));
   F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek, berichten: WAND, bericht: n => F.kies('blad_' + n), heel: () => { if (wijze === 'draaien') { if (F.los) { F.blijf(true); toonWijze('lopen') } else kies('lopen') } }, wijst: (n, x, y) => { // korte uitleg bij de muis
     const t = $('tip'), zij = n === 'dame'; t.hidden = !(zij || n >= 0); if (t.hidden) return; t.firstElementChild.textContent = zij ? 'De vrouw van Cuypers’ tekening' : WAND[n].titel; t.lastElementChild.textContent = zij ? 'Klik op haar voor uitleg.' : WAND[n].tekst; const z = $('zaal'), b = t.offsetWidth, h = t.offsetHeight;
     t.style.left = `${Math.max(8, Math.min(x + 18, z.clientWidth - b - 8))}px`; t.style.top = `${y + 22 + h > z.clientHeight - 8 ? Math.max(8, y - h - 14) : y + 22}px`;
@@ -261,7 +263,14 @@ try {
   // waterstralen en geluid; het geluid begint pas na een klik, want browsers en bezoekers willen geen geluid uit zichzelf
   let hoorbaar = false, klank = null; const klink = () => klank?.geluid(hoorbaar && F.inZicht() && !document.hidden, F.spuit, F.oor(), F.bezoekers);
   $('water').onclick = () => { F.water(!F.spuit); druk($('water'), F.spuit); klink() };
-  $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); klank ||= await import('./site/geluid.js'); klink() };
+  // Een bezoeker leest zacht de eerste regels van een willekeurig artikel voor: bij elk bezoek een ander, met een man of een vrouw.
+  const VOOR = WAND.map((w, i) => ({ ...w, i })).filter(w => w.stem); let vorig = null; try { vorig = localStorage.getItem('voorgelezen') } catch { }
+  const stil = () => { klank?.zwijg(); $('nuvoor').hidden = true }, leesZaal = () => {
+    if (F.blad >= 0) return; const l = VOOR.filter(w => w.stem !== vorig), w = l[Math.random() * l.length | 0]; vorig = w.stem; try { localStorage.setItem('voorgelezen', vorig) } catch { }
+    klank.leesInZaal(`site/geluid/lees-${w.stem}-${Math.random() < .5 ? 'man' : 'vrouw'}.mp3`, stil); $('nuvoor').textContent = `Je hoort: ${w.titel.replace('Artikel (pdf): ', '')}`; $('nuvoor').title = 'Bekijk dit artikel'; $('nuvoor').hidden = false; $('nuvoor').onclick = () => { stil(); F.kies('blad_' + w.i) };
+  };
+  leeshulp = ja => { if (ja) stil(); klank?.dempen(ja) };
+  $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); klank ||= await import('./site/geluid.js'); klink(); if (hoorbaar) setTimeout(() => { if (hoorbaar && klank.geluidskaart()) leesZaal() }, 2500); else stil() };
   setInterval(() => { if (klank) klink() }, 200); document.addEventListener('visibilitychange', klink);
 } catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Bekijk de vergelijking met de foto hieronder.</p>' }
 </script>

@@ -200,3 +200,6 @@ De zaal is niet meer leeg. Er staan bezoekers in de kleding van 1876, er klinken
 geroezemoes; dat klonk als een grote massa. Nu praten er een paar groepjes, ook kinderen, over wat ze zien. Kom je dichtbij, dan maken de bezoekers plaats. Alleen de vrouw in het
 wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar aanklikken. Wat uit bronnen komt en wat is bedacht, staat in
 [bevinding 19](BEVINDINGEN.md#19-de-bezoekers-op-de-website).
+
+Olaf wilde het geluid ook verbinden met de artikelen. Bij elk bericht staat nu een knop *Lees voor*, met een mannen- of een vrouwenstem. Wie in de zaal het geluid aanzet, hoort bovendien
+iemand zacht een willekeurig artikel voorlezen.

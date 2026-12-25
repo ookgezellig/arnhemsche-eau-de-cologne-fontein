@@ -141,7 +141,7 @@ precision highp float; uniform vec4 lijn; out vec4 u; void main(){u=lijn;}`;
 // Krantenberichten, sterk vergroot op de muren. Een toevoeging, geen reconstructie van de zaal.
 // Op datum. Rechts, voorbij de fontein, de berichten uit 1875; achter die van daarna; links de tekeningen en foto's; zo loopt de rij door.
 // u loopt langs de muur van links naar rechts voor wie ervoor staat; muur: 0 rechts, 1 achter, 2 links.
-const LIJST = .1;
+const LIJST = .1, bordhoog = k => 180 + 58 * (k?.length > 2 ? k.length - 2 : 0); // een bordje met meer regels wordt hoger
 function HANG(l, K) {
   const breed = 1.32, tussen = .3, smal = 1.2, g = l.filter(b => b.galerij), vorm = b => b.maat[0] / b.maat[1], deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : vorm(b) < .4 ? 1.24 : 1;
   const H = Math.min(2.9, (14.6 - .5 * (g.length - 1)) / g.reduce((t, b) => t + vorm(b) * deel(b), 0)); let v = 2.75, muur = 0;
@@ -150,8 +150,8 @@ function HANG(l, K) {
     const maat = () => vorm(b) > 3 ? muur ? 2.5 : 2.9 : muur ? smal : breed; if (!b.galerij && !muur && v + maat() > K.z1 - .4) { muur = 1; v = .42 }
     const h = b.galerij ? H * deel(b) : maat() / vorm(b), w = h * vorm(b), y = Math.max(b.galerij ? 2.7 : 2.3, 1.25 + h / 2);
     const u = v, m = muur, p = (a, q, d = .02) => m === 2 ? [K.x0 + d, q, K.z1 - u - a] : m ? [K.x1 - u - a, q, K.z1 - d] : [K.x1 - d, q, u + a]; v += w + (b.galerij ? .5 : tussen);
-    const vak = (x0, y0, x1, y1, d) => [p(x0, y1, d), p(x1, y1, d), p(x1, y0, d), p(x0, y0, d)], kb = Math.min(w, 1.38);
-    return { ...b, muur, w, h, u, y, p, midden: p(w / 2, y), hoeken: vak(0, y - h / 2, w, y + h / 2, .02), kaartje: vak((w - kb) / 2, y - h / 2 - .4, (w + kb) / 2, y - h / 2 - .4 + kb * .18, .02) };
+    const vak = (x0, y0, x1, y1, d) => [p(x0, y1, d), p(x1, y1, d), p(x1, y0, d), p(x0, y0, d)], kb = b.artikel ? 1.7 : Math.min(w, 1.38), kt = y - h / 2 - .4 + Math.min(w, 1.38) * .18;
+    return { ...b, muur, w, h, u, y, p, midden: p(w / 2, y), hoeken: vak(0, y - h / 2, w, y + h / 2, .02), kaartje: vak((w - kb) / 2, kt - kb * bordhoog(b.kaart) / 1000, (w + kb) / 2, kt, .02) };
   });
 }
 const VSa = `#version 300 es
@@ -190,10 +190,10 @@ export async function start(doek, opties = {}) {
   const dingen = g.nodes.slice(1).map(k => ({ ...vorm[k.mesh], V: vorm[k.mesh], M: maal(top, k.matrix), naam: k.name, deel: deel(k.name), plek: k.matrix.slice(12, 15) }));
   { // de vrouw van de ontwerptekening, fijner uitgewerkt dan in het printmodel; zelfde plek en lengte. De assen zijn die van het model: z omhoog.
     const d = dingen.find(d => /dame/.test(d.naam)); if (d) {
-      const { P, K: kl, I } = dame(), n = P.length / 6, S = 1.7, h = Math.PI / 2, c = Math.cos(h), q = Math.sin(h), plek = new Int16Array(n * 3), N = new Int8Array(n * 4), F = new Uint8Array(n * 4), tr = (a, i) => { const x = a[i] * c + a[i + 2] * q, z = a[i + 2] * c - a[i] * q; return [x, -z, a[i + 1]] }, min = [9, 9, 9], max = [-9, -9, -9];
-      for (let i = 0; i < n; i++) { const p = tr(P, i * 6).map(v => v / S), m = tr(P, i * 6 + 3); for (let k = 0; k < 3; k++) { plek[i * 3 + k] = Math.round(p[k] * 32767); N[i * 4 + k] = Math.round(m[k] * 127); F[i * 4 + k] = Math.round(Math.sqrt(Math.max(0, Math.min(1, kl[i * 3 + k]))) * 255); min[k] = Math.min(min[k], p[k]); max[k] = Math.max(max[k], p[k]) } }
-      const vao = gl.createVertexArray(), Ix = new Uint32Array(I); gl.bindVertexArray(vao); [[plek, gl.SHORT, 6], [N, gl.BYTE, 4], [F, gl.UNSIGNED_BYTE, 4]].forEach(([a, t, st], i) => { gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, a, gl.STATIC_DRAW); gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, 3, t, true, st, 0) }); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, Ix, gl.STATIC_DRAW); gl.bindVertexArray(null);
-      const V = { vao, lees: () => [plek, Ix], doos: [min, max], stap: 6, n: I.length, t: gl.UNSIGNED_INT, kleur: [.9, .87, .8], dekking: 1, metaal: 0, ruw: .85, soort: 6, dubbel: true }; vorm.push(V); Object.assign(d, V, { V, M: new Float32Array([S, 0, 0, 0, 0, 0, -S, 0, 0, S, 0, 0, d.M[12], 0, d.M[14], 1]) });
+      const { P, K: kl, I } = dame(), n = P.length / 6, S = 1.7, h = Math.PI / 2, c = Math.cos(h), q = Math.sin(h), plek = new Int16Array(n * 4), N = new Int8Array(n * 4), F = new Uint8Array(n * 4), tr = (a, i) => { const x = a[i] * c + a[i + 2] * q, z = a[i + 2] * c - a[i] * q; return [x, -z, a[i + 1]] }, min = [9, 9, 9], max = [-9, -9, -9];
+      for (let i = 0; i < n; i++) { const p = tr(P, i * 6).map(v => v / S), m = tr(P, i * 6 + 3); for (let k = 0; k < 3; k++) { plek[i * 4 + k] = Math.round(p[k] * 32767); N[i * 4 + k] = Math.round(m[k] * 127); F[i * 4 + k] = Math.round(Math.sqrt(Math.max(0, Math.min(1, kl[i * 3 + k]))) * 255); min[k] = Math.min(min[k], p[k]); max[k] = Math.max(max[k], p[k]) } }
+      const vao = gl.createVertexArray(), Ix = new Uint32Array(I); gl.bindVertexArray(vao); [[plek, gl.SHORT, 8], [N, gl.BYTE, 4], [F, gl.UNSIGNED_BYTE, 4]].forEach(([a, t, st], i) => { gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, a, gl.STATIC_DRAW); gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, 3, t, true, st, 0) }); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, Ix, gl.STATIC_DRAW); gl.bindVertexArray(null);
+      const V = { vao, lees: () => [plek, Ix], doos: [min, max], stap: 8, n: I.length, t: gl.UNSIGNED_INT, kleur: [.9, .87, .8], dekking: 1, metaal: 0, ruw: .85, soort: 6, dubbel: true }; vorm.push(V); Object.assign(d, V, { V, M: new Float32Array([S, 0, 0, 0, 0, 0, -S, 0, 0, S, 0, 0, d.M[12], 0, d.M[14], 1]) });
     }
   }
   const maat = top[0]; for (const d of dingen) { const [x, y, z] = schuif(d.naam, d.plek); d.M0 = d.M.slice(); d.weg = [x * maat, z * maat, -y * maat] }
@@ -371,8 +371,8 @@ export async function start(doek, opties = {}) {
     const x = gl.getExtension('EXT_texture_filter_anisotropic'); if (x) gl.texParameterf(gl.TEXTURE_2D, x.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(16, gl.getParameter(x.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
     return [vao, t];
   };
-  const naambord = regels => { // bordje onder de lijst, vrij ontworpen in de geest van 1876: vergeeld papier, dubbele rand, krullen in de hoeken
-    const B = 1000, H = 180, c = document.createElement('canvas'), x = c.getContext('2d'); c.width = B; c.height = H; const g = x.createRadialGradient(B / 2, H / 2, 60, B / 2, H / 2, B * .56);
+  const naambord = (regels, vet = 1) => { // bordje onder de lijst, vrij ontworpen in de geest van 1876: vergeeld papier, dubbele rand, krullen in de hoeken
+    const B = 1000, H = bordhoog(regels), c = document.createElement('canvas'), x = c.getContext('2d'); c.width = B; c.height = H; const g = x.createRadialGradient(B / 2, H / 2, 60, B / 2, H / 2, B * .56);
     g.addColorStop(0, '#efe0b8'); g.addColorStop(.7, '#e3cf9e'); g.addColorStop(1, '#bf9f65'); x.fillStyle = g; x.fillRect(0, 0, B, H);
     let z = regels[0].length * 7919; const wil = () => (z = z * 16807 % 2147483647) / 2147483647; for (let i = 0; i < 60; i++) { x.fillStyle = `rgb(110 70 25/${.03 + .07 * wil()})`; x.beginPath(); x.ellipse(wil() * B, wil() * H, 1 + 7 * wil() ** 3, 1 + 5 * wil() ** 3, 0, 0, 7); x.fill() }
     x.strokeStyle = x.fillStyle = '#3a2010'; x.lineWidth = 5; x.strokeRect(9, 9, B - 18, H - 18); x.lineWidth = 2; const k = 44, i = 20; x.beginPath(); // de binnenrand wijkt in elke hoek voor een krul
@@ -381,12 +381,13 @@ export async function start(doek, opties = {}) {
       x.save(); x.translate(a, b); x.scale(m, n); x.lineWidth = 3; x.beginPath(); x.moveTo(k, i); x.bezierCurveTo(k + 6, 40, 26, 44, 28, 30); x.bezierCurveTo(30, 22, 40, 26, 35, 33); x.moveTo(i, k); x.bezierCurveTo(40, k + 6, 44, 26, 30, 28); x.stroke();
       x.beginPath(); x.moveTo(40, 40); x.quadraticCurveTo(66, 38, 78, 54); x.quadraticCurveTo(58, 58, 40, 40); x.moveTo(40, 40); x.quadraticCurveTo(38, 60, 52, 70); x.quadraticCurveTo(56, 54, 40, 40); x.fill(); x.restore();
     }
-    x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.font = '700 62px "Old Standard", "Times New Roman", serif'; x.fillText(regels[0], B / 2, 86, B - 190);
-    x.font = 'italic 400 44px "Old Standard", "Times New Roman", serif'; const w = Math.min(x.measureText(regels[1]).width, B - 260); x.fillText(regels[1], B / 2, 141, B - 260);
+    x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.font = '700 62px "Old Standard", "Times New Roman", serif'; let r = 86; for (const t of regels.slice(0, vet)) { x.fillText(t, B / 2, r, B - 170); r += 62 }
+    r += regels.length > 2 ? -10 : -7;
+    x.font = 'italic 400 44px "Old Standard", "Times New Roman", serif'; const cursief = regels.slice(vet), onder = r + 52 * (cursief.length - 1), w = Math.min(x.measureText(cursief.at(-1)).width, B - 260); cursief.forEach((t, i) => x.fillText(t, B / 2, r + 52 * i, B - 260)); x.translate(0, onder - 141);
     for (const q of [-1, 1]) { const m = B / 2 + q * (w / 2 + 22); x.lineWidth = 2; x.beginPath(); x.moveTo(m, 127); x.lineTo(m + q * 40, 127); x.stroke(); x.beginPath(); x.moveTo(m + q * 52, 127); x.lineTo(m + q * 46, 121); x.lineTo(m + q * 40, 127); x.lineTo(m + q * 46, 133); x.fill() }
     return c;
   };
-  const hang = async b => { const i = new Image(); i.src = b.wand; await i.decode(); [b.vao, b.t] = plak(b.hoeken, i); if (b.kaart) b.bord = plak(b.kaartje, naambord(b.kaart)); vuil = true };
+  const hang = async b => { const i = new Image(); i.src = b.wand; await i.decode(); [b.vao, b.t] = plak(b.hoeken, i); if (b.kaart) b.bord = plak(b.kaartje, naambord(b.kaart, b.vet)); vuil = true };
   (async () => { try { await Promise.all(['700', 'italic 400'].map(g => document.fonts.load(`${g} 44px "Old Standard"`))) } catch { } for (const b of bladen) try { await hang(b) } catch { } })(); // een voor een, na het model; een bericht verschijnt als het beeld er is
   // in het beeld van de oude foto hangen ze er niet, want daar gaat het om de vergelijking
   const teZien = (b, o) => b.t && s.wijze !== 'foto' && !kaal();
@@ -660,10 +661,15 @@ export async function start(doek, opties = {}) {
   function doorzichtig(PV, laag) {
     const skelet = zicht.stijl === 'skelet';
     gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
-    laag(dingen, false, skelet ? .035 : .2);
+    laag(dingen.filter(d => d !== dm), false, skelet ? .035 : .2);
     if (lijnenKlaar) {
       gl.useProgram(trek.p); gl.uniformMatrix4fv(trek.u.PV, false, PV);
-      for (const d of dingen) { const l = d.V.lijnen; if (!l.n || !inBeeld(d)) continue; gl.uniformMatrix4fv(trek.u.M, false, d.M); const k = d.kleur.map(v => Math.pow(v, 1 / 2.2) * .5); gl.uniform4f(trek.u.lijn, ...k, (skelet ? .5 : .16) * Math.min(1, 6000 / l.n + .25) * (/^nop/.test(d.naam) ? .25 : 1)); gl.bindVertexArray(l.vao); gl.drawArrays(gl.LINES, 0, l.n) }
+      for (const d of dingen) { const l = d.V.lijnen; if (d === dm || !l.n || !inBeeld(d)) continue; gl.uniformMatrix4fv(trek.u.M, false, d.M); const k = d.kleur.map(v => Math.pow(v, 1 / 2.2) * .5); gl.uniform4f(trek.u.lijn, ...k, (skelet ? .5 : .16) * Math.min(1, 6000 / l.n + .25) * (/^nop/.test(d.naam) ? .25 : 1)); gl.bindVertexArray(l.vao); gl.drawArrays(gl.LINES, 0, l.n) }
+    }
+    // De vrouw in het wit valt weg tegen de fontein. Daarom krijgt ze een eigen, dichtere laag, en in het skelet donkere lijnen.
+    if (dm && inBeeld(dm)) {
+      gl.useProgram(verf.p); gl.depthMask(true); gl.colorMask(false, false, false, false); laag([dm]); gl.colorMask(true, true, true, true); gl.depthMask(false); gl.depthFunc(gl.LEQUAL); laag([dm], false, skelet ? .5 : .72); gl.depthFunc(gl.LESS);
+      const l = dm.V.lijnen; if (lijnenKlaar && l.n) { gl.useProgram(trek.p); gl.uniformMatrix4fv(trek.u.PV, false, PV); gl.uniformMatrix4fv(trek.u.M, false, dm.M); gl.uniform4f(trek.u.lijn, .2, .15, .12, skelet ? .5 : .12); gl.bindVertexArray(l.vao); gl.drawArrays(gl.LINES, 0, l.n) }
     }
     gl.depthMask(true); gl.disable(gl.BLEND);
   }
