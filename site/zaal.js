@@ -32,17 +32,35 @@ void main(){
   vec3 b=kleur;
   if(soort>.5&&soort<1.5){ b*=.93+.05*glad(w.xz*.7)+.05*glad(w.xz*vec2(5.,2.))+.03*glad(w.xz*23.); }
   if(soort>1.5&&soort<2.5){ vec2 q=vec2(w.z,w.y-1.2)/.7; vec2 f=abs(fract(q)-.5); b*=1.-.16*smoothstep(.485,.497,max(f.x,f.y)); }
+  float R0=ruw, mt=metaal; bool zink=metaal>.2&&abs(b.r-b.b)<.12, goud=metaal>.2&&!zink;
+  if(zink||goud){
+    // vlek en streep langs drie richtingen, zodat ze niet uitrekken op schuine vlakken
+    vec3 k=pow(abs(normalize(wn)),vec3(4.)); k/=k.x+k.y+k.z; vec3 q=w*9.;
+    float wolk=k.x*(glad(q.zy)*.55+glad(q.zy*3.3)*.45)+k.y*(glad(q.xz)*.55+glad(q.xz*3.3)*.45)+k.z*(glad(q.xy)*.55+glad(q.xy*3.3)*.45);
+    float streep=glad(vec2(w.y*260.,(w.x+w.z)*9.))*(1.-k.y)+glad(vec2(w.x*260.,w.z*9.))*k.y;
+    if(zink){ // gewalst zink: wolkige, blauwgrijze huid met doffe plekken
+      b=mix(vec3(.25,.275,.3),vec3(.33,.355,.375),smoothstep(.15,.9,wolk))*(.95+.1*streep); mt=.95; R0=clamp(.27+.16*(wolk-.5)+.1*(streep-.5),.12,.6);
+      N=normalize(N+.045*(vec3(glad(q.zy*.7),glad(q.xz*.7),glad(q.xy*.7))-.5)+.025*(streep-.5));
+    } else { b*=.86+.26*wolk; mt=.78; R0=clamp(.33+.2*(wolk-.5),.2,.5); }
+  }
   vec3 h=s.xyz/s.w*.5+.5; float licht=0.;
   if(h.x<0.||h.x>1.||h.y<0.||h.y>1.) licht=1.;
   else for(int i=-1;i<2;i++) for(int j=-1;j<2;j++) licht+=texture(schaduw,vec3(h.xy+vec2(i,j)*.0009,h.z-.0012))/9.;
   float d=max(dot(N,zon),0.), dd=max(dot(N,normalize(vec3(.6,.35,.7))),0.);
   vec3 omg=mix(vec3(.34,.27,.21),vec3(.62,.6,.58),N.y*.5+.5);
-  vec3 H=normalize(V+zon); float gl=mix(90.,9.,ruw), sp=pow(max(dot(N,H),0.),gl)*(gl+8.)/26.;
-  vec3 F=mix(vec3(.04),b,metaal), R=reflect(-V,N);
+  vec3 H=normalize(V+zon); float gl=mix(90.,9.,R0), sp=pow(max(dot(N,H),0.),gl)*(gl+8.)/26.;
+  vec3 F=mix(vec3(.04),b,mt), R=reflect(-V,N);
   float ran=pow(1.-max(dot(N,V),0.),4.);
   vec3 spiegel=mix(vec3(.2,.13,.09),vec3(1.25,1.15,1.),smoothstep(-.25,.75,R.y+.25*R.x));
+  if(zink){ // lichte ramen en donkere muur ertussen: door dat contrast leest het als metaal
+    float h=atan(R.z,R.x), ramen=smoothstep(.15,.75,sin(h*3.+.9))*smoothstep(-.02,.22,R.y)*(1.-.45*smoothstep(.55,.95,R.y));
+    spiegel=mix(vec3(.3,.27,.25),vec3(1.05,1.06,1.06),smoothstep(-.05,.95,R.y))+vec3(1.9)*ramen+vec3(.55,.47,.38)*smoothstep(-.1,-.7,R.y);
+  } else if(goud){ // hoge ramen, een donkere horizon en warm licht van de vloer
+    float v=smoothstep(.02,.5,R.y)*(.5+.5*smoothstep(-.5,.7,sin(atan(R.z,R.x)*4.+.6)));
+    spiegel=mix(vec3(.17,.14,.12),vec3(1.9,1.9,1.85),v)+vec3(.62,.53,.42)*smoothstep(-.05,-.7,R.y)+.22; if(goud) spiegel=mix(spiegel,vec3(1.1,1.,.85),.35);
+  }
   float bodem=soort<.5?mix(.55,1.,smoothstep(0.,.9,w.y)):1.;
-  vec3 c=b*(1.-.6*metaal)*(omg*bodem+vec3(1.5,1.38,1.2)*d*licht*.72+vec3(.2,.2,.23)*dd)+F*sp*d*licht*.7+(F+ran*.12)*spiegel*(1.-ruw)*(.35+.75*metaal)*bodem;
+  vec3 c=b*(1.-.6*mt)*(omg*bodem+vec3(1.5,1.38,1.2)*d*licht*.72+vec3(.2,.2,.23)*dd)+F*sp*d*licht*.7+(F+ran*.12)*spiegel*(1.-R0)*(.35+.75*mt)*bodem;
   c*=.62; c=(c*(2.51*c+.03))/(c*(2.43*c+.59)+.14); c=mix(vec3(dot(c,vec3(.3,.59,.11))),c,.86);
   uit=vec4(pow(clamp(c,0.,1.),vec3(1./2.2)),dekking);
 }`;

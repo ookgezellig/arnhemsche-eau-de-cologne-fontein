@@ -1767,3 +1767,69 @@ De pagina mist nog een lijst die het script zelf moet maken. Ik haal die kip-en-
 **Claude** (16:20)
 
 De lightbox werkt op computer en telefoon. Ik zet alles online.
+
+
+### Prompt 68 (16:22)
+
+> *[afbeelding]*
+>
+> Ik denk dat die deconstructie van het reservoir niet helemaal klopt. Ik denk dat ook het deel waar die ridders tegenaan zitten, dat wat erachter zit, zeg maar, dat ook waar die misschien waar die ridders op staan of zo. Dat lijkt een soort verhoging te zijn. Kijk. Waar die ridders op staan inderdaad, dus dat hele rode ding. Dus waar die schilden aan zitten, waar die ridders op staan, die hele buis daarachter. Dus waar die schilden op staan en die hele buis daarachter, dat het hele reservoir was, zeg maar. Alles bij elkaar. En niet alleen die foto, video en screenshots.
+
+
+**Claude** (16:23)
+
+Ik reken het meteen na met de inhoud van de onderdelen in het model.
+
+
+**Claude** (16:23)
+
+De lightbox staat [online](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). Je idee over het reservoir heb ik nagerekend: het rode deel met de schilden kan erbij horen, maar het deel achter en onder de ridders waarschijnlijk niet.
+
+## Nieuw op de website
+- **Bronbeeld per onderdeel:** het losse onderdeel komt in beeld vanuit dezelfde richting als op de foto, zodat je goed kunt vergelijken. Alleen de binnenkant van het voetstuk en de klikstukjes hebben geen bronbeeld.
+- **Lightbox:** je ziet de hele foto of tekening, met een kader om het onderdeel en een onderschrift. Je bladert met de pijlen. De beelden bij Het bronmateriaal openen nu ook zo.
+- **Schuiven:** dat kan met de knop, met de rechtermuisknop of met twee vingers. **Beginstand** zet alles terug.
+- **Lopen** is weg, en het gordijn kan nog steeds opzij.
+
+Op Cuypers' ontwerp hebben de knoppen op het reservoir duidelijk ogen, een snuit en manen. Je leeuwenkoppen kloppen dus.
+
+## Het reservoir
+Dit past er ongeveer in, als alles helemaal hol was:
+
+| Deel | Inhoud |
+|---|---|
+| Vliegende schotel | 340 liter |
+| Rode deel met de schilden | 185 liter |
+| Buis achter de ridders | 105 liter |
+| Verhoging onder de ridders, met de voet eronder | 240 liter |
+
+- **300 liter:** die past al in de schotel alleen.
+- **Dunne straal:** voor een hele dag spuiten moest het gaatje per kop ongeveer 1 tot 1,5 millimeter zijn. Dat past bij de "dunne straal" uit de krant van 1879.
+- **Wat ertegen pleit:** de spuitkoppen zitten bóven de ridders. Zonder pomp kan water dat lager staat er niet meer uit.
+- **Wat wel kan:** de verhoging ligt lager dan de kommen en kon het gebruikte water dus opvangen. Je artikel zegt alleen dat dit in het voetstuk gebeurde.
+
+Mijn voorstel is om de schotel en het rode deel samen als voorraad te maken. De buis en de verhoging worden dan de weg terug naar een opvangvat met kraan in de kast. Het blijft een reconstructie, en jouw lezing komt ook in de bevindingen.
+
+Ik werk nu verder aan de ridders, de sokkels en de brede schaal. Daarna maak ik het zink echter.
+
+Zal ik het watersysteem zo maken?
+
+
+### Prompt 69 (16:24)
+
+> Ja, maak het zo
+
+
+**Claude** (16:25)
+
+De herkenning van zink sloeg nog niet aan. Ik stel het bij, en geef het goud meteen dezelfde behandeling.
+
+
+**Claude** (16:25)
+
+Het goud is al veel beter, maar het zink lijkt nu op marmer: de vlekken zijn te groot en te licht. Ik maak het donkerder, egaler en met een duidelijke metaalglans.
+
+
+**Claude** (16:26)
+
+Dit leest als echt metaal. Nog de gewone controles, ook in Firefox, en dan online.
