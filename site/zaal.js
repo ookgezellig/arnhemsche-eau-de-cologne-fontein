@@ -30,11 +30,38 @@ float glad(vec2 p){ vec2 i=floor(p), f=p-i; f=f*f*(3.-2.*f); return texture(ruis
 // ondiepe deukjes van enkele centimeters: kantel de normaal met de helling van een zachte ruis
 float klop(vec3 p){ return glad(p.xy+p.z*.61)+glad(p.zy*.93+p.x*.57+7.); }
 vec3 deuk(vec3 N, vec3 g, float diep){ vec2 e=vec2(.35,0.); float k=klop(g); vec3 d=vec3(klop(g+e.xyy)-k,klop(g+e.yxy)-k,klop(g+e.yyx)-k); return normalize(N-diep*(d-N*dot(d,N))); }
+float gok(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }
+float punt; // breedte van een beeldpunt op dit vlak, in meters
+float haar(float d, float dik){ float r=max(dik,punt); return (1.-smoothstep(r*.45,r,abs(d)))*min(1.,dik*1.6/r); }
+// oude wandbespanning: lichte haarlijnen die per baan verspringen, zoals op de foto. Het verloop zelf is verzonnen.
+float barst(vec2 q){
+  q+=.05*vec2(glad(q*vec2(2.,5.))-.5,glad(q*vec2(5.,2.)+9.)-.5)+.012*vec2(glad(q*17.)-.5,glad(q*19.+3.)-.5);
+  float k=floor(q.x/.56), a=(k+.5*gok(vec2(k,1.)))*.56, b;
+  if(q.x<a){ b=a; k-=1.; a=(k+.5*gok(vec2(k,1.)))*.56; } else b=(k+1.+.5*gok(vec2(k+1.,1.)))*.56;
+  float bij=q.x-a<b-q.x?0.:1., m=k+bij;
+  float uit=haar(q.x-a,.0055)*step(bij,.5)+haar(q.x-b,.0055)*step(.5,bij); uit*=.2+.65*step(.42,gok(vec2(m,floor(q.y/.8+gok(vec2(m,5.))))));
+  float n=floor(q.y/.52), v=(q.x-a)/(b-a), trap=(gok(vec2(k,n+40.))-.5)*.16*smoothstep(-.05,.05,v-.25-.5*gok(vec2(n,k)));
+  float y=q.y-(n+.2+.6*gok(vec2(k,n+20.)))*.52-trap;
+  if(abs(y)<.1) uit=max(uit,haar(y,.0075)*step(.2,gok(vec2(k+7.,n)))*(.3+.7*gok(vec2(n,k+3.)))*smoothstep(.12,.45,glad(q*vec2(3.,7.)+n)+.12));
+  return uit;
+}
 void main(){
   vec3 N=normalize(wn), V=normalize(oog-w); if(dot(N,V)<0.) N=-N;
-  vec3 b=kleur;
-  if(soort>.5&&soort<1.5){ b*=.93+.05*glad(w.xz*.7)+.05*glad(w.xz*vec2(5.,2.))+.03*glad(w.xz*23.); }
-  if(soort>1.5&&soort<2.5){ vec2 q=vec2(w.z,w.y-1.2)/.7; vec2 f=abs(fract(q)-.5); b*=1.-.16*smoothstep(.485,.497,max(f.x,f.y)); }
+  vec3 b=kleur, pw=fwidth(w); punt=min(max(pw.x,max(pw.y,pw.z)),.5);
+  if(soort>.5&&soort<1.5){ // houten vloer in de lengte van de zaal, grijs en vlekkerig van het lopen
+    float baan=floor(w.x/.19), eind=w.z/3.6+gok(vec2(baan,2.)), plank=gok(vec2(baan,floor(eind)));
+    float nerf=glad(vec2(w.x*30.+plank*40.,w.z*1.1))*.45+glad(vec2(w.x*85.,w.z*2.7+plank*9.))*.55;
+    float vuil=glad(w.xz*.55)*.5+glad(w.xz*vec2(3.1,1.3)+4.)*.3+glad(w.xz*vec2(11.,5.))*.2;
+    b*=.86+.16*(plank-.5)+.34*(nerf-.5)+.5*(vuil-.36); b=mix(b,vec3(dot(b,vec3(.33)))*vec3(1.04,1.,.92),.35*vuil);
+    float veeg=glad(vec2(w.x*13.+3.*glad(w.xz*1.7),w.z*2.6))*glad(w.xz*vec2(1.6,.9)+31.); b*=1.-.2*smoothstep(.12,.62,veeg)+.1*(glad(w.xz*41.)-.5);
+    b=mix(b,vec3(.47,.39,.28),.3*smoothstep(.45,.75,glad(w.xz*vec2(1.3,.6)+77.)));
+    float naad=max(haar((fract(w.x/.19+.5)-.5)*.19,.006),haar((fract(eind+.5)-.5)*3.6,.004)*.6); b*=1.-naad*(.12+.42*glad(vec2(baan*3.7,w.z*1.3)));
+  }
+  if(soort>1.5&&soort<2.5){ vec2 q=vec2(abs(N.x)>.5?w.z:w.x+40.,w.y);
+    b*=.84+.2*glad(q*vec2(.5,.35))+.12*glad(q*vec2(7.,.35))+.1*glad(q*2.3)+.05*glad(q*31.);
+    b*=1.-.09*smoothstep(.15,.7,glad(q*vec2(1.7,.8)+17.)*glad(q*vec2(9.,6.)+2.*glad(q*3.)));
+    b=mix(b,vec3(.62,.52,.37),.5*barst(q)); }
+  if(soort>2.5){ vec3 q=w; float oud=glad(vec2(q.x+q.z,q.y)*1.3)*.6+glad(vec2(q.x-q.z,q.y)*6.)*.4; b*=mix(vec3(.84,.81,.75),vec3(1.03),smoothstep(.2,.7,oud)); }
   float R0=ruw, mt=metaal; bool zink=metaal>.2&&abs(b.r-b.b)<.12, goud=metaal>.2&&!zink;
   if(zink||goud){
     // vlek en streep langs drie richtingen, zodat ze niet uitrekken op schuine vlakken
@@ -147,11 +174,11 @@ export async function start(doek, opties = {}) {
     const o = { vao, n: P.length / 3, t: 0, kleur: lin(kleur), dekking: 1, metaal: 0, ruw, soort, M: een, ...extra }; zaal.push(o); return o;
   }
   const vier = (a, b, c, d) => [[a, b, c], [a, c, d]], K = KAMER;
-  vlak(vier([K.x0, 0, K.z1], [K.x1, 0, K.z1], [K.x1, 0, K.z0], [K.x0, 0, K.z0]), '#cfc3aa', 1, .8);
+  vlak(vier([K.x0, 0, K.z1], [K.x1, 0, K.z1], [K.x1, 0, K.z0], [K.x0, 0, K.z0]), '#a18a69', 1, .8);
   const wand = '#a58d70', wit = '#e6dcc8';
   const muren = [[[K.x1, K.z0], [K.x1, K.z1]], [[K.x0, K.z1], [K.x0, K.z0]], [[K.x0, K.z0], [K.x1, K.z0]], [[K.x1, K.z1], [K.x0, K.z1]]];
   // doorsnede van plint, fries, kroonlijst en gewelf: [afstand tot de muur, hoogte]
-  const lijst = [[[.13, 0], [.13, .56], [.1, .6], [.07, .64], [.07, .71], [0, .71]], [[0, 5.45], [.06, 5.45], [.06, 5.54], [.03, 5.57], [.03, 5.97], [.07, 5.97], [.09, 6.03], [.13, 6.07], [.14, 6.13], [.19, 6.16], [.19, 6.2], [0, 6.2]],
+  const lijst = [[[.17, 0], [.17, .1], [.155, .115], [.155, .13], [.12, .135], [.12, .545], [.135, .55], [.14, .575], [.125, .585], [.125, .6], [.155, .625], [.17, .65], [.17, .685], [.15, .71], [0, .71]], [[0, 5.45], [.06, 5.45], [.06, 5.54], [.03, 5.57], [.03, 5.97], [.07, 5.97], [.09, 6.03], [.1, 6.035], [.1, 6.05], [.13, 6.07], [.14, 6.1], [.115, 6.105], [.115, 6.125], [.16, 6.14], [.19, 6.16], [.19, 6.2], [0, 6.2]],
     Array.from({ length: 10 }, (_, i) => { const a = i / 9 * Math.PI / 2; return [.85 * (1 - Math.cos(a)), 6.2 + 1.49 * Math.sin(a)] }),
     // zware sierlijst waar het gewelf eindigt; op de foto zit hier een band met bladwerk
     [[.85, 7.69], [.8, 7.72], [.8, 7.78], [.9, 7.86], [.9, 7.92], [.84, 7.95], [.84, 8.04], [.95, 8.12], [.95, 8.4], [1.02, 8.44], [1.02, 8.52], [1.1, 8.58], [1.1, 8.7]]];
@@ -161,12 +188,25 @@ export async function start(doek, opties = {}) {
     const r = norm([b[0] - a[0], 0, b[1] - a[1]]), n = [r[2], 0, -r[0]], naarBinnen = punt(n, [(K.x0 + K.x1) / 2 - a[0], 0, (K.z0 + K.z1) / 2 - a[1]]) > 0 ? n : n.map(v => -v);
     const eerste = zaal.length; // stukken van deze muur; ze vallen weg als de kijker er bij het draaien achter staat
     const q = (e, [u, y]) => [e[0] + naarBinnen[0] * u, y, e[1] + naarBinnen[2] * u];
-    vlak(vier(q(a, [0, 0]), q(b, [0, 0]), q(b, [0, 6.2]), q(a, [0, 6.2])), wand, Math.abs(r[2]) > .5 ? 2 : 3);
+    vlak(vier(q(a, [0, 0]), q(b, [0, 0]), q(b, [0, 6.2]), q(a, [0, 6.2])), wand, 2);
     const t = []; for (const l of lijst) for (let i = 1; i < l.length; i++) t.push(...vier(q(a, l[i - 1]), q(b, l[i - 1]), q(b, l[i]), q(a, l[i])));
     vlak(t, wit);
     // velden in de fries
-    const len = Math.hypot(b[0] - a[0], b[1] - a[1]), v = [], m = Math.round(len / 1.67), st = len / m;
-    for (let i = 0; i < m; i++) { const e = s => [a[0] + r[0] * s, a[1] + r[2] * s], s0 = i * st + .16, s1 = (i + 1) * st - .16; v.push(...vier(q(e(s0), [.034, 5.66]), q(e(s1), [.034, 5.66]), q(e(s1), [.034, 5.88]), q(e(s0), [.034, 5.88]))) }
+    const len = Math.hypot(b[0] - a[0], b[1] - a[1]), v = [], st = 1.78, e = s => [a[0] + r[0] * s, a[1] + r[2] * s];
+    // De stijlen staan om de 1,78 m. Rechts ligt een ervan vast: op de foto staat hij ter hoogte van z = 0,63.
+    const eerst = b[1] > a[1] ? (.63 - a[1]) % st : (len % st) / 2, stijlen = []; for (let s = eerst; s < len; s += st) stijlen.push(s);
+    const grens = [0, ...stijlen, len], schot = [], bies = [], naad = [], haak = [];
+    for (let i = 1; i < grens.length; i++) {
+      const s0 = grens[i - 1] + .06, s1 = grens[i] - .06; if (s1 - s0 < .2) continue;
+      v.push(...vier(q(e(s0), [.034, 5.63]), q(e(s1), [.034, 5.63]), q(e(s1), [.034, 5.9]), q(e(s0), [.034, 5.9])));
+      // paneel in de lambrisering met een dubbele bies; op de foto is een zo'n omlijsting te zien, de rest is herhaald
+      const l0 = s0 + .06, l1 = s1 - .06, y0 = .19, y1 = .49, hk = (d, u) => [[l0 + d, y0 + d], [l1 - d, y0 + d], [l1 - d, y1 - d], [l0 + d, y1 - d]].map(([s, y]) => q(e(s), [u, y]));
+      schot.push(...vier(...hk(.045, .1215)));
+      for (const [d0, u0, d1, u1] of [[0, .12, .012, .14], [.012, .14, .03, .137], [.03, .137, .045, .121], [.075, .1215, .082, .129], [.082, .129, .09, .1215]]) { const A = hk(d0, u0), B = hk(d1, u1); for (let k = 0; k < 4; k++) bies.push(...vier(A[k], A[(k + 1) % 4], B[(k + 1) % 4], B[k])) }
+    }
+    for (const [y, u, h] of [[5.435, .008, .03], [6.053, .117, .012], [6.115, .13, .014], [.592, .127, .012], [.13, .157, .01]]) naad.push(...vier(q(a, [u, y - h / 2]), q(b, [u, y - h / 2]), q(b, [u, y + h / 2]), q(a, [u, y + h / 2]))); // schaduwnaden
+    for (const s of stijlen) for (const [y, u] of [[5.5, .075], [6.12, .2]]) haak.push(...vier(q(e(s - .012), [u, y - .06]), q(e(s + .012), [u, y - .06]), q(e(s + .012), [u, y + .03]), q(e(s - .012), [u, y + .03])), ...vier(q(e(s - .012), [u, y - .06]), q(e(s + .03), [u + .02, y - .075]), q(e(s + .03), [u + .02, y - .05]), q(e(s - .012), [u, y - .04])));
+    vlak(schot, '#d3c6ab'); vlak(bies, '#e9e0cd'); vlak(naad, '#6f5c44'); vlak(haak, '#3c2c1e', 3, .5);
     vlak(v, '#c9bb9d');
     // reliëf op de sierlijst: kralen, bladeren, een koordband en een tandlijst; daarboven panelen
     const R = [], pl = (l, d, y) => q([a[0] + r[0] * l, a[1] + r[2] * l], [d, y]), herhaal = (stap, f) => { const n = Math.floor(len / stap); for (let i = 0; i < n; i++) f((i + .5) * len / n) };
@@ -191,8 +231,10 @@ export async function start(doek, opties = {}) {
     for (const z of [-7, 1, 9]) {
       const r0 = R - 1.16, d = .42; strook(bogen, r0, z - d, r0, z + d);
       for (const k of [1, -1]) { // kraagsteen onder de boog: niet op de foto te zien, hier ingevuld
-        const T = [[cx + k * r0 * Math.cos(h0), cy + r0 * Math.sin(h0)], [cx + k * (r0 + .5) * Math.cos(h0), 8.98], [cx + k * (cx - K.x0 - 1.3), 8.86], [cx + k * R * Math.cos(h0), 9.45]], q = (i, w) => [...T[i], w];
-        for (let i = 0; i < 2; i++) bogen.push(...vier(q(i, z - d), q(i + 1, z - d), q(i + 1, z + d), q(i, z + d))); for (const w of [z - d, z + d]) bogen.push(...vier(q(0, w), q(1, w), q(2, w), q(3, w)));
+        const x0 = cx + k * r0 * Math.cos(h0), y0 = cy + r0 * Math.sin(h0), xw = cx + k * (cx - K.x0 - .95), hoekpunt = [cx + k * R * Math.cos(h0), 9.45], T = [[x0, y0]];
+        for (let i = 0; i <= 10; i++) { const h = i / 20 * Math.PI; T.push([x0 + (xw - x0) * (1 - Math.cos(h)), y0 - .1 - (y0 - 8.15) * Math.sin(h)]) }
+        for (let i = 1; i < T.length; i++) { const [A, B] = [T[i - 1], T[i]]; bogen.push(...vier([...A, z - d], [...B, z - d], [...B, z + d], [...A, z + d])); for (const w of [z - d, z + d]) bogen.push([[...hoekpunt, w], [...A, w], [...B, w]]) }
+        for (const w of [z - d, z + d]) bogen.push([[...hoekpunt, w], [...T[0], w], [cx + k * R * Math.cos(h0 + .02), cy + R * Math.sin(h0 + .02), w]]);
       }
       for (const k of [-1, 1]) {
         const v = z + k * d, u = v + k * .05; strook(bogen, r0, v, R, v); // voorvlak met een bies langs beide randen
