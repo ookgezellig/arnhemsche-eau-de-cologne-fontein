@@ -102,7 +102,7 @@ export const maakBezoekers = () => [
   { blad: 8, opzij: 0, ver: 1.5, maak: () => samen([vrouw({ japon: '#2f463b', tunica: '#3d5a4b', bies: '#cfc2a0', haar: '#6a4527', rechts: 'los' }), { x: -.25 }], [kind({ kleur: '#9c4640', links: 'los' }), { x: .3, z: .1 }]) },
   { blad: 10, opzij: .2, ver: 1.4, maak: () => man({ jas: '#2b2a30', broek: '#4f4a45', haar: '#8d8a86', rechts: 'wijst', links: 'los' }) },
   { blad: 12, opzij: -.1, ver: 1.45, maak: () => samen([vrouw({ japon: '#6a4a2c', tunica: '#7c5a37', bies: '#e0d2b0', haar: '#2b1d15', links: 'samen', rechts: 'samen' }), { x: -.3 }], [vrouw({ japon: '#44404f', tunica: '#575266', bies: '#bdb4c4', haar: '#7a5430', veer: '#8c3b3b' }), { x: .32, hoek: -.35 }]) },
-  { blad: 17, opzij: .15, ver: 1.6, maak: () => samen([man({ jas: '#33302f', broek: '#77705f', hoed: 'bol', baard: 0, haar: '#4b2f1b' }), {}], [kind({ meisje: false }), { x: .48, z: .12 }]) },
+  { blad: 18, opzij: .15, ver: 1.6, maak: () => samen([man({ jas: '#33302f', broek: '#77705f', hoed: 'bol', baard: 0, haar: '#4b2f1b' }), {}], [kind({ meisje: false }), { x: .48, z: .12 }]) },
   // bij de fontein
   { x: -5.9, z: 1.7, naar: [0, .3], maak: () => samen([vrouw({ japon: '#734046', tunica: '#8a5157', bies: '#e3d3b3', haar: '#5a3a22', links: 'duw', rechts: 'duw' }), {}], [kinderwagen(), { z: .92 }]) },
   { x: -4.6, z: -.15, naar: [0, 0], maak: () => samen([man({ jas: '#27272e', links: 'wijst', haar: '#2a1c13' }), { x: -.05 }], [kind({ meisje: false, kleur: '#3b4d6b', rechts: 'wijst' }), { x: .5, z: .1 }]) },

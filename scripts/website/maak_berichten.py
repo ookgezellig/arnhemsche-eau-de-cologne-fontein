@@ -21,6 +21,7 @@ B = [ # bestand, krant, datum, pagina, link, noot in deel 1, samenvatting
  ('1876-09-04-dagblad-van-zuidholland', ZH, '4 september 1876', 5, KB + 'MMKB19:000887056:mpeg21:p00005', None, 'De fontein was in Amsterdam ‘wat te bont van kleur’, maar deed het goed in Philadelphia. Het reukwater was intussen vervangen door gewoon water.'),
  ('1876-09-22-nieuws-van-den-dag', NVDD, '22 september 1876', 2, KB + 'ddd:010062663:mpeg21:p002', '63', 'Het droevige nieuws dat P.M. Starke, die namens de fabriek bij de fontein stond, is overleden in de grote hitte.'),
  ('1877-03-24-arnhemsche-courant', AC, '24 maart 1877', 2, KB + 'MMKB08:000095138:mpeg21:p002', None, 'Terug in Arnhem: een ‘kolossale vergulde beeldengroep’ uit de etalage van Philadelphia staat op een tentoonstelling in de Nutszaal.'),
+ ('1878-02-04-arnhemsche-courant', AC, '4 februari 1878', 2, KB + 'MMKB08:000095332:mpeg21:a0024', 'deel 2', 'Een aankondiging: de etalage staat met ‘werkende Fonteinen’ in de grote zaal van het Nutsgebouw in Arnhem, voordat ze naar Parijs gaat.'),
  ('1878-07-31-rotterdamsch-nieuwsblad', RN, '31 juli 1878', 5, KB + 'ddd:011006246:mpeg21:p005', '38', 'Een zure bespreking van de wereldtentoonstelling in Parijs: het hele ding is ‘hard rood en leelijk groen geverfd’. Voor ons goud waard, want het gaat over de kleuren.'),
  ('1878-10-07-dagblad-van-zuidholland', ZH, '7 oktober 1878', 1, KB + 'MMKB19:003585031:mpeg21:p00001', None, 'Ook deze krant vond er weinig aan: de fontein ‘bestaat uit een paar dunne straaltjes … water’.'),
  ('1879-08-25-rotterdamsch-nieuwsblad', RN, '25 augustus 1879', 5, KB + 'ddd:011006498:mpeg21:p005', '38', 'Op de tentoonstelling in Arnhem. Het voetstuk is ‘verbazend plomp’, maar de fontein zelf maakt een ‘verrassenden indruk’.'),
@@ -28,7 +29,7 @@ B = [ # bestand, krant, datum, pagina, link, noot in deel 1, samenvatting
 # waar het bericht op de krantenpagina staat, op volgorde van B; gemeten aan de scan
 PLEK = ['onder het midden in de tweede kolom, daarna bovenaan in de derde', 'rechts, net onder het midden', 'links, in de onderste helft',
  'links, iets boven het midden', 'helemaal rechts, halverwege', 'links, in de bovenste helft', 'helemaal rechtsonder', 'linksonder, daarna bovenaan in de middelste kolom', 'rechtsboven',
- 'rechtsonder op pagina 2, daarna linksonder op pagina 3', 'onderaan, in het midden', 'helemaal rechtsboven', 'tweede kolom, iets boven het midden', 'helemaal rechtsonder',
+ 'rechtsonder op pagina 2, daarna linksonder op pagina 3', 'onderaan, in het midden', 'helemaal rechtsboven', 'tweede kolom, iets boven het midden', 'helemaal rechtsboven', 'helemaal rechtsonder',
  'in het midden, net onder de helft', 'rechts van het midden, in de bovenste helft']
 assert len(PLEK) == len(B)
 # Voor het rechterdeel van de kijker: wat er staat, en apart daarvan de eigen duiding. Op volgorde van B; gelezen in de uitsneden.
@@ -59,6 +60,8 @@ UITLEG = [
   'Het bericht zegt niets over de fontein zelf, maar geeft de man erachter een gezicht. Wie Starke opvolgde, staat er niet bij.'),
  ('De Nutszaal in Arnhem is omgetoverd tot een tuin. In het midden staat een kolossale vergulde beeldengroep uit de etalage van Philadelphia. Links ontspringt een eau de cologne-fontein uit een rotsje tussen het groen.',
   'De beeldengroep komt van de fontein, maar welke beelden het waren staat er niet. De fontein links lijkt een ander, kleiner stuk. Het bericht wijst er wel op dat de beelden verguld waren.'),
+ ('De afdeling Arnhem van de Maatschappij tot Nut van ’t Algemeen toont de etalage met werkende fonteinen in de grote zaal van het Nutsgebouw. Ze gaat naar de tentoonstelling in Parijs en is in Philadelphia bekroond met een medaille. De zaal is op zondag en maandag open. ’s Ochtends kost de toegang 10 cent, ’s middags 25 cent. De opbrengst is voor de armen.',
+  'De fontein was dus tussen Philadelphia en Parijs terug in Arnhem, en het water liep nog. Olaf Janssen beschreef dit al in deel 2 van zijn artikel, dat op de linkermuur hangt. ’s Ochtends was de toegang goedkoper, misschien om ook mensen met minder geld binnen te laten.'),
  ('De schrijver prijst de fabriek, maar vindt de etalage smakeloos. Hij ziet Griekse vazen met Arabische versiering, een vaas op middeleeuwse beelden en oud-Hollandse leeuwen op een balustrade. Alles is hard rood en lelijk groen geverfd. De commissie zette er nog een blauw schot met oranje doek omheen. Dat Cuypers dit ontwierp kan hij nauwelijks geloven.',
   'Voor de reconstructie is deze mopperaar een zegen: rood en groen passen bij de presentatietekening, en de ridders en leeuwen waren er in Parijs dus nog. Hij beschrijft wel de opstelling van 1878, niet die van 1876.'),
  ('Bij de inzending staan twee heren en een jonge dame. De schrijver vindt de etalage niet mooi. Er staan weinig flacons en uit de fontein komen een paar dunne straaltjes water. De dame giet eau de cologne op zakdoeken, volgens hem van matige kwaliteit. De heren verkopen kleine flesjes voor een hoge prijs.',
@@ -104,6 +107,8 @@ STAART = """
 - Berichten die over twee kolommen of pagina's lopen, zijn onder elkaar gezet: 9 november 1875 en 25 juli 1876.
 - Het bericht uit Goes is door Olaf Janssen uitgeknipt. De twee delen zijn op gelijke breedte aan elkaar gezet;
   de losse delen staan in `../aangeleverd`.
+- Het bericht van 4 februari 1878 is door Olaf Janssen aangedragen. De uitsnede komt van
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aankondiging_bezichtiging_reukwaterfontein_van_Cuypers_in_het_Nutsgebouw_in_Arnhem,_Arnhemsche_courant_04-02-1878.jpg).
 - Aan de scans zelf is verder niets veranderd. Alleen van lange artikelen is een deel uitgeknipt.
 - Het bericht in Het nieuws van den dag van 25 juli 1876 is ook overgenomen door andere kranten, waaronder de
   Arnhemsche Courant van 26 juli, het Venloosch weekblad en De Grondwet. Die zijn niet uitgeknipt.

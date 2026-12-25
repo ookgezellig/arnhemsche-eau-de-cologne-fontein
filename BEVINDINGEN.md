@@ -26,7 +26,7 @@ gelden steeds gezien vanaf het standpunt van de fotograaf.
 | 13 | De spuiters staan circa 60 graden uit elkaar | Redelijk voor twee, zwak voor de derde |
 | 14 | Het reservoir zat boven de spuiters. Het water werd in het voetstuk opgevangen | Opvang in het voetstuk: groot. Vorm van reservoir en leidingen: reconstructie |
 | 15 | De koppen aan het reservoir zijn leeuwen, en geen spuiters | Leeuwen: groot. Geen spuiters: redelijk |
-| 16 | Amsterdam 1875-1876, Philadelphia 1876, Parijs 1878, Arnhem 1879 | Groot |
+| 16 | Amsterdam 1875-1876, Philadelphia 1876, Arnhem februari 1878, Parijs 1878, Arnhem 1879 | Groot |
 | 17 | Boven het gordijn op foto 3 zitten sierlijsten en een gewelf met rozetten | Aanwezig: groot. Maten: geschat |
 
 **Wie zag wat?** Olaf Janssen vond foto 3, de stereofoto en de plattegrond. Hij merkte op dat:
@@ -536,6 +536,7 @@ noemt die draken, die van 1876 slangenkoppen.
 | December 1875 tot januari 1876 | Paleis voor Volksvlijt, Amsterdam | [Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003) en [de advertentie van 5 januari 1876](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002) (rechtsonder op de pagina) |
 | 1876 | Philadelphia, "voor het bureau der Nederl. Hoofdcommissie", tegen de balustrade van de Braziliaanse afdeling | [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:p002) en [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005) |
 | Maart 1877 | Nutszaal, Arnhem: alleen een "kolossale vergulde beeldengroep" | [Arnhemsche Courant, 24 maart 1877](https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:p002) |
+| Februari 1878 | Grote zaal van het Nutsgebouw, Arnhem: de etalage "met werkende Fonteinen", bestemd voor Parijs | [Arnhemsche Courant, 4 februari 1878](https://resolver.kb.nl/resolve?urn=MMKB08:000095332:mpeg21:a0024) |
 | 1878 | Wereldtentoonstelling, Parijs | [Rotterdamsch Nieuwsblad, 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005) |
 | 1879 | Musis Sacrum, Arnhem | [Rotterdamsch Nieuwsblad, 25 augustus 1879](https://resolver.kb.nl/resolve?urn=ddd:011006498:mpeg21:p005) |
 
@@ -545,6 +546,9 @@ bewijst het niet: de advertentie noemt geen foto.
 
 **De beeldengroep van 1877.** Welke beelden dit waren, staat er niet. In dezelfde zaal ontsprong een aparte eau de cologne-fontein uit "een tusschen
 groen verscholen rotsje". Dat was dus een andere fontein.
+
+**Februari 1878.** Deze aankondiging staat ook in deel 2 van het artikel van Olaf Janssen. De fontein was dus na Philadelphia terug in Arnhem en werkte nog. Ze was "bekroond met de Medaille"
+in Philadelphia. De toegang was 10 cent in de ochtend en 25 cent in de middag, voor de armen.
 
 **Leeuwen en ridders in Parijs.** De krant van 1878 noemt "eene Arabische ornamentatie" op de vazen, "middel-eeuwsche beelden" die een vaas dragen en
 "oud-Hollandsche leeuwen" aan een balustrade. Dat past bij de kommen, de ridders en de reling op foto 3.
@@ -615,7 +619,10 @@ Dit is mode voor mensen met geld. Over de kleding van Nederlandse arbeiders en s
 het achterhoofd, de kraag, de strookjes op de mouwen, de strikken en de drie geplooide banden onder aan de rok. Haar gezicht, haar handen en de kleur van huid, haar en ogen zijn
 ingevuld. De jurk is wit gelaten, omdat Cuypers haar niet inkleurde. Op de website is ze fijner uitgewerkt dan in het printmodel.
 
-**De waterstralen** lopen van de tuiten van het model naar de kommen, zoals op de lijntekening. Kracht, dikte en kleur zijn gekozen; zie ook bevinding 13. **Het geluid** is door de computer berekend. Het is geen opname.
+**De waterstralen** lopen van de tuiten van het model naar de kommen, zoals op de lijntekening. Kracht, dikte en kleur zijn gekozen; zie ook bevinding 13. Ze zijn dun gehouden, omdat een krant uit 1878 schreef over "een paar dunne straaltjes".
+
+**Het geluid** is bedacht. De bezoekers praten zachtjes in zinnetjes die voor de website zijn geschreven, met woorden en feiten uit de krantenberichten. Computerstemmen spreken
+ze uit in het Nederlands van nu. De kinderstemmen zijn bewerkte stemmen van volwassenen. Ook het water is berekend. Er is geen opname uit de zaal gebruikt.
 
 **Het plafond** buiten het beeld van foto 3 is ingevuld: cassettes met rozetten, een glaskap en een halfrond venster. De glaskap volgt foto's van de grote zaal van het Paleis voor Volksvlijt, zoals
 [RP-F-F01712-B](https://commons.wikimedia.org/w/index.php?search=RP-F-F01712-B) in het Rijksmuseum. Of de fontein in die zaal stond, is niet zeker.

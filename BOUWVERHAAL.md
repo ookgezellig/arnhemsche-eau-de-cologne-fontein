@@ -183,8 +183,8 @@ komt. In het uit-elkaar-beeld schuiven de schuine afvoerbuizen schuin naar buite
 
 De fontein staat in een zaal naar foto 3, met de sierlijsten en het gewelf boven het gordijn. De zaal oogde eerst te schoon. Op aanwijzing van
 Olaf kreeg ze een houten vloer, panelen in de lambrisering en een verouderde muur. Wat daarvan te zien is en wat is ingevuld, staat
-in [bevinding 17](BEVINDINGEN.md#17-de-zaal-achter-de-fontein). Aan de muur hangen zestien krantenberichten op volgorde van datum, van
-9 november 1875 tot 25 augustus 1879, elk met een link naar de originele pagina. Links hangen het ontwerp, de prent en de foto. De stereofoto en de
+in [bevinding 17](BEVINDINGEN.md#17-de-zaal-achter-de-fontein). Aan de muur hangen zeventien krantenberichten op volgorde van datum, van
+9 november 1875 tot 25 augustus 1879, elk met een link naar de originele pagina. Links hangen het ontwerp, de prent en de foto, en daarnaast drie artikelen van Olaf over de fontein. De stereofoto en de
 plattegrond hangen er bewust niet: die horen bij het paviljoen in Philadelphia, en dat staat nog op de [lijst met plannen](BACKLOG.md).
 De lijsten, de bordjes en de hele hangindeling zijn een toevoeging van nu.
 
@@ -196,6 +196,7 @@ Op de schuif tussen foto en model zag Olaf dat de lambrisering, de maagd en de l
 bijgesteld. Voor de laatste kleine verschillen wordt alleen in dat ene beeld de weergave iets bijgetrokken. Hoeveel, staat in
 [bevinding 18](BEVINDINGEN.md#18-foto-en-model-op-elkaar-gelegd). Ook het gordijn is nu uit de foto gehaald, plooi voor plooi.
 
-De zaal is niet meer leeg. Er staan bezoekers in de kleding van 1876, er is geroezemoes en de fontein spuit. Kom je dichtbij, dan maken de bezoekers plaats. Alleen de vrouw in het
+De zaal is niet meer leeg. Er staan bezoekers in de kleding van 1876, er klinken zachte gesprekjes en de fontein spuit. Eerst was dat geluid berekend
+geroezemoes; dat klonk als een grote massa. Nu praten er een paar groepjes, ook kinderen, over wat ze zien. Kom je dichtbij, dan maken de bezoekers plaats. Alleen de vrouw in het
 wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar aanklikken. Wat uit bronnen komt en wat is bedacht, staat in
 [bevinding 19](BEVINDINGEN.md#19-de-bezoekers-op-de-website).

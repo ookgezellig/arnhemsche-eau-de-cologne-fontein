@@ -62,7 +62,6 @@ Voorbereid op 25 december 2026, nog niet geüpload. Eerst controleert Olaf Janss
 - **Bestanden:** de zestien uitsneden staan in [commons/bestanden/](commons/bestanden), op de resolutie van de scan.
   De gegevens staan in [commons/voorstel.json](commons/voorstel.json).
 - **Voorbeeld:** opgezet zoals de [aankondiging van 4 februari 1878](https://commons.wikimedia.org/wiki/File:Aankondiging_bezichtiging_reukwaterfontein_van_Cuypers_in_het_Nutsgebouw_in_Arnhem,_Arnhemsche_courant_04-02-1878.jpg).
-  In dat bestand staat bij de datum 1878-04-02; dat moet 1878-02-04 zijn.
 - **Categorie:** `Arnhemse Eau de Cologne fontein`, plus de categorie van de krant als die bestaat.
 - **Licentie:** voorstel is `PD-old-assumed-expired`, omdat de schrijvers onbekend zijn en de berichten ouder dan 120 jaar.
   Het voorbeeld gebruikt `PD-old-70-1923`.

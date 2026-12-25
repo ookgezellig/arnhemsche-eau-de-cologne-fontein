@@ -248,6 +248,25 @@ export const BERICHTEN = [
   "bij": "p. 2, Delpher"
  },
  {
+  "src": "site/beelden/kranten/1878-02-04-arnhemsche-courant.jpg",
+  "wand": "site/beelden/kranten/1878-02-04-arnhemsche-courant-muur.jpg",
+  "maat": [
+   853,
+   652
+  ],
+  "titel": "Arnhemsche Courant, 4 februari 1878",
+  "kaart": [
+   "4 februari 1878",
+   "Arnhemsche Courant"
+  ],
+  "tekst": "Een aankondiging: de etalage staat met ‘werkende Fonteinen’ in de grote zaal van het Nutsgebouw in Arnhem, voordat ze naar Parijs gaat.",
+  "staat": "De afdeling Arnhem van de Maatschappij tot Nut van ’t Algemeen toont de etalage met werkende fonteinen in de grote zaal van het Nutsgebouw. Ze gaat naar de tentoonstelling in Parijs en is in Philadelphia bekroond met een medaille. De zaal is op zondag en maandag open. ’s Ochtends kost de toegang 10 cent, ’s middags 25 cent. De opbrengst is voor de armen.",
+  "duiding": "De fontein was dus tussen Philadelphia en Parijs terug in Arnhem, en het water liep nog. Olaf Janssen beschreef dit al in deel 2 van zijn artikel, dat op de linkermuur hangt. ’s Ochtends was de toegang goedkoper, misschien om ook mensen met minder geld binnen te laten.",
+  "plek": "helemaal rechtsboven",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000095332:mpeg21:a0024",
+  "bij": "p. 2, Delpher"
+ },
+ {
   "src": "site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.jpg",
   "wand": "site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad-muur.jpg",
   "maat": [

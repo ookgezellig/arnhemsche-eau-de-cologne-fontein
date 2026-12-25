@@ -2773,3 +2773,139 @@ In beide browsers komt er wel geluid uit de site, maar het is zacht en dof, en h
 **Claude** (22:08)
 
 Er is een waarschijnlijke oorzaak: Windows stuurt al het geluid naar een beeldscherm. Los daarvan is mijn geluid te zacht en te dof. Dat laatste maak ik nu beter.
+
+
+**Claude** (22:11)
+
+Firefox gebruikte hier nog de oude versie uit zijn geheugen (volume 0,55 in plaats van 0,90). Ik meet nog eens met een schone start.
+
+
+**Claude** (22:12)
+
+De site maakt wel geluid: ik meet het in Chrome en in Firefox, ook online. Waarschijnlijk hoor je niets omdat **Windows het geluid naar je beeldscherm "24EA53" stuurt**. Veel beeldschermen hebben geen luidsprekers; of dat bij jou zo is, weet ik niet.
+
+**Zo controleer je dat**
+1. Klik rechtsonder in de taakbalk op het luidsprekertje.
+2. Klik op het pijltje of icoontje naast de volumebalk.
+3. Kies je luidsprekers of koptelefoon in plaats van 24EA53.
+
+Hoor je daarna wel een YouTube-filmpje, maar de zaal nog steeds niet? Dan zit het toch in de site. Windows en Firefox staan in elk geval niet gedempt.
+
+**Wat ik heb verbeterd**
+Het geluid was ook te zacht en te dof, en het water viel er bijna in weg. Dat is aangepast en staat online:
+- Het geroezemoes is ruim twee keer zo sterk en een stuk helderder.
+- Dicht bij de fontein klinkt het water nu harder en worden de stemmen zachter.
+
+Je browser kan de oude versie nog even onthouden. Wacht daarom een minuut of tien, ververs de pagina en klik weer op Geluid. Ik kan het alleen meten, niet beluisteren, dus ik hoor graag van je hoe het klinkt.
+
+
+### Prompt 115 (22:16)
+
+> Ja, ik hoor nu wel geluid van de telefoon. Alleen ik hoor nu wel geluid, het is heel hard. Alleen het klinkt niet als rustig mensen die praten met elkaar, een rustige museumzaal, Nederlandse taal, klinkt wat meer als een soort hele grote massa, dus het moet rustig gekeuvel, misschien moet je wat woorden die je in de artikelen vindt laten uitspreken door dus eau de cologne of fontein of wat mooi of soleil of winnig of nationaal of zo. Dus woorden die mensen gezegd konden hebben toen ze in de zaal waren. Het moet een beetje rustig en het is een museum, dus het praatjes wat stiller en rustiger. En misschien wat kinderstemmen, hè, want we zien op de animatie zien we ook kinderen lopen of afgebeeld. Een paar jongetjes en een meisje, zeg maar. Dus het geluid moet beter.
+
+
+**Claude** (22:16)
+
+Rustige gesprekjes met verstaanbare Nederlandse woorden dus, ook van kinderen. Dat lukt niet met berekende klanken: daar is een echte spraakstem voor nodig. Ik kijk eerst wat hier al beschikbaar is.
+
+
+**Claude** (22:17)
+
+Je hebt gelijk: wat er nu staat is een massa berekende klanken zonder woorden. Voor echte gesprekjes heb ik een spraakprogramma met Nederlandse stemmen nodig. Op je computer staat alleen de stem "Frank" van Windows. Dat is te weinig, en ik weet niet of je die openbaar mag gebruiken.
+
+**Wat ik wil downloaden (samen ongeveer 111 MB)**
+
+| Wat | Waarvandaan | Grootte |
+|---|---|---|
+| Piper 1.9.2, een gratis en open spraakprogramma (`piper-tts`) | PyPI | 35 MB |
+| Het Nederlandse stemmenpakket "mls", met 52 verschillende sprekers | Hugging Face, `rhasspy/piper-voices` | 77 MB |
+
+De opnames achter de stemmen hebben de licentie CC BY 4.0. Openbaar gebruik mag dus, met naamsvermelding; die zet ik bij de bronnen. Beide bestanden blijven op je computer. Op de website komt alleen een klein geluidsbestand.
+
+**Wat ik ermee maak**
+- **Een rustige museumzaal:** een paar groepjes die zacht met elkaar praten, met stiltes ertussen. Het geheel wordt veel zachter dan nu.
+- **Verstaanbare flarden:** gewone zinnetjes met woorden uit de krantenberichten, zoals "Eau de cologne, uit Arnhem!" en "Kijk eens, wat mooi". De zinnen verzin ik zelf en dat zet ik er ook bij.
+- **Kinderstemmen:** een paar jongetjes en een meisje. Het pakket heeft waarschijnlijk geen echte kinderstemmen, dus die maak ik door volwassen stemmen hoger te maken.
+- **Uit de goede richting:** je hoort een groepje beter als je dichterbij komt.
+
+Mag ik Piper 1.9.2 van PyPI en het Nederlandse stemmenpakket "mls" van Hugging Face downloaden?
+
+
+### Prompt 116 (22:18)
+
+> Ja, download maar
+
+
+**Claude** (22:19)
+
+De stemmen staan klaar. Eerst meet ik van alle 52 sprekers de toonhoogte en de helderheid, zodat ik goede mannen- en vrouwenstemmen kan kiezen.
+
+
+### Prompt 117 (22:19)
+
+> Het is over een afwijkende datum, hè? Een van de krantenberichten is met 7 februari of 4 april of zo. Ben ik het gegaan?
+
+
+**Claude** (22:20)
+
+Ik vergelijk nu de datums op de bordjes, in de lijst en op de krantenknipsels.
+
+
+**Claude** (22:21)
+
+De datums kloppen onderling: op geen enkel bordje staat 7 februari of 4 april. Nu schrijf ik de gesprekjes en laat ik ze uitspreken.
+
+
+### Prompt 118 (22:21)
+
+> https://commons.wikimedia.org/wiki/File:Aankondiging_bezichtiging_reukwaterfontein_van_Cuypers_in_het_Nutsgebouw_in_Arnhem,_Arnhemsche_courant_04-02-1878.jpg#%7B%7Bint%3Afiledesc%7D%7D Ik weet het al, het was deze. Het was 2 april of 4 februari. Ik heb dat inmiddels met de hand gecorrigeerd.
+
+
+**Claude** (22:21)
+
+Ik open het bericht en bekijk ondertussen hoe de stemmen vorderen.
+
+
+**Claude** (22:22)
+
+Dit bericht is een mooie aanvulling: de fontein stond in februari 1878 in Arnhem, mét werkende stralen, vóór ze naar Parijs ging. Ik hang het op de juiste plek in de tijd.
+
+
+### Prompt 119 (22:22)
+
+> Het geluid van de waterstralen vind ik ook heel hard. Ik zou hem iets meer zachter. Nu lijkt het echt op een hele harde spuit. Ik zou meer een soort zacht straaltje wat eruit. Dus een kleine druk uitspuit. Dat is ook niet de druk moet geweest zijn. En dat maakt een stuk minder herrie. Dat geeft meer een soort kleine waterstraalgespuit. Die wordt ook geschikt.
+
+
+**Claude** (22:23)
+
+Genoteerd: het water wordt een zacht straaltje. Dat neem ik meteen mee met de stemmen en het nieuwe bericht.
+
+
+**Claude** (22:23)
+
+Dat verklaart ook je opmerking: ik had zelf in de plannenlijst genoteerd dat die datum op Commons verkeerd stond. Nu jij hem hebt verbeterd, haal ik die notitie weg.
+
+
+**Claude** (22:25)
+
+Het geheel is nu ruim tien decibel zachter, en het water nog veel meer. Ik bekijk de muur en de stralen.
+
+
+**Claude** (22:26)
+
+Het bericht hangt goed en de stralen zijn dun. Nu de documentatie, de laatste tests, en dan online.
+
+
+### Prompt 120 (22:27)
+
+> Ja, wat ook wel leuk is om die 2 artikelen van mij die deel 1 en 2, om die ook aan de muur te hangen. Kijk, wat kunnen we dat doen in de in het model. We hebben het goed vast, hè. Ja, weet je wat je doet? Die 3 afbeeldingen, zeg maar, verplaats die naar links op de muur en dan in de vrijgekomen ruimte, dus tussen die 3 afbeeldingen en het gordijn, plaats dan die 2 artikelen van mij. Zeg erbij dat het pdf's zijn en je kan ze dan aanklikken en maar ik zeg dat het een pdf is en dan kan je ze verder op verwijs dan maar naar het Wikimedia Commons bestand als je daarop klikt. En qua voorkant, even na te kijken, ja, die zijn wel goed. Neem gewoon maar de voorkantjes zoals ze op Wikimedia Commons staan. En ik zie trouwens ook hier zo, dat is een recente krantenartikel.https://commons.wikimedia.org/wiki/File:Artikel_Arnhemsche_Eau_de_Colognefontein_-_Krant_5_jaar_Delpher,_November_2018.jpg Deze, dat was in het kader van een jubileumkrant. Dat artikel wil ik ook graag in de animatie verwerkt hebben. Daarvoor kan je gewoon naar Wikimedia Commons. Er zit een vrije licentie op. Er staat ook de OCR van de tekst zelf, zeg maar. Die kan je ook lezen daar. En je kan gewoon die JPEG, die kan je gewoon ook aan de muur hangen daar. Misschien niet helemaal in volle lengte, maar dat het enigszins op de muur past. En als je dan op het artikel klikt, dan kan je het gewoon lezen zoals je ook de andere krantenartikelen kunt lezen.
+
+
+**Claude** (22:30)
+
+Drie nieuwe stukken voor de muur dus. Eerst stop ik een testje van mezelf dat bleef hangen, en dan haal ik de gegevens van Commons op.
+
+
+**Claude** (22:33)
+
+Dat hangt precies zoals je vroeg, en alles past op de muren. Nu de laatste tests en dan online.

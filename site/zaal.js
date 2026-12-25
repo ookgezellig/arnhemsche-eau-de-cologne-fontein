@@ -143,12 +143,12 @@ precision highp float; uniform vec4 lijn; out vec4 u; void main(){u=lijn;}`;
 // u loopt langs de muur van links naar rechts voor wie ervoor staat; muur: 0 rechts, 1 achter, 2 links.
 const LIJST = .1;
 function HANG(l, K) {
-  const breed = 1.32, tussen = .32, g = l.filter(b => b.galerij), vorm = b => b.maat[0] / b.maat[1], deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : 1;
+  const breed = 1.32, tussen = .3, smal = 1.2, g = l.filter(b => b.galerij), vorm = b => b.maat[0] / b.maat[1], deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : vorm(b) < .4 ? 1.24 : 1;
   const H = Math.min(2.9, (14.6 - .5 * (g.length - 1)) / g.reduce((t, b) => t + vorm(b) * deel(b), 0)); let v = 2.75, muur = 0;
   return l.map((b, n) => {
     if (b.galerij && muur < 2) { muur = 2; v = Math.max(.5, (K.z1 + 1.6 - g.reduce((t, b) => t + H * deel(b) * vorm(b), 0) - .5 * (g.length - 1)) / 2) }
-    const h = b.galerij ? H * deel(b) : (vorm(b) > 3 ? 2.9 : breed) / vorm(b), w = h * vorm(b), y = b.galerij ? 2.7 : Math.max(2.3, 1.25 + h / 2);
-    if (!muur && v + w > K.z1 - .4) { muur = 1; v = .45 }
+    const maat = () => vorm(b) > 3 ? muur ? 2.5 : 2.9 : muur ? smal : breed; if (!b.galerij && !muur && v + maat() > K.z1 - .4) { muur = 1; v = .42 }
+    const h = b.galerij ? H * deel(b) : maat() / vorm(b), w = h * vorm(b), y = Math.max(b.galerij ? 2.7 : 2.3, 1.25 + h / 2);
     const u = v, m = muur, p = (a, q, d = .02) => m === 2 ? [K.x0 + d, q, K.z1 - u - a] : m ? [K.x1 - u - a, q, K.z1 - d] : [K.x1 - d, q, u + a]; v += w + (b.galerij ? .5 : tussen);
     const vak = (x0, y0, x1, y1, d) => [p(x0, y1, d), p(x1, y1, d), p(x1, y0, d), p(x0, y0, d)], kb = Math.min(w, 1.38);
     return { ...b, muur, w, h, u, y, p, midden: p(w / 2, y), hoeken: vak(0, y - h / 2, w, y + h / 2, .02), kaartje: vak((w - kb) / 2, y - h / 2 - .4, (w + kb) / 2, y - h / 2 - .4 + kb * .18, .02) };
@@ -771,7 +771,7 @@ export async function start(doek, opties = {}) {
     stap(n) { if (los?.blad >= 0) return toonBlad(klem(los.blad + n, 0, bladen.length - 1)); const l = volgorde(), t = los && uitleg(los.groep).titel, g = l[l.findIndex(q => uitleg(q).titel === t) + n]; if (g) toonLos(g) },
     houd(n, v) { houd[n] = v; vuil = true }, stok(x, y) { stok.x = x; stok.y = y }, vrij, begin() { gang = null; toonLos(null); const f = zicht.uiteen ** 2 * (3 - 2 * zicht.uiteen); s.a = BEGIN.a; s.b = BEGIN.b; s.r = BEGIN.r * (1 + 1.05 * f); s.doel = [...BEGIN.doel]; s.doel[1] += 2.5 * f; Object.assign(s, START); tocht = null; duw = 0; vuil = true },
     blijf(v) { vanLopen = v }, get blad() { return los?.blad ?? -1 }, berichten: bladen.length, omvang, zoom(f) { if (s.wijze === 'lopen') return stoot(f < 1 ? 1 : -1); vakBij(doek.clientWidth - 1).q.r *= f; begrens(); vuil = true }, verdeel(v) { if (v !== aandeel) { aandeel = v; if (gang) { const n = voor(gang.nr); n.a = gang.naar.a; gang.naar = n; if (gang.t >= 1) Object.assign(gang.q, n, { doel: [...n.doel] }) } vuil = true } },
-    water(v) { spuit = v; vuil = true }, get spuit() { return spuit }, bezoekers, afstand: () => Math.hypot(s.x, s.z), inZicht: () => inZicht && metZaal(),
+    water(v) { spuit = v; vuil = true }, get spuit() { return spuit }, bezoekers, oor: () => camera(vakken()[0].q).slice(0, 2), inZicht: () => inZicht && metZaal(),
     kant, loopNaar, get onderweg() { return !!tocht }, stand(o) { Object.assign(s, o); vuil = true }, nuTekenen, staat: s, delen: dingen.length, groepen,
   };
 }

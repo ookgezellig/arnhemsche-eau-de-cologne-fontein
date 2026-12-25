@@ -200,3 +200,4 @@ footer a:hover{color:var(--goud)}
 @font-face{font-family:"Old Standard";font-weight:400;font-style:italic;src:url(fonts/old-standard-latin-400-italic.woff2) format("woff2");font-display:swap}
 .tip{position:absolute;z-index:3;max-width:min(23rem,80%);background:#f6ecd9;color:var(--inkt);padding:.7rem .9rem;font-size:1.05rem;line-height:1.35;pointer-events:none;border:2px solid #4a2c1a;box-shadow:0 6px 18px rgb(0 0 0/.35)}
 .tip strong{display:block}
+.pdfknop{display:inline-block;padding:.6em .9em;background:#8c1f1f;color:#fff;font-weight:700;text-decoration:none}.pdfknop:hover,.pdfknop:focus-visible{background:#6d1616}

@@ -1,39 +1,40 @@
-// Geroezemoes van een zaal vol mensen en het klateren van water, allebei berekend. Er is geen opname gebruikt en er is niets te verstaan.
-let ctx, los, stem, plas, klaar;
-function geroezemoes(f, duur) { // negentien stemmen zonder woorden: een bron op stemhoogte door drie klankkleuren, in zinnen met pauzes
-  const n = f * duur | 0, uit = new Float32Array(n), F = [[730, 1090, 2440], [570, 840, 2410], [530, 1840, 2480], [390, 1990, 2550], [300, 870, 2240], [440, 1020, 2240], [640, 1190, 2390], [500, 1500, 2500]];
-  for (let s = 0; s < 19; s++) {
-    const vrouw = s % 2, basis = vrouw ? 175 + 45 * Math.random() : 95 + 35 * Math.random(), k = vrouw ? 1.16 : 1, hard = .35 + .65 * Math.random() ** 2, y = new Float64Array(6); let i = Math.random() * n | 0, eind = i + n, fase = 0, vorige = F[0];
-    while (i < eind) {
-      const zin = 3 + Math.random() * 11 | 0; for (let l = 0; l < zin && i < eind; l++) {
-        const m = f * (.11 + .13 * Math.random()) | 0, doel = F[Math.random() * F.length | 0], nadruk = .5 + .5 * Math.random(), ruis = Math.random() < .55 ? f * .035 : 0;
-        for (let j = 0; j < m && i < eind; j++, i++) {
-          const t = j / m, om = Math.sin(Math.PI * Math.min(1, t * 1.15)) ** .7 * nadruk, hz = basis * (1.12 - .22 * l / zin + .05 * Math.sin(t * 3 + l)); fase = (fase + hz / f) % 1;
-          const bron = (fase < .6 ? (fase / .6) ** 2 : 0) - .2 + (j < ruis ? (Math.random() - .5) * 1.3 : (Math.random() - .5) * .05); let q = 0;
-          for (let v = 0; v < 3; v++) { const hz = (vorige[v] + (doel[v] - vorige[v]) * Math.min(1, t * 3)) * k, r = Math.exp(-Math.PI * (70 + 45 * v) / f), a = 2 * r * Math.cos(2 * Math.PI * hz / f), o = bron * (1 - r) + a * y[v * 2] - r * r * y[v * 2 + 1]; y[v * 2 + 1] = y[v * 2]; y[v * 2] = o; q += o * [1, .55, .22][v] }
-          uit[i % n] += q * om * hard;
-        } vorige = doel;
-      } i += f * (.25 + 1.9 * Math.random() ** 2) | 0;
-    }
+// Een rustige museumzaal: zachte gesprekjes bij de bezoekers en een dun straaltje water bij de fontein.
+// De gesprekjes zijn verzonnen en uitgesproken door computerstemmen, zie scripts/website/maak_gesprekken.py. Het water wordt hier berekend.
+let ctx, uit, stemmen = [], plas, klaar, laden;
+// Dunne straaltjes die in een kom vallen: losse belletjes met elk een eigen toon, over een heel zacht geruis.
+function kabbelen(f, duur) {
+  const n = f * duur | 0, d = new Float32Array(n); let a = 0, b = 0, g = 0;
+  for (let i = 0; i < n; i++) { const r = Math.random() - .5; a += (r - a) * .2; b += (a - b) * .06; g += (Math.random() - g) * .0006; d[i] = (a - b) * .05 * (.6 + g) }
+  for (let k = 0; k < duur * 34; k++) {
+    const i0 = Math.random() * n | 0, hz = 420 + 1150 * Math.random() ** 1.8, l = f * (.02 + .055 * Math.random()) | 0, v = .015 + .1 * Math.random() ** 4;
+    for (let j = 0, fase = 0; j < l; j++) { fase += 2 * Math.PI * hz * (1 + .35 * j / l) / f; d[(i0 + j) % n] += v * Math.sin(fase) * Math.exp(-5.5 * j / l) * Math.min(1, j / 60) }
   }
-  return vol(uit, .5);
+  let m = 0; for (const v of d) m += v * v; m = Math.sqrt(m / n); for (let i = 0; i < n; i++) d[i] *= .05 / m; return d;
 }
-function klateren(f, duur) { const n = f * duur | 0, uit = new Float32Array(n); let a = 0, b = 0; for (let i = 0; i < n; i++) { const r = Math.random() - .5; a += (r - a) * .42; b += (a - b) * .09; uit[i] = (a - b) * .16 }
-  for (let k = 0; k < duur * 46; k++) { const i0 = Math.random() * n | 0, hz = 500 + 1700 * Math.random() ** 1.6, l = f * (.012 + .035 * Math.random()) | 0, v = .02 + .09 * Math.random() ** 3; for (let j = 0; j < l; j++) uit[(i0 + j) % n] += v * Math.sin(2 * Math.PI * hz * (1 + .5 * j / l) * j / f) * Math.exp(-5 * j / l) * Math.min(1, j / 30) } return vol(uit, .5) }
-function vol(d, top) { let m = 0; for (const v of d) m = Math.max(m, Math.abs(v)); for (let i = 0; i < d.length; i++) d[i] *= top / m; return d }
-function maak() {
-  ctx = new (window.AudioContext || window.webkitAudioContext)(); const f = 22050, uit = ctx.createGain(); uit.gain.value = 0; los = uit;
-  // gelijkmatig en zonder uitschieters, zodat het ook op kleine luidsprekers te horen is
-  const pers = ctx.createDynamicsCompressor(); pers.threshold.value = -20; pers.knee.value = 12; pers.ratio.value = 5; pers.attack.value = .005; pers.release.value = .2; pers.connect(uit); uit.connect(ctx.destination);
-  const speel = (d, over) => { const b = ctx.createBuffer(1, d.length, f), s = ctx.createBufferSource(); b.copyToChannel(d, 0); s.buffer = b; s.loop = true; s.start(0, over); return s };
-  const galm = ctx.createConvolver(), F = ctx.sampleRate, ir = ctx.createBuffer(2, F * 2.4 | 0, F); for (const k of [0, 1]) { const d = ir.getChannelData(k); let y = 0; for (let i = 0; i < d.length; i++) { y += ((Math.random() * 2 - 1) - y) * (.4 * Math.exp(-i / F) + .05); d[i] = y * Math.exp(-i / F * 2.9) } } galm.buffer = ir;
-  const demp = ctx.createBiquadFilter(); demp.type = 'lowpass'; demp.frequency.value = 5000; const laagaf = ctx.createBiquadFilter(); laagaf.type = 'highpass'; laagaf.frequency.value = 300; stem = ctx.createGain(); stem.gain.value = .5; const praat = geroezemoes(f, 17), droog = ctx.createGain(); droog.gain.value = .5;
-  for (const [over, plek] of [[0, -.7], [7.3, .7]]) { const s = speel(praat, over); if (ctx.createStereoPanner) { const p = ctx.createStereoPanner(); p.pan.value = plek; s.connect(p); p.connect(demp) } else s.connect(demp) }
-  demp.connect(laagaf); const helder = ctx.createBiquadFilter(); helder.type = 'highshelf'; helder.frequency.value = 900; helder.gain.value = 14; laagaf.connect(helder); helder.connect(galm); helder.connect(droog); galm.connect(stem); droog.connect(stem); stem.connect(pers); plas = ctx.createGain(); plas.gain.value = 0; speel(klateren(f, 9), 0).connect(plas); plas.connect(pers); klaar = true;
+const plaatsen = (p, x, y, z) => { if (p.positionX) { p.positionX.value = x; p.positionY.value = y; p.positionZ.value = z } else p.setPosition(x, y, z) };
+function maak(mensen) {
+  klaar = true; ctx = new (window.AudioContext || window.webkitAudioContext)(); uit = ctx.createGain(); uit.gain.value = 0;
+  const rem = ctx.createDynamicsCompressor(); rem.threshold.value = -14; rem.ratio.value = 6; rem.connect(uit); uit.connect(ctx.destination);
+  // de galm van een hoge zaal: zacht, en doffer naarmate hij uitsterft
+  const F = ctx.sampleRate, galm = ctx.createConvolver(), ir = ctx.createBuffer(2, F * 1.9 | 0, F), nat = ctx.createGain(); nat.gain.value = .16;
+  for (const k of [0, 1]) { const d = ir.getChannelData(k); let y = 0; for (let i = F * .018 | 0; i < d.length; i++) { y += ((Math.random() * 2 - 1) - y) * (.45 * Math.exp(-i / F * 2) + .05); d[i] = y * Math.exp(-i / F * 3.6) } } galm.buffer = ir; galm.connect(nat); nat.connect(rem);
+  const bron = (dicht, dof) => { const p = ctx.createPanner(), v = ctx.createGain(), mee = ctx.createGain(); p.panningModel = 'HRTF'; p.distanceModel = 'inverse'; p.refDistance = dicht; p.rolloffFactor = dof; v.connect(p); p.connect(rem); v.connect(mee); mee.connect(galm); mee.gain.value = .3; return { p, v } };
+  const f = 22050, speel = (b, v, over = 0) => { const s = ctx.createBufferSource(); s.buffer = b; s.loop = true; s.connect(v); s.start(0, over) };
+  plas = bron(1.6, 1.3); plas.v.gain.value = 0; plaatsen(plas.p, 0, 2.1, 0); const b = ctx.createBuffer(1, f * 11, f); b.copyToChannel(kabbelen(f, 11).subarray(0, f * 11), 0); speel(b, plas.v);
+  laden = (async () => { // een voor een; wie dichtbij staat komt eerst. Op 22050 metingen per seconde uitgepakt, dat scheelt geheugen.
+    const pak = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 1, f);
+    for (const { m, i } of mensen.map((m, i) => ({ m, i })).sort((a, b) => Math.hypot(a.m.x, a.m.z - 3) - Math.hypot(b.m.x, b.m.z - 3))) try {
+      const r = await fetch(new URL(`geluid/gesprek-${String(i).padStart(2, '0')}.mp3`, import.meta.url)); if (!r.ok) continue;
+      const b = await pak.decodeAudioData(await r.arrayBuffer()), s = bron(2, 1.25); s.m = m; s.v.gain.value = 0; plaatsen(s.p, m.x, 1.5, m.z); speel(b, s.v, stemmen.length % 3 ? Math.random() * b.duration : 0); stemmen.push(s);
+    } catch (e) { console.warn('gesprek', i, e.message) }
+  })();
 }
-// aan: speelt het geluid; water: spuit de fontein; af: afstand tot de fontein in meters
-export function geluid(aan, water, af) {
-  if (!klaar) { if (!aan) return; maak() } if (aan && ctx.state === 'suspended') ctx.resume();
-  const t = ctx.currentTime; los.gain.setTargetAtTime(aan ? .9 : 0, t, .35); stem.gain.setTargetAtTime(water ? 1.9 - 1.1 / (1 + (af / 3) ** 2) : 1.9, t, .5); plas.gain.setTargetAtTime(water ? 2.6 / (1 + (af / 4) ** 2) : 0, t, .3);
+// aan: speelt het geluid; water: spuit de fontein; oor: [plek, kijkpunt] van de kijker; mensen: de bezoekers, met plek en hoe zichtbaar ze zijn
+export function geluid(aan, water, oor, mensen) {
+  if (!klaar) { if (!aan || !mensen.length) return; maak(mensen) } if (aan && ctx.state === 'suspended') ctx.resume();
+  const t = ctx.currentTime, l = ctx.listener, [o, d] = oor, r = d.map((v, i) => v - o[i]), m = Math.hypot(...r) || 1;
+  if (l.positionX) { ['X', 'Y', 'Z'].forEach((k, i) => { l['position' + k].setTargetAtTime(o[i], t, .12); l['forward' + k].setTargetAtTime(r[i] / m, t, .12); l['up' + k].value = i === 1 ? 1 : 0 }) } else { l.setPosition(...o); l.setOrientation(...r.map(v => v / m), 0, 1, 0) }
+  uit.gain.setTargetAtTime(aan ? .8 : 0, t, .35); plas.v.gain.setTargetAtTime(water ? .55 : 0, t, .3);
+  for (const s of stemmen) s.v.gain.setTargetAtTime(.35 + .65 * s.m.aan, t, .5); // wie opzij stapt, praat zachter
 }
-export const geluidskaart = () => ctx && { ctx, uit: los };
+export const geluidskaart = () => ctx && { ctx, uit, stemmen, plas, laden };
