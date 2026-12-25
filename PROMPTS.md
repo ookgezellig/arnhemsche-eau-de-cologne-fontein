@@ -2708,3 +2708,68 @@ Dit is klaar en getest in Chrome en Firefox. De telefoonweergave en het terugker
 - **Snelheid:** de zaal tekent nu een stuk sneller dan eerder vandaag.
 
 Het geroezemoes geeft geluid, maar ik kan het zelf niet beluisteren. Of het echt klinkt, hoor jij straks als eerste.
+
+
+**Claude** (21:48)
+
+Het vastleggen mislukte: git kon zijn index niet schrijven. Waarschijnlijk is de schijf vol, dus dat kijk ik eerst na.
+
+
+**Claude** (21:49)
+
+Er is ruimte genoeg, geen achtergebleven slot, en alles staat klaar. Het was dus vermoedelijk een tijdelijke blokkade. Ik probeer het opnieuw.
+
+
+**Claude** (21:51)
+
+Alles staat online, maar de test op de echte site liep vast. Dat zoek ik uit.
+
+
+**Claude** (21:52)
+
+Nu laadt de site in een paar seconden; de vorige keer viel samen met het bijwerken van de server. Ik draai de volledige test nog eens.
+
+
+**Claude** (21:52)
+
+Alles van deze ronde staat online: [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). Ook je [3D Builds-model](https://claude.ai/code/artifact/46538f9b-8a40-4fbf-92ba-3ac16f26f9fc) heeft de nieuwe leeuwen en flesjes. Ververs de site met Ctrl+F5 als je nog de oude versie ziet.
+
+**Rondlopen**
+- **Lopen:** je beweegt met W, A, S en D, en met het muiswiel ga je vooruit. Onder de vloer kijken kan niet meer.
+- **Rondom de fontein:** met de knoppen Voor, Links, Achter en Rechts loop je er zo heen. Klik je op het gordijn, dan loop je erachter.
+- **Berichten:** ze openen in dezelfde drie delen als de onderdelen, met rechts een samenvatting en mijn duiding. Sluit je er een, dan sta je weer recht voor dat bericht.
+
+**De zaal**
+- **De vrouw in het wit:** ze is nu een echt mens in dezelfde jurk en veel fijner uitgewerkt dan de rest. Je kunt haar aanklikken; de andere bezoekers niet.
+- **Bezoekers:** hun kleding volgt modeplaten en een japon uit die tijd. Kom je dichtbij, dan verdwijnen ze. Over streekdracht en arbeiderskleding vond ik geen bron.
+- **Water en geluid:** de waterstralen kun je aan- en uitzetten. Het geroezemoes staat eerst uit; je zet het aan met de knop Geluid. Ik kan het zelf niet beluisteren, dus hoor jij of het echt klinkt.
+- **Plafond:** dat is nu ingevuld, met een glaskap naar foto's van het Paleis voor Volksvlijt.
+
+**Foto en model**
+- **De schuif:** foto en model lopen nu vrijwel naadloos in elkaar over, met een gordijn dat van de foto is afgeleid. Het beeld van het model is daarvoor plaatselijk iets bijgetrokken. Het bewijst dus niet dat alle maten kloppen: de middenzuil is op ware grootte waarschijnlijk 8 tot 10 cm te hoog.
+- **Leeuwen:** ze zijn slanker en scherper. Op de foto hebben ze **geen manen**; ze lijken ook op katten of honden.
+- **Flesjes linksvoor:** beide etages zijn van doorzichtig glas. Alleen de onderste etage is tonvormig, want op de foto hebben de bovenste flesjes rechte zijkanten.
+
+Er is nog niets geprint. De tenen en oren van de leeuwen zijn zo dun dat ze in een print kunnen wegvallen.
+
+Wat uit een bron komt en wat ik heb ingevuld, staat in [BEVINDINGEN.md](BEVINDINGEN.md), hoofdstuk 7, 18 en 19.
+
+
+### Prompt 114 (22:07)
+
+> Hoi. Hey, als ik op geluid klik, dan hoor ik niks. Mijn geluid kan heel hard staan eigenlijk nu. Kijk hoor. Nou wacht, misschien heb ik hem op het tabblad uitstaan. Kijk even. Ik kijk nu in de Cloud app. Kijk eventjes hoe het geluid gaat in de browser. Firefox. Ja, de waterstraal doen het. Nee, er kwam geen geluid van de roedemoes of de fontein.
+
+
+**Claude** (22:07)
+
+De vorige test stond te ruim afgesteld: hij gaf de browser vooraf toestemming voor geluid. Ik meet nu met een echte klik, zonder die toestemming, ook in Firefox.
+
+
+**Claude** (22:08)
+
+In beide browsers komt er wel geluid uit de site, maar het is zacht en dof, en het water valt er bijna in weg. Ik kijk ook of Windows het geluid van een van de apps dempt; dat is alleen aflezen.
+
+
+**Claude** (22:08)
+
+Er is een waarschijnlijke oorzaak: Windows stuurt al het geluid naar een beeldscherm. Los daarvan is mijn geluid te zacht en te dof. Dat laatste maak ik nu beter.

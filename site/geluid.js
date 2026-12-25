@@ -22,16 +22,18 @@ function klateren(f, duur) { const n = f * duur | 0, uit = new Float32Array(n); 
   for (let k = 0; k < duur * 46; k++) { const i0 = Math.random() * n | 0, hz = 500 + 1700 * Math.random() ** 1.6, l = f * (.012 + .035 * Math.random()) | 0, v = .02 + .09 * Math.random() ** 3; for (let j = 0; j < l; j++) uit[(i0 + j) % n] += v * Math.sin(2 * Math.PI * hz * (1 + .5 * j / l) * j / f) * Math.exp(-5 * j / l) * Math.min(1, j / 30) } return vol(uit, .5) }
 function vol(d, top) { let m = 0; for (const v of d) m = Math.max(m, Math.abs(v)); for (let i = 0; i < d.length; i++) d[i] *= top / m; return d }
 function maak() {
-  ctx = new (window.AudioContext || window.webkitAudioContext)(); const f = 22050, uit = ctx.createGain(); uit.gain.value = 0; uit.connect(ctx.destination); los = uit;
+  ctx = new (window.AudioContext || window.webkitAudioContext)(); const f = 22050, uit = ctx.createGain(); uit.gain.value = 0; los = uit;
+  // gelijkmatig en zonder uitschieters, zodat het ook op kleine luidsprekers te horen is
+  const pers = ctx.createDynamicsCompressor(); pers.threshold.value = -20; pers.knee.value = 12; pers.ratio.value = 5; pers.attack.value = .005; pers.release.value = .2; pers.connect(uit); uit.connect(ctx.destination);
   const speel = (d, over) => { const b = ctx.createBuffer(1, d.length, f), s = ctx.createBufferSource(); b.copyToChannel(d, 0); s.buffer = b; s.loop = true; s.start(0, over); return s };
   const galm = ctx.createConvolver(), F = ctx.sampleRate, ir = ctx.createBuffer(2, F * 2.4 | 0, F); for (const k of [0, 1]) { const d = ir.getChannelData(k); let y = 0; for (let i = 0; i < d.length; i++) { y += ((Math.random() * 2 - 1) - y) * (.4 * Math.exp(-i / F) + .05); d[i] = y * Math.exp(-i / F * 2.9) } } galm.buffer = ir;
-  const demp = ctx.createBiquadFilter(); demp.type = 'lowpass'; demp.frequency.value = 3600; const laagaf = ctx.createBiquadFilter(); laagaf.type = 'highpass'; laagaf.frequency.value = 240; stem = ctx.createGain(); stem.gain.value = .5; const praat = geroezemoes(f, 17), droog = ctx.createGain(); droog.gain.value = .5;
+  const demp = ctx.createBiquadFilter(); demp.type = 'lowpass'; demp.frequency.value = 5000; const laagaf = ctx.createBiquadFilter(); laagaf.type = 'highpass'; laagaf.frequency.value = 300; stem = ctx.createGain(); stem.gain.value = .5; const praat = geroezemoes(f, 17), droog = ctx.createGain(); droog.gain.value = .5;
   for (const [over, plek] of [[0, -.7], [7.3, .7]]) { const s = speel(praat, over); if (ctx.createStereoPanner) { const p = ctx.createStereoPanner(); p.pan.value = plek; s.connect(p); p.connect(demp) } else s.connect(demp) }
-  demp.connect(laagaf); laagaf.connect(galm); laagaf.connect(droog); galm.connect(stem); droog.connect(stem); stem.connect(uit); plas = ctx.createGain(); plas.gain.value = 0; speel(klateren(f, 9), 0).connect(plas); plas.connect(uit); klaar = true;
+  demp.connect(laagaf); const helder = ctx.createBiquadFilter(); helder.type = 'highshelf'; helder.frequency.value = 900; helder.gain.value = 14; laagaf.connect(helder); helder.connect(galm); helder.connect(droog); galm.connect(stem); droog.connect(stem); stem.connect(pers); plas = ctx.createGain(); plas.gain.value = 0; speel(klateren(f, 9), 0).connect(plas); plas.connect(pers); klaar = true;
 }
 // aan: speelt het geluid; water: spuit de fontein; af: afstand tot de fontein in meters
 export function geluid(aan, water, af) {
   if (!klaar) { if (!aan) return; maak() } if (aan && ctx.state === 'suspended') ctx.resume();
-  const t = ctx.currentTime; los.gain.setTargetAtTime(aan ? .55 : 0, t, .35); stem.gain.setTargetAtTime(1.7, t, .5); plas.gain.setTargetAtTime(water ? .8 / (1 + (af / 3.2) ** 2) : 0, t, .3);
+  const t = ctx.currentTime; los.gain.setTargetAtTime(aan ? .9 : 0, t, .35); stem.gain.setTargetAtTime(water ? 1.9 - 1.1 / (1 + (af / 3) ** 2) : 1.9, t, .5); plas.gain.setTargetAtTime(water ? 2.6 / (1 + (af / 4) ** 2) : 0, t, .3);
 }
 export const geluidskaart = () => ctx && { ctx, uit: los };
