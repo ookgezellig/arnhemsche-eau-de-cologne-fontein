@@ -47,25 +47,34 @@ def doorsnede():
     for i,(b,t,s) in enumerate(zip(B[2:],('C-C: plattegrond op 60 mm hoogte','D-D: plattegrond op 200 mm hoogte'),('de kast is hol; de kern steunt de toonbank in het midden','de vier ridders om de schacht'))):V.put(b,300+i*980,yb);V.lab(300+i*980+266,yb+533+12,t,s)
     V.im.save(UIT+'/02-doorsneden.png')
 def uiteen():
+    """Alles uit elkaar, gezien van linksvoor: daar staan de acht zuiltjes en de drie stangen."""
     import re
-    W={'v':(0,-1),'r':(1,0),'a':(0,1),'l':(-1,0)}
+    W={'v':(0,-1),'r':(1,0),'a':(0,1),'l':(-1,0)};HK={'vl':(-1,-1),'vr':(1,-1),'ar':(1,1),'al':(-1,1)}
+    WAPEN={'nl':(-23,-23),'keulen':(-23,23),'vs':(23,-23)};DRAAK={'1':(-30,-30),'2':(-30,0),'3':(0,-30)}
+    HOOG=(('etagevoet',160),('etage_onder',192),('ring_a_onder',220),('ring_b_onder',220),('etage_boven',256),('ring_a_boven',284),('ring_b_boven',284),('kom_',318),('trommel',160),('ridderbasis',200),('schacht',240),('ridder_',240),('schaal',300),('drakenkop',326),('wapenkern',350),('wapen_',350),('reservoir',400),('leeuwenkop',400),('deksel',445),('maagd',490))
     def sh(n,k):
-        m=re.match(r'(wand_\w+?|opschrift)_([vral])\d$',n);z=re.match(r'(zuil_rood|zuil_goud|leeuw|stang)_([vral])',n)
-        if n.startswith('platform') or n.startswith('koppel'):return 0,0,(-60 if n.startswith('platform') else -30)
-        if m:return W[m[2]][0]*55,W[m[2]][1]*55,0
-        if z:return W[z[2]][0]*120,W[z[2]][1]*120,(70 if z[1]=='stang' else 0)
-        if n.startswith('hoekstijl'):return tuple(38*(1 if c>0 else -1) for c in {'vl':(-1,-1),'vr':(1,-1),'ar':(1,1),'al':(-1,1)}[n[-2:]])+(0,)
-        if k=='kern':return 0,0,0
-        if k=='blad':return 0,0,60
-        if n.startswith('blad_'):return 0,0,100
-        for a,h in(('etagevoet',150),('etage_onder',180),('ring_a_onder',205),('ring_b_onder',205),('etage_boven',235),('ring_a_boven',260),('ring_b_boven',260),('kom_',290),('trommel',150),('ridderbasis',185),('schacht',215),('ridder_',215),('schaal',265),('drakenkop',345),('wapenkern',300),('wapen_',300),('reservoir',345),('leeuwenkop',345),('deksel',385),('maagd',425)):
-            if n.startswith(a):return (70 if a=='wapen_' else 0)*(.7 if 'vs' not in n else 0),(-40 if a=='wapen_' and 'nl' in n else 0),h
+        m=re.match(r'(wand_[a-z]+|opschrift)_([vral])\d$',n);z=re.match(r'(zuil_rood|zuil_goud|leeuw|stang)_([vl])\d?$',n)
+        if n.startswith('platform'):return (*[14*c for c in HK[n[-2:]]],-75)
+        if n.startswith('koppel'):return 0,0,-35
+        if m:return W[m[2]][0]*45,W[m[2]][1]*45,0
+        if n=='stang_hoek':return -115,-150,75
+        if z:return W[z[2]][0]*115,W[z[2]][1]*115,(60 if z[1]=='stang' else 0)
+        if n.startswith('hoekstijl'):return (*[38*c for c in HK[n[-2:]]],0)
+        if k=='blad':return (*[10*c for c in HK[n[-2:]]],62)
+        if n.startswith('blad_'):return (*[10*c for c in {'lv':(-1,-1),'rv':(1,-1),'la':(-1,1),'ra':(1,1)}[n[5:7]]],108)
+        for a,h in HOOG:
+            if n.startswith(a):
+                x,y=WAPEN[n.split('_')[1]] if a=='wapen_' else DRAAK[n[-1]] if a=='drakenkop' else (0,0);return x,y,h
         return 0,0,0
-    M=[m for m in scene(ZON,sh) if not m['key'].startswith('nopje')];v=ortho_view(-28,(-330,330,-150,900),1.75,el=22)
-    b=kleurbeeld(M,v,schaduw=False,bg=PAP);V=Vel(1700,2060,'Uit elkaar getrokken','Alle printstukken in volgorde van bouwen, van onder naar boven. De klikpennen (nopjes) zijn weggelaten.');V.put(b,60,150)
-    o=lambda x,y,z:((np.array([x,y,z])@np.array(v['r'])+330)*1.75+60,(900-np.array([x,y,z])@np.array(v['u']))*1.75+150)
-    for (x,y,z),t in(((66,75,850),'maagd met spons'),((66,75,720),'deksel en plateau'),((66,75,642),'reservoir'),((66,75,560),'wapens en drakenkoppen'),((66,75,485),'leeuwenschaal'),((66,75,390),'schacht en vier ridders'),((66,75,315),'ridderbasis'),((66,75,256),'trommel'),((66,-75,430),'kommen'),((75,-75,385),'flessenringen op etagères'),((100,-100,195),'vier flessenbladen'),((110,-110,150),'toonbank in vier delen'),((150,-150,60),'wanden, zuiltjes, reling'),((150,-150,-55),'voetplaat in vier delen')):
-        a,c=o(x,y,z);V.d.line((1215,c,1290,c),fill=DIM,width=2);V.d.text((1302,c),t,font=F(22,1),fill=DIM,anchor='lm')
+    M=[m for m in scene(ZON,sh) if not m['key'].startswith('nopje')];k=1.75;v=ortho_view(-28,(-330,330,-190,960),k,el=22)
+    b=kleurbeeld(M,v,schaduw=False,bg=PAP);V=Vel(1700,2240,'Uit elkaar getrokken','Alle printstukken in volgorde van bouwen, van onder naar boven, gezien van linksvoor. De klikpennen (nopjes) zijn weggelaten.');V.put(b,60,150)
+    P=lambda x,y,z:(np.array([x,y,z])@np.array(v['r']),(960-np.array([x,y,z])@np.array(v['u']))*k+150)
+    L=[P(*p)[1:]+(t,) for p,t in(((66,75,885),'maagd met spons'),((66,75,775),'deksel en plateau'),((66,75,702),'reservoir'),((66,75,610),'drie wapens en drakenkoppen'),((66,75,522),'leeuwenschaal'),((66,75,420),'schacht en vier ridders'),((66,75,332),'ridderbasis'),((66,75,265),'trommel'),((75,-75,505),'drie kommen, zink van binnen'),((75,-75,420),'flessenringen op etagères'),((110,-110,212),'vier flessenbladen'),((120,-120,156),'toonbank in vier delen'),((120,-165,60),'wanden: links en voor met deurtjes,\nrechts en achter vlak'),((122,-255,60),'acht leeuwenzuiltjes:\nvier voor, vier links'),((122,-258,170),'drie messing stangen'),((130,-150,-71),'voetplaat in vier delen'))]
+    L.sort();y0=0
+    for c,t in L:
+        y=max(c,y0+44);V.d.line((1185,c,1215,c,1250,y,1285,y),fill=DIM,width=2);r=t.split('\n')
+        for i,q in enumerate(r):V.d.text((1295,y+i*28),q,font=F(21,1),fill=DIM,anchor='lm')
+        y0=y+28*(len(r)-1)
     V.im.save(UIT+'/03-uit-elkaar-getrokken.png')
 def delen():
     P=json.load(open(os.path.join(HOOFD,'3d-modellen','onderdelen.json')));os.makedirs(UIT+'/delen',exist_ok=True)
