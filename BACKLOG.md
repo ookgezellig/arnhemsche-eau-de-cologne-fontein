@@ -44,7 +44,7 @@ Een tweede set wapenschilden, want die wisselden per tentoonstelling.
 
 Idee van Olaf Janssen, 25 december 2026. Een digitaal ontwerp, niet bedoeld om uit te geven.
 
-**Klaar:** een ontwerp van 2390 steentjes, een onderdelenlijst en een plaatje van de doos. Zie [BOUWVERHAAL.md](BOUWVERHAAL.md#12-de-fontein-van-steentjes).
+**Klaar:** een ontwerp van 2390 steentjes, een onderdelenlijst, een doos en een model dat je op de website kunt ronddraaien. Zie [BOUWVERHAAL.md](BOUWVERHAAL.md#12-de-fontein-van-steentjes).
 
 **Nog open:**
 

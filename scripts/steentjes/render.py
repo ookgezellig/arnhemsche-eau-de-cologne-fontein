@@ -2,8 +2,9 @@
 
     python scripts/steentjes/render.py <adres van de lokale server> <uitvoermap> [naam ...] [--proef]
 """
-import base64, sys, time
+import base64, io, sys, time
 from pathlib import Path
+from PIL import Image
 from playwright.sync_api import sync_playwright
 
 BEELD = {  # oog en kijkpunt in noppen
@@ -21,6 +22,7 @@ def main():
     with sync_playwright() as p:
         b = p.chromium.launch(args=['--use-angle=d3d11', '--ignore-gpu-blocklist']); s = b.new_page(); s.on('pageerror', lambda e: print('FOUT', e)); s.on('console', lambda c: c.type == 'error' and print(c.text[:300]))
         s.goto(a[0].rstrip('/') + '/scripts/steentjes/render.html'); s.wait_for_function('window.klaar', timeout=60000)
+        im = Image.open(io.BytesIO(base64.b64decode(s.evaluate('opdruk()').split(',')[1]))).convert('RGB').crop((0, 0, 2048, 1108)); im.save(Path(__file__).resolve().parents[2] / 'site/beelden/steentjes/opdruk.webp', quality=90)  # voor de website
         for n in a[2:] or BEELD:
             o = dict(BEELD[n]); t = time.time(); o['beurten'] = 40 if proef else 260
             if proef: o['b'] //= 2; o['h'] //= 2

@@ -83,7 +83,18 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .donker a:hover{color:var(--goud)}
 .inl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1rem 3rem;margin-bottom:2.4rem;align-items:end}
 .inl p{margin:0}
-.dozen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;margin-bottom:2rem}.dozen img{display:block;width:100%;height:auto}
+.dozen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 2rem}.dozen figure{margin:0}
+.draai{position:relative;aspect-ratio:1240/1420;container-type:inline-size;perspective:300cqw;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.draai.vast{cursor:grabbing}
+.draai>img,.draai>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.draai>img:not(:only-child){visibility:hidden}
+.dozen figcaption{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:.6rem}.dozen button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;padding:.75em 1em;min-height:44px;min-width:44px;cursor:pointer}.dozen button:hover{background:var(--goud)}.dozen button:disabled{opacity:.45;cursor:default}
+.sleep{text-align:center;max-width:none;margin:1rem 0 2.4rem}
+.doos{position:absolute;left:14cqw;top:9cqw;width:72cqw;height:96cqw;transform-style:preserve-3d}.kant{position:absolute;overflow:hidden;background:#1a1110;backface-visibility:hidden}.kant img{display:block;width:100%;height:100%}
+.voorkant,.achterkant{inset:0;transform:translateZ(7.6cqw)}.achterkant{transform:rotateY(180deg) translateZ(7.6cqw)}.links,.rechts{left:28.4cqw;top:0;width:15.2cqw;height:96cqw;transform:rotateY(-90deg) translateZ(36cqw)}.rechts{transform:rotateY(90deg) translateZ(36cqw)}
+.kant.boven,.kant.onder{left:0;top:40.4cqw;width:72cqw;height:15.2cqw;background:#2b1e1c;transform:rotateX(90deg) translateZ(48cqw)}.kant.onder{background:#0d0808;transform:rotateX(-90deg) translateZ(48cqw)}
+.kant i{position:absolute;inset:0;background:linear-gradient(rgba(8,4,4,var(--d,0)),rgba(8,4,4,var(--d,0))),linear-gradient(105deg,transparent 35%,rgba(255,240,220,.13) 48%,rgba(255,240,220,.13) 52%,transparent 65%) var(--g,50%) 0/300% 100%}.kant.boven i,.kant.onder i{background:none}
+.schim{position:absolute;left:50%;bottom:1.5cqw;width:88cqw;height:9cqw;transform:translateX(-50%) scaleX(var(--b,1));background:radial-gradient(ellipse at center,rgba(0,0,0,.5),transparent 68%)}
+.twee.boven{align-items:start}
+@media (max-width:820px){.dozen{grid-template-columns:minmax(0,30rem);justify-content:center;gap:2rem}}
 .twee{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 3.5rem;align-items:center}
 
 /* Schuif tussen foto en model */

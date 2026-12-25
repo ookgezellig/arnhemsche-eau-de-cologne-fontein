@@ -3142,3 +3142,23 @@ Dat is al geregeld. Nu de doos op de website, met de uitleg erbij, en alles vast
 **Claude** (23:32)
 
 Alle tests zijn goed. Ik zet deze versie online en exporteer meteen de zes kanten van de doos.
+
+
+**Claude** (23:33)
+
+De eerste versie is gepusht. Nu de draaibare doos en steentjesfontein. De vormen van de steentjes zet ik in één gedeeld bestand, zodat de plaatjes en de website precies hetzelfde model gebruiken.
+
+
+**Claude** (23:35)
+
+De gedeelde vormen werken en het model is meteen de helft lichter. Nu de twee viewers.
+
+
+**Claude** (23:37)
+
+Opzij vegen draait, omhoog vegen scrolt gewoon de pagina. Op de telefoon zet ik de doos en de fontein onder elkaar, dan zijn ze groot genoeg. Nu Firefox, de laatste controles en vastleggen.
+
+
+**Claude** (23:38)
+
+Alles werkt, ook in Firefox. Alleen de hint staat niet netjes in het midden; dat herstel ik en dan gaat het online.

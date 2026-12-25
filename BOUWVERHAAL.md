@@ -221,7 +221,8 @@ Olaf wilde weten hoe de fontein eruit zou zien als grote Lego-doos. Het ontwerp 
 - **Wat is nagerekend:** geen steentje loopt door een ander heen, en elk steentje zit via andere steentjes vast aan de grondplaat. De vrouw staat los, op een eigen voetje.
 - **Wat niet is nagerekend:** of het stevig genoeg is, in welke volgorde je bouwt, en of elk steentje in deze kleur bestaat. Enkele onderdelen zijn bedacht, zoals de drakenkoppen en de bedrukte wapenschilden.
 - **Vereenvoudigd:** de panelen, de leeuwen en de ridders. Het aantal flesjes is niet dat van de echte fontein.
-- **De doos** is alleen een plaatje. Er staat bewust geen LEGO-logo op, want dat is een beschermd merk en dit is geen product van de LEGO Groep.
+- **Op de website** kun je de doos en het steentjesmodel ronddraaien. Daar zijn de ronde steentjes iets hoekiger dan op de plaatjes, zodat het ook op een telefoon soepel loopt.
+- **De doos** bestaat alleen op de website. Er staat bewust geen LEGO-logo op, want dat is een beschermd merk en dit is geen product van de LEGO Groep.
 
 Zelf opnieuw maken, met een lokale server in de hoofdmap:
 

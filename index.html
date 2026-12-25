@@ -176,14 +176,18 @@
 
 <section id="steentjes"><div class="maat">
  <div class="inl"><h2>De fontein van Lego, in 2390 steentjes</h2><p>Hoe zou de fontein eruitzien als bouwdoos? We hebben hem steen voor steen ontworpen, met alle flesjes, de leeuwen, de ridders en de drie wapens.</p></div>
- <div class="dozen"><a href="site/beelden/steentjes/doos-voor.webp"><img loading="lazy" src="site/beelden/steentjes/doos-voor.webp" width="1860" height="2130" alt="Voorkant van een zwarte bouwdoos met de fontein in steentjes. Er staat op: 2390 steentjes, 42 centimeter hoog, 350 flesjes"></a>
- <a href="site/beelden/steentjes/doos-achter.webp"><img loading="lazy" src="site/beelden/steentjes/doos-achter.webp" width="1860" height="2130" alt="Achterkant van de doos met de fontein van achteren, drie uitsneden en de maten"></a></div>
- <div class="twee">
+ <div class="dozen">
+  <figure><div class="draai" id="doos3d" tabindex="0" role="group" aria-label="De doos. Draai hem rond met slepen of met de pijltjes"><img loading="lazy" src="site/beelden/steentjes/doos-voor.webp" width="1860" height="2130" alt="Voorkant van een zwarte bouwdoos met de fontein in steentjes. Er staat op: 2390 steentjes, 42 centimeter hoog, 350 flesjes"></div>
+   <figcaption><button type="button" data-naar="0.42">Voorkant</button><button type="button" data-naar="-2.75">Achterkant</button></figcaption></figure>
+  <figure><div class="draai" id="steen3d" tabindex="0" role="group" aria-label="De fontein in steentjes. Draai hem rond met slepen of met de pijltjes"><img loading="lazy" src="site/beelden/steentjes/model.webp" width="1300" height="1495" alt="De fontein in steentjes, schuin van linksvoor, met de vrouw in het wit ernaast"></div>
+   <figcaption><button type="button" disabled data-naar="0">Voor</button><button type="button" disabled data-naar="3.1416">Achter</button><button type="button" disabled data-naar="-0.553" data-hoog="1.45">Boven</button><button type="button" disabled data-zoom="0.8" aria-label="Dichterbij">+</button><button type="button" disabled data-zoom="1.25" aria-label="Verder weg">−</button></figcaption></figure>
+ </div>
+ <p class="sleep">Sleep over de doos of de fontein om ze rond te draaien.</p>
+ <div class="twee boven">
   <div><p>Het model is 42 centimeter hoog en staat op een plaat van 32 bij 32 centimeter. Dat is ongeveer 1 op 14. De vrouw in het wit staat ernaast, op dezelfde schaal.</p>
-  <p>Er zijn 76 soorten steentjes in 13 kleuren nodig. De computer heeft nagerekend dat alles vastzit en dat er geen steentjes door elkaar lopen. Met echte steentjes is het nog niet gebouwd. Ook is niet nagegaan of elk steentje in deze kleur te koop is.</p>
-  <p><strong>Niet te koop:</strong> de doos bestaat alleen als plaatje. Dit is een eigen ontwerp en geen product van de LEGO Groep, die er ook niets mee te maken heeft. LEGO is een merk van de LEGO Groep.</p>
+  <p>Er zijn 76 soorten steentjes in 13 kleuren nodig. De computer heeft nagerekend dat alles vastzit en dat er geen steentjes door elkaar lopen. Met echte steentjes is het nog niet gebouwd. Ook is niet nagegaan of elk steentje in deze kleur te koop is.</p></div>
+  <div><p><strong>Niet te koop:</strong> de doos bestaat alleen op deze pagina. Dit is een eigen ontwerp en geen product van de LEGO Groep, die er ook niets mee te maken heeft. LEGO is een merk van de LEGO Groep.</p>
   <p><a href="ontwerp/steentjes/onderdelenlijst.csv" download>Download de lijst met alle steentjes, CSV</a></p></div>
-  <a href="site/beelden/steentjes/model.webp"><img loading="lazy" src="site/beelden/steentjes/model.webp" width="1300" height="1495" alt="De fontein in steentjes, schuin van linksvoor, met de vrouw in het wit ernaast"></a>
  </div>
 </div></section>
 <section class="vlak"><div class="maat">
@@ -214,6 +218,8 @@ import { BERICHTEN } from './site/berichten.js';
 import { prent } from './site/prent.js';
 import { ARTIKELEN } from './site/artikelen.js';
 import { VOORLEZEN } from './site/voorlezen.js';
+import { doos, fontein } from './site/steentjes.js';
+for (const [f, id] of [[doos, '#doos3d'], [fontein, '#steen3d']]) { const e = document.querySelector(id); f(e, [...e.parentNode.querySelectorAll('button')]) }
 // De bronnen in de carrousel openen in dezelfde vergroting
 const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent, herkomst: l.querySelector('.herkomst').textContent, ...(/advertentie/.test(l.querySelector('a.blad').href) ? (({ url, bij, plek }) => ({ url, bij, plek }))(BERICHTEN.find(b => b.src.includes('advertentie'))) : l.querySelector('.herkomst a') ? { url: l.querySelector('.herkomst a').href, bij: l.querySelector('.herkomst a').textContent } : {}) }));
 // aan de linkermuur van de zaal: het ontwerp, de prent en de foto, uit dezelfde lijst als de carrousel

@@ -20,6 +20,11 @@ def main():
         s.goto(adres + '/scripts/steentjes/doos.html', wait_until='domcontentloaded'); s.wait_for_function('window.klaar'); s.evaluate('Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]).then(() => 1)'); s.wait_for_timeout(500)
         for n in ('voor', 'achter'):
             im = Image.open(io.BytesIO((s.evaluate('n => { for (const e of document.querySelectorAll(".beeld")) e.hidden = e.id !== n }', n), s.screenshot(omit_background=True, timeout=60000))[1])); im.save(UIT / f'doos-{n}.webp', quality=88, method=4)
+        # de kanten los, voor de draaibare doos op de website
+        s.add_style_tag(content='.beeld{perspective:none!important}.doos{transform:none!important;left:0!important;top:0!important}.v{transform:none!important;left:0!important;top:0!important}.schim,.front:after{display:none!important}')
+        for beeld, vlak, naam, b2 in (('voor', '.front', 'voorkant', 900), ('achter', '.front', 'achterkant', 900), ('voor', '.zij', 'links', 190), ('achter', '.zij', 'rechts', 190)):
+            s.evaluate('([b, v]) => { for (const e of document.querySelectorAll(".beeld")) e.hidden = e.id !== b; for (const e of document.querySelectorAll(".v")) e.hidden = !e.matches(v) }', [beeld, vlak])
+            im = Image.open(io.BytesIO(s.screenshot(clip={'x': 0, 'y': 0, 'width': b2, 'height': 1200}))).convert('RGB'); im.save(UIT / f'kant-{naam}.webp', quality=86, method=4)
         b.close()
     # de schaduw op de vloer laten uitlopen, zodat het beeld geen zichtbare rand heeft
     im = Image.open(bron / 'voor.png').convert('RGBA'); d = np.asarray(im).astype(float).copy(); h, w = d.shape[:2]; y, x = np.mgrid[0:h, 0:w]
