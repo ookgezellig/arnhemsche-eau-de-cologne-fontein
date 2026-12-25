@@ -3271,3 +3271,11 @@ Het inspreken loopt goed door. Ik wacht op het eind ervan voordat ik verder test
 De steentjesfontein en de doos kun je nu van dichtbij bekijken, ook met twee vingers op een telefoon. De zes berichten hangen verspreid over de muur, met ruimte ertussen. De mannenstem spreekt nu alle artikelen helemaal in, ook je twee lange stukken uit het Arnhems Historisch Tijdschrift.
 
 Dit staat nog niet online. Zodra het inspreken klaar is, test ik de voorleesknop en zet ik alles in één keer live.
+
+
+## 26-12-2026
+
+
+**Claude** (00:12)
+
+Hersteld, en vooruitspringen in het geluid werkt live. Laatste keer opslaan en controleren.

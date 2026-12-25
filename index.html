@@ -269,7 +269,7 @@ try {
   const los = () => { if (wijze === 'draaien') return; if (F.los && F.blad < 0) { F.blijf(false); toonWijze('draaien') } else kies('draaien') }, terug = () => { if (F.zicht.stijl === 'dekkend' && !F.zicht.doel && !F.zicht.uiteen && wijze === 'draaien') { if (F.los) { F.blijf(true); toonWijze('lopen') } else kies('lopen') } };
   document.querySelectorAll('[data-stijl]').forEach(k => k.onclick = async () => { if (k.dataset.stijl !== 'dekkend') los(); const p = F.stijl(k.dataset.stijl); zicht(); if (k.dataset.stijl === 'dekkend') terug(); await p });
   document.querySelectorAll('[data-kantvan]').forEach(k => k.onclick = () => { if (k.dataset.kantvan === 'boven') { if (wijze !== 'draaien') kies('draaien'); F.boven(); $('zaal').focus({ preventScroll: true }); return } if (wijze !== 'lopen') kies('lopen'); F.kant(k.dataset.kantvan); $('zaal').focus({ preventScroll: true }) });
-  $('muren').onclick = () => F.kies('blad_0');
+  $('muren').onclick = () => { if (wijze === 'foto') kies('lopen'); F.kies('blad_0') };
   document.querySelectorAll('[data-houd]').forEach(k => { const uit = () => F.houd(k.dataset.houd, 0), aan = () => F.houd(k.dataset.houd, +k.dataset.kant); k.onpointerdown = e => { if (e.button) return; k.setPointerCapture(e.pointerId); aan() }; k.onpointerup = k.onpointercancel = k.onlostpointercapture = uit; k.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); aan() } }; k.onkeyup = k.onblur = uit; k.oncontextmenu = e => e.preventDefault() });
   $('uiteen').onclick = () => { const a = !F.zicht.doel; if (a) los(); F.uiteen(a); zicht() };
   document.querySelectorAll('[data-zoom]').forEach(k => k.onclick = () => F.zoom(+k.dataset.zoom));
