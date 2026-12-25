@@ -84,6 +84,14 @@ precision mediump float; out vec4 u; void main(){u=vec4(1.);}`;
 const FSl = `#version 300 es
 precision highp float; uniform vec4 lijn; out vec4 u; void main(){u=lijn;}`;
 
+// De krantenadvertentie uit 1876, sterk vergroot op de muur rechts van het gordijn. Een toevoeging, geen reconstructie van de zaal.
+const ADV = { beeld: 'site/beelden/bronnen/advertentie-1876.jpg', z: -1.45, breed: 5.6, hoog: 5.6 * 433 / 1731, y: 2.75 };
+const VSa = `#version 300 es
+layout(location=0) in vec3 p; layout(location=1) in vec2 t; uniform mat4 PV; out vec2 q; out vec3 w; void main(){ q=t; w=p; gl_Position=PV*vec4(p,1.); }`;
+const FSa = `#version 300 es
+precision highp float; in vec2 q; in vec3 w; uniform sampler2D blad; out vec4 u;
+void main(){ vec2 r=min(q,1.-q)*vec2(4.,1.); float rand=smoothstep(0.,.05,min(r.x,r.y)); u=vec4(texture(blad,q).rgb*(.9+.06*rand),1.); }`;
+
 export async function start(doek, opties = {}) {
   const gl = doek.getContext('webgl2', { antialias: true, alpha: false });
   if (!gl) throw new Error('geen WebGL2');
@@ -168,6 +176,22 @@ export async function start(doek, opties = {}) {
     gl.bindTexture(gl.TEXTURE_2D, st); gl.texStorage2D(gl.TEXTURE_2D, 1, gl.DEPTH_COMPONENT24, maat, maat);
     for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_COMPARE_MODE, gl.COMPARE_REF_TO_TEXTURE], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
     gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.TEXTURE_2D, st, 0); gl.drawBuffers([gl.NONE]); return { st, fb, maat };
+  }
+  const affiche = { p: null, hoeken: [[0, 0], [1, 0], [1, 1], [0, 1]].map(([a, b]) => [K.x1 - .02, ADV.y - b * ADV.hoog + ADV.hoog / 2, ADV.z + a * ADV.breed]) };
+  { const i = new Image(); i.onload = () => { // pas tonen als het beeld er is
+    const h = affiche.hoeken, uv = [[0, 0], [1, 0], [1, 1], [0, 1]], d = [0, 1, 2, 0, 2, 3].flatMap(n => [...h[n], ...uv[n]]);
+    affiche.vao = gl.createVertexArray(); gl.bindVertexArray(affiche.vao); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(d), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 20, 0); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 20, 12); gl.bindVertexArray(null);
+    affiche.t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, affiche.t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, i); gl.generateMipmap(gl.TEXTURE_2D);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); for (const w of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, w, gl.CLAMP_TO_EDGE);
+    const x = gl.getExtension('EXT_texture_filter_anisotropic'); if (x) gl.texParameterf(gl.TEXTURE_2D, x.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(16, gl.getParameter(x.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
+    affiche.p = maakProg(VSa, FSa); vuil = true }; i.src = ADV.beeld }
+  // in het beeld van de oude foto hangt hij er niet, want daar gaat het om de vergelijking
+  const afficheTeZien = o => affiche.p && s.wijze === 'draaien' && !kaal() && o[0] < K.x1 - 1.1;
+  function opAffiche(x, y) {
+    const vk = vakBij(x), [PV, o] = camerabeeld(vk); if (vk.pas || !afficheTeZien(o)) return false; const q = doek.width / doek.clientWidth, X = (x * q - vk.x) / vk.w * 2 - 1, Y = 1 - y / doek.clientHeight * 2;
+    const h = affiche.hoeken.map(p => { const c = [0, 1, 3].map(i => PV[i] * p[0] + PV[4 + i] * p[1] + PV[8 + i] * p[2] + PV[12 + i]); return c[2] > .05 ? [c[0] / c[2], c[1] / c[2]] : null }); if (h.includes(null)) return false;
+    return new Set(h.map((a, i) => { const b = h[(i + 1) % 4]; return (b[0] - a[0]) * (Y - a[1]) - (b[1] - a[1]) * (X - a[0]) > 0 })).size === 1;
   }
   const kaartHeel = kaartje(4096); let kaartLos = null;
   let los = null, pas = null; const inBeeld = d => !pas || d.deel === pas; // los: het onderdeel dat apart in beeld staat; pas: alleen dit onderdeel tekenen
@@ -263,6 +287,7 @@ export async function start(doek, opties = {}) {
     const laag = (l, dubbel, dun = 1) => { for (const d of l) { if (d.uit || (d.deel && !inBeeld(d)) || (s.wijze === 'foto' && d === dm) || (weg && d.verberg && d.verberg(o))) continue; if (dubbel) gl.disable(gl.CULL_FACE); else gl.enable(gl.CULL_FACE); gl.uniformMatrix4fv(u.M, false, d.M); gl.uniform3fv(u.kleur, d.kleur); gl.uniform1f(u.metaal, d.metaal); gl.uniform1f(u.ruw, d.ruw); gl.uniform1f(u.dekking, d.dekking * dun); gl.uniform1f(u.soort, d.soort); teken(d) } };
     if (zicht.stijl !== 'dekkend') return doorzichtig(PV, laag);
     if (!kaal()) laag(zaal, true);
+    if (!pas && afficheTeZien(o)) { gl.disable(gl.CULL_FACE); gl.useProgram(affiche.p.p); gl.uniformMatrix4fv(affiche.p.u.PV, false, PV); gl.uniform1i(affiche.p.u.blad, 0); gl.bindTexture(gl.TEXTURE_2D, affiche.t); gl.bindVertexArray(affiche.vao); gl.drawArrays(gl.TRIANGLES, 0, 6); gl.useProgram(verf.p); gl.bindTexture(gl.TEXTURE_2D, kaartHeel.st) }
     laag(dingen.filter(d => d.dekking === 1));
     gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); laag(dingen.filter(d => d.dekking < 1)); gl.disable(gl.BLEND);
   }
@@ -337,12 +362,12 @@ export async function start(doek, opties = {}) {
   const lokaal = e => { const k = doek.getBoundingClientRect(); return [e.clientX - k.left, e.clientY - k.top] };
   doek.addEventListener('pointerdown', e => { if (!vingers.size || !actief) actief = vakBij(lokaal(e)[0]); schuift = s.schuiven || e.button === 2 || e.button === 1 || e.shiftKey; midden = null; if (e.button === 1) e.preventDefault(); tik = vingers.size || e.button ? null : [e.clientX, e.clientY, e.timeStamp]; vingers.set(e.pointerId, [e.clientX, e.clientY]); try { doek.setPointerCapture(e.pointerId) } catch { } knijp = 0 });
   const laat = e => { vingers.delete(e.pointerId); knijp = 0 }; doek.addEventListener('pointerup', e => {
-    if (tik && s.wijze === 'draaien' && !actief?.pas && zicht.uiteen === zicht.doel && Math.hypot(e.clientX - tik[0], e.clientY - tik[1]) < 7 && e.timeStamp - tik[2] < 600) { const g = prik(...lokaal(e)); if (g && g !== los?.groep) toonLos(g) }
+    if (tik && s.wijze === 'draaien' && !actief?.pas && zicht.uiteen === zicht.doel && Math.hypot(e.clientX - tik[0], e.clientY - tik[1]) < 7 && e.timeStamp - tik[2] < 600) { const g = prik(...lokaal(e)); if (g) { if (g !== los?.groep) toonLos(g) } else if (opAffiche(...lokaal(e))) opties.affiche?.() }
     tik = null; laat(e);
   }); doek.addEventListener('pointercancel', laat);
   const begrens = (vk = vakBij(doek.clientWidth - 1)) => { const s = vk.q; if (vk.pas) { s.r = klem(s.r, los.maat * .7, los.maat * 4); s.b = klem(s.b, -1.45, 1.45); return } s.r = klem(s.r, 1.6, kaal() ? 26 : 13); s.b = klem(s.b, -.12, 1.25) };
   doek.addEventListener('pointermove', e => {
-    const q = vingers.get(e.pointerId); if (!q) return; const dx = e.clientX - q[0], dy = e.clientY - q[1]; vingers.set(e.pointerId, [e.clientX, e.clientY]);
+    const q = vingers.get(e.pointerId); if (!q) { if (e.pointerType === 'mouse') doek.style.cursor = opAffiche(...lokaal(e)) ? 'pointer' : ''; return } const dx = e.clientX - q[0], dy = e.clientY - q[1]; vingers.set(e.pointerId, [e.clientX, e.clientY]);
     if (vingers.size === 2) { const [a, b] = [...vingers.values()], l = Math.hypot(a[0] - b[0], a[1] - b[1]), q = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; if (knijp && s.wijze === 'draaien') { actief.q.r *= knijp / l; if (midden) pan(q[0] - midden[0], q[1] - midden[1], actief) } knijp = l; midden = q }
     else if (s.wijze === 'draaien') {
       if (schuift) pan(dx, dy, actief); else { actief.q.a -= dx * .006; actief.q.b += dy * .005 }

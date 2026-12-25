@@ -50,6 +50,7 @@ if __name__ == '__main__':
     bewaar(lees(M / 'CUBAt103 Presentatietekening/20180223_120437.jpg'), 'bronnen/ontwerp-maagd.jpg')
     bewaar(lees(M / 'CUBAt103 Presentatietekening/20180223_120254.jpg'), 'bronnen/ontwerp-kast.jpg')
     bewaar(lees(M / 'StereofotoPhiladelphia1876/stereofoto-netherlands-court-2283-hoge-resolutie.jpg'), 'bronnen/philadelphia-1876.jpg')
+    bewaar(lees(M.parent / 'aangeleverd/advertentie-het-nieuws-van-den-dag-1876-01-05.webp'), 'bronnen/advertentie-1876.jpg')
     # Deze foto staat als negatief in de pdf van het tweede artikel.
     pdf = fitz.open(next((W / 'bronnen').glob('AHT 37-4*.pdf')))
     r = pdf.extract_image(pdf[3].get_images()[0][0])

@@ -82,6 +82,10 @@
    <div><h3>Foto, 1875 of 1876</h3><p>De scherpste bron, en de maat voor de vorm. Het onderschrift is met de hand geschreven. De fotograaf is onbekend.</p><p class="herkomst"><a href="https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125">Koninklijke Verzamelingen, FO-0000534</a>, ook op <a href="https://commons.wikimedia.org/wiki/File:Etalage_der_Arnhemsche_Eau_de_Colognefabriek_te_Arnhem,_bestemd_voor_de_Wereldtentoonstelling_te_Philadelphia_in_1876.jpg">Wikimedia Commons</a>. Publiek domein.</p></div>
   </li>
   <li>
+   <a class="blad" href="site/beelden/bronnen/advertentie-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/advertentie-1876.jpg" width="1731" height="433" alt="Krantenadvertentie: Paleis voor Volksvlijt. Ter bezichtiging gesteld voor slechts weinige dagen van ’s morgens 12 tot 4 ure: De Monster-Etalage van de Arnhemsche Eau-de-Cologne-Fabriek, vervaardigd door den architect P.J.H. Cuypers en bestemd voor de Internationale Tentoonstelling te Philadelphia. Entrée 25 ct."></a>
+   <div><h3>Advertentie, 5 januari 1876</h3><p>Voor een kwartje kon je de fontein een paar dagen bekijken in het Paleis voor Volksvlijt in Amsterdam, voordat hij naar Philadelphia ging. In het 3D-model hangt deze advertentie groot op de muur. Dat is een toevoeging, geen reconstructie van de zaal.</p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002">Het nieuws van den dag: kleine courant, 5 januari 1876, p. 2</a>, via Delpher.</p></div>
+  </li>
+  <li>
    <a class="blad" href="site/beelden/bronnen/philadelphia-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/philadelphia-1876.jpg" width="2000" height="1221" alt="Nederlandse afdeling op de wereldtentoonstelling, met linksachter de fontein"></a>
    <div><h3>De fontein in Philadelphia, 1876</h3><p>Een stereofoto: twee opnamen van net verschillende plekken. Links steekt de fontein boven de andere inzendingen uit. Langs het middenpad staan vier zuiltjes met leeuwen.</p><p class="herkomst">Centennial Photographic Co., nr. 2283, Netherlands Court, Interior, Main Building. Free Library of Philadelphia. Ook in <a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">deel 1 van het artikel</a>, p. 230.</p></div>
   </li>
@@ -217,7 +221,7 @@ const gekozen = d => {
   if (!was) $('deeltitel').focus({ preventScroll: true });
 };
 try {
-  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek });
+  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek, affiche: () => vergroot(bladen, bladen.findIndex(b => b.src.includes('advertentie'))) });
   indeling = panelen(toneel, F.verdeel);
   $('laad').remove(); $('balk').hidden = false; kies('draaien');
   document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => kies(k.dataset.wijze));

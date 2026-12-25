@@ -1948,3 +1948,119 @@ Dit werkt precies zoals je beschreef: slepen, inklappen tot een balkje en weer o
 **Claude** (16:51)
 
 De fout zat inderdaad in de test: die mat de plek terwijl de pagina nog aan het scrollen was. De kijker zelf klopt. Terwijl de laatste tests lopen, bekijk ik de flesjes op de hogeresolutiefoto.
+
+
+**Claude** (16:53)
+
+Alles slaagt nu. Alleen op mobiel verschoven de bladerknoppen ergens een keer. Dat kijk ik na, want juist die moesten vast blijven staan.
+
+
+**Claude** (16:54)
+
+Je nieuwe indeling staat online en werkt daar ook in mijn test. Aan de flesjes en etiketten werk ik nog. Je vindt alles op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/).
+
+**Kijker**
+- **Drie delen:** op een breed scherm staat links de hele fontein, in het midden het losse onderdeel en rechts de uitleg. De twee 3D-beelden draai je los van elkaar.
+- **Uitlichten:** het gekozen onderdeel is roze in de hele fontein, met een kader eromheen. Je kunt daar meteen een ander onderdeel aantikken.
+- **Verslepen en inklappen:** je sleept aan de gouden grenzen, en dubbelklikken zet een grens terug. Elk deel klapt in tot een smal balkje, maar de fontein en het losse onderdeel kunnen niet allebei tegelijk dicht.
+- **Terug naar alleen de fontein:** op een breed scherm gaat dat met **Beginstand** of Escape. Op een smaller scherm zie je twee delen en staat de knop **Terug naar de fontein** er nog. Op je telefoon staan ze onder elkaar.
+- **Lightbox:** die begint ingezoomd op het detail, met een felroze kader. Met **Hele afbeelding** zie je de context.
+
+**Goud en verf**
+Het goud heeft nu deukjes, een ongelijke glans en bruine aanslag, zoals het zink. De geschilderde delen zijn ook minder egaal. Dat ambachtelijke uiterlijk is mijn invulling en zit alleen in de website, niet in de printbestanden.
+
+**Flesjes op de foto**
+- **Tonvormige flesjes:** ik zie geen wit etiket. Het lichte deel lijkt glans op donker glas, met ribbels boven en onder en een gladde band in het midden. Het model klopte daar dus niet.
+- **Witte flessen rechts:** je zag het goed. Er loopt een donkere band omheen met een ronde krans en een licht middenstuk. Wat er in het midden staat, is niet te lezen.
+- **Rechthoekige flacons:** die hebben een smal etiket met bovenaan een ovaal en daaronder een figuurtje of bloem.
+
+Deze etiketten komen als vereenvoudigd reliëf in het model, zonder verzonnen tekst. Ik werk nu ook aan de houding van de ridders, de open leeuwenbekken en het watersysteem. Daarna volgen het explosiediagram en de printbestanden.
+
+
+### Prompt 78 (17:38)
+
+> laat de nieuwe flesjes zien zodra ze klaar zijn
+
+
+**Claude** (17:39)
+
+Doe ik. De nieuwe flesjes zijn nog niet klaar, maar ik geef ze nu voorrang op de ridders, de leeuwen en het watersysteem.
+
+Zodra ze er zijn, laat ik elke soort van dichtbij zien, met de uitvergroting van de foto ernaast. Dan kun je zelf beoordelen of ze goed lijken voordat ze op de website komen.
+
+
+### Prompt 79 (17:41)
+
+> laat ook de nieuwe ridders zien zodra ze klaar zijn
+
+
+### Prompt 80 (17:41)
+
+> wat staat nog open?
+
+
+**Claude** (17:42)
+
+Op dat lijstje ontbraken nog drie dingen:
+
+- **Tussenstand:** de gele balk op de website gaat weg zodra de tekeningen en printbestanden zijn vernieuwd. Het nieuwe model moet dan ook nog in het 3D-ontwerp hier in Claude komen.
+- **Jouw naam:** de wijzigingen op GitHub staan nu op naam van "Arnhemsche fontein-project". Je kunt nog kiezen of je eigen naam erbij moet.
+- **CUBA:** ik weet nog niet waar die afkorting in de bestandsnamen van de bronnen voor staat. Als jij het weet, zet ik het in de bronnenlijst.
+
+De laatste twee hebben geen haast, en het werk aan de flesjes en ridders loopt gewoon door.
+
+
+### Prompt 81 (17:54)
+
+> https://commons.wikimedia.org/wiki/File:Handelmerk_Arnhemsche_Eau_de_Colognefabriek_1876.jpg Naar de etiketten op die eau de cologne flesjes die rechts op de fontein staan kijken. Zou het zo kunnen zijn dat die etiketten het handelsmerk van de Arnhemsche eau de cologne fontein uit 1876 opbeelden? Kijk naar die comments file. Die URL die ik ingepakt heb, zou dat zo kunnen zijn? Zou dat iets kunnen zijn wat op dat etiket van die flesjes staat?
+
+
+**Claude** (17:54)
+
+Goede vraag, dat is te vergelijken. Ik haal het handelsmerk op en leg het naast de etiketten op de foto.
+
+
+**Claude** (17:54)
+
+Op deze rij flessen is het etiket beter te zien dan in mijn eerdere uitsnedes. Ik zet de twee naast elkaar voor je en geef de waarneming door aan het model.
+
+
+**Claude** (17:55)
+
+Waarschijnlijk staat precies dit handelsmerk niet op deze flessen, maar je bent wel in de goede hoek aan het zoeken. Het etiket lijkt ook een soort wapen. Zeker is het niet: op de foto is het etiket maar enkele tientallen beeldpunten breed.
+
+| | Handelsmerk | Etiket op de foto |
+|---|---|---|
+| **Midden** | Twee schilden naast elkaar, met een opening ertussen | Eén licht schild met een punt onderaan |
+| **Bovenaan** | Helm met vleugels | Een plat, licht boogje, misschien een kroon |
+| **Zijkanten** | Krullen | Ook lichte krullen |
+| **Onderaan** | De letters B.V. | Een gebogen lint |
+| **Rand** | Een dunne cirkel | Geen duidelijke cirkel te zien |
+
+Het verschil in het midden weegt voor mij het zwaarst. Waar het handelsmerk een opening tussen twee schilden heeft, is het etiket juist het lichtst. Wat ik eerder een krans noemde, lijkt van dichtbij dus eerder een schild met krullen.
+
+Het jaartal klopt wel goed: het merk stond op 1 maart 1876 in de Arnhemsche Courant. De fabriek kan op de flessen een andere versie hebben gebruikt, of het merk ergens anders op de fles hebben gezet. Een bewaard gebleven fles, etiket of advertentie uit die jaren zou dat kunnen bewijzen.
+
+In het model komt daarom wat de foto laat zien: een schild met een kroonachtig boogje, krullen en een lint, zonder tekst. Jouw idee komt met deze vergelijking als onbewezen mogelijkheid in de bevindingen, en het handelsmerk komt in de bronnenlijst.
+
+
+### Prompt 82 (18:04)
+
+> *[afbeelding]*
+>
+> https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002 - Het nieuws van den dag : kleine courant, 05-01-1876 pagina 2: Hier zien we een uitsnede van de aankondiging uit de krant, uit de kleine krant van 5 januari 1876. Als je verwijst dat het eerste deel van dat artikel over de klantbrief, de PDF, die verwijst hiernaar. Dat is een uitsnede van dat stukje van de krantenadvertentie. En ik zou het leuk vinden om deze advertentie, zeg maar, in de website op te nemen. Eigenlijk in dat UB-model. Dus als je dan bijvoorbeeld op de muur rechts van het gordijn of zo, als je daar dan een heel grote advertentie zou kunnen plakken, dat de bezoekers wat context hebben waar dit, wat hier te zien is. Dus een hele grote versie van de advertentie geplakt op de muur rechts naast de tijd.
+
+
+**Claude** (18:04)
+
+Wat een mooie vondst: de fontein stond dus begin januari 1876 al voor 25 cent te kijk in het Paleis voor Volksvlijt. Ik kijk hoe ik de advertentie groot op de muur rechts van het gordijn kan hangen.
+
+
+**Claude** (18:05)
+
+Hij hangt er prachtig, en als je erop tikt opent de advertentie leesbaar in de lightbox. Ik zet er nog eerlijker bij dat het een toevoeging is, test alles nog eens en zet het online.
+
+
+**Claude** (18:07)
+
+Alles slaagt. Nu online zetten en daar controleren.
