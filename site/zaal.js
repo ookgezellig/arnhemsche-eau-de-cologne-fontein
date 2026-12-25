@@ -84,8 +84,17 @@ precision mediump float; out vec4 u; void main(){u=vec4(1.);}`;
 const FSl = `#version 300 es
 precision highp float; uniform vec4 lijn; out vec4 u; void main(){u=lijn;}`;
 
-// De krantenadvertentie uit 1876, sterk vergroot op de muur rechts van het gordijn. Een toevoeging, geen reconstructie van de zaal.
-const ADV = { beeld: 'site/beelden/bronnen/advertentie-1876.jpg', z: -1.45, breed: 5.6, hoog: 5.6 * 433 / 1731, y: 2.75 };
+// Krantenberichten, sterk vergroot op de muren. Een toevoeging, geen reconstructie van de zaal.
+// Het eerste is de advertentie rechts van het gordijn; de rest hangt ernaast, de hoek om en langs de achtermuur.
+function HANG(l, K) {
+  let v = 4.75, achter = false; const breed = 1.45, tussen = .32;
+  return l.map((b, n) => {
+    const w = n ? breed : 5.6, h = w * b.maat[1] / b.maat[0], y = n ? Math.max(2.45, .95 + h / 2) : 2.75; if (!n) v = 4.75;
+    if (n && !achter && v + w > K.z1 - .4) { achter = true; v = .45 }
+    const u = n ? v : -1.45, p = achter ? (a, q) => [K.x1 - u - a, q, K.z1 - .02] : (a, q) => [K.x1 - .02, q, u + a]; if (n) v += w + tussen;
+    return { ...b, achter, w, h, midden: p(w / 2, y), hoeken: [p(0, y + h / 2), p(w, y + h / 2), p(w, y - h / 2), p(0, y - h / 2)] };
+  });
+}
 const VSa = `#version 300 es
 layout(location=0) in vec3 p; layout(location=1) in vec2 t; uniform mat4 PV; out vec2 q; out vec3 w; void main(){ q=t; w=p; gl_Position=PV*vec4(p,1.); }`;
 const FSa = `#version 300 es
@@ -177,21 +186,28 @@ export async function start(doek, opties = {}) {
     for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_COMPARE_MODE, gl.COMPARE_REF_TO_TEXTURE], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
     gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.TEXTURE_2D, st, 0); gl.drawBuffers([gl.NONE]); return { st, fb, maat };
   }
-  const affiche = { p: null, hoeken: [[0, 0], [1, 0], [1, 1], [0, 1]].map(([a, b]) => [K.x1 - .02, ADV.y - b * ADV.hoog + ADV.hoog / 2, ADV.z + a * ADV.breed]) };
-  { const i = new Image(); i.onload = () => { // pas tonen als het beeld er is
-    const h = affiche.hoeken, uv = [[0, 0], [1, 0], [1, 1], [0, 1]], d = [0, 1, 2, 0, 2, 3].flatMap(n => [...h[n], ...uv[n]]);
-    affiche.vao = gl.createVertexArray(); gl.bindVertexArray(affiche.vao); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(d), gl.STATIC_DRAW);
+  // De krantenberichten hangen op volgorde langs de rechtermuur en de achtermuur. hoeken: linksboven, rechtsboven, rechtsonder, linksonder.
+  const bladen = HANG(opties.berichten || [], K), prent = maakProg(VSa, FSa);
+  const hang = async b => {
+    const i = new Image(); i.src = b.wand; await i.decode();
+    const uv = [[0, 0], [1, 0], [1, 1], [0, 1]], d = [0, 1, 2, 0, 2, 3].flatMap(n => [...b.hoeken[n], ...uv[n]]);
+    b.vao = gl.createVertexArray(); gl.bindVertexArray(b.vao); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(d), gl.STATIC_DRAW);
     gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 20, 0); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 20, 12); gl.bindVertexArray(null);
-    affiche.t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, affiche.t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, i); gl.generateMipmap(gl.TEXTURE_2D);
+    const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, i); gl.generateMipmap(gl.TEXTURE_2D);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); for (const w of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, w, gl.CLAMP_TO_EDGE);
     const x = gl.getExtension('EXT_texture_filter_anisotropic'); if (x) gl.texParameterf(gl.TEXTURE_2D, x.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(16, gl.getParameter(x.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
-    affiche.p = maakProg(VSa, FSa); vuil = true }; i.src = ADV.beeld }
-  // in het beeld van de oude foto hangt hij er niet, want daar gaat het om de vergelijking
-  const afficheTeZien = o => affiche.p && s.wijze === 'draaien' && !kaal() && o[0] < K.x1 - 1.1;
-  function opAffiche(x, y) {
-    const vk = vakBij(x), [PV, o] = camerabeeld(vk); if (vk.pas || !afficheTeZien(o)) return false; const q = doek.width / doek.clientWidth, X = (x * q - vk.x) / vk.w * 2 - 1, Y = 1 - y / doek.clientHeight * 2;
-    const h = affiche.hoeken.map(p => { const c = [0, 1, 3].map(i => PV[i] * p[0] + PV[4 + i] * p[1] + PV[8 + i] * p[2] + PV[12 + i]); return c[2] > .05 ? [c[0] / c[2], c[1] / c[2]] : null }); if (h.includes(null)) return false;
-    return new Set(h.map((a, i) => { const b = h[(i + 1) % 4]; return (b[0] - a[0]) * (Y - a[1]) - (b[1] - a[1]) * (X - a[0]) > 0 })).size === 1;
+    b.t = t; vuil = true;
+  };
+  (async () => { for (const b of bladen) try { await hang(b) } catch { } })(); // een voor een, na het model; een bericht verschijnt als het beeld er is
+  // in het beeld van de oude foto hangen ze er niet, want daar gaat het om de vergelijking
+  const teZien = (b, o) => b.t && s.wijze === 'draaien' && !kaal() && (b.achter ? o[2] < K.z1 - 1.1 : o[0] < K.x1 - 1.1);
+  function opBericht(x, y) { // nummer van het bericht op deze plek van het doek, of -1
+    const vk = vakBij(x); if (vk.pas) return -1; const [PV, o] = camerabeeld(vk), q = doek.width / doek.clientWidth, X = (x * q - vk.x) / vk.w * 2 - 1, Y = 1 - y / doek.clientHeight * 2;
+    return bladen.findIndex(b => {
+      if (!teZien(b, o)) return false;
+      const h = b.hoeken.map(p => { const c = [0, 1, 3].map(i => PV[i] * p[0] + PV[4 + i] * p[1] + PV[8 + i] * p[2] + PV[12 + i]); return c[2] > .05 ? [c[0] / c[2], c[1] / c[2]] : null }); if (h.includes(null)) return false;
+      return new Set(h.map((a, i) => { const b = h[(i + 1) % 4]; return (b[0] - a[0]) * (Y - a[1]) - (b[1] - a[1]) * (X - a[0]) > 0 })).size === 1;
+    });
   }
   const kaartHeel = kaartje(4096); let kaartLos = null;
   let los = null, pas = null; const inBeeld = d => !pas || d.deel === pas; // los: het onderdeel dat apart in beeld staat; pas: alleen dit onderdeel tekenen
@@ -208,6 +224,21 @@ export async function start(doek, opties = {}) {
   // ---------- camera
   const s = { wijze: 'draaien', a: -.42, b: .16, r: 10.6, doel: [.1, 2.2, 0] }, BEGIN = { a: s.a, b: s.b, r: s.r, doel: [...s.doel] };
   let vuil = true, laatst = 0;
+  // langs de kranten: nr is het bericht waar de kijker voor staat; van en naar zijn standen, t loopt van 0 tot 1
+  let gang = null;
+  const voor = n => {
+    const b = bladen[n], v = doek.clientWidth / Math.max(1, doek.clientHeight), t = Math.tan(.31) / (v < 1 ? Math.max(v, .55) : 1);
+    const r = klem(Math.max(b.h * 1.14, b.w * 1.2 / v) / (2 * t), 2.6, 10); return { a: b.achter ? -Math.PI : n ? -Math.PI / 2 : -.6, b: .02, r: n ? r : Math.max(6.5, Math.min(r, 9)), doel: [...b.midden] };
+  };
+  function naarBericht(n) {
+    if (n === null) { gang = null; return } n = klem(n, 0, bladen.length - 1); toonLos(null); zicht.stijl = 'dekkend'; if (zicht.uiteen || zicht.doel) { zicht.doel = 0; schuifNaar(0); schaduw(false) }
+    s.a -= 2 * Math.PI * Math.round((s.a + Math.PI / 2) / (2 * Math.PI)); // de korte kant op draaien
+    gang = { nr: n, t: 0, van: { a: s.a, b: s.b, r: s.r, doel: [...s.doel] }, naar: voor(n) }; vuil = true;
+  }
+  function loop(dt) {
+    if (!gang || gang.t >= 1) return; gang.t = Math.min(1, gang.t + (matchMedia('(prefers-reduced-motion:reduce)').matches ? 1 : dt / 1.1));
+    const f = gang.t ** 2 * (3 - 2 * gang.t), m = (a, b) => a + (b - a) * f, { van, naar } = gang; s.a = m(van.a, naar.a); s.b = m(van.b, naar.b); s.r = m(van.r, naar.r); s.doel = van.doel.map((v, i) => m(v, naar.doel[i])); vuil = true;
+  }
   // weergave: dekkend, transparant of skelet; uiteen loopt van 0 (dicht) tot 1 (uit elkaar)
   const zicht = { stijl: 'dekkend', uiteen: 0, doel: 0 }, kaal = () => pas || zicht.stijl !== 'dekkend' || zicht.uiteen > 0 || zicht.doel > 0;
   function schuifNaar(v) {
@@ -243,7 +274,7 @@ export async function start(doek, opties = {}) {
   }
   function beeld(nu) {
     requestAnimationFrame(beeld);
-    const dt = Math.min(.05, (nu - laatst) / 1000 || 0); laatst = nu;
+    const dt = Math.min(.05, (nu - laatst) / 1000 || 0); laatst = nu; loop(dt);
     if (zicht.uiteen !== zicht.doel) {
       const stap = matchMedia('(prefers-reduced-motion:reduce)').matches ? 1 : dt / 1.3, v = zicht.doel > zicht.uiteen ? Math.min(1, zicht.uiteen + stap) : Math.max(0, zicht.uiteen - stap);
       schuifNaar(v); if (v === zicht.doel) schaduw(false);
@@ -287,7 +318,7 @@ export async function start(doek, opties = {}) {
     const laag = (l, dubbel, dun = 1) => { for (const d of l) { if (d.uit || (d.deel && !inBeeld(d)) || (s.wijze === 'foto' && d === dm) || (weg && d.verberg && d.verberg(o))) continue; if (dubbel) gl.disable(gl.CULL_FACE); else gl.enable(gl.CULL_FACE); gl.uniformMatrix4fv(u.M, false, d.M); gl.uniform3fv(u.kleur, d.kleur); gl.uniform1f(u.metaal, d.metaal); gl.uniform1f(u.ruw, d.ruw); gl.uniform1f(u.dekking, d.dekking * dun); gl.uniform1f(u.soort, d.soort); teken(d) } };
     if (zicht.stijl !== 'dekkend') return doorzichtig(PV, laag);
     if (!kaal()) laag(zaal, true);
-    if (!pas && afficheTeZien(o)) { gl.disable(gl.CULL_FACE); gl.useProgram(affiche.p.p); gl.uniformMatrix4fv(affiche.p.u.PV, false, PV); gl.uniform1i(affiche.p.u.blad, 0); gl.bindTexture(gl.TEXTURE_2D, affiche.t); gl.bindVertexArray(affiche.vao); gl.drawArrays(gl.TRIANGLES, 0, 6); gl.useProgram(verf.p); gl.bindTexture(gl.TEXTURE_2D, kaartHeel.st) }
+    const op = pas ? [] : bladen.filter(b => teZien(b, o)); if (op.length) { gl.disable(gl.CULL_FACE); gl.useProgram(prent.p); gl.uniformMatrix4fv(prent.u.PV, false, PV); gl.uniform1i(prent.u.blad, 0); for (const b of op) { gl.bindTexture(gl.TEXTURE_2D, b.t); gl.bindVertexArray(b.vao); gl.drawArrays(gl.TRIANGLES, 0, 6) } gl.useProgram(verf.p); gl.bindTexture(gl.TEXTURE_2D, kaartHeel.st) }
     laag(dingen.filter(d => d.dekking === 1));
     gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); laag(dingen.filter(d => d.dekking < 1)); gl.disable(gl.BLEND);
   }
@@ -355,22 +386,23 @@ export async function start(doek, opties = {}) {
   function pan(dx, dy, vk = vakBij(doek.clientWidth - 1)) {
     const s = vk.q, eigen = !!vk.pas, [o, d] = camera(s), z = norm(vmin(o, d)), x = norm(kruis([0, 1, 0], z)), y = kruis(z, x), v = vk.w / doek.height, t = Math.tan(.31) / (v < 1 ? Math.max(v, .55) : 1), m = 2 * s.r * t / doek.clientHeight;
     for (let i = 0; i < 3; i++) s.doel[i] += (-dx * x[i] + dy * y[i]) * m;
-    const g = eigen ? null : [[-4, 4], [-.3, 5.6 + 5 * zicht.uiteen], [-4, 4]]; if (g) g.forEach(([a, b], i) => s.doel[i] = klem(s.doel[i], a, b));
+    const g = eigen ? null : gang ? [[K.x0 + .5, K.x1], [.5, 5.6], [-2, K.z1]] : [[-4, 4], [-.3, 5.6 + 5 * zicht.uiteen], [-4, 4]]; if (g) g.forEach(([a, b], i) => s.doel[i] = klem(s.doel[i], a, b));
   }
   const vingers = new Map(); let knijp = 0, midden = null, schuift = false, tik = null, actief = null;
   doek.addEventListener('contextmenu', e => e.preventDefault());
   const lokaal = e => { const k = doek.getBoundingClientRect(); return [e.clientX - k.left, e.clientY - k.top] };
   doek.addEventListener('pointerdown', e => { if (!vingers.size || !actief) actief = vakBij(lokaal(e)[0]); schuift = s.schuiven || e.button === 2 || e.button === 1 || e.shiftKey; midden = null; if (e.button === 1) e.preventDefault(); tik = vingers.size || e.button ? null : [e.clientX, e.clientY, e.timeStamp]; vingers.set(e.pointerId, [e.clientX, e.clientY]); try { doek.setPointerCapture(e.pointerId) } catch { } knijp = 0 });
   const laat = e => { vingers.delete(e.pointerId); knijp = 0 }; doek.addEventListener('pointerup', e => {
-    if (tik && s.wijze === 'draaien' && !actief?.pas && zicht.uiteen === zicht.doel && Math.hypot(e.clientX - tik[0], e.clientY - tik[1]) < 7 && e.timeStamp - tik[2] < 600) { const g = prik(...lokaal(e)); if (g) { if (g !== los?.groep) toonLos(g) } else if (opAffiche(...lokaal(e))) opties.affiche?.() }
+    if (tik && s.wijze === 'draaien' && !actief?.pas && zicht.uiteen === zicht.doel && Math.hypot(e.clientX - tik[0], e.clientY - tik[1]) < 7 && e.timeStamp - tik[2] < 600) { const g = prik(...lokaal(e)); if (g) { if (g !== los?.groep) toonLos(g) } else { const n = opBericht(...lokaal(e)); if (n >= 0) opties.bericht?.(n) } }
     tik = null; laat(e);
   }); doek.addEventListener('pointercancel', laat);
   const begrens = (vk = vakBij(doek.clientWidth - 1)) => { const s = vk.q; if (vk.pas) { s.r = klem(s.r, los.maat * .5, los.maat * 4); s.b = klem(s.b, -1.45, 1.45); return } s.r = klem(s.r, 1.6, kaal() ? 26 : 13); s.b = klem(s.b, -.12, 1.25) };
   doek.addEventListener('pointermove', e => {
-    const q = vingers.get(e.pointerId); if (!q) { if (e.pointerType === 'mouse') doek.style.cursor = opAffiche(...lokaal(e)) ? 'pointer' : ''; return } const dx = e.clientX - q[0], dy = e.clientY - q[1]; vingers.set(e.pointerId, [e.clientX, e.clientY]);
+    const q = vingers.get(e.pointerId); if (!q) { if (e.pointerType === 'mouse') doek.style.cursor = opBericht(...lokaal(e)) >= 0 ? 'pointer' : ''; return } const dx = e.clientX - q[0], dy = e.clientY - q[1]; vingers.set(e.pointerId, [e.clientX, e.clientY]);
     if (vingers.size === 2) { const [a, b] = [...vingers.values()], l = Math.hypot(a[0] - b[0], a[1] - b[1]), q = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; if (knijp && s.wijze === 'draaien') { actief.q.r *= knijp / l; if (midden) pan(q[0] - midden[0], q[1] - midden[1], actief) } knijp = l; midden = q }
     else if (s.wijze === 'draaien') {
-      if (schuift) pan(dx, dy, actief); else { actief.q.a -= dx * .006; actief.q.b += dy * .005 }
+      if (gang && gang.t < 1) gang.t = 1;
+      if (schuift || (gang && !actief.pas)) pan(dx, dy, actief); else { actief.q.a -= dx * .006; actief.q.b += dy * .005 }
     }
     begrens(actief); vuil = true;
   });
@@ -391,8 +423,8 @@ export async function start(doek, opties = {}) {
     kies: toonLos, get los() { return los?.groep }, prik,
     // volgende of vorige soort onderdeel, van boven naar beneden
     stap(n) { const l = volgorde(), t = los && uitleg(los.groep).titel, g = l[l.findIndex(q => uitleg(q).titel === t) + n]; if (g) toonLos(g) },
-    schuiven(v) { s.schuiven = v }, begin() { toonLos(null); const f = zicht.uiteen ** 2 * (3 - 2 * zicht.uiteen); s.a = BEGIN.a; s.b = BEGIN.b; s.r = BEGIN.r * (1 + 1.05 * f); s.doel = [...BEGIN.doel]; s.doel[1] += 2.5 * f; vuil = true },
-    omvang, zoom(f) { vakBij(doek.clientWidth - 1).q.r *= f; begrens(); vuil = true }, verdeel(v) { if (v !== aandeel) { aandeel = v; vuil = true } },
+    schuiven(v) { s.schuiven = v }, begin() { gang = null; toonLos(null); const f = zicht.uiteen ** 2 * (3 - 2 * zicht.uiteen); s.a = BEGIN.a; s.b = BEGIN.b; s.r = BEGIN.r * (1 + 1.05 * f); s.doel = [...BEGIN.doel]; s.doel[1] += 2.5 * f; vuil = true },
+    bericht: naarBericht, get gang() { return gang?.nr ?? null }, berichten: bladen.length, omvang, zoom(f) { vakBij(doek.clientWidth - 1).q.r *= f; begrens(); vuil = true }, verdeel(v) { if (v !== aandeel) { aandeel = v; vuil = true } },
     stand(o) { Object.assign(s, o); vuil = true }, nuTekenen, staat: s, delen: dingen.length, groepen,
   };
 }

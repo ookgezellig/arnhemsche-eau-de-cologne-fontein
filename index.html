@@ -40,12 +40,14 @@
    <button type="button" data-wijze="draaien" aria-pressed="true">Draaien</button>
    <button type="button" data-wijze="schuiven" aria-pressed="false">Schuiven</button>
    <button type="button" data-wijze="foto" aria-pressed="false">Plek van de fotograaf</button>
+   <button type="button" data-wijze="kranten" aria-pressed="false">Langs de kranten</button>
   </div>
   <div class="keuze" role="group" aria-label="Weergave">
    <button type="button" data-stijl="dekkend" aria-pressed="true">Dekkend</button>
    <button type="button" data-stijl="transparant" aria-pressed="false">Transparant</button>
    <button type="button" data-stijl="skelet" aria-pressed="false">Skelet</button>
   </div>
+  <div class="keuze" id="loop" role="group" aria-label="Langs de kranten lopen" hidden><button type="button" data-loop="-1">Vorig bericht</button><span id="looptel" aria-live="polite"></span><button type="button" data-loop="1">Volgend bericht</button></div>
   <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button>
   <button type="button" id="gordijn" aria-pressed="false">Gordijn opzij</button>
   <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button><button type="button" id="begin">Beginstand</button></div>
@@ -60,7 +62,7 @@
   <h2>De foto als meetlat</h2><br>
   <p>Uit deze foto is berekend waar de fotograaf stond. Vanaf precies die plek is ook het model afgebeeld.</p>
   <p>Schuif heen en weer om te vergelijken. Waar het ontwerp en de foto van elkaar verschillen, volgt het model de foto.</p>
-  <p>De kleuren komen van de presentatietekening van Cuypers. Een krant noemde de fontein in 1879 veelkleurig en verguld, maar waar welke kleur zat, is niet zeker.</p>
+  <p>De kleuren komen van de presentatietekening van Cuypers. Een krant vond de fontein in 1878 <a href="https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005">‘hard rood en leelijk groen geverfd’</a>. Dat past bij de tekening, maar waar welke kleur zat, is niet zeker.</p>
  </div>
  <figure>
   <div class="schuif" id="schuif">
@@ -83,7 +85,7 @@
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/advertentie-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/advertentie-1876.jpg" width="1731" height="433" alt="Krantenadvertentie: Paleis voor Volksvlijt. Ter bezichtiging gesteld voor slechts weinige dagen van ’s morgens 12 tot 4 ure: De Monster-Etalage van de Arnhemsche Eau-de-Cologne-Fabriek, vervaardigd door den architect P.J.H. Cuypers en bestemd voor de Internationale Tentoonstelling te Philadelphia. Entrée 25 ct."></a>
-   <div><h3>Advertentie, 5 januari 1876</h3><p>Voor een kwartje kon je de fontein een paar dagen bekijken in het Paleis voor Volksvlijt in Amsterdam, voordat hij naar Philadelphia ging. In het 3D-model hangt deze advertentie groot op de muur. Dat is een toevoeging, geen reconstructie van de zaal.</p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002">Het nieuws van den dag: kleine courant, 5 januari 1876, p. 2</a>, via Delpher.</p></div>
+   <div><h3>Advertentie, 5 januari 1876</h3><p>Voor een kwartje kon je de fontein een paar dagen bekijken in het Paleis voor Volksvlijt in Amsterdam, voordat hij naar Philadelphia ging. In het 3D-model hangt deze advertentie groot op de muur, met vijftien andere krantenberichten ernaast. Dat is een toevoeging, geen reconstructie van de zaal.</p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002">Het nieuws van den dag: kleine courant, 5 januari 1876, p. 2</a>, helemaal rechtsonder op de pagina, via Delpher.</p></div>
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/philadelphia-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/philadelphia-1876.jpg" width="2000" height="1221" alt="Nederlandse afdeling op de wereldtentoonstelling, met linksachter de fontein"></a>
@@ -176,7 +178,7 @@
   <tr><th>Onderdeel</th><th>Bron</th></tr>
   <tr><td>Vorm en opstelling aan de voorkant en linkerkant</td><td>De foto's</td></tr>
   <tr><td>Details van ridders, wapens en sierbanden</td><td>De lijntekening, de presentatietekening en de foto's</td></tr>
-  <tr><td>Kleuren</td><td>De presentatietekening</td></tr>
+  <tr><td>Kleuren</td><td>De presentatietekening. Een krant noemt in 1878 rood en groen</td></tr>
   <tr><td>Maten</td><td>Gemeten op de plattegrond uit 1876: het voetstuk is ongeveer 3,5 meter breed. De hoogte van zo'n 5,7 meter is geschat</td></tr>
   <tr><td>Rechterkant, achterkant en vierde ridder</td><td>Ingevuld</td></tr>
   <tr><td>De zaal buiten het beeld van de foto</td><td>Ingevuld</td></tr>
@@ -193,15 +195,17 @@
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
 import { panelen } from './site/panelen.js';
+import { BERICHTEN } from './site/berichten.js';
 // De bronnen in de carrousel openen in dezelfde vergroting
-const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent }));
+const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent, ...(/advertentie/.test(l.querySelector('a.blad').href) ? { url: BERICHTEN[0].url, bij: BERICHTEN[0].bij, plek: BERICHTEN[0].plek } : {}) }));
 document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(bladen, n) });
 const $ = i => document.getElementById(i), toneel = $('toneel');
-const vinger = matchMedia('(pointer:coarse)').matches, TEKST = { draaien: `Sleep om te draaien${vinger ? '' : ', met de rechtermuisknop om te schuiven'}. Tik op een onderdeel voor uitleg.`, schuiven: 'Sleep om het beeld te verschuiven.', foto: 'Dit is het beeld van de oude foto.' };
+const vinger = matchMedia('(pointer:coarse)').matches, TEKST = { draaien: `Sleep om te draaien${vinger ? '' : ', met de rechtermuisknop om te schuiven'}. Tik op een onderdeel voor uitleg.`, schuiven: 'Sleep om het beeld te verschuiven.', foto: 'Dit is het beeld van de oude foto.', kranten: 'Loop langs de berichten. Tik op een bericht om het te lezen.' };
 let wijze = 'draaien';
 const druk = (k, a) => k.setAttribute('aria-pressed', a);
 const zicht = () => { const z = F.zicht; document.querySelectorAll('[data-stijl]').forEach(k => druk(k, k.dataset.stijl === z.stijl)); druk($('uiteen'), !!z.doel); $('gordijn').hidden = z.stijl !== 'dekkend' || !!z.doel };
-const kies = w => { wijze = w; F.wijze(w === 'foto' ? w : 'draaien'); F.schuiven(w === 'schuiven'); toneel.classList.toggle('schuiven', w === 'schuiven'); $('zoom').hidden = w === 'foto'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
+const langs = n => { F.bericht(n); const k = F.gang; $('looptel').textContent = `${k + 1} van ${F.berichten}`; document.querySelector('[data-loop="-1"]').disabled = k === 0; document.querySelector('[data-loop="1"]').disabled = k === F.berichten - 1; zicht() };
+const kies = w => { const was = wijze; wijze = w; F.wijze(w === 'foto' ? w : 'draaien'); $('loop').hidden = w !== 'kranten'; if (w === 'kranten') langs(0); else if (was === 'kranten') F.begin(); F.schuiven(w === 'schuiven'); toneel.classList.toggle('schuiven', w === 'schuiven'); $('zoom').hidden = w === 'foto'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
 let F, indeling;
 // het kader om het gekozen onderdeel in de hele fontein, op een breed scherm
 const plek = (gesplitst, k) => {
@@ -221,18 +225,19 @@ const gekozen = d => {
   if (!was) $('deeltitel').focus({ preventScroll: true });
 };
 try {
-  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek, affiche: () => vergroot(bladen, bladen.findIndex(b => b.src.includes('advertentie'))) });
+  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek, berichten: BERICHTEN, bericht: n => { if (wijze === 'kranten') langs(n); vergroot(BERICHTEN, n) } });
   indeling = panelen(toneel, F.verdeel);
   $('laad').remove(); $('balk').hidden = false; kies('draaien');
   document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => kies(k.dataset.wijze));
-  const los = () => { if (wijze === 'foto') kies('draaien') };
+  const los = () => { if (wijze !== 'draaien') kies('draaien') };
   document.querySelectorAll('[data-stijl]').forEach(k => k.onclick = async () => { if (k.dataset.stijl !== 'dekkend') los(); const p = F.stijl(k.dataset.stijl); zicht(); await p });
   $('uiteen').onclick = () => { const a = !F.zicht.doel; if (a) los(); F.uiteen(a); zicht() };
   document.querySelectorAll('[data-zoom]').forEach(k => k.onclick = () => F.zoom(+k.dataset.zoom));
   $('deeldicht').onclick = () => F.kies(null); $('deel').onkeydown = e => { if (e.key === 'Escape') F.kies(null) };
   document.querySelectorAll('[data-deel]').forEach(k => k.onclick = () => F.stap(+k.dataset.deel));
   $('gordijn').onclick = e => { const a = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', a); F.gordijn(a); };
-  $('begin').onclick = () => F.begin();
+  $('begin').onclick = () => { if (wijze === 'kranten') kies('draaien'); else F.begin() };
+  document.querySelectorAll('[data-loop]').forEach(k => k.onclick = () => langs(F.gang + +k.dataset.loop));
 } catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Bekijk de vergelijking met de foto hieronder.</p>' }
 </script>
 <script>

@@ -2115,3 +2115,112 @@ Nu het nieuwe model met het watersysteem naar de website: plekken in het explosi
 **Claude** (18:21)
 
 Beide tests slagen nu, dus het nieuwe model gaat online. Tegelijk open ik Delpher in Chrome.
+
+
+**Claude** (18:22)
+
+De pdf's van je artikelen staan al in de map. Ik lees de noten en de passages waar ze bij horen.
+
+
+**Claude** (18:22)
+
+Nu Delpher: ik begin met de Arnhemsche Courant van 9 november 1875, via het uitgebreide zoekformulier.
+
+
+**Claude** (18:22)
+
+Het zoeken werkt. Ik loop nu alle data uit de noten langs, met de krantentitel als filter waar dat nodig is.
+
+
+### Prompt 85 (18:23)
+
+> Ja, je hoeft niet alleen Node 38 uit de PDF te gebruiken. In het artikel staan een paar noten die over de fontein gaan. Dat is Node 35, hè, dat is eigenlijk het artikel wat we nu al in de 3D-model hebben ingeplakt. 36 is een relevante node, 37. Want dan zie je dat het door de Arnhemsche zinkfabriek van de heer Van der Maden gemaakt is. 38 noemt inderdaad al bronnen. Ja, en bron 39 kan je ook proberen te vinden. Het originele krantenartikel, dat gaat over dat de vrouwelijke harten behaagd werden in Philadelphia. Ja, dus bekijk die dan ook, hè.
+
+
+**Claude** (18:24)
+
+Prachtig: vrijwel alle kranten zijn gevonden, met scans op hoge resolutie. Ik haal de pagina's op en zoek in de tekst waar de berichten precies staan.
+
+
+### Prompt 86 (18:25)
+
+> In Chrome zit te zoeken naar Arnhem sterretje. Het kan nuttig zijn om naar arnhemsche te zoeken. Of Cologne. Of arnhemsche eau de cologne. Dus probeer een aantal zoekvariaties. Maar meestal is het arnhemsche. Of iets van fontein of zo, arnhemsche fontein of fontein en Arnhem, dat soort zoekvragen zijn handig om dat door af te voeren.
+
+
+**Claude** (18:26)
+
+Met jouw zoekvarianten erbij zoek ik over de hele periode. Intussen haal ik De Tijd uit 1958 op en open ik de Krantenbank Zeeland.
+
+
+**Claude** (18:28)
+
+De scans zijn scherp en de berichten staan erin. Ik bepaal nu per regel waar elk bericht begint en eindigt, en bekijk de nieuwe vondsten.
+
+
+**Claude** (18:28)
+
+Veel meer dan alleen de noten: de Java-bode, De Tijd en brieven uit Philadelphia melden de fontein ook. Ik lees die teksten na en haal de pagina uit Goes op.
+
+
+**Claude** (18:29)
+
+Een goudmijn: er staan ook dingen in die nog nergens in de documentatie staan. Zo zou in augustus 1876 het reukwater vervangen zijn door gewoon water. Nu de precieze randen en de scan uit Zeeland.
+
+
+**Claude** (18:31)
+
+De site van Zeeland weigert mijn script. Die pagina bekijk ik daarom gewoon in Chrome, zoals je vroeg, en ik sla het beeld van het scherm op. De rest knip ik intussen uit.
+
+
+### Prompt 87 (18:32)
+
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> https://zoeken.collectiezeeland.nl/issue/ngc/1876-01-07/edition/0/page/1?nav_id=1-0&index=&id=332096879 de 2 screenshots die ik hier heb ingeplakt zijn uit die wat ik net eigenlijk via Productie Zeeland. Dus dit is de nieuwe Voetse Courant van 7 januari 1876. En ik heb die 2 screenshots over de fontein heb ik even handmatig ingeplakt. Zorg dat ze even groot worden, plak die dingen aan elkaar. Zorg dat ze even groot worden en dat ze ook aan de muur van het Paleis van Volksvrijheid komen te hangen. Wat je trouwens wel moet doen bij elk elke advertentie aan de muur, daaronder moet een link komen of iets van bronvermelding of zo. Nou, doe dat maar in de aparte viewer. Dus als je op die advertentie klikt, dan wil ik wel een URL hebben van waar die advertentie precies te zien is. Dus als je dan op die link klikt, dan ga je in één keer naar Delft of naar Productie Zeeland. Die link heb ik net ingeplakt. De eerste advertentie. Kijken hoe lang de link kan. Oh ja. Deze, hè. https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002 Dus wat je hier ziet, dit is dus de bronvermelding van die eerste advertentie uit de kleine courant van 5 januari 18.
+
+
+**Claude** (18:32)
+
+Je twee stukken uit Goes passen precies op het bericht dat ik net open had. Ik plak ze aan elkaar en bekijk de andere uitsneden.
+
+
+**Claude** (18:33)
+
+De uitsneden zijn goed leesbaar. Twee randen snijd ik netter. Nu bekijk ik de maten van de zaal, om de berichten op te hangen.
+
+
+**Claude** (18:34)
+
+Nu hang ik alles op: de advertentie en vijftien berichten langs de rechter- en achtermuur, met een looproute erlangs en een bronlink in de vergroting.
+
+
+### Prompt 88 (18:35)
+
+> https://hdl.handle.net/21.12128/332096879 Wat je hier ziet, dit is de permanente URL van die advertentie uit Zeeland. Van die Goese Courant. Dit is de duurzame link. Als je daar klikt, dan kan je de eerste link die ik je gaf, kan je dan vergeten. Check het even. Ja, als je dit eraan aanpast, dan moet je even een captchaatje invullen of je mens bent. Ja, en dan kom je inderdaad op die tweede link, die handle.net link, die verwijst door naar die eerste link. Dus in de app, zeg maar, in de Planje, fontein app, in de viewer, dan moet je de permanent link.
+
+
+**Claude** (18:36)
+
+Alles hangt, de looproute werkt en de link opent de bron. Ik zet de permanente link erin, maak de controletabel en draai alle tests.
+
+
+### Prompt 89 (18:38)
+
+> Bij die eerste advertentie, een kleine courant, bij de bronvermelding opnemen, want er wordt alleen naar pagina 2 verwezen, maar het staat helemaal rechtsonder op de pagina. Dus zou je dan die tip ook in de viewer, zeg maar, waar je die advertentie kan bekijken, opnemen, kijk of gezien rechtsonder.
+
+
+**Claude** (18:38)
+
+Ik doe dit meteen voor alle berichten: overal komt erbij te staan waar op de pagina je moet kijken.
+
+
+### Prompt 90 (18:38)
+
+> bezig om in Delft te zoeken via de Chrome browser? Ben je nog bezig om in delft.nl te zoeken via de Chrome browser?
+
+
+**Claude** (18:40)
+
+De tip werkt. Ik wacht op de snelheidsmeting en zet dan alles online.

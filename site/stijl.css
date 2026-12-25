@@ -180,3 +180,9 @@ footer a:hover{color:var(--goud)}
 .lb-wissel{min-width:10.5em!important}
 @media (max-width:520px){.lb-boven{flex-wrap:wrap;gap:.5rem}.lb-zoom{order:3;width:100%}.lb-wissel{flex:1}}
 .lb-lijst i{position:absolute;outline:4px solid #ff1f8f;box-shadow:0 0 0 6px #fff}
+#loop{align-items:center}
+#loop button:disabled{opacity:.45;cursor:default}
+#looptel{color:#f6ecd9;font:700 1.05rem/1 "Alegreya Sans",sans-serif;min-width:4.6em;text-align:center}
+.lb-onder a{display:inline-block;margin-top:.15rem;color:#ffd98a;font-weight:700}
+.lb-onder em{display:block;font-style:normal;font-size:1.05rem;opacity:.85}
+.lb-onder em:empty{display:none}

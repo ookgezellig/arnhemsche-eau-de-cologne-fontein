@@ -17,6 +17,7 @@ hem. Bij de schermafdrukken gaf hij geen links. Waar de herkomst toch vaststaat,
 | `aanwijzing-10` | Nummer 120 is de Arnhemsche Eau de Cologne-fabriek | Legenda van de plattegrond |
 | `aanwijzing-11` | De fontein en de schaalbalk | Plattegrond, 1876 |
 | `advertentie-het-nieuws-van-den-dag-1876-01-05` | De fontein te bezichtigen in het Paleis voor Volksvlijt | [Het nieuws van den dag: kleine courant, 5 januari 1876, p. 2](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002) |
+| `nieuwe-goessche-courant-1876-01-07-deel-1` en `-deel-2` | De etalage in het Paleis voor Volksvlijt | [Nieuwe Goessche Courant, 7 januari 1876, p. 1](https://hdl.handle.net/21.12128/332096879) |
 
 De volledige bronnen staan in de map `media`:
 
