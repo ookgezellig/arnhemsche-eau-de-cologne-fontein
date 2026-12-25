@@ -37,7 +37,7 @@ camera stond. Met die camera kan het model precies zo worden bekeken als de foto
 ![Foto 1 en het model vanaf hetzelfde standpunt](beelden/renders/foto-en-model.jpg)
 
 Elke volgende versie is zo over de foto gelegd. Dat bracht iets aan het licht dat geen van beiden
-verwachtte: de middenzuil staat niet in het midden. Zie [bevinding 1](BEVINDINGEN.md#1-de-middenzuil-staat-niet-in-het-midden).
+verwachtte: de middenzuil staat waarschijnlijk niet in het midden. Zie [bevinding 1](BEVINDINGEN.md#1-de-middenzuil-staat-niet-in-het-midden).
 
 ## 3. Figuren
 

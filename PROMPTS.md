@@ -842,3 +842,39 @@ Dat was het: nu laadt het bestand in 0,1 seconde.
 **Claude** (12:12)
 
 Nu de tekstpagina's: het bouwverhaal, de bevindingen en de bronnen krijgen elk een eigen pagina op de site, gemaakt uit de Markdown-bestanden.
+
+
+**Claude** (12:13)
+
+**De website staat klaar op je computer**, nog niet online. Je kunt om de fontein heen draaien of er op ooghoogte omheen lopen. Verder gaat het werk gewoon door.
+
+**Wat er op de site zit**
+- **Lopen door de zaal**, met de toetsen of op je telefoon met een loopknop. Met "Gordijn opzij" kun je ook achterlangs.
+- **Een schuif tussen de oude foto en het model.** Het model is afgebeeld vanaf de berekende plek van de fotograaf, en de twee vallen vrijwel over elkaar.
+- **Je nieuwe bevindingen**, met een plattegrond van de zuil die niet in het midden staat en de vier soorten flesjes.
+
+De loopknop voor de telefoon heb ik na de laatste aanpassing nog niet opnieuw getest.
+
+**Het model**
+- **De vier soorten flesjes staan erin**, en elke kom heeft een eigen sierband.
+- **Twee foutjes worden nu verbeterd:** een krul op de kommen leek op letters, en er zat een zichtbaar gaatje in de zuil.
+- **De lijntekening volgt de foto.** De afwijking is gemiddeld maar 1% van de breedte. Je vermoeden wordt daarmee een stuk sterker.
+
+**Hierna:** controle van de printbestanden, de bouwtekeningen met doorsneden, het bouwverhaal en de bronnenpagina.
+
+**Vragen voor als je terug bent, geen haast**
+1. Onder welke licentie wil je dit delen? Bij Erasmus was dat CC BY-SA.
+2. Welke naam mag er bij de wijzigingen in git staan? Nu is dat een neutrale projectnaam, zodat je e-mailadres niet openbaar wordt.
+3. Mogen de foto's, de tekeningen en de twee artikelen openbaar mee in de repo? Dat hangt af van de rechten van het archief en het tijdschrift.
+
+Ik zet niets online voordat jij dat zegt.
+
+
+**Claude** (12:45)
+
+Het model, de tekeningen en de documenten zijn binnen. Ik controleer ze en werk de site bij.
+
+
+**Claude** (12:47)
+
+De tekeningen zijn mooi geworden. Ik zet ze op de site, samen met de printbestanden, en maak de tekst over de zuil voorzichtiger.

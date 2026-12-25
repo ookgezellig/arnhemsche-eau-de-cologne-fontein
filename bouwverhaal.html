@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl">
+<!-- Gemaakt met scripts/website/bouw.py uit BOUWVERHAAL.md. Pas dat bestand aan, niet dit. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Het bouwverhaal</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233a1613'/%3E%3Cpath d='M5 9h22q-2 9-9 9v5h4v3H10v-3h4v-5Q7 18 5 9z' fill='%23dcb863'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site/stijl.css">
+</head>
+<body>
+<header class="kruim"><div class="maat"><a href="index.html">Naar de fontein</a><span><a href="bevindingen.html">Bevindingen</a> <a href="bronnen.html">Bronnen</a></span></div></header>
+<main class="maat verhaal">
+<nav aria-label="Inhoud"><ol><li><a href="#1-beginnen-bij-de-verkeerde-bron">1. Beginnen bij de verkeerde bron</a></li><li><a href="#2-de-camera-terugrekenen">2. De camera terugrekenen</a></li><li><a href="#3-figuren">3. Figuren</a></li><li><a href="#4-hoe-groot-was-het-echt">4. Hoe groot was het echt?</a></li><li><a href="#5-vier-soorten-flessen">5. Vier soorten flessen</a></li><li><a href="#6-bouwtekeningen">6. Bouwtekeningen</a></li><li><a href="#7-printen-en-in-elkaar-zetten">7. Printen en in elkaar zetten</a></li><li><a href="#8-wat-is-gemeten-en-wat-niet">8. Wat is gemeten en wat niet</a></li><li><a href="#9-zelf-aanpassen">9. Zelf aanpassen</a></li></ol></nav>
+<article>
+<h1 id="het-bouwverhaal">Het bouwverhaal</h1>
+<p>Hoe een verdwenen parfumfontein uit 1876 op één dag weer vorm kreeg, met de omwegen erbij.</p>
+<p>Op 25 december 2026 vroeg Olaf Janssen aan Claude, een AI-model, om de Arnhemsche Eau de Cologne-fontein in 3D te reconstrueren. Van de fontein is na 1879 niets meer bekend. Wat rest zijn twee foto's, een prent, een ontwerptekening en krantenberichten. Olaf leverde de bronnen, keek mee en corrigeerde. Claude mat, modelleerde en tekende, in <strong>Claude 3D Builds</strong>. Het hele gesprek staat in <a href="PROMPTS.md">PROMPTS.md</a>.</p>
+<figure><a href="beelden/renders/voorkant-schuin.jpg"><img loading="lazy" src="beelden/renders/voorkant-schuin.jpg" width="1410" height="1470" alt="Het model"></a><figcaption>Het model</figcaption></figure>
+<p><strong>Inhoud</strong></p>
+<ol><li><a href="#1-beginnen-bij-de-verkeerde-bron">Beginnen bij de verkeerde bron</a></li><li><a href="#2-de-camera-terugrekenen">De camera terugrekenen</a></li><li><a href="#3-figuren">Figuren</a></li><li><a href="#4-hoe-groot-was-het-echt">Hoe groot was het echt?</a></li><li><a href="#5-vier-soorten-flessen">Vier soorten flessen</a></li><li><a href="#6-bouwtekeningen">Bouwtekeningen</a></li><li><a href="#7-printen-en-in-elkaar-zetten">Printen en in elkaar zetten</a></li><li><a href="#8-wat-is-gemeten-en-wat-niet">Wat is gemeten en wat niet</a></li><li><a href="#9-zelf-aanpassen">Zelf aanpassen</a></li></ol>
+<h2 id="1-beginnen-bij-de-verkeerde-bron">1. Beginnen bij de verkeerde bron</h2>
+<p>De kleurige presentatietekening van Cuypers leek het beste begin: scherp, compleet en in kleur. Maar de foto's laten iets anders zien. Olaf zag het eerste verschil: drie leeuwen op de tekening, vier per zijde op de foto. Daarna volgde de regel die het hele model bepaalt: <strong>de foto's geven de vorm, de tekening geeft de kleur</strong>. De verschillen staan in <a href="bronnen.html#ontwerp-en-uitvoering">BRONNEN.md</a>.</p>
+<h2 id="2-de-camera-terugrekenen">2. De camera terugrekenen</h2>
+<p>Op de foto zijn de zuiltjes regelmatig verdeeld over een vierkant. Daaruit is te berekenen waar de camera stond. Met die camera kan het model precies zo worden bekeken als de fotograaf de fontein zag.</p>
+<figure><a href="beelden/renders/foto-en-model.jpg"><img loading="lazy" src="beelden/renders/foto-en-model.jpg" width="1362" height="845" alt="Foto 1 en het model vanaf hetzelfde standpunt"></a><figcaption>Foto 1 en het model vanaf hetzelfde standpunt</figcaption></figure>
+<p>Elke volgende versie is zo over de foto gelegd. Dat bracht iets aan het licht dat geen van beiden verwachtte: de middenzuil staat waarschijnlijk niet in het midden. Zie <a href="bevindingen.html#1-de-middenzuil-staat-niet-in-het-midden">bevinding 1</a>.</p>
+<h2 id="3-figuren">3. Figuren</h2>
+<p>De ridders kostten de meeste rondes. Eerst waren het vier dezelfde poppetjes. Toen kregen ze elk een eigen houding en uiterlijk. Olaf zag vervolgens dat ze los onder de schaal stonden, terwijl ze op foto en prent gebukt gaan onder het gewicht. Nu raken hun ruggen de onderkant van de schaal en valt op elke rug een pen in een gaatje.</p>
+<figure><a href="beelden/renders/ridders.jpg"><img loading="lazy" src="beelden/renders/ridders.jpg" width="900" height="844" alt="De ridders dragen de schaal"></a><figcaption>De ridders dragen de schaal</figcaption></figure>
+<p>De maagd bleek op de tekening gespiegeld. Haar gezicht en plooien komen van de tekening, haar houding van de foto en haar rug van de foto uit 1879.</p>
+<figure><a href="beelden/renders/maagd.jpg"><img loading="lazy" src="beelden/renders/maagd.jpg" width="900" height="1403" alt="De maagd met de spons"></a><figcaption>De maagd met de spons</figcaption></figure>
+<p>Bloemen en loof in de kommen zijn er weer uitgehaald, want geen beeld toont ze. In plaats daarvan kregen de kommen hun versierde band. Daarop stond eerst een verzonnen krul die op letters leek. Die is vervangen door een takje.</p>
+<h2 id="4-hoe-groot-was-het-echt">4. Hoe groot was het echt?</h2>
+<p>Het model begon op 1:17, ging naar circa 1:14 en eindigde op <strong>1:12</strong>. De sprong kwam door de vrouw op de tekening en door een misverstand: de "ruim vijf meter" uit de krant is waarschijnlijk de diagonaal en geen zijde. Zie <a href="bevindingen.html#6-de-ware-grootte">bevinding 6</a>. Het model zelf bleef 30 bij 30 cm; de vrouw ernaast werd groter.</p>
+<h2 id="5-vier-soorten-flessen">5. Vier soorten flessen</h2>
+<p>Eerst stonden overal dezelfde flesjes. Olaf zoomde in en zag verschillen. Nu staan er vier soorten, elk op de plek die foto en prent aangeven.</p>
+<figure><a href="beelden/onderzoek/03-vier-soorten-flessen.jpg"><img loading="lazy" src="beelden/onderzoek/03-vier-soorten-flessen.jpg" width="2060" height="1907" alt="Vier soorten flessen"></a><figcaption>Vier soorten flessen</figcaption></figure>
+<h2 id="6-bouwtekeningen">6. Bouwtekeningen</h2>
+<p>Vet gedrukte maten gelden voor het model, dunne voor de echte fontein. Die laatste zijn schattingen.</p>
+<figure><a href="beelden/bouwtekeningen/01-aanzichten-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/01-aanzichten-met-maten.png" width="2300" height="2080" alt="Aanzichten met maten"></a><figcaption>Aanzichten met maten</figcaption></figure>
+<figure><a href="beelden/bouwtekeningen/02-doorsneden.png"><img loading="lazy" src="beelden/bouwtekeningen/02-doorsneden.png" width="2300" height="2130" alt="Doorsneden"></a><figcaption>Doorsneden</figcaption></figure>
+<figure><a href="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2060" alt="Uit elkaar getrokken"></a><figcaption>Uit elkaar getrokken</figcaption></figure>
+<p>Van elk printstuk is er een werkblad met drie aanzichten, een doorsnede en maten: <a href="beelden/bouwtekeningen/delen">beelden/bouwtekeningen/delen</a>.</p>
+<h2 id="7-printen-en-in-elkaar-zetten">7. Printen en in elkaar zetten</h2>
+<blockquote><p><strong>Er is nog niets geprint.</strong> Passing, stevigheid en printbaarheid zijn alleen op de computer bekeken. Laat iemand met printervaring meekijken en maak eerst een proefstuk: een nopje met de <code>etagevoet</code>. Klemt het nopje te strak of te los, pas dan de maat <code>klikrug</code> aan (nu 5,6 mm, bruikbaar van 5,3 tot 5,8 mm).</p></blockquote>
+<p>Uitgangspunten: bed van 250 x 250 mm, nozzle van 0,4 mm, een printer die van kleur kan wisselen, PETG. Reken op circa 2,6 kg filament, zonder steunmateriaal en kleurwissels.</p>
+<p>De 3MF-bestanden bevatten de kleuren. Elke naam eindigt op het aantal: <code>zuiltje_16x.3mf</code> print je zestien keer. De delen liggen in printstand.</p>
+<div class="rol"><table><tr><th scope="col">Let op bij</th><th scope="col">Waarom</th></tr><tr><td>ridders, maagd, vrouw, drakenkoppen, wapens</td><td>steunmateriaal nodig; de ridders raken het bed met maar circa 36 mm², dus gebruik een brim</td></tr><tr><td>kommen</td><td>steun onder de wijde rand; print op hun voet</td></tr><tr><td>zuiltjes</td><td>112 mm hoog op een voetje van circa 81 mm²; gebruik een brim</td></tr><tr><td>flessen</td><td>hals van circa 2 mm dik; langzaam printen, met koeling</td></tr><tr><td>glazen flesjes</td><td>doorschijnend filament lijkt het meest op glas, dekkend werkt ook</td></tr><tr><td>reling</td><td>geen print: messing rondstaf van 2 mm, vier stukken van 266 mm, dus twee staven van 1 m</td></tr></table></div><br>
+<p>De bouwvolgorde:</p>
+<ol><li>Leg de vier platformdelen ondersteboven, lijm de vier vlinders erin en draai om.</li><li>Zet de kernkolom, de vier hoekstijlen en de twaalf wandpanelen. Pas eerst, lijm daarna.</li><li>Klik de vier toonbankbladen erop. Lijm deze niet, dan kun je er later nog in.</li><li>Zet per zijde vier zuiltjes en schuif de messing staaf door de leeuwen voordat de lijm hard is.</li><li>Lijm de vier flessenbladen op hun hoek en bouw de drie etagères met hun flessenringen.</li><li>Stapel de zuil: trommel, ridderbasis, schacht, vier ridders, leeuwenschaal, wapenkern.</li><li>Voeg de drie wapens en de drie drakenkoppen toe, dan het reservoir, het deksel en de maagd.</li></ol>
+<p>De stappen met beelden staan op het tabblad Build it van het 3D-model.</p>
+<p>De klikverbindingen zijn bedoeld om te kunnen worden losgehaald. Of ze sterk genoeg zijn, moet een proefprint uitwijzen. Til het model op aan het platform en niet aan de zuil. De zuil staat rechtsachter en maakt het geheel daar zwaarder.</p>
+<h2 id="8-wat-is-gemeten-en-wat-niet">8. Wat is gemeten en wat niet</h2>
+<ul><li><strong>Gemeten op de foto's:</strong> verhoudingen, hoogten, de plek van de kommen en de zichtlijn van de zuil.</li><li><strong>Overgenomen van een tekening:</strong> kleuren, wapen van Nederland, details van ridders en flessen.</li><li><strong>Geschat:</strong> de ware grootte.</li><li><strong>Ingevuld:</strong> alles aan de rechterzijde en achterzijde, de vierde ridder, de wapens van Keulen en de Verenigde Staten, de takjes op de kommen en de binnenkant.</li></ul>
+<p>De volledige lijst staat in <a href="bronnen.html#hoe-zeker-is-elk-onderdeel">BRONNEN.md</a>.</p>
+<h2 id="9-zelf-aanpassen">9. Zelf aanpassen</h2>
+<div class="rol"><table><tr><th scope="col">Stap</th><th scope="col">Opdracht</th></tr><tr><td>Onderdelen opnieuw beschrijven</td><td><code>python ontwerp/generator/deel2_opbouw.py</code></td></tr><tr><td>STL's uit het CAD-programma in printstand zetten</td><td><code>python scripts/exporteren.py inlezen &lt;map met STL's&gt; &lt;plaatsing.json&gt; &lt;kleuren.json&gt;</code></td></tr><tr><td>3MF en GLB maken</td><td><code>python scripts/exporteren.py maken</code></td></tr><tr><td>Bouwtekeningen</td><td><code>python scripts/bouwtekeningen.py</code> (circa tien minuten)</td></tr><tr><td>Onderzoeksbeelden en renders</td><td><code>python scripts/onderzoek.py</code></td></tr></table></div><br>
+<p>Nodig: Python met NumPy en Pillow, en Node.js voor het renderen. De onderdelen zijn beschreven in Partdown (<code>ontwerp/partdown</code>), de tekst waarmee Claude 3D Builds rekent.</p>
+</article>
+</main>
+<footer><div class="maat"><p>Onderzoek: Olaf Janssen. 3D-model en site gemaakt in gesprek met Claude, 2026.</p></div></footer>
+</body>
+</html>
