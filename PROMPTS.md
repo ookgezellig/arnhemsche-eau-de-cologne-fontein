@@ -1372,3 +1372,25 @@ De melding staat goed, maar het 3D-beeld is op deze schermafdruk leeg. Dat contr
 **Claude** (14:30)
 
 Goed dat ik keek: de nieuwe balk verstoort de indeling van de pagina, waardoor de fontein lokaal geen ruimte meer kreeg. De openbare site heeft dit niet, want de wijziging staat er nog niet op.
+
+
+**Claude** (14:31)
+
+De fontein is terug. De balk moet nog strak bovenaan staan; daarna gaat het online.
+
+
+**Claude** (14:33)
+
+De melding staat nu [op de openbare site](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/), op twee plekken:
+
+- **Helemaal bovenaan:** "Tussenstand, december 2026. Aan de fontein wordt nog gewerkt: de ridders, de flessen en de kleuren worden nog verbeterd."
+- **Bij "Print hem zelf":** daar staat dat de printbestanden en het explosiediagram nog bij een eerdere versie horen, en dat de zuiltjes daarop nog rondom staan.
+
+Op de computer en op telefoonformaat ziet het er goed uit. Heb je de site al open, ververs hem dan even.
+
+Ik haal de meldingen weg zodra het model, de tekeningen en de printbestanden weer gelijklopen. Nu ga ik verder met de ridders, leeuwtjes en flessen.
+
+
+**Claude** (14:44)
+
+Dit is een duidelijke stap vooruit. Ik kijk nog even van dichtbij naar de hoek met de zesde flessensoort.
