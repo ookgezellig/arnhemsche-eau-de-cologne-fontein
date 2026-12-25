@@ -1394,3 +1394,37 @@ Ik haal de meldingen weg zodra het model, de tekeningen en de printbestanden wee
 **Claude** (14:44)
 
 Dit is een duidelijke stap vooruit. Ik kijk nog even van dichtbij naar de hoek met de zesde flessensoort.
+
+
+**Claude** (14:47)
+
+Er staat een nieuwe versie van de fontein [op de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). Ververs de pagina als je hem al open had.
+
+**Nieuw**
+- **Ridders:** slank en voorovergebogen, met de handen op de heupen en geplooide rokken. De drie zichtbare ridders hebben elk een eigen hoofd: een muts, een kap met dikke kraag, en golvend haar met baard. De vierde is ingevuld.
+- **Leeuwtjes:** ze lijken niet meer op konijnen. De oren liggen plat en de stang zit in de bek.
+- **Flessen:** alle zes soorten staan er nu op, ook de kegelvormige voor in het midden en het sierglas links om de hoek. Dat sierglas is op de foto vaag, dus die vorm is deels ingevuld.
+- **Zink:** de binnenkant van de kommen, de schotel onder de maagd, het toonbankblad en de flessenplateaus zijn zinkgrijs. Het goud is zachter.
+- **Kommen en kast:** vogels en planten op de kommen, en sierlijke letters met bladwerk op de kast.
+
+**Nog niet goed**
+- De kegelvormige flessen zijn van een afstand nog te doorzichtig en lastig te herkennen.
+- Achter de schouders van de ridders steken stukken uit die op vleugels lijken, en hun bovenlijf lijkt nog bloot in plaats van gekleed.
+- De printbestanden en het explosiediagram zijn nog van de oude versie. Die maak ik als de vorm vaststaat.
+
+Aan de eerste twee punten werk ik nu verder.
+
+**De voetplaat**
+
+Ik heb de maat nagerekend. Op de foto steekt de zwarte plaat minder ver uit dan in ons model. Omgerekend hoort hij ongeveer 27 bij 27 centimeter te zijn, niet 30 bij 30. De fontein zelf blijft even groot, alleen de zwarte rand wordt smaller.
+
+Samen met de plattegrond komt de schaal dan op ongeveer 1 op 13, en de echte fontein op zo'n 5,7 meter hoog. Dat past bij de "zes meter" uit de krant. Die hoogte is wel minder zeker dan de maat van de plaat.
+
+Ik raad 27 centimeter aan, omdat je eerder koos dat de foto voorgaat. Ik wacht met de printbestanden en tekeningen tot je hebt gekozen.
+
+Zal ik de voetplaat verkleinen van 30 naar ongeveer 27 centimeter?
+
+
+**Claude** (15:17)
+
+De ridders en kegelflessen zijn nu goed herkenbaar. Ik verbeter nog twee zinnen en zet het online.

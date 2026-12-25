@@ -222,7 +222,7 @@ schaal.
 
 ## 7. De leeuwen stonden alleen links en vooraan
 
-Olaf Janssen zag dit op foto 3. Tot dan toe ging iedereen uit van zestien leeuwen rondom.
+Olaf Janssen zag dit op foto 3. Eerdere versies van dit model hadden er zestien, rondom.
 
 | Zijde | Wat er te zien is | Zekerheid |
 |---|---|---|
