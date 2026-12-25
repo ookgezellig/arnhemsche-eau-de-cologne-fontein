@@ -39,3 +39,16 @@ Een model van ongeveer 10 bij 10 centimeter voor op het bureau, of kleiner als h
 ## 5. De fontein in Arnhem, 1879
 
 Een tweede set wapenschilden, want die wisselden per tentoonstelling.
+
+## LEGO-versie van de fontein
+
+Idee van Olaf Janssen, 25 december 2026. Een digitaal ontwerp, niet bedoeld om uit te geven.
+
+- Onderzoeken hoeveel detail haalbaar is op het formaat van de grote bouwdozen, zoals de Eiffeltoren.
+- Onderdelen kiezen uit een open catalogus. Kandidaten zijn Rebrickable, BrickLink en LDraw. Eerst nagaan
+  welke onderdelen en kleuren leverbaar zijn en onder welke voorwaarden de gegevens gebruikt mogen worden.
+- Een boodschappenlijst met aantallen, kleuren en een prijsschatting.
+- Een explosiediagram en een stappenplan, verdeeld over genummerde zakken.
+- Een digitale mock-up van de doos, met het aantal onderdelen en zakken. Er moet duidelijk op staan dat
+  het geen officieel LEGO-product is.
+- Uitrekenen wat een versie op ware grootte zou vragen: aantal stenen, gewicht en kosten.

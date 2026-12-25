@@ -20,10 +20,20 @@
 </div></header>
 
 <div class="toneel" id="toneel">
+ <div class="podium">
  <div class="vak">
  <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Sleep of gebruik de pijltjestoetsen om te bewegen."></canvas>
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  <div class="stok" id="stok" aria-hidden="true"><i></i></div>
+ </div>
+ <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
+  <button type="button" id="deeldicht">Terug naar de fontein</button>
+  <h2 id="deeltitel" tabindex="-1"></h2>
+  <p class="plek" id="deelplek"></p>
+  <p id="deeltekst"></p>
+  <p class="bron" id="deelbron"></p>
+  <div class="keuze"><button type="button" data-deel="-1">Vorige</button><button type="button" data-deel="1">Volgende</button></div>
+ </aside>
  </div>
  <div class="balk" id="balk" hidden>
   <div class="keuze" role="group" aria-label="Manier van kijken">
@@ -178,19 +188,27 @@
 <script type="module">
 import { start } from './site/zaal.js';
 const $ = i => document.getElementById(i), toneel = $('toneel');
-const TEKST = { draaien: 'Sleep om te draaien.', lopen: matchMedia('(pointer:coarse)').matches ? 'Loop met de knop rechts, sleep om rond te kijken.' : 'Loop met W A S D of de pijltjes, sleep om rond te kijken.', foto: 'Dit is het beeld van de oude foto.' };
+const TEKST = { draaien: 'Sleep om te draaien. Tik op een onderdeel voor uitleg.', lopen: matchMedia('(pointer:coarse)').matches ? 'Loop met de knop rechts, sleep om rond te kijken.' : 'Loop met W A S D of de pijltjes, sleep om rond te kijken.', foto: 'Dit is het beeld van de oude foto.' };
 const druk = (k, a) => k.setAttribute('aria-pressed', a);
 const zicht = () => { const z = F.zicht; document.querySelectorAll('[data-stijl]').forEach(k => druk(k, k.dataset.stijl === z.stijl)); druk($('uiteen'), !!z.doel); $('gordijn').hidden = z.stijl !== 'dekkend' || !!z.doel };
 const kies = w => { F.wijze(w); toneel.classList.toggle('lopen', w === 'lopen'); $('zoom').hidden = w !== 'draaien'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => k.setAttribute('aria-pressed', k.dataset.wijze === w)); zicht(); if (w === 'lopen') $('zaal').focus({ preventScroll: true }) };
 let F;
+const gekozen = d => {
+  const was = !$('deel').hidden; $('deel').hidden = !d; $('uitleg').textContent = d ? 'Sleep om het onderdeel te draaien.' : TEKST.draaien;
+  if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
+  $('deeltitel').textContent = d.titel; $('deelplek').textContent = d.plek; $('deelplek').hidden = !d.plek; $('deeltekst').innerHTML = d.tekst; $('deelbron').textContent = d.bron;
+  if (!was) $('deeltitel').focus({ preventScroll: true });
+};
 try {
-  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v });
+  F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen });
   $('laad').remove(); $('balk').hidden = false; kies('draaien');
   document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => kies(k.dataset.wijze));
   const los = () => { if (document.querySelector('[data-wijze=draaien]').getAttribute('aria-pressed') !== 'true') kies('draaien') };
   document.querySelectorAll('[data-stijl]').forEach(k => k.onclick = async () => { if (k.dataset.stijl !== 'dekkend') los(); const p = F.stijl(k.dataset.stijl); zicht(); await p });
   $('uiteen').onclick = () => { const a = !F.zicht.doel; if (a) los(); F.uiteen(a); zicht() };
   document.querySelectorAll('[data-zoom]').forEach(k => k.onclick = () => F.zoom(+k.dataset.zoom));
+  $('deeldicht').onclick = () => F.kies(null); $('deel').onkeydown = e => { if (e.key === 'Escape') F.kies(null) };
+  document.querySelectorAll('[data-deel]').forEach(k => k.onclick = () => F.stap(+k.dataset.deel));
   $('gordijn').onclick = e => { const a = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', a); F.gordijn(a); if ($('toneel').classList.contains('lopen')) $('zaal').focus({ preventScroll: true }) };
   const st = $('stok'), kn = st.firstElementChild, zet = (x, y) => { const l = Math.max(1, Math.hypot(x, y)); x /= l; y /= l; kn.style.transform = `translate(${x * 34}px,${y * 34}px)`; F.stok(x, y) };
   const lees = e => { const r = st.getBoundingClientRect(); zet((e.clientX - r.left - r.width / 2) / 45, (e.clientY - r.top - r.height / 2) / 45) };

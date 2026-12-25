@@ -1559,3 +1559,128 @@ In Chromium klopt de verhouding. Ik kijk of ik Firefox van deze computer los van
 **Claude** (15:43)
 
 Firefox toont het nu goed. Ik zet dit eerst online en bekijk dan de flesjes.
+
+
+**Claude** (15:45)
+
+De nieuwe versie staat [online](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/), en hierboven zie je het nieuwe explosiediagram. Ververs de site even.
+
+**Nieuw op de website**
+- **Weergaven:** je kiest tussen Dekkend, Transparant en Skelet. Met de knop **Uit elkaar** schuift de fontein open, in alle drie de weergaven.
+- **Achterkant:** een muur verdwijnt zodra je er bij het draaien achter staat. Je kunt nu helemaal om de fontein heen kijken.
+- **Plek van de fotograaf:** de fontein wordt niet meer platgedrukt. Op een breed scherm zie je links en rechts meer zaal. Dit heb ik ook in Firefox getest.
+- **Knoppen:** die staan nu onder het beeld, zodat ze de fontein niet meer bedekken.
+- **Voetplaat en maten:** de plaat is 27 bij 27 centimeter, en de teksten op de voorpagina zijn aangepast.
+
+**De 3D-weergave hier in Claude Code** heeft nu ook het nieuwe model. Ik kon dat niet op de pagina zelf bekijken, omdat die om een login vraagt. Zie je nog het oude, ververs dan ook daar.
+
+**De flesjes**
+
+Je hebt goed gekeken: ik had ze vierkant gemaakt, en op de foto zijn ze rond. Ik zag bij het vergelijken nog twee fouten:
+- **Het witte ovaal** is op de foto geen etiket, maar een reliëf in het glas zelf. Alleen de rand glimt.
+- **Het glas** lijkt helder. Het oogt donker door de achtergrond, dus mijn donkergroen klopt waarschijnlijk niet.
+
+Ik maak ze nu rond, van licht glas en met een ovaal in reliëf. Daarna werk ik het model op de site, het explosiediagram en de printbestanden bij.
+
+
+### Prompt 61 (15:48)
+
+> *[afbeelding]*
+>
+>
+>
+> Ja, maar ook nog aan het werken, maar misschien doe je dat al, is die beelden hoor. Want de sokkeltjes van die beelden, kregen een detail van die foto ingeplakt. Dus ik heb een goed stukje zo die beelden op staan. Die voetstukjes. Die zijn nog niet zoals op de foto. En de hele expressie van die beelden, dat moet ook nog wel beter. In het model lijkt je een soort achter op de rug vanuit de nek, zeg maar, de achterkant van de nek. Lijkt het een soort dikke buizen te lopen die je dan het bovenstuk daar ondersteunen. Daar zie ik op de foto geen enkel bewijs voor. Dus dat hele stuk van die fontein, dat mag ook nog veel verder verfijnd worden. Ook die ornamentering op dat brede stuk, onder je kmentaindrai spatie, dat dit hele brede stuk, dat moet je ook nog verder uitwerken. Dus die ornamentering die nog niet in het model terug. Maar gaan we lekker verder.
+
+
+**Claude** (15:48)
+
+Ik knip deze stukken uit de scherpe foto en leg ze naast het model, zodat ik precies zie wat er mist.
+
+
+**Claude** (15:50)
+
+Dat zoeken duurde te lang en was niet nodig: de plek van de uitsnede is al bekend.
+
+
+**Claude** (15:51)
+
+Je hebt op alle punten gelijk. Ik heb de scherpe foto flink vergroot naast het model gelegd, en dan zie je hoeveel er nog verschilt.
+
+**Buizen achter de nek**
+Die gaan weg. Ik had ze toegevoegd om de schaal te steunen, maar op de foto staan ze niet. De zuil in het midden draagt de schaal. De ridders doen alleen alsof, met gebogen rug en hun hoofd vóór de rand.
+
+**Sokkels**
+- Elke ridder staat op zijn eigen dunne, vierkante plaat met twee of drie treden. De mijne zijn te dik en lopen in elkaar over.
+- Daaronder zit open bladwerk, als een klein boompje dat zich vertakt, met krullen op de hoeken. Je kunt er tussendoor kijken.
+- De band eronder heeft grote, dunne cirkels met een druppeltje eraan.
+
+**Ridders**
+- **Links:** scherp profiel met stoffen muts, snor en puntbaard.
+- **Midden:** het gezicht diep gebogen, half in de schaduw van de kap, met één grote kraag om de hals.
+- **Rechts:** golvend haar, holle wangen en een volle krulbaard, met een vermoeide blik.
+- **Alle drie:** lange puntschoenen, een strak wambuis en handen met vingers. Nu zijn de gezichten te rond en te vrolijk.
+
+**Brede schaal onder "Je maintiendrai"**
+Het bladwerk loopt op de foto over bijna de hele bolle zijkant: hoge, spitse bladeren met ronde knoppen ertussen. Bij mij is het maar een smal bandje. Onder de schaal horen drie gladde, ronde ringen, geen blokjes.
+
+Ik werk dit nu uit, samen met de ronde flesjes, en vergelijk het steeds op deze vergroting met de foto. Pas als het goed lijkt, zet ik het op de website. De printbestanden en tekeningen wachten daarop.
+
+
+### Prompt 62 (15:51)
+
+> *[afbeelding]*
+>
+>
+>
+> kijk naar de bovenkant van de fontein, dan beschrijf zeg maar dat detail. Ik meen daar een soort leeuwenkopje in te zien met een opengesperde mond of zo. In ieder geval een bek, een dier, met twee ogen en een opengesperde mond. Even verder inzoomen. Ja, dat zou wel eens kunnen. Dat lijkt wel op. Dus zou je dat willen overnemen in jouw model? En ook dan aannemen dat de andere vergelijkbare knoppen die rondom die vliegende schotel zitten, zeg maar, dezelfde zijn, alleen dan een ander aangezicht hebben. Dat zou wel beter.
+
+
+**Claude** (15:52)
+
+Ja, ik denk dat je gelijk hebt. Ik heb drie van die knoppen zo ver mogelijk vergroot, en een leeuwenkop past er het best bij.
+
+**Wat er op de foto te zien is**
+- **Manen:** een ronde krans van losse plukken om de kop heen. Dat is duidelijk.
+- **Bek:** een donkere opening in de onderste helft. Die is goed te zien bij de kop die jij omcirkelde.
+- **Snuit:** de kop helemaal links zie je van opzij, en die steekt naar voren.
+- **Ogen:** aannemelijk, maar niet zeker. Zo'n kop is op de foto maar zo'n zestig beeldpunten groot.
+
+Er zaten al zes kopjes op het model, maar het zijn lage bobbeltjes waar je niets in herkent. Ik maak er echte leeuwenkoppen van: groter, met manen, diepe ogen en een open bek. Ze worden alle zes gelijk en kijken elk een andere kant op, zoals je voorstelt. In de bevindingen komt te staan dat jij de leeuw erin zag, en dat de koppen aan de achterkant een aanname zijn.
+
+**Dit zag ik ook aan de vliegende schotel**
+- De buik onder de rand is op de foto dieper en ronder dan bij mij.
+- De parelrand is veel fijner. Bij mij is het een grove kralenrand.
+- De band eronder heeft dicht, krullend bladwerk, geen dun golvend takje.
+- Het tafeltje onder de maagd staat op stevige, geribbelde poten. De mijne zijn te dun.
+
+Dit neem ik allemaal mee, samen met de ridders, de sokkels, de brede schaal en de ronde flesjes.
+
+
+### Prompt 63 (16:01)
+
+> Ik zie op de website inderdaad dat je dat transparante en skeleton model hebt gedaan. En wat leuk zou zijn, ik weet niet of het kan, als je dan op het uit elkaar, dus op het explosiediagram, dat je dan op elk onderdeeltje kan tikken. Elk van de losse onderdeeltjes en dan even een uitleg krijgt. Of dat onderdeeltje dan apart in beeld komt in 3D. Dus dat je er ook met dat onderdeeltje in 3D kan bekijken. En dat je ook even uitleg krijgt van wat het is. Wat je ziet. Bijvoorbeeld bij het wapenschild van Amerika, dat het inderdaad dan het wapenschild van Amerika is. Of bij zo'n ring met van die flesjes, dat dan olieflesjes zijn. Of bij zo'n drager, dat ridderfiguur bijvoorbeeld. Bij die opvang komt, dat een onbezwaarde eau de cologne opgevangen werd, etc. Dat zou me leuk lijken. Het bovenste deel trouwens, die verdiepende foto, als ik het goed herinner, was dat, het staat wel ergens in het artikel, dat was een opvangbak van 300 liter of zo, geloof ik. Ik heb nog even weer nakijken. Ik weet niet helemaal zeker wat er is, maar ik meen mij zoiets te herinneren.
+
+
+**Claude** (16:01)
+
+Je herinnert het je goed: volgens je artikel kon het reservoir zo'n 300 liter reukwater bevatten. Nu bekijk ik hoe ik de onderdelen aantikbaar maak.
+
+
+**Claude** (16:02)
+
+Dat kan goed. Voor de uitleg pak ik erbij wat we per onderdeel zeker weten en wat is aangevuld.
+
+
+### Prompt 64 (16:03)
+
+> Ja, want zover ik heb kunnen nagaan, is dat geen pomp in dat ding. Dus omdat die fonteinmonden de hele tijd te laten spuiten, moet er dus in die vliegende schotel en het deel daaronder, dat rode deel waar die wapenschilder aan vast zit, daar moet dus een flinke hoeveelheid reukwater in gezeten hebben om die monden te laten spuiten. Want er zat geen pomp in. Alleen, ja, er moet dus wel ook iets waarschijnlijk aan de binnenkant van die kast hebben gezeten om dat water weer op te vangen. Want die schalen, anders zouden die schalen overstromen. Hè? Dus daar moet een soort afvoertje in die schalen zitten, wat dan de eau de cologne weer naar een reservoir onder in de kast leidt of kanaliseert. En dat ontbreekt tot nu toe helemaal in het ontwerp. En daar moet er wel in. Er moet dus een soort opvangvat komen. Uit zink of zo, hoe je dat modelleert. Dat weet ik niet, daar is mij niks van bekend hoe dat eruit gezien moet hebben. En dan moeten natuurlijk afvoergaatjes in die zinken opvang komen. Zodat dat ook die eau de cologne weg kan stromen. En dan moeten dus ook buizen komen, zeg maar, van die opvangschalen naar dat centrale opvangvat in de eau de cologne fontein. En ik neem aan dat je dat opvangvat ook moet kunnen aftappen, zeg maar, om die eau de cologne dan weer de volgende dag of zo boven in dat grote reservoir te kunnen gieten. Want zover ik weet, ik heb niks gezien dat er een pomp op zat. En in die tijd, ja, dat men had geen elektriciteit. Dus ik denk dat meerdere keren per dag, dat centrale opvangvat beneden in de fontein weer geleegd moest worden. En dat dan weer boven in de fontein gegoten moest worden. Dus daar moet je ook iets voor gaan modelleren graag. Om dat te doen. Dat moet dus ook in het explosiediagram weer tot zijn recht gaan komen.
+
+
+**Claude** (16:05)
+
+Het werkt op computer en telefoon. Nu nog Firefox en de gewone controles, dan gaat het online.
+
+
+### Prompt 65 (16:06)
+
+> En wat je ook nog op de backlog mag zetten, als extraatje, er stond al een geanimeerde fontein en het reconstructie van het Nederlands paviljoen in Philadelphia in 1876. Maar ik zou ook graag willen weten of ik een Lego model van deze fontein zou kunnen maken. Dus dat alle dingen die wel enigszins in detail met Lego nagebouwd kunnen worden. Misschien zelfs op ware grootte. Zou je daar eens kunnen zoeken wat je dan nodig zou hebben aan Lego onderdelen? Er zijn vast open catalogi met alle beschikbare Lego onderdelen. Open catalogussen, met alle Lego onderdelen. En dus ik zou benieuwd zijn of je dit ding in Lego zou kunnen nabouwen. En als je dan helemaal bont wil maken, maak dan ook een explosiediagram. Of een soort stappenplan wat ik allemaal aan Lego zou moeten kopen. En hoe ik het allemaal in elkaar zou moeten zetten. En misschien is het dan ook wel aardig om een soort Lego doos te modelleren. Gewoon als mop-up. Een hele grote Lego doos, een soort technisch Lego. Waarin je dus die fontein kan nabouwen. En ook hoeveel onderdelen er dan in die doos zouden zitten en hoeveel zakken. Dus maak daar een soort mock-up van. Je moet bijvoorbeeld kijken naar de Lego dozen van de Eiffeltoren, of ik zag nu ook de Sagrada Familia als Lego, of de Houses of Parliament in Londen, die zijn ook als Lego. Dat zijn allemaal van die grote Lego bouwdozen. En dat zou me heel erg leuk lijken, dat gaan we niet doen, maar het is leuk om dat wel te zien, in digitaal te kunnen zien. Hoe wij of we zo'n Lego doos zouden kunnen vormen.
