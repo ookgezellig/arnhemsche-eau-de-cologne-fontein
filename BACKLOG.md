@@ -40,7 +40,7 @@ Een model van ongeveer 10 bij 10 centimeter voor op het bureau, of kleiner als h
 
 Een tweede set wapenschilden, want die wisselden per tentoonstelling.
 
-## LEGO-versie van de fontein
+## 6. LEGO-versie van de fontein
 
 Idee van Olaf Janssen, 25 december 2026. Een digitaal ontwerp, niet bedoeld om uit te geven.
 
