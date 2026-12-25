@@ -78,11 +78,12 @@ def main(bron, doel, cel=0.22):
         if k not in kleuren:
             kleuren[k] = len(stof)
             lin = [round((int(k[i:i+2], 16) / 255) ** 2.2, 4) for i in (1, 3, 5)]
-            goud = k in ('#d2a63c', '#c9a24a')
+            goud = k in ('#d2a63c', '#c9a24a', '#b9923f')
+            zink = k == '#8f979b'
             glas = 'glas' in naam
-            stof.append({'name': 'glas' if glas else 'goud' if goud else k, 'pbrMetallicRoughness': {
-                'baseColorFactor': lin + [0.72 if glas else 1], 'metallicFactor': 0.55 if goud else 0,
-                'roughnessFactor': 0.38 if goud else 0.2 if glas else 0.7},
+            stof.append({'name': 'glas' if glas else 'goud' if goud else 'zink' if zink else k, 'pbrMetallicRoughness': {
+                'baseColorFactor': lin + [0.72 if glas else 1], 'metallicFactor': 0.55 if goud else 0.4 if zink else 0,
+                'roughnessFactor': 0.38 if goud else 0.45 if zink else 0.2 if glas else 0.7},
                 **({'alphaMode': 'BLEND'} if glas else {})})
         sleutel = (b['shape'], k)
         if sleutel not in mesh:

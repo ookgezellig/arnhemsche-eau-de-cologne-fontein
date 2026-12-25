@@ -13,22 +13,30 @@
 </head>
 <body>
 <div class="scherm">
-<header class="kop"><p class="tussen"><span class="maat"><strong>Tussenstand, december 2026.</strong> Aan de fontein wordt nog gewerkt: de voetplaat, de tekeningen en de printbestanden worden nog bijgewerkt.</span></p>
+<header class="kop"><p class="tussen"><span class="maat"><strong>Tussenstand, december 2026.</strong> Aan de fontein wordt nog gewerkt: de tekeningen en de printbestanden worden nog bijgewerkt.</span></p>
 <div class="maat">
  <h1>De Arnhemsche Eau de Cologne-fontein</h1>
  <p>P.J.H. Cuypers ontwierp deze reclamefontein voor de wereldtentoonstelling van 1876 in Philadelphia. Van het bouwwerk zijn alleen oude beelden over. Hier staat het weer, zodat je eromheen kunt lopen.</p>
 </div></header>
 
 <div class="toneel" id="toneel">
+ <div class="vak">
  <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Sleep of gebruik de pijltjestoetsen om te bewegen."></canvas>
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  <div class="stok" id="stok" aria-hidden="true"><i></i></div>
+ </div>
  <div class="balk" id="balk" hidden>
   <div class="keuze" role="group" aria-label="Manier van kijken">
    <button type="button" data-wijze="draaien" aria-pressed="true">Draaien</button>
    <button type="button" data-wijze="lopen" aria-pressed="false">Lopen</button>
    <button type="button" data-wijze="foto" aria-pressed="false">Plek van de fotograaf</button>
   </div>
+  <div class="keuze" role="group" aria-label="Weergave">
+   <button type="button" data-stijl="dekkend" aria-pressed="true">Dekkend</button>
+   <button type="button" data-stijl="transparant" aria-pressed="false">Transparant</button>
+   <button type="button" data-stijl="skelet" aria-pressed="false">Skelet</button>
+  </div>
+  <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button>
   <button type="button" id="gordijn" aria-pressed="false">Gordijn opzij</button>
   <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button></div>
   <span class="uitleg" id="uitleg" aria-live="polite"></span>
@@ -131,21 +139,21 @@
 </div></section>
 
 <section><div class="maat">
- <div class="inl"><h2>Ruim vijf meter hoog</h2><p>De maten zijn geschat met de vrouw op de tekening van Cuypers, die op 1,60 meter is gesteld. Het voetstuk wordt dan 3,6 meter breed. De plattegrond uit 1876 komt op ongeveer 3,5 meter.</p></div>
+ <div class="inl"><h2>Bijna zes meter hoog</h2><p>Op de plattegrond uit 1876 is het voetstuk ongeveer 3,5 meter breed. Samen met de foto geeft dat een hoogte van zo'n 5,7 meter. Dat is een schatting: een krant schreef "ten minste 6 meter".</p></div>
  <a href="beelden/bouwtekeningen/01-aanzichten-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/01-aanzichten-met-maten.png" width="2300" height="2080" alt="Bouwtekening met vooraanzicht, linkeraanzicht en bovenaanzicht, met maten"></a>
 </div></section>
 <section class="vlak"><div class="maat twee">
  <div>
   <h2>Print hem zelf, in delen</h2><br>
-  <p><strong>Tussenstand:</strong> de printbestanden en de tekening hiernaast horen nog bij een eerdere versie van het model. Daarop staan de zuiltjes nog rondom.</p>
-  <p>Het model is 1 op 12: het voetstuk is 30 bij 30 centimeter en de maagd reikt tot 44 centimeter. De delen klikken in elkaar met losse pennen. De reling is een metalen staafje van 2 millimeter.</p>
+  <p><strong>Tussenstand:</strong> de tekening hiernaast is bijgewerkt, maar de printbestanden en de doorsneden horen nog bij een eerdere versie van het model.</p>
+  <p>Het model is ongeveer 1 op 12,8: het voetstuk is 27 bij 27 centimeter en de maagd reikt tot 44 centimeter. De delen klikken in elkaar met losse pennen. De reling is een metalen staafje van 2 millimeter.</p>
   <p>Er zijn 41 printbestanden met kleuren. Alle delen passen op een printbed van 25 bij 25 centimeter.</p>
   <p><strong>Nog niet getest:</strong> er is nog niets geprint. Begin met een klikpen en een klein onderdeel, en kijk of ze goed passen.</p>
   <p><a href="bouwverhaal.html">Lees het bouwverhaal en de printaanwijzingen</a><br>
   <a href="beelden/bouwtekeningen/02-doorsneden.png">Bekijk de doorsneden</a><br>
   <a href="site/fontein.glb" download>Download het model van deze site, GLB (18 MB)</a></p>
  </div>
- <a href="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2060" alt="Alle delen van het model boven elkaar, uit elkaar getrokken"></a>
+ <a href="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2240" alt="Alle delen van het model boven elkaar, uit elkaar getrokken"></a>
 </div></section>
 
 <section><div class="maat">
@@ -155,7 +163,7 @@
   <tr><td>Vorm en opstelling aan de voorkant en linkerkant</td><td>De foto's</td></tr>
   <tr><td>Details van ridders, wapens en sierbanden</td><td>De lijntekening, de presentatietekening en de foto's</td></tr>
   <tr><td>Kleuren</td><td>De presentatietekening</td></tr>
-  <tr><td>Maten</td><td>Geschat met de getekende vrouw, die op 1,60 meter is gesteld. Het voetstuk wordt dan ongeveer 3,6 meter breed</td></tr>
+  <tr><td>Maten</td><td>Gemeten op de plattegrond uit 1876: het voetstuk is ongeveer 3,5 meter breed. De hoogte van zo'n 5,7 meter is geschat</td></tr>
   <tr><td>Rechterkant, achterkant en vierde ridder</td><td>Ingevuld</td></tr>
   <tr><td>De zaal buiten het beeld van de foto</td><td>Ingevuld</td></tr>
  </table></div>
@@ -171,12 +179,17 @@
 import { start } from './site/zaal.js';
 const $ = i => document.getElementById(i), toneel = $('toneel');
 const TEKST = { draaien: 'Sleep om te draaien.', lopen: matchMedia('(pointer:coarse)').matches ? 'Loop met de knop rechts, sleep om rond te kijken.' : 'Loop met W A S D of de pijltjes, sleep om rond te kijken.', foto: 'Dit is het beeld van de oude foto.' };
-const kies = w => { F.wijze(w); toneel.classList.toggle('lopen', w === 'lopen'); $('zoom').hidden = w !== 'draaien'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => k.setAttribute('aria-pressed', k.dataset.wijze === w)); if (w === 'lopen') $('zaal').focus({ preventScroll: true }) };
+const druk = (k, a) => k.setAttribute('aria-pressed', a);
+const zicht = () => { const z = F.zicht; document.querySelectorAll('[data-stijl]').forEach(k => druk(k, k.dataset.stijl === z.stijl)); druk($('uiteen'), !!z.doel); $('gordijn').hidden = z.stijl !== 'dekkend' || !!z.doel };
+const kies = w => { F.wijze(w); toneel.classList.toggle('lopen', w === 'lopen'); $('zoom').hidden = w !== 'draaien'; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => k.setAttribute('aria-pressed', k.dataset.wijze === w)); zicht(); if (w === 'lopen') $('zaal').focus({ preventScroll: true }) };
 let F;
 try {
   F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v });
   $('laad').remove(); $('balk').hidden = false; kies('draaien');
   document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => kies(k.dataset.wijze));
+  const los = () => { if (document.querySelector('[data-wijze=draaien]').getAttribute('aria-pressed') !== 'true') kies('draaien') };
+  document.querySelectorAll('[data-stijl]').forEach(k => k.onclick = async () => { if (k.dataset.stijl !== 'dekkend') los(); const p = F.stijl(k.dataset.stijl); zicht(); await p });
+  $('uiteen').onclick = () => { const a = !F.zicht.doel; if (a) los(); F.uiteen(a); zicht() };
   document.querySelectorAll('[data-zoom]').forEach(k => k.onclick = () => F.zoom(+k.dataset.zoom));
   $('gordijn').onclick = e => { const a = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', a); F.gordijn(a); if ($('toneel').classList.contains('lopen')) $('zaal').focus({ preventScroll: true }) };
   const st = $('stok'), kn = st.firstElementChild, zet = (x, y) => { const l = Math.max(1, Math.hypot(x, y)); x /= l; y /= l; kn.style.transform = `translate(${x * 34}px,${y * 34}px)`; F.stok(x, y) };
