@@ -44,13 +44,14 @@ Een tweede set wapenschilden, want die wisselden per tentoonstelling.
 
 Idee van Olaf Janssen, 25 december 2026. Een digitaal ontwerp, niet bedoeld om uit te geven.
 
-- Onderzoeken hoeveel detail haalbaar is op het formaat van de grote bouwdozen, zoals de Eiffeltoren.
-- Onderdelen kiezen uit een open catalogus. Kandidaten zijn Rebrickable, BrickLink en LDraw. Eerst nagaan
-  welke onderdelen en kleuren leverbaar zijn en onder welke voorwaarden de gegevens gebruikt mogen worden.
-- Een boodschappenlijst met aantallen, kleuren en een prijsschatting.
+**Klaar:** een ontwerp van 2390 steentjes, een onderdelenlijst en een plaatje van de doos. Zie [BOUWVERHAAL.md](BOUWVERHAAL.md#12-de-fontein-van-steentjes).
+
+**Nog open:**
+
+- Nagaan welke onderdelen en kleuren leverbaar zijn, met een open catalogus. Kandidaten zijn Rebrickable, BrickLink en LDraw.
+  Eerst kijken onder welke voorwaarden de gegevens gebruikt mogen worden.
+- Een prijsschatting bij de onderdelenlijst.
 - Een explosiediagram en een stappenplan, verdeeld over genummerde zakken.
-- Een digitale mock-up van de doos, met het aantal onderdelen en zakken. Er moet duidelijk op staan dat
-  het geen officieel LEGO-product is.
 - Uitrekenen wat een versie op ware grootte zou vragen: aantal stenen, gewicht en kosten.
 
 ## 7. Krantenberichten op Wikimedia Commons

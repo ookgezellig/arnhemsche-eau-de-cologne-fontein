@@ -203,3 +203,32 @@ wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar 
 
 Olaf wilde het geluid ook verbinden met de artikelen. Bij elk bericht staat nu een knop *Lees voor*, met een mannen- of een vrouwenstem. Wie in de zaal het geluid aanzet, hoort bovendien
 iemand zacht een willekeurig artikel voorlezen.
+
+Later kwamen er een knop voor het bovenaanzicht en een uitgang bij. In de zaal zat nog geen deur. De witte flessen leken op moderne melkflessen; ze zien er nu uit als
+steengoed, en ook de verf en het metaal zijn minder glad. Waarom, staat in [bevinding 2](BEVINDINGEN.md#2-zes-soorten-flessen).
+
+## 12. De fontein van steentjes
+
+Olaf wilde weten hoe de fontein eruit zou zien als grote Lego-doos. Het ontwerp is met een script steen voor steen opgebouwd, op een raster van noppen.
+
+| | |
+|---|---|
+| Steentjes | 2390, waarvan 21 voor de vrouw in het wit |
+| Soorten en kleuren | 76 soorten in 13 kleuren, samen 113 combinaties |
+| Formaat | 42,4 cm hoog, grondplaat 32 bij 32 cm, ongeveer 1 op 14 |
+| Flesjes | 350, elk van twee tot vier steentjes |
+
+- **Wat is nagerekend:** geen steentje loopt door een ander heen, en elk steentje zit via andere steentjes vast aan de grondplaat. De vrouw staat los, op een eigen voetje.
+- **Wat niet is nagerekend:** of het stevig genoeg is, in welke volgorde je bouwt, en of elk steentje in deze kleur bestaat. Enkele onderdelen zijn bedacht, zoals de drakenkoppen en de bedrukte wapenschilden.
+- **Vereenvoudigd:** de panelen, de leeuwen en de ridders. Het aantal flesjes is niet dat van de echte fontein.
+- **De doos** is alleen een plaatje. Er staat bewust geen LEGO-logo op, want dat is een beschermd merk en dit is geen product van de LEGO Groep.
+
+Zelf opnieuw maken, met een lokale server in de hoofdmap:
+
+```bash
+python scripts/steentjes/bouw.py
+python scripts/steentjes/render.py http://127.0.0.1:8138 beeldenmap
+python scripts/steentjes/doos.py http://127.0.0.1:8138 beeldenmap
+```
+
+De [onderdelenlijst](ontwerp/steentjes/onderdelenlijst.csv) is een CSV-bestand.

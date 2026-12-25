@@ -1,0 +1,42 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><title>Doos</title>
+<style>
+@font-face{font-family:G;src:url(/site/fonts/grenze-latin-700-normal.woff2)}@font-face{font-family:A;src:url(/site/fonts/alegreya-sans-latin-400-normal.woff2)}@font-face{font-family:A;font-weight:700;src:url(/site/fonts/alegreya-sans-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{background:transparent;font-family:A;color:#f3e7cf}
+[hidden]{display:none!important}.beeld{width:1240px;height:1420px;perspective:4200px;position:relative;overflow:hidden}
+.doos{position:absolute;left:190px;top:110px;width:900px;height:1200px;transform-style:preserve-3d;transform:rotateX(-5deg) rotateY(24deg)}
+.achter .doos{left:150px;transform:rotateX(-5deg) rotateY(-22deg)}
+.v{position:absolute;background:#100b0b;overflow:hidden;backface-visibility:hidden}
+.front{width:900px;height:1200px;transform:translateZ(95px);background:radial-gradient(ellipse 620px 620px at 55% 52%,#6d1d1d 0,#3a1010 45%,#100b0b 100%)}
+.zij{width:190px;height:1200px;left:355px;background:linear-gradient(90deg,#070505,#140d0d)}.links{transform:rotateY(-90deg) translateZ(450px)}.rechts{transform:rotateY(90deg) translateZ(450px)}
+.top{width:900px;height:190px;top:505px;transform:rotateX(90deg) translateZ(600px);background:#231817}
+.schim{position:absolute;left:4%;right:4%;bottom:38px;height:90px;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),transparent 68%);filter:blur(12px)}
+.front:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,.10),transparent 28%,transparent 70%,rgba(0,0,0,.22))}
+.goud{color:#e0b04c}.lijn{position:absolute;left:54px;right:54px;height:2px;background:#c79a3c}
+h1{font:700 62px/.92 G;letter-spacing:-.5px}.klein{font-size:25px;letter-spacing:3px;text-transform:uppercase}
+.model{position:absolute;filter:drop-shadow(0 0 60px rgba(224,120,60,.25))}
+.merk{position:absolute;width:118px;height:118px;border:3px solid #c79a3c;display:grid;place-items:center;text-align:center;font:700 50px/1 G;color:#e0b04c}.merk small{display:block;font:700 13px/1.2 A;letter-spacing:2px;color:#f3e7cf}
+.feit b{display:block;font:700 52px/1 G;color:#e0b04c}.feit{font-size:23px}
+.in{position:absolute;border:2px solid #c79a3c;overflow:hidden;background:radial-gradient(circle at 50% 45%,#6d1d1d,#1b0d0d)}.in img{position:absolute}.bij{position:absolute;font-size:21px;line-height:1.2}
+.maat{position:absolute;border:0 solid #e0b04c;color:#e0b04c;font-size:22px}
+.noot{position:absolute;left:54px;right:54px;bottom:30px;font-size:18px;color:#cdbb9a}
+</style>
+<div class="beeld voor" id="voor"><div class="schim"></div><div class="doos">
+ <div class="v zij links"><div style="position:absolute;left:0;top:0;width:1200px;height:190px;transform-origin:0 0;transform:translate(0,1200px) rotate(-90deg);display:flex;align-items:center;justify-content:space-between;padding:0 60px"><h1 style="font-size:58px;white-space:nowrap">Arnhemsche Eau de Cologne-fontein</h1><span class="feit" style="text-align:right"><b class="n"></b>steentjes</span></div></div>
+ <div class="v top"></div>
+ <div class="v front"><img class="model" src="/__UIT__/voor.png" style="width:800px;left:62px;top:140px">
+  <div style="position:absolute;left:54px;top:46px"><h1>Arnhemsche<br>Eau de Cologne-<br>fontein</h1></div><div class="merk" style="right:54px;top:54px"><div>1876<small>IN STEENTJES</small></div></div>
+  <div class="klein goud" style="position:absolute;left:56px;top:226px;font-size:19px">Naar P.J.H. Cuypers</div>
+  <div class="lijn" style="bottom:128px"></div><div style="position:absolute;left:54px;right:54px;bottom:44px;display:flex;justify-content:space-between"><div class="feit"><b class="n"></b>steentjes</div><div class="feit"><b class="hoog"></b>hoog</div><div class="feit"><b>350</b>flesjes</div><div class="feit"><b>Philadelphia</b>wereldtentoonstelling</div></div></div>
+</div></div>
+<div class="beeld achter" id="achter"><div class="schim"></div><div class="doos">
+ <div class="v zij rechts"><div style="position:absolute;left:0;top:0;width:1200px;height:190px;transform-origin:0 0;transform:translate(190px,0) rotate(90deg);display:flex;align-items:center;justify-content:space-between;padding:0 60px"><h1 style="font-size:58px;white-space:nowrap">Arnhemsche Eau de Cologne-fontein</h1><span class="feit" style="text-align:right"><b class="n"></b>steentjes</span></div></div>
+ <div class="v top"></div>
+ <div class="v front" style="background:linear-gradient(#170e0e,#2a0f0f)"><h1 style="position:absolute;left:54px;top:40px;font-size:52px">Van alle kanten te bekijken</h1><div class="lijn" style="top:112px"></div>
+  <img class="model" src="/__UIT__/achter.png" style="width:560px;left:20px;top:150px">
+  <div class="in" style="left:596px;top:150px;width:250px;height:250px"><img src="/__UIT__/toren.png" style="width:300px;left:-25px;top:-12px"></div><p class="bij" style="left:596px;top:408px;width:260px">De maagd met de spons, boven het wapen van Nederland</p>
+  <div class="in" style="left:596px;top:480px;width:250px;height:250px"><img src="/__UIT__/kom.png" style="height:250px;left:-42px;top:0"></div><p class="bij" style="left:596px;top:738px;width:260px">Drie kommen met flesjes, gevuld door de spuiters</p>
+  <div class="in" style="left:596px;top:810px;width:250px;height:250px"><img src="/__UIT__/boven.png" style="width:300px;left:-25px;top:-25px"></div><p class="bij" style="left:596px;top:1068px;width:260px">Van boven: de toren staat in de hoek</p>
+  <div style="position:absolute;left:54px;top:812px;width:500px;height:300px"><img id="zij" src="/__UIT__/zijkant.png" style="position:absolute;height:310px;left:110px;top:-22px"><div class="maat" style="left:62px;top:6px;height:246px;border-left-width:2px;border-top-width:2px;border-bottom-width:2px;width:14px"></div><span class="maat hoog" style="left:-6px;top:112px"></span><div class="maat" style="left:134px;top:266px;width:212px;height:12px;border-bottom-width:2px;border-left-width:2px;border-right-width:2px"></div><span class="maat" style="left:212px;top:280px">32 cm</span></div>
+  <p class="noot">Digitaal ontwerp. Geen officieel product van een speelgoedmerk en niet te koop.</p></div>
+</div></div>
+<script>fetch('/ontwerp/steentjes/model.json').then(r=>r.json()).then(m=>{const g=m.gegevens;document.querySelectorAll('.n').forEach(e=>e.textContent=g.aantal);document.querySelectorAll('.hoog').forEach(e=>e.textContent=Math.round(g.hoog_cm)+' cm');window.klaar=true})</script></html>

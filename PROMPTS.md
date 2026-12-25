@@ -2975,3 +2975,170 @@ Alleen het afdrukken van een teken in mijn test ging mis; de functie werkt.
 **Claude** (22:47)
 
 Alles werkt; alleen het slot van een fragment kon ik lokaal niet testen, dat doe ik straks online. Nu vastleggen, de overige tests en publiceren.
+
+
+**Claude** (22:52)
+
+Alles van deze ronde staat online op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). Zie je nog de oude versie, wacht dan tien minuten en ververs de pagina.
+
+**Geluid**
+- **Zaal:** je hoort nu een paar groepjes zacht praten, ook kinderen, over de fontein en de berichten. Die zinnetjes heb ik verzonnen, met woorden en feiten uit de kranten. De kinderstemmen zijn bewerkte stemmen van volwassenen.
+- **Water:** de harde straal is een zacht, dun straaltje geworden.
+- **Lees voor:** boven elk artikel staat nu deze knop, met de keuze *Vrouw* of *Man*. Je hoort de eerste regels, ongeveer 20 tot 30 seconden. Bij afbeeldingen en bij de omslag van deel 1 staat de knop niet.
+- **Voorlezen in de zaal:** zet je *Geluid* aan, dan leest iemand zacht een willekeurig artikel voor, na herladen steeds een ander. Onderin staat welk artikel het is; klik erop om het te openen.
+
+**Aan de muur**
+- **Jouw artikelen:** deel 1, deel 2 en het Delpher-artikel uit 2018 hangen links, tussen de drie beelden en het gordijn. De rode pdf-labels zijn weg.
+- **Bordjes:** bij jouw artikelen staan nu de titel, "Olaf Janssen" en waar het verscheen. Klik je op deel 1 of 2, dan brengt een knop je naar de pdf op Wikimedia Commons.
+- **Onderschriften:** bij de foto staat nu "Paleis voor Volksvlijt, Amsterdam" en bij het ontwerp "Tekening in kleur". In de uitleg bij de foto staat dat de plaats van jou komt, omdat die niet op de foto zelf staat.
+- **4 februari 1878:** de aankondiging uit de Arnhemsche Courant hangt op de achtermuur.
+
+**Lezen en kijken**
+- **Scrollbars:** het middenstuk heeft een brede scrollbar en opent op leesbare grootte. Rechts zit er nu duidelijk ruimte tussen de scrollbar van de uitleg en die van de browser.
+- **Zoomen in een artikel:** het muiswiel scrolt nu. Zoomen gaat met + en −, of met Ctrl en het muiswiel.
+- **Vrouw in het wit:** ze is in Transparant en Skelet weer goed te zien. Haar lijnen werden verkeerd getekend; dat was een fout van mij.
+
+Ik heb alles getest, maar geluid kan ik alleen meten, niet beluisteren. Let dus vooral op de uitspraak van namen en oude woorden. Klinkt er iets raar, noem dan het artikel en het woord, dan pas ik het aan.
+
+
+### Prompt 125 (22:57)
+
+> Kan jij even die browser openen hier in de app? Want dat localhost er is.
+
+
+**Claude** (22:57)
+
+De browser staat open naast ons gesprek, met de nieuwste versie op `http://localhost:8138/`. Klik onderin op *Geluid* om de zaal te horen, of klik op een artikel aan de muur en dan op *Lees voor*.
+
+
+### Prompt 126 (23:04)
+
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> Hey, misschien is het wel leuk om even even iets uit de backlog naar voren te halen. Ik denk dat we in ieder geval even genoeg hebben gewerkt aan de fontein en de zaal. Zou jij een Lego-doos, een technisch Lego-doos kunnen gaan ontwerpen? En het ontwerp daarvan is alleen een soort afbeelding, zeg maar, dus nog geen inhoud te hebben. Maar wel natuurlijk de fontein in Lego-blokjes proberen te vangen. En dan een ontwerp, zeg maar, aan de website toevoegen. Dus je kan hem dan 3D printen. Daar is een diagram voor. Maar ik wil ook graag daaronder dan dat je hem ook in Lego zou kunnen bestellen. En dan moet je ook uitrekenen hoeveel stukjes die doos dan zou hebben. Dus je dan even te denken aan bijvoorbeeld 'de Eiffeltorendoos van Lego. Ja, bijvoorbeeld deze. Kijk, ik laat hem eventjes. Kijk, hier, ik heb nu een mock-up van een Lego-doos van de Eiffeltoren ingepakt. Die kan ook nog even in Barcelona. Kijk, dit is dus een model van de Sagrada Familia. Dus zoiets zou je ook kunnen proberen te maken van de Lego, van de fontein. Dan kan ik even de doos laten zien. Een shotje. Kijk, hier hebben ook een Lego doos van de Sagrada Familia ingeplakt. Dus ga daar maar eens lekker mee aan de slag. En als je dan klaar bent, voer dat toe aan de website.
+
+
+**Claude** (23:04)
+
+Leuk, die LEGO-versie stond al op de backlog. Ik kijk eerst wat daar staat en waarmee ik blokjes kan tekenen.
+
+
+### Prompt 127 (23:06)
+
+> *[afbeelding]*
+>
+> Ik denk trouwens, zou je ook de view van boven kunnen toevoegen. We hebben nu voor, links, rechts, achter, maar ook van boven is interessant. Het is niet zo makkelijk om nu naar boven, dus een bovenaanzicht van de fontein of 3D te krijgen.
+
+
+**Claude** (23:07)
+
+Ik weet genoeg. Ik ontwerp de fontein als een echte stapel onderdelen op het noppenraster, zodat het aantal stukjes geteld is en niet geschat. Een los programma controleert of alles past en vastzit.
+
+
+**Claude** (23:09)
+
+Het bovenaanzicht doe ik eerst, dat is klein. Daarna ga ik door met de steentjes.
+
+
+### Prompt 128 (23:09)
+
+> Ik zie trouwens dat er helemaal geen deur in deze zaal zit. Dus de mensen die helemaal niet naar binnen en naar buiten. Dus waar zouden we dat kunnen doen? Ja, doe maar de deur op de plek waar nu de advertentie van 5 januari (1876) hangt. Dus die oorspronkelijke advertentie waar we mee begonnen zijn. Die. Ja, doe de deur daar maar. En dan schuif alles op de muur, zeg maar rechts van de fontein. Dus waar die 1, 2, 3, 4, 6 advertenties hangen, schuif al die advertenties maar een beetje naar links. En hang daar dan die... Nou nee, wacht, we gaan het anders doen. We gaan gewoon al die 6 advertenties op de rechtermuur. Dus waar die dame met die paarse jurk voor staat. En die begint met 9 november 1875. Schuif dat allemaal naar links op. En dan maak aan het einde van die muur, dus rechts van de advertentie van 31 december 1875, maak daar maar een ingang. In de stijl van hoe dat eruit moet zien.
+
+
+**Claude** (23:10)
+
+Het bovenaanzicht werkt; de toren valt nog net buiten beeld, dat zet ik recht. Nu de ingang.
+
+
+**Claude** (23:11)
+
+De ingang past mooi in de zaal. Nog even het bovenaanzicht op ware grootte.
+
+
+**Claude** (23:11)
+
+Bovenaanzicht en ingang zijn klaar. Nu de tekenaar voor de steentjes: elk onderdeel krijgt zijn echte vorm, met noppen, afgeronde randen en zachte schaduw.
+
+
+**Claude** (23:14)
+
+Dit gaat verrassend goed. Ik verbeter nog de flessen, de maagd, de ridders en de wapenschilden, want die zijn te hoekig of vallen weg.
+
+
+### Prompt 129 (23:14)
+
+> Ja, ik denk, je hebt een deur nu toegevoegd. Ik denk dat daar uitgang boven moet staan. Als je in de zaal bent, dan is het uitgang. En als je aan de andere kant zou staan, wat we niet gaan doen, dan moet het ingang zijn. Dus ik denk eerder dat het een uitgang moet worden.
+
+
+**Claude** (23:14)
+
+Het opschrift wordt UITGANG. Daarna los ik de botsing op die de bouwcontrole vond.
+
+
+**Claude** (23:15)
+
+De ridders stonden één plaat te laag. Ik zet ze op de schijf en bouw opnieuw.
+
+
+**Claude** (23:15)
+
+De bouw klopt: 2390 steentjes, niets los en geen botsingen. De ridders, leeuwen en flessen zijn nu herkenbaar. Nu de eindbeelden en de doos zelf.
+
+
+### Prompt 130 (23:15)
+
+> Ja, en ik denk trouwens, die flesjes, hè, op de fontein, zeker die witte, dus die zeg maar recht voor, dat lijken net plastic flessen nou. En als ik de foto bekijk, dan lijken die flesjes een beetje van een soort aardewerkachtig. Ons ontransparant glas of zo. Dus er zit wat meer textuur in. Een beetje waar, ken je dat spul waar, van die aardewerk kruiken, maar dan wit. Dus het is meer, ja, wat ruwer van vorm. Het is nu wat de flesjes zijn nu wat te wit, denk ik. Glad. Lijken meer een soort moderne plastic melkflessen. Terwijl ik liever een redere textuur heb op de flessen. Dat geldt trouwens voor alles.
+
+
+**Claude** (23:18)
+
+Ik maak eerst het laatste beeld voor de doos af en kijk intussen naar de flessen op de foto en hoe de site ze nu tekent.
+
+
+**Claude** (23:19)
+
+Het zijaanzicht was door de tijdslimiet niet opgeslagen. Dat maak ik nu alsnog.
+
+
+**Claude** (23:23)
+
+Links is nieuw: minder wit en bobbeliger. Ik bekijk het van dichtbij en maak de tint wat warmer.
+
+
+**Claude** (23:24)
+
+De flessen lezen nu duidelijk als steengoed. Ik bekijk ze nog van dichtbij en zoek uit waar het doosscript op blijft hangen.
+
+
+**Claude** (23:25)
+
+Dit is het aardewerk dat je bedoelt. Ik maak alleen de spikkels zachter.
+
+
+### Prompt 131 (23:25)
+
+> Ik zie nog geen logo van Lego. Waarschijnlijk mag dat niet, hè? Hij heeft auteursrecht of zo, merkenrecht.
+
+
+**Claude** (23:25)
+
+Dat is al geregeld. Nu de doos op de website, met de uitleg erbij, en alles vastleggen.
+
+
+### Prompt 132 (23:26)
+
+> Als je dan klaar bent, doe dan ook even een push en commit naar de live site op GitHub.
+
+
+### Prompt 133 (23:27)
+
+> Op de website die doos ook als 3D-object renderen. Dat je ook kan rondpakken en ronddraaien, zeg maar. Dat zou wel mooier zijn. En ook misschien kan je ook een 3D-render maken van de hele Lego-fontein. Dus dat je de hele Lego-ding ook kan ronddraaien als 3D-object.
+
+
+**Claude** (23:32)
+
+Alle tests zijn goed. Ik zet deze versie online en exporteer meteen de zes kanten van de doos.

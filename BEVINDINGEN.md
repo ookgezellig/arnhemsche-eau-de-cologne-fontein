@@ -156,6 +156,11 @@ onderste etage gelijk. Op ware beeldpunten:
 
 De groengrijze tint van het glas is ingevuld; de foto is zwart-wit.
 
+**De witte flessen: waarschijnlijk steengoed of ondoorzichtig glas.** Op de website leken ze eerst van plastic. Olaf Janssen vergeleek ze met de foto en
+zag iets als wit aardewerk, zoals oude kruiken. De foto laat zien dat soort 1 licht en ondoorzichtig is, met een zachte, doffe glans en niet overal
+dezelfde toon. Dat past bij geglazuurd steengoed, maar ook bij melkglas. Een bron die het materiaal noemt, is niet gevonden. Op de website zijn ze nu gebroken wit,
+dof en iets oneffen. De korrel, de spikkels en de precieze tint zijn ingevuld.
+
 **Zekerheid.** Soort 1 tot en met 5 zijn op foto 3 los van elkaar te herkennen. Soort 6 is vaag: dat het
 om afwijkend, groter glas gaat is redelijk zeker, de vormen zijn dat niet.
 
@@ -580,6 +585,9 @@ niet naar de camera toe en zijn dus geen vertekening van de foto.
 gekarteld en verouderd is, en geen strak ruitpatroon.
 
 Of dit het Paleis voor Volksvlijt is, staat niet op de foto. Vergelijken met andere foto's van dat gebouw kan dat uitwijzen.
+
+**De uitgang** aan het eind van de rechtermuur is verzonnen. Geen bron laat zien waar de deuren zaten of hoe ze eruitzagen. De omlijsting is ontworpen in de stijl van
+de sierlijsten op de foto.
 
 **Geen reconstructie** zijn de ingelijste berichten aan de muur, de indeling ervan en de bordjes eronder. Die zijn voor de website bedacht. De
 bordjes zijn vrij ontworpen in de geest van 1876, met het lettertype Old Standard (licentie OFL).
