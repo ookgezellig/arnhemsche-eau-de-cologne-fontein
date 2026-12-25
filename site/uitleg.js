@@ -15,6 +15,7 @@ export function deel(naam) {
   if (k = m(/^kom_.*?(vl|vr|al|ar)$/)) return 'kom_' + k[1];
   if (k = m(/^(?:nop_)?wapen_(nl|vs|keulen)/)) return 'wapen_' + k[1];
   if (m(/^nop/)) return 'nop';
+  if (k = m(/^afvoer_(vl|vr|al)/)) return 'afvoer_' + k[1];
   if (m(/^ridderbasis/)) return 'ridderbasis';
   if (m(/^schaal/)) return 'schaal';
   if (m(/^reservoir/)) return 'reservoir';
@@ -29,10 +30,10 @@ const TEKST = [
   [/^wapen_vs/, 'Het wapen van de Verenigde Staten', 'Het wapen van het gastland. De wereldtentoonstelling van 1876 in Philadelphia vierde dat de Verenigde Staten honderd jaar onafhankelijk waren.', 'Dat dit wapen erop zat, staat in krantenberichten van toen. De plek op de fontein en de vorm zijn ingevuld.'],
   [/^wapen_keulen/, 'Het wapen van Keulen', 'Drie kronen boven elf zwarte vlammen. Keulen was de stad van het beroemde reukwater waarmee de Arnhemse fabriek wilde wedijveren.', 'Dat dit wapen erop zat, staat in krantenberichten. Op een stereofoto uit Philadelphia is een tweede schild te zien, waarschijnlijk dit. Bewezen is dat niet.'],
   [/^wapenkern/, 'De buis achter de wapens', 'Hieraan zitten de drie wapenschilden vast. Er kan ook reukwater in hebben gezeten: de buis ligt boven de spuitmonden, dus het water kon er vanzelf uitlopen.', 'Dat hier reukwater in zat, is een vermoeden. De buis zit op de foto grotendeels achter de wapens.'],
-  [/^ring_b_onder/, 'Buikige flesjes', 'Flesjes eau de cologne met een donkere inhoud, een licht etiket en een bolle stop. Ze stonden in een kring onder de opvangkom.', 'De vorm is op de foto te zien. De kleuren en het etiket zijn ingevuld.'],
-  [/^ring_b_boven/, 'Flesjes met een glazen stop', 'Kleine flesjes eau de cologne met een grote, geslepen stop. Ze stonden op de bovenste ring, vlak onder de opvangkom.', 'De vorm is op de foto te zien. De kleuren zijn ingevuld.'],
-  [/^ring_a/, 'Slanke flesjes', 'Hoge, ronde flesjes eau de cologne met een breed etiket. De fabriek liet zo zien wat er te koop was.', 'De vorm is op de foto te zien. De kleuren en het etiket zijn ingevuld.'],
-  [/^blad_vl/, 'Flessen op de toonbank', 'Hier staan verschillende soorten bij elkaar: rechthoekige flessen, kegelvormige flesjes en om de hoek groter sierglas.', 'De rechthoekige en de kegelvormige flessen zijn op de foto goed te herkennen. Het sierglas is vaag. De kleuren zijn ingevuld.'],
+  [/^ring_b_onder/, 'Tonvormige flesjes', 'Flesjes van donker glas in de vorm van een tonnetje: ribbels boven en onder, met een gladde band in het midden. De hals is ingepakt.', 'De vorm is op de foto te zien. De lichte vlekken op die foto lijken glans te zijn, geen etiket. De kleuren zijn ingevuld.'],
+  [/^ring_b_boven/, 'Vierkante flesjes', 'Vierkante flesjes met een grillig uitgesneden etiket en een grote, geplooide kap. Ze stonden op het bovenste plateau, vlak onder de opvangkom.', 'De kap en het etiket zijn op de foto vaag te zien. Wat er op het etiket stond, is niet te lezen. De kleuren zijn ingevuld.'],
+  [/^ring_a/, 'Slanke flesjes', 'Lichte flesjes met een donkere band rondom. Op die band staat een schild met krullen en een lint, een soort wapen.', 'De vorm en het schild zijn op de foto te zien. Wat er op het schild stond, is niet te lezen. Het lijkt niet precies het handelsmerk van de fabriek uit 1876. De kleuren zijn ingevuld.'],
+  [/^blad_vl/, 'Flessen op de toonbank', 'Hier staan verschillende soorten bij elkaar: rechthoekige flessen, kegelvormige flesjes en om de hoek groter sierglas.', 'De rechthoekige en de kegelvormige flessen zijn op de foto goed te herkennen. Het etiket is vereenvoudigd: het figuurtje erop is niet te lezen. Het sierglas is vaag. De kleuren zijn ingevuld.'],
   [/^blad_vr/, 'Flessen op de toonbank', 'Kegelvormige flesjes en daarnaast hoge, slanke flessen. Dit zijn de grootste van de fontein.', 'De voorkant is op de foto te zien. ' + rechts],
   [/^blad_/, 'Flessen op de toonbank', 'Een deel van de toonbank, vol flessen eau de cologne.', 'De toonbank liep rondom. Welke flessen er aan deze kant stonden, is ingevuld.'],
   [/^kom_/, 'Opvangkom', 'In deze kom werd de eau de cologne opgevangen die de fontein spoot. Het gebruikte reukwater werd daarna verzameld in het voetstuk. Volgens de krant waren de drie kommen geëmailleerd en versierd met groen en bloemen.', kleur + ' Het zink aan de binnenkant is een keuze.'],
@@ -45,7 +46,7 @@ const TEKST = [
   [/^maagd/, 'De maagd', 'Het vergulde beeld bovenop. De vrouw houdt een spons met reukwater boven haar hoofd, om zich ermee te bevochtigen.', 'De houding volgt de foto. Ze heft haar linkerarm; op het ontwerp van Cuypers was dat haar rechterarm.'],
   [/^ridder_/, 'Ridder', 'Middeleeuwse ridders dragen het bovenstuk, zo lijkt het. Ze staan gebogen, met de handen in de zij.', 'Op de foto zijn er drie te zien. De krant noemt er vier, daarom heeft het model er vier.'],
   [/^ridderbasis/, 'Voetstuk van de ridders', 'Hierop staan de vier ridders. Langs de rand loopt een band met cirkels.', kleur],
-  [/^schacht/, 'De middenzuil', 'Deze zuil staat tussen de ridders en draagt het hele bovenstuk.', 'Tussen de ridders is op de foto een donkere zuil te zien. De precieze vorm is ingevuld.'],
+  [/^schacht/, 'De middenzuil', 'Deze zuil staat tussen de ridders en draagt het hele bovenstuk.', 'Tussen de ridders is op de foto een donkere zuil te zien. De precieze vorm en de kleur zijn ingevuld.'],
   [/^trommel/, 'Voet van de middenzuil', 'Hiermee staat de zuil met de ridders op het voetstuk. De zuil staat niet in het midden, maar rechtsachter.', 'De plek is te zien op een plattegrond van de tentoonstelling en op twee foto’s.'],
   [/^schaal/, 'De brede schaal', 'Deze schaal lijkt op de schouders van de ridders te rusten. Erop staan de wapenschilden en de spuitende dierenkoppen.', kleur],
   [/^leeuw_/, 'Leeuwtje', 'Zulke leeuwtjes droegen de stang rond de toonbank. De krant noemde ze ‘oud-Hollandsche leeuwen’.', 'Er stonden er vier aan de voorkant en vier aan de linkerkant. Zo is het op de foto te zien.'],
@@ -54,6 +55,11 @@ const TEKST = [
   [/^wand_[vl]/, 'Paneel van het voetstuk', 'De zijkant van het grote voetstuk, met de naam van de fabriek erboven: Arnhemsche Eau de Cologne Fabriek. Binnenin was ruimte voor een voorraad flessen.', kleur + ' Of de panelen open konden, is niet zeker.'],
   [/^wand_/, 'Vlakke wand van het voetstuk', 'De achterste twee kanten van het voetstuk zijn in dit model vlak gelaten.', rechts],
   [/^hoekstijl/, 'Hoek van het voetstuk', 'Een stijl die twee wanden met elkaar verbindt.', kleur],
+  [/^toevoer/, 'De toevoer naar de spuitmonden', 'Door deze buisjes loopt het reukwater van het reservoir naar de drie spuitende dierenkoppen. Een pomp is niet nodig, want het reservoir staat hoger.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
+  [/^vuldop/, 'De vuldop', 'Hier ging het reukwater erin. Als de voorraad op was, moest iemand het reservoir weer vullen.', 'Dit is een reconstructie. In geen enkele bron staat hoe het reservoir werd gevuld.'],
+  [/^afvoer/, 'De afvoer van de opvangkom', 'Uit elke opvangkom loopt het gebruikte reukwater door een buis naar beneden. Vanaf daar loopt het schuin naar het vat in het voetstuk.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
+  [/^opvangvat/, 'Het opvangvat', 'In dit zinken vat in het voetstuk komt al het gebruikte reukwater samen. Met een emmer kon het weer naar boven.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
+  [/^aftapkraan/, 'Het kraantje', 'Met dit kraantje kon het vat worden leeggetapt, om het reservoir bovenin opnieuw te vullen.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
   [/^kern/, 'De binnenkant van het voetstuk', 'In het echte voetstuk werd het gebruikte reukwater opgevangen en stond een voorraad flessen.', 'Hoe het er vanbinnen uitzag, is niet bekend. Dit blok geeft het model stevigheid.'],
   [/^platform/, 'De voetplaat', 'De plaat waar alles op staat. In het echt was die ongeveer 3,5 meter breed, in dit model 27 centimeter.', 'De breedte is gemeten op een plattegrond van de tentoonstelling.'],
   [/^koppel/, 'Verbindingsstukjes', 'Hiermee worden de vier delen van de voetplaat aan elkaar geklikt.', 'Deze stukjes horen bij het printmodel en zaten niet in de echte fontein.'],
@@ -96,7 +102,7 @@ const HERKOMST = {
 function beelden(groep) {
   const uit = [], soort = groep.replace(/_(?:[a-z]{2}|[vlra]?\d)$/, ''), pad = n => `site/beelden/delen/${n}.jpg`;
   if (FOTO_DEEL.includes(groep)) uit.push({ src: pad('foto-' + groep), bij: 'Dit onderdeel op de foto uit 1875 of 1876', naar: 'site/beelden/' + FOTO });
-  else if (!/^(wand|hoekstijl_ar|platform|wapen|kern|blad_ar|koppel|nop|dame)/.test(groep)) { const g = FOTO_DEEL.find(f => f.startsWith(soort + '_')); if (g) uit.push({ src: pad('foto-' + g), bij: 'Niet zichtbaar op de foto. Dit is een soortgelijk onderdeel', naar: 'site/beelden/' + FOTO }) }
+  else if (!/^(wand|hoekstijl_ar|platform|wapen|kern|blad_ar|koppel|nop|dame|toevoer|vuldop|afvoer|opvangvat|aftapkraan)/.test(groep)) { const g = FOTO_DEEL.find(f => f.startsWith(soort + '_')); if (g) uit.push({ src: pad('foto-' + g), bij: 'Niet zichtbaar op de foto. Dit is een soortgelijk onderdeel', naar: 'site/beelden/' + FOTO }) }
   for (const [n, bij, naar] of (EXTRA.find(e => e[0].test(groep)) || []).slice(1)) uit.push({ src: pad(n), bij, naar: naar && 'site/beelden/' + naar });
   // voor de vergroting: de hele bron, waar die uit komt en waar de uitsnede zit
   return uit.map(b => ({ ...b, groot: b.naar || b.src, scherp: SCHERP.includes(b.naar) ? b.naar.replace('bronnen/', 'bronnen/groot/') : undefined, herkomst: HERKOMST[b.naar?.replace('site/beelden/', '')] || 'Moderne tekening, gebruikt als voorbeeld voor de vorm en de kleuren.', vak: PLEK_IN_BRON[b.src.match(/([^/]+)\.jpg$/)[1]] }));

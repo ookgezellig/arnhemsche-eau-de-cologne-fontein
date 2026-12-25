@@ -6,9 +6,10 @@ model.json is de export van het ontwerp: vormen (driehoeken in mm) en hun plek e
 Hoekpunten binnen dezelfde kleine cel worden samengevoegd. Gelijke onderdelen worden maar
 één keer opgeslagen. De maten gaan van print (1:12, mm) naar ware grootte (meter), y omhoog.
 """
-import base64, json, struct, sys
+import base64, json, re, struct, sys
 import numpy as np
 
+FIJN = 0.12  # celmaat voor de flesjes, anders vervagen de etiketten
 SCHAAL = 12 / 1000  # print in mm naar ware grootte in m
 
 def lees(s, t):
@@ -57,7 +58,7 @@ def main(bron, doel, cel=0.22):
             n = lees(s['normals'], '<f4').reshape(-1, 3).astype(float)
             f = lees(s['indices'], '<u4').reshape(-1, 3).astype(np.int64)
             voor += len(f)
-            p, n, f = licht(p, n, f, cel)
+            p, n, f = licht(p, n, f, FIJN if re.match(r'(ring|blad)_', naam) else cel)
             na += len(f)
             m = np.abs(p).max()
             pq = np.zeros((len(p), 4), '<i2'); pq[:, :3] = np.round(p / m * 32767)

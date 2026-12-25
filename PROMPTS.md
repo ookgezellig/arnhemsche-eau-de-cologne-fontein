@@ -2064,3 +2064,54 @@ Hij hangt er prachtig, en als je erop tikt opent de advertentie leesbaar in de l
 **Claude** (18:07)
 
 Alles slaagt. Nu online zetten en daar controleren.
+
+
+**Claude** (18:09)
+
+De advertentie hangt nu groot op de muur rechts van het gordijn, bijna zes meter breed op ware grootte. Hij staat [online](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) en ik heb hem daar getest.
+
+- **Aantikken:** tik op de advertentie en hij opent goed leesbaar in de lightbox, met uitleg erbij.
+- **Bij de bronnen:** hij staat ook in de carrousel, met een link naar de krant op Delpher.
+- **Plek van de fotograaf:** daar laat ik hem weg, omdat je dat beeld met de oude foto vergelijkt. Bij de uitleg staat dat de advertentie een toevoeging is en geen reconstructie van de zaal.
+- **Telefoon:** daar zie je er eerst maar een stukje van. Draai je het beeld, dan komt de rest in zicht.
+
+**Voor je boek of artikel**
+De advertentie laat zien dat de fontein begin januari 1876 klaar was en voor 25 cent te bekijken was in Amsterdam. Ook wordt Cuypers als maker genoemd. Dat past goed bij jouw idee dat de foto in het Paleis voor Volksvlijt is gemaakt. Bewijs is het nog niet, want de advertentie noemt geen foto. Dit komt met de bron in de bevindingen.
+
+De nieuwe flesjes zijn nog in de maak. Die laat ik zien zodra ze klaar zijn, en daarna de ridders.
+
+
+**Claude** (18:15)
+
+De flesjes en de ridders zijn allebei klaar. Ik bekijk ze eerst zelf naast de foto.
+
+
+**Claude** (18:15)
+
+Een grote stap vooruit. De etiketten zijn herkenbaar, en de leeuwen hebben eindelijk open bekken. Ik stuur je de beelden meteen, en laat de laatste punten bijwerken.
+
+
+**Claude** (18:16)
+
+Nu het nieuwe model met het watersysteem naar de website: plekken in het explosiebeeld, uitleg bij de nieuwe onderdelen en scherpere etiketten.
+
+
+### Prompt 83 (18:17)
+
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> Nu nog een taak geven. In het eerste deel dan in het van die PDF of het bestand of comments dus, PDF bestand pagina.https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf Ja, staan op die pagina staan allemaal verwijzingen bijvoorbeeld naar krantenartikelen. Als je daar ziet AC, dan is dat de Arnhemsche Courant. En zou je nou via de Chrome browser zou je kunnen kijken in de Delver, zou je die artikelen kunnen opzoeken. Dus dat doe je dan door in Delver het uitgebreid zoekformulier in te vullen. Dat betekent niet dat je rechtstreeks bij die artikelen kan. De URL van het uitgebreid zoekformulier. De kranten. Even JavaScript element lijkt het. En je kan in het uitgebreid zoekformulier zou jij dan de titel willen invullen. Dan kan je de titel, je kan de krantentitel openklappen en invullen. Dan zou je dan door die krant heen kunnen bladeren op zoek naar het krantenartikel wat genoemd wordt. En dan moet je dan kijken naar de tekst die in de PDF genoemd wordt. En die moet dan ook in dat artikel voorkomen. Op de krantenpagina. En als jij denkt, nou ik heb die advertentie of dat stukje tekst gevonden, zou je dat dan zo groot mogelijk willen inzoomen, zeg maar, en dan uitknippen en opslaan in het repo. Wat mijn idee is, en dan moet je misschien een aparte agent voor opstarten. Mijn idee is om dan in de 3D-rendering van het paleis van Volksvlijt dan allemaal berichten te hangen dus aan de muur. Dus je kan dan door die zaal heen gaan lopen. Waar nu bijvoorbeeld de advertentie van de krantenadvertentie die net in hebben gezet staat, daarnaast allerlei krantenberichten die dan verslag doen van de tentoonstelling in Philadelphia. En ja, waar dus de uitspraken over die fontein, dan wordt er bijvoorbeeld gezegd, kijk hoor, wat zeggen we dan bijvoorbeeld? Dat zijn dan voetnoten 38 en verder. Ja, hier. De beschrijving en uiterlijk en functie van de fontein. Dit is een belangrijk stukje. Een screenshotje maken. Dit staat op de pagina. Dat ga je maar lezen. En hier zie je dus hoe die fontein eruit ziet. Ik ben dus op zoek naar de originele krantenadvertenties waarin dat gezegd wordt. En die wil ik dan graag in die 3D-zaal van het paleis van Volksvlijt dus opgehangen hebben. Dus ja, kan je kijken of het lukt om die advertenties te vinden en ze zo groot mogelijk uit te snijden en ze dan ergens in het repo te zetten. En kan je dan even een tabel maken met per advertentie of het wel of niet gelukt is, zodat ik het zelf kan controleren.
+
+
+### Prompt 84 (18:19)
+
+> Je kan dus ook in andere kanten kijken dan alleen de Arnhemsche courant. Hè? In dat notenapparaat wordt ook de krantenbank van Zeeland genoemd, Rotterdams Nieuwsblad, de Nieuwe Voedselcourant. En je ziet daar bijvoorbeeld ook allemaal aan het einde. Na de datum zie je dan nummertjes staan. Bijvoorbeeld bij de eerste 9 november 1875 1, dat is het 1 van het paginanummer.
+
+
+**Claude** (18:21)
+
+Beide tests slagen nu, dus het nieuwe model gaat online. Tegelijk open ik Delpher in Chrome.
