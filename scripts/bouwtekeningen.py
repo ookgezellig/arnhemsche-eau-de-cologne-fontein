@@ -8,7 +8,7 @@ PLAAT=(-140,130,-146.6,123.4)
 def m2(x):return f'{nl(x/10,1)} cm print\n{nl(x*SCHAAL/1000,2)} m echt'
 ZON=lambda n:n!='dame'
 def aanzicht():
-    M=scene(ZON);k=2.05;V=Vel(2300,2250,'Aanzichten met maten','Elke maat staat er twee keer. Vet: hoe groot het is op de print, in cm. Dun: hoe groot het was bij de echte fontein, in m (geschat). De echte is circa 12,8 keer zo groot.')
+    M=scene(ZON);k=2.05;V=Vel(2300,2290,'Aanzichten met maten','Elke maat staat er twee keer. Vet: hoe groot het is op de print, in cm. Dun: hoe groot het was bij de echte fontein, in m (geschat). De echte is circa 12,8 keer zo groot.')
     box=(-160,160,-6,452);vs=[ortho_view(0,box,k),ortho_view(-90,box,k),ortho_view(0,(-160,160,-160,160),k,top=True)];R=run(M,vs);kl=[m['kleur'] for m in M]
     B=[lijn(r,v,kleuren=kl,tint=.45) for r,v in zip(R,vs)];y0=190
     X=[250,1090];Z=lambda z:y0+(box[3]-z)*k
