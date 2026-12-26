@@ -30,6 +30,20 @@ keer. De delen liggen in printstand.
 | deurtjes | draaien op stukjes ijzerdraad van 1 mm, bijvoorbeeld van een paperclip, in gaatjes van 1,2 mm. Test dat eerst met één deurtje |
 | reling | geen print: messing rondstaf van 2 mm: twee stukken van 242 mm en één kort stuk van 25,4 mm |
 
+## Losse figuren
+
+De [figuren uit de zaal](3d-modellen/figuren) staan los van de fontein. Je kunt er ook een printen zonder de rest. De schaal is dezelfde, 1 op 12,8:
+een vrouw met hoed is 14 cm hoog, een man met hoge hoed 15 cm.
+
+- **3MF of STL:** in het 3MF-bestand zitten 6 tot 9 kleuren. Heeft je printer er minder, voeg dan in je sliceprogramma kleuren samen. Een STL heeft geen kleuren.
+- **Steun nodig:** onder de armen, de hoeden, de rand van de overrok en het haar. Bij de kinderwagen ook onder de bak en de kap.
+- **Dun:** de wandelstok, de spaken en de franje van de kap zijn ongeveer 1 tot 1,5 mm dik. Print die langzaam. Een print met hars geeft meer details.
+- **Voetplaatje:** figuren met losse voeten en de kinderwagen staan op een plaatje van 2 mm. Dat is toegevoegd om ze te laten staan.
+- **Wat is nagerekend:** elk figuur is één gesloten vorm zonder losse stukjes. De kleurdelen vullen samen meer dan 99% van die vorm.
+- **Wat niet is nagerekend:** of het echt goed print. Niemand heeft het nog geprobeerd.
+
+Opnieuw maken: `python scripts/figuren_printen.py`, en daarna `python scripts/website/maak_printbestanden.py`.
+
 ## Bouwvolgorde
 
 1. Leg de vier platformdelen ondersteboven, lijm de vier vlinders erin en draai om.

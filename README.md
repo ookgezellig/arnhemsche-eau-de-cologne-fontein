@@ -37,7 +37,11 @@ De ware maten zijn schattingen. Zie [bevinding 6](BEVINDINGEN.md#6-de-ware-groot
 |---|---|
 | [3d-modellen/printen/3mf](3d-modellen/printen/3mf) | 72 printstukken met kleuren, in printstand. De naam eindigt op het aantal keer printen |
 | [3d-modellen/printen/stl](3d-modellen/printen/stl) | Dezelfde vormen per kleurdeel, voor wie zelf wil indelen |
+| [3d-modellen/printen/stl-een-geheel](3d-modellen/printen/stl-een-geheel) | STL van elk printstuk met meer kleuren, tot één vorm samengevoegd |
+| [3d-modellen/figuren](3d-modellen/figuren) | De 14 figuren uit de zaal: 3MF met kleuren en STL, een vrouw is 14 cm hoog |
 | [beelden/bouwtekeningen](beelden/bouwtekeningen) | Aanzichten, doorsneden, uit elkaar getrokken beeld en een werkblad per printstuk |
+
+In het [3D-model op de site](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) staan de printbestanden onder elk onderdeel en elk figuur.
 
 Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 
@@ -46,6 +50,7 @@ Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 | Wat | Waar | Getest? |
 |---|---|---|
 | Bouwplaat, 7 vellen A4 en 2 vellen uitleg, 25,5 cm hoog | [bouwplaat](bouwplaat) | Nog niet nagebouwd |
+| Lagenmodel van karton van 3 mm: 106 lagen op 26 vellen A4, 31,8 cm hoog. Ook voor de lasersnijder | [lagenmodel](lagenmodel) | Nog niet gesneden |
 | Lasersnijbestanden voor 4 platen triplex van 3 mm, 37,6 cm hoog, met handleiding | [lasersnijden](lasersnijden) | Nog niet gesneden |
 | Freesbestanden (CNC) voor dezelfde houten fontein, met handleiding | [frezen](frezen) | Nog niet gefreesd |
 | Ontwerp van 2390 steentjes, 42,4 cm hoog | [ontwerp/steentjes](ontwerp/steentjes) | Nog niet gebouwd |
@@ -76,8 +81,10 @@ BACKLOG.md        wat nog open staat
 bronnen/          artikelen, foto's, tekeningen en krantenberichten, ongewijzigd
 3d-modellen/
   printen/        3MF met kleuren en STL, in printstand
+  figuren/        de mensen in de zaal: 3MF met kleuren en STL
   bekijken/       GLB van het geheel
 bouwplaat/        de fontein van karton, als pdf
+lagenmodel/       de fontein in lagen van karton: pdf, SVG en DXF
 lasersnijden/     de fontein van hout: SVG, DXF en handleiding
 frezen/           dezelfde houten fontein voor een freesmachine
 commons/          voorstel voor Wikimedia Commons, met een pagina om het te controleren

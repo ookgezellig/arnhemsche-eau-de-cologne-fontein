@@ -8,6 +8,7 @@ koppel(); uitAdres(); platen('.los a'); carrousel(document.querySelector('.carro
 <script type="module">
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
+import { printdeel } from './site/printdeel.js';
 import { bronregel, bronlinks, plekregel } from './site/herkomst.js';
 import { panelen } from './site/panelen.js';
 import { ZAALUITLEG } from './site/zaaluitleg.js';
@@ -48,6 +49,7 @@ const gekozen = d => {
   if (w) d = { ...d, titel: w.titel, plek: `${d.blad + 1} van ${WAND.length} aan de muur`, tekst: `<strong>${w.artikel && !w.knop ? 'Wat er staat' : w.galerij ? 'Wat je ziet' : 'Wat er staat'}</strong><br>${tekst(w.staat)}</p><p><strong>Onze duiding</strong><br>${tekst(w.duiding)}`, beelden: [], bron: '' };
   if (g) d = { ...d, titel: g.titel, plek: `${d.nr + 1} van ${d.van} ${{ figuur: 'figuren in de zaal', vlag: 'vlaggen', paleis: 'delen van het gebouw' }[g.soort]}`, tekst: `<p>${g.tekst}</p><p><strong>Wat is ingevuld</strong><br>${g.vul}</p>`, beelden: [], bron: '' };
   document.title = d ? `${d.titel}. ${NAAM}` : NAAM; meld();
+  printdeel(!d || w || (g && g.soort !== 'figuur') ? null : g ? d.ding : F.los, d?.titel, $('printdeel'), $('printknop'));
   if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
   $('deeltitel').textContent = d.titel; $('deelplek').textContent = d.plek; $('deelplek').hidden = !d.plek; $('deeltekst').innerHTML = w ? `${w.knop ? `<p><a class="pdfknop" href="${w.url}" target="_blank" rel="noopener">${w.knop}</a></p>` : ''}<p>${d.tekst}</p>` : d.tekst; $('deelbron').textContent = d.bron;
   if (w) { $('deeltekst').append(alstekst(naam(w))); let a = bronregel(w); if (w.knop || !a.childNodes.length) { a = document.createElement('a'); a.href = w.url || 'bronnen.html'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = w.knop || 'Naar de bronnen' } $('deelbron').append(a, document.createElement('br'), plekregel(w)) }

@@ -1,0 +1,255 @@
+{
+ "hoge_hoed": {
+  "maat_mm": [
+   49.5,
+   35.5,
+   148.0
+  ],
+  "kleuren": [
+   "#24242A",
+   "#3C2A1E",
+   "#3C363C",
+   "#5A544E",
+   "#8A785A",
+   "#D8A88A",
+   "#F0EADE",
+   "#3B2F2A"
+  ],
+  "voetplaat": true
+ },
+ "mode_blauw": {
+  "maat_mm": [
+   61.7,
+   81.9,
+   139.0
+  ],
+  "kleuren": [
+   "#2A241E",
+   "#607E84",
+   "#6C4224",
+   "#7EA2A8",
+   "#90B4B4",
+   "#A8604E",
+   "#D8A88A",
+   "#F0EADE"
+  ],
+  "voetplaat": false
+ },
+ "gracieuse_paars": {
+  "maat_mm": [
+   61.7,
+   81.9,
+   139.0
+  ],
+  "kleuren": [
+   "#2A241E",
+   "#543060",
+   "#6C487E",
+   "#8A6C48",
+   "#8A6C9C",
+   "#BA8A5A",
+   "#D8A88A",
+   "#F0EADE"
+  ],
+  "voetplaat": false
+ },
+ "bolhoed": {
+  "maat_mm": [
+   49.6,
+   34.6,
+   144.2
+  ],
+  "kleuren": [
+   "#1E1E1E",
+   "#483C30",
+   "#6C482A",
+   "#6C6054",
+   "#8A785A",
+   "#D8A88A",
+   "#F0EADE",
+   "#3B2F2A"
+  ],
+  "voetplaat": true
+ },
+ "mode_groen": {
+  "maat_mm": [
+   61.7,
+   81.9,
+   139.0
+  ],
+  "kleuren": [
+   "#2A241E",
+   "#2A4E4E",
+   "#30605A",
+   "#483024",
+   "#A8604E",
+   "#BACCC0",
+   "#D8A88A",
+   "#F0EADE"
+  ],
+  "voetplaat": false
+ },
+ "monitore_meisje": {
+  "maat_mm": [
+   37.4,
+   39.4,
+   96.2
+  ],
+  "kleuren": [
+   "#1E1E1E",
+   "#302A2A",
+   "#9C3036",
+   "#A8604E",
+   "#AE4248",
+   "#C6A866",
+   "#D8A88A",
+   "#F0EADE",
+   "#3B2F2A"
+  ],
+  "voetplaat": true
+ },
+ "mode_bruin": {
+  "maat_mm": [
+   61.7,
+   81.9,
+   139.0
+  ],
+  "kleuren": [
+   "#2A1E18",
+   "#6C483C",
+   "#8A6C5A",
+   "#903036",
+   "#A8604E",
+   "#A88A7E",
+   "#D8A88A",
+   "#F0EADE"
+  ],
+  "voetplaat": false
+ },
+ "mode_creme": {
+  "maat_mm": [
+   61.7,
+   81.9,
+   139.0
+  ],
+  "kleuren": [
+   "#2A1E18",
+   "#8A2A30",
+   "#A8604E",
+   "#D2C6A8",
+   "#D8A88A",
+   "#F0EADE"
+  ],
+  "voetplaat": false
+ },
+ "monitore_jongen": {
+  "maat_mm": [
+   31.6,
+   23.0,
+   94.7
+  ],
+  "kleuren": [
+   "#1E1E1E",
+   "#36302A",
+   "#483C2A",
+   "#604830",
+   "#6C5436",
+   "#A8604E",
+   "#D8A88A",
+   "#F0EADE",
+   "#3B2F2A"
+  ],
+  "voetplaat": true
+ },
+ "monitore_moeder": {
+  "maat_mm": [
+   61.7,
+   84.2,
+   139.0
+  ],
+  "kleuren": [
+   "#3C3636",
+   "#4E4E48",
+   "#5A3C24",
+   "#725A3C",
+   "#A8303C",
+   "#A8604E",
+   "#D8A88A",
+   "#F0EADE"
+  ],
+  "voetplaat": false
+ },
+ "kinderwagen": {
+  "maat_mm": [
+   62.8,
+   93.8,
+   78.1
+  ],
+  "kleuren": [
+   "#1E1E1E",
+   "#2A3630",
+   "#664E3C",
+   "#6C242A",
+   "#907248",
+   "#B48A48",
+   "#CCB496",
+   "#F0EADE",
+   "#3B2F2A"
+  ],
+  "voetplaat": true
+ },
+ "mode_matroos": {
+  "maat_mm": [
+   31.2,
+   41.9,
+   94.7
+  ],
+  "kleuren": [
+   "#1E1E1E",
+   "#36302A",
+   "#8490A2",
+   "#A8604E",
+   "#D8A88A",
+   "#F0EADE",
+   "#3B2F2A"
+  ],
+  "voetplaat": true
+ },
+ "gracieuse_groen": {
+  "maat_mm": [
+   61.7,
+   81.9,
+   139.0
+  ],
+  "kleuren": [
+   "#2A241E",
+   "#3C6654",
+   "#60908A",
+   "#8A7E78",
+   "#909C5A",
+   "#A8604E",
+   "#D8A88A",
+   "#F0EADE"
+  ],
+  "voetplaat": false
+ },
+ "mode_meisje": {
+  "maat_mm": [
+   35.6,
+   52.2,
+   91.5
+  ],
+  "kleuren": [
+   "#1E1E1E",
+   "#90AED2",
+   "#A8604E",
+   "#A8783C",
+   "#A8C0DE",
+   "#D8A88A",
+   "#DEE4EA",
+   "#F0EADE",
+   "#3B2F2A"
+  ],
+  "voetplaat": true
+ }
+}

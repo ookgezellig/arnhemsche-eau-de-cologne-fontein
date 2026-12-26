@@ -5,6 +5,13 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 ## 26 december 2026
 
+**Zelf maken**
+
+- Onder elk onderdeel en elk figuur in het 3D-model staan nu de printbestanden: 3MF met kleuren en STL.
+- Alle 14 figuren uit de zaal hebben een eigen printbestand, van één stuk en op dezelfde schaal als de fontein. Nog niet geprint.
+- Van elk printstuk met meer kleuren is er ook een STL waarin alles aan elkaar zit.
+- Nieuw: het lagenmodel, de fontein in 106 lagen van karton. Op 26 vellen A4, en ook voor een lasersnijder. Nog niet nagebouwd.
+
 **Website**
 
 - Bij elk beeld staat een link naar de instelling die het bewaart. Staat precies hetzelfde bestand op Wikimedia Commons, dan staat die link ernaast.

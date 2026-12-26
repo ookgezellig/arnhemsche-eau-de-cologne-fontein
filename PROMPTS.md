@@ -5032,3 +5032,63 @@ De beeldbank zoekt op beeldnummer en vindt precies dat ene beeld. De andere numm
 **Claude** (14:25)
 
 De bronlinks werken. Ik zet nu eerst deze tussenstand online en begin daarna aan de printbestanden.
+
+
+**Claude** (14:34)
+
+De eerste figuur is een dichte, printbare vorm. Het bestand is alleen nog veel te groot, dus ik maak het lichter zonder zichtbaar verlies en bekijk hem daarna.
+
+
+**Claude** (14:40)
+
+De figuren worden nu doorgerekend, dat houdt de computer bezet. Ondertussen bouw ik de downloadknoppen in.
+
+
+**Claude** (14:46)
+
+Prachtig, ook de kinderwagen met spaken en franje komt er dicht uit. Ik laat nu alle figuren doorrekenen en maak ondertussen het lagenmodel af.
+
+
+**Claude** (14:46)
+
+De figuren rekenen door. Eerst kijk ik of de samengevoegde wapenschilden echt geen zwaarden of pijlen bevatten.
+
+
+**Claude** (14:49)
+
+In de documentatie staat al vast dat de wapens geen zwaarden of pijlen hebben. Ik bouw door aan het lagenmodel.
+
+
+**Claude** (14:56)
+
+26 vellen A4, 205 stukken. Nu de vellen, de laserbestanden, het voorbeeld en de controle.
+
+
+**Claude** (14:59)
+
+Dit ziet er goed uit. Ik geef de rand elke laag één verfkleur, zoals je het echt zou schilderen, en maak de uitleg en de webbeelden.
+
+
+**Claude** (15:02)
+
+Alle figuren zijn klaar. Ik bekijk ze.
+
+
+**Claude** (15:03)
+
+De figuren zijn goed gelukt. Nu de printknoppen testen en de lagenbestanden wegschrijven.
+
+
+**Claude** (15:06)
+
+Het lagenmodel rekent nog aan de beelden en de pdf. Intussen schrijf ik de teksten voor de site en de documentatie.
+
+
+**Claude** (15:09)
+
+Van minuten naar 12 seconden. Nu alles wegschrijven.
+
+
+**Claude** (15:12)
+
+De tabel laat zien dat laag 107 tot 109 leeg zijn: het model heeft 106 lagen. Ook valt laag 74 weg in de lijst. Beide herstel ik.

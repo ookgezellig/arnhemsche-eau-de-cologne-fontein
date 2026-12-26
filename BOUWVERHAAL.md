@@ -197,6 +197,12 @@ Alle adressen staan bij elkaar op de pagina [Webadressen](https://ookgezellig.gi
 
 Olaf klikte op Kastjes open en zag niets, want hij stond met zijn rug naar de kastjes. Nu rekent de zaal eerst uit of het deel in beeld is. Zo niet, dan loop je ernaartoe en gaan daarna pas de deurtjes open. Dat geldt ook voor het water en het gordijn.
 
+### Een figuurtje om te printen
+
+Olaf wilde de figuren uit de zaal kunnen printen, in kleur. Op het scherm bestaan ze uit losse schilletjes die door elkaar steken. Daar kan een printer niets mee.
+Een script vult elk figuur daarom op met blokjes van 0,32 mm. De buitenkant daarvan wordt weer een gladde vorm, overal 0,28 mm dikker dan op het scherm.
+Daarna wordt de vorm per kleur verdeeld. Zo zijn er 14 figuren van één stuk. Ze zijn nog niet geprint.
+
 ### Voor iedereen te gebruiken
 
 Elke knop onder het 3D-model heeft een toets, en alles is met het toetsenbord te bereiken. De pagina's zijn met een automatische controle nagekeken. Wat dat wel en niet zegt, staat op de pagina [Toegankelijkheid](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/toegankelijk.html).
@@ -252,6 +258,19 @@ Het resultaat is 25,5 cm hoog en 15,4 cm breed, op een schaal van ongeveer 1 op 
 - **Vereenvoudigd:** de vrouw, de ridders, de leeuwen en de wapens zijn plat. De ronde delen zijn kokers en kegels. Achter en rechts is ingevuld.
 
 Opnieuw maken: `python scripts/bouwplaat.py`.
+
+### In lagen, als een hoogtekaart
+
+Het [lagenmodel](lagenmodel) is de fontein in 106 horizontale plakken van 3 mm karton. Het wordt 31,8 cm hoog en 19,8 cm breed, ongeveer 1 op 17.
+
+- **Hoe het werkt:** een script snijdt het 3D-model in plakken en legt de 205 stukken op 26 vellen A4. Kleine stukken liggen in het gat van de grote ringen. Op elke laag staat een stippellijn voor de volgende.
+- **Stevig:** satéprikkers gaan door de hoeken van de kast, door de standaards en door de zuil.
+- **Wat is nagerekend:** elk stuk past op het papier, niets overlapt en elk stuk rust op de laag eronder. Het kleinste stuk is 27 vierkante millimeter.
+- **Wat niet is nagerekend:** of het stevig genoeg is en hoe lang het snijden duurt. Niemand heeft het nog gemaakt.
+- **Dikker gemaakt:** wat smaller is dan 2,6 mm kun je niet netjes snijden. Rijen flesjes werden daardoor een golvende rand. De zuiltjes zijn rechte strookjes.
+- **Weggelaten:** de stang, de deurtjes, de leeuwtjes op de zuiltjes, de vrouw in het wit en de zwaarden van twee ridders.
+
+Opnieuw maken: `python scripts/karton_lagen.py`.
 
 ## 12. De fontein van hout
 

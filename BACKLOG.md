@@ -84,10 +84,10 @@ Bronnen waar nog een link of recht ontbreekt, staan in [BRONNEN-UITZOEKEN.md](BR
 
 ## 9. De fontein op andere manieren maken
 
-Klaar zijn de 3D-print, het ontwerp van steentjes, de bouwplaat van karton en de houten versie voor een lasersnijder en een freesmachine.
+Klaar zijn de 3D-print, het ontwerp van steentjes, de bouwplaat van karton, het lagenmodel van karton en de houten versie voor een lasersnijder en een freesmachine.
 Geen ervan is al echt gebouwd.
 
-**Eerst proberen:** één standaard van karton, en de pasproef op houten plaat 1. Open de DXF-bestanden ook in het programma van de
+**Eerst proberen:** één standaard van de bouwplaat, laag 100 tot en met 106 van het lagenmodel, één figuur in 3D-print, en de pasproef op houten plaat 1. Open de DXF-bestanden ook in het programma van de
 lasersnijder; dat is nog niet gedaan.
 
 **Freesmachine:** de pasproef frezen, en de DXF-bestanden openen in een CAM-programma. Bruggetjes en snelheden stelt de gebruiker daar zelf in.
@@ -96,7 +96,6 @@ Andere ideeën:
 
 | Idee | Wat je nodig hebt | Moeilijk? |
 |---|---|---|
-| Gestapelde lagen hout of karton, als een hoogtekaart | Lasersnijder of mesje, lijm | Makkelijk, wel veel lagen |
 | Kijkdoos van de zaal, met de fontein in laagjes | Printer, schoenendoos, schaar | Makkelijk, leuk met kinderen |
 | Patroon voor borduren of strijkkralen, vooraanzicht | Raster van het vooraanzicht in 13 kleuren | Makkelijk |
 | Zeep of gips uit een gietvorm, zeep met de geur van eau de cologne | 3D-geprinte mal, siliconen | Gemiddeld. Alleen met een vereenvoudigde vorm |
@@ -115,3 +114,4 @@ Andere ideeën:
 - Voorlezen en volledig scherm uitproberen op een echte telefoon. Op een iPhone werkt volledig scherm anders.
 - De voet van de site mooier maken. Olaf komt daar op terug.
 - De fabriek na 1897: aanvullen als het onderzoek van Olaf klaar is.
+- De site is nu ongeveer 800 MB groot. GitHub Pages staat 1 GB toe. Komen er nog veel grote bestanden bij, zet de printbestanden dan ergens anders neer, bijvoorbeeld bij een release.

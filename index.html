@@ -38,6 +38,7 @@
  <div class="tip" id="tip" role="tooltip" hidden><strong></strong><span></span></div>
  <div class="stok" id="stok" aria-hidden="true"><i></i></div>
  <button type="button" class="volknop" id="vol" aria-label="Volledig scherm" aria-keyshortcuts="X" title="Volledig scherm (toets X)" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="uitw" d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><path class="inw" d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6"/></svg></button>
+ <div class="printknop" id="printknop" role="group" aria-label="Zelf printen" hidden></div>
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  </div>
  <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
@@ -47,6 +48,7 @@
   <div class="bronbeeld" id="bronbeeld"></div>
   <div id="deeltekst"></div>
   <p class="bron" id="deelbron"></p>
+  <div class="printdeel" id="printdeel" hidden></div>
  </aside>
  </div>
  <div class="balk" id="balk" hidden>
@@ -341,6 +343,7 @@
  <div class="inl"><h2>Maak de fontein zelf</h2><p>Van papier, met een 3D-printer, van hout of van steentjes. Alle bestanden zijn gratis te downloaden.</p></div>
  <ul class="maken">
   <li><a href="maak.html#bouwplaat"><img loading="lazy" src="site/beelden/bouwplaat/gebouwd.webp" alt=""><strong>Bouwplaat</strong><span>Print hem op stevig papier, knip, vouw en plak.</span></a></li>
+  <li><a href="maak.html#lagen"><img loading="lazy" src="site/beelden/lagenmodel/geverfd.webp" width="1505" height="2029" alt=""><strong>In lagen van karton</strong><span>Snijd 106 lagen en stapel ze op elkaar, als een hoogtekaart.</span></a></li>
   <li><a href="maak.html#printen"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2375" alt=""><strong>3D-printen</strong><span>In kleur en in losse delen die in elkaar klikken, 44 centimeter hoog.</span></a></li>
   <li><a href="maak.html#hout"><img loading="lazy" src="site/beelden/lasersnijden/gebouwd-geverfd.webp" width="1500" height="1900" alt=""><strong>Van hout</strong><span>Snijd 116 delen met een laser of een freesmachine, steek ze in elkaar en schilder ze.</span></a></li>
   <li><a href="maak.html#steentjes"><img loading="lazy" src="site/beelden/steentjes/doos-voor.webp" width="1860" height="2130" alt=""><strong>Van Lego</strong><span>Een ontwerp in 2390 steentjes. De doos bestaat alleen op deze site.</span></a></li>
@@ -359,6 +362,7 @@ koppel(); uitAdres(); platen('.los a'); carrousel(document.querySelector('.carro
 <script type="module">
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
+import { printdeel } from './site/printdeel.js';
 import { bronregel, bronlinks, plekregel } from './site/herkomst.js';
 import { panelen } from './site/panelen.js';
 import { ZAALUITLEG } from './site/zaaluitleg.js';
@@ -399,6 +403,7 @@ const gekozen = d => {
   if (w) d = { ...d, titel: w.titel, plek: `${d.blad + 1} van ${WAND.length} aan de muur`, tekst: `<strong>${w.artikel && !w.knop ? 'Wat er staat' : w.galerij ? 'Wat je ziet' : 'Wat er staat'}</strong><br>${tekst(w.staat)}</p><p><strong>Onze duiding</strong><br>${tekst(w.duiding)}`, beelden: [], bron: '' };
   if (g) d = { ...d, titel: g.titel, plek: `${d.nr + 1} van ${d.van} ${{ figuur: 'figuren in de zaal', vlag: 'vlaggen', paleis: 'delen van het gebouw' }[g.soort]}`, tekst: `<p>${g.tekst}</p><p><strong>Wat is ingevuld</strong><br>${g.vul}</p>`, beelden: [], bron: '' };
   document.title = d ? `${d.titel}. ${NAAM}` : NAAM; meld();
+  printdeel(!d || w || (g && g.soort !== 'figuur') ? null : g ? d.ding : F.los, d?.titel, $('printdeel'), $('printknop'));
   if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
   $('deeltitel').textContent = d.titel; $('deelplek').textContent = d.plek; $('deelplek').hidden = !d.plek; $('deeltekst').innerHTML = w ? `${w.knop ? `<p><a class="pdfknop" href="${w.url}" target="_blank" rel="noopener">${w.knop}</a></p>` : ''}<p>${d.tekst}</p>` : d.tekst; $('deelbron').textContent = d.bron;
   if (w) { $('deeltekst').append(alstekst(naam(w))); let a = bronregel(w); if (w.knop || !a.childNodes.length) { a = document.createElement('a'); a.href = w.url || 'bronnen.html'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = w.knop || 'Naar de bronnen' } $('deelbron').append(a, document.createElement('br'), plekregel(w)) }

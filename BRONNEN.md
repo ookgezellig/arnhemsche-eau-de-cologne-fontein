@@ -257,7 +257,7 @@ bordjes zijn vrij ontworpen in de geest van 1876, met het lettertype Old Standar
 
 ## De figuren in het 3D-model
 
-De mensen in de zaal zijn bedacht. Er is geen foto of verslag dat laat zien wie er kwamen kijken. Hun kleding is wel op bronnen uit die tijd gebaseerd. Klik in 3D op een figuur: dan kun je
+De mensen in de zaal zijn bedacht. Er is geen foto of verslag dat laat zien wie er kwamen kijken. Hun kleding is wel op bronnen uit die tijd gebaseerd. De printbestanden van de figuren zijn iets dikker dan het beeld op de site, en enkele staan op een plaatje dat er is bijgemaakt. Klik in 3D op een figuur: dan kun je
 die ronddraaien en zie je het historische voorbeeld ernaast.
 
 | Figuur | Voorbeeld |

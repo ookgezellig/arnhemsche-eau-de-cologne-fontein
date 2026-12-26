@@ -691,7 +691,9 @@ export async function start(doek, opties = {}) {
   }
   function camerabeeld(vk) {
     const [o, d, wijd = 1] = camera(vk.q), v = vk.w / doek.height, basis = s.wijze === 'lopen' || vk.q.loop ? 1.05 : 2 * Math.atan(Math.min(.8, Math.tan(.31) * wijd));
-    const hoek = v < 1 ? 2 * Math.atan(Math.tan(basis / 2) / Math.max(v, .55)) : basis, PV = s.wijze === 'foto' ? fotobeeld() : s.wijze === 'rond' ? fotobeeld(rondstand()) : maal(lens(hoek, v, vk.pas ? .01 : .08, 60), kijk(o, d)); return [PV, o];
+    const hoek = v < 1 ? 2 * Math.atan(Math.tan(basis / 2) / Math.max(v, .55)) : basis, PV = s.wijze === 'foto' ? fotobeeld() : s.wijze === 'rond' ? fotobeeld(rondstand()) : maal(lens(hoek, v, vk.pas ? .01 : .08, 60), kijk(o, d));
+    if (vk.pas) { const k = 58 / doek.clientHeight, f = 1 - k; for (let i = 0; i < 16; i += 4) { PV[i] *= f; PV[i + 1] = PV[i + 1] * f + k * PV[i + 3] } } // onderaan blijft plek voor de printknoppen
+    return [PV, o];
   }
   function nuTekenen() {
     if (s.wijze === 'draaien') gl.clearColor(.93, .915, .88, 1); else gl.clearColor(.12, .09, .08, 1);
