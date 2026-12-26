@@ -13,10 +13,12 @@ export function schuif(naam, [x, y, z]) {
   if (is(/^koppel/)) { const l = Math.hypot(x, y) || 1; return [x / l * 45, y / l * 45, 28] }
   if (is(/^kern/)) return [0, 0, 45];
   if (is(/^hoekstijl/) && h) return [h[0] * 85, h[1] * 85, 32];
+  if (is(/^(kastje|kastfles)_/)) return [{ v1: -22, v2: 0, v3: 22 }[naam.match(/_(v\d)/)[1]], -28, 32]; // de kastjes: een eigen laag achter de voorwand
+  if (is(/^deur_/)) return [{ v1: -22, v2: 0, v3: 22 }[naam.match(/_(v\d)/)[1]], -140, 32]; // de deurtjes, voor de wand
   if (is(/^(wand|opschrift)/)) { const k = naam.match(/_([vral])\d$/)?.[1]; return { v: [x * .3, -85, 32], a: [x * .3, 85, 32], l: [-85, y * .3, 32], r: [85, y * .3, 32] }[k] || [0, 0, 32] }
-  if (is(/^(zuil|leeuw)_/)) { const k = is(/_v\d$/), o = is(/^leeuw/) ? 46 : 10; return k ? [x * .3, -140, o] : [-140, y * .3, o] }
-  if (is(/^stang_hoek/)) return [-130, -130, 88];
-  if (is(/^stang_v/)) return [0, -140, 88];
+  if (is(/^(zuil|leeuw)_/)) { const k = is(/_v\d$/), o = is(/^leeuw/) ? 46 : 10; return k ? [x * .3, -205, o] : [-140, y * .3, o] }
+  if (is(/^stang_hoek/)) return [-135, -200, 88];
+  if (is(/^stang_v/)) return [0, -205, 88];
   if (is(/^stang_l/)) return [-140, 0, 88];
   if (is(/^blad_[lr][va]_/)) return [naam[5] === 'l' ? -40 : 40, naam[6] === 'v' ? -40 : 40, 165];
   if (is(/^blad/) && h) return [h[0] * 40, h[1] * 40, 118];

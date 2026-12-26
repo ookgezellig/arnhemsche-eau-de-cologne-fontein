@@ -73,7 +73,7 @@
  },
  {
   "naam": "wandpaneel_arnhemsche",
-  "aantal": 2,
+  "aantal": 1,
   "kleuren": [
    "steenrood",
    "goud",
@@ -87,7 +87,7 @@
  },
  {
   "naam": "wandpaneel_eau-de-cologne",
-  "aantal": 2,
+  "aantal": 1,
   "kleuren": [
    "steenrood",
    "goud",
@@ -101,7 +101,7 @@
  },
  {
   "naam": "wandpaneel_fabriek",
-  "aantal": 2,
+  "aantal": 1,
   "kleuren": [
    "steenrood",
    "goud",
@@ -729,6 +729,208 @@
    6.4,
    6.6,
    8.6
+  ]
+ },
+ {
+  "naam": "voorwand_arnhemsche",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   71.4,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "voorwand_eau-de-cologne",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   86.9,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "voorwand_fabriek",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   71.4,
+   83.2,
+   12.0
+  ]
+ },
+ {
+  "naam": "deurtje_zij_links",
+  "aantal": 2,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   31.6,
+   52.0,
+   4.5
+  ]
+ },
+ {
+  "naam": "deurtje_zij_rechts",
+  "aantal": 2,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   30.9,
+   52.0,
+   4.3
+  ]
+ },
+ {
+  "naam": "kastje_zij",
+  "aantal": 2,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   60.0,
+   73.5,
+   24.9
+  ]
+ },
+ {
+  "naam": "flessenrij_ton",
+  "aantal": 2,
+  "kleuren": [
+   "creme",
+   "doorschijnend donkergroen"
+  ],
+  "maat_mm": [
+   57.0,
+   20.8,
+   14.2
+  ]
+ },
+ {
+  "naam": "flessenrij_vierkant",
+  "aantal": 1,
+  "kleuren": [
+   "creme",
+   "doorschijnend donkergroen"
+  ],
+  "maat_mm": [
+   57.0,
+   20.6,
+   13.4
+  ]
+ },
+ {
+  "naam": "deurtje_midden_links",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   39.3,
+   52.0,
+   4.5
+  ]
+ },
+ {
+  "naam": "deurtje_midden_rechts",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood",
+   "goud",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   38.7,
+   52.0,
+   4.3
+  ]
+ },
+ {
+  "naam": "kastje_midden",
+  "aantal": 1,
+  "kleuren": [
+   "steenrood"
+  ],
+  "maat_mm": [
+   75.5,
+   73.5,
+   24.9
+  ]
+ },
+ {
+  "naam": "flessenrij_rechthoek",
+  "aantal": 1,
+  "kleuren": [
+   "creme",
+   "doorschijnend lichtgroen",
+   "donkergroen"
+  ],
+  "maat_mm": [
+   72.5,
+   22.9,
+   16.4
+  ]
+ },
+ {
+  "naam": "flessenrij_kegel",
+  "aantal": 2,
+  "kleuren": [
+   "creme",
+   "doorschijnend lichtgroen"
+  ],
+  "maat_mm": [
+   72.5,
+   21.6,
+   14.4
+  ]
+ },
+ {
+  "naam": "flessenrij_slank-groen",
+  "aantal": 2,
+  "kleuren": [
+   "creme",
+   "donkergroen",
+   "steenrood"
+  ],
+  "maat_mm": [
+   57.0,
+   21.1,
+   15.7
+  ]
+ },
+ {
+  "naam": "flessenrij_slank-rood",
+  "aantal": 1,
+  "kleuren": [
+   "creme",
+   "steenrood"
+  ],
+  "maat_mm": [
+   57.0,
+   20.4,
+   13.5
   ]
  }
 ]

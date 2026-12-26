@@ -43,7 +43,7 @@ def doorsnede():
         if any(q in m['key'] for q in('_band','_groen','_sier')):m['m'][1][3]+=.06;m['m'][0][3]+=.06
         if m['key'] in('kern','schacht'):m['m'][2][3]+=.05
     V=Vel(2300,2130,'Doorsneden','Vet: maat van de print in cm. Dun: maat van de echte fontein in m, geschat (circa 12,8 keer zo groot). Gearceerd is gesneden materiaal; de printer vult dat met een raster.')
-    vs=[ortho_view(0,(-155,155,-4,448),k,clip=75.3),ortho_view(0,(-155,155,-4,200),k,clip=-75.3),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-60),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-200)]
+    vs=[ortho_view(0,(-155,155,-4,448),k,clip=75.3),ortho_view(0,(-155,155,-4,200),k,clip=-75.3),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-50),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-200)]
     R=run(M,vs);B=[lijn(r,v,cut=True,kleuren=kl) for r,v in zip(R,vs)]
     Z=lambda z:180+(448-z)*k;X=lambda x:180+(x+155)*k
     V.put(B[0],180,180)
@@ -52,7 +52,7 @@ def doorsnede():
     V.hor(X(-75),X(66),Z(0)+130,m2(141),Z(0)+110)
     x1=1200;V.put(B[1],x1,300);V.lab(x1+356,300+204*k+52,'B-B: over de twee voorste kommen','snede op 7,5 cm voor het midden van de print')
     yb=1500
-    for i,(b,t,s) in enumerate(zip(B[2:],('C-C: plattegrond op 6 cm hoogte van de print','D-D: plattegrond op 20 cm hoogte van de print'),('kern in het midden; opvangvat rechtsachter (reconstructie)','de vier ridders om de schacht'))):V.put(b,300+i*980,yb);V.lab(300+i*980+266,yb+533+12,t,s)
+    for i,(b,t,s) in enumerate(zip(B[2:],('C-C: plattegrond op 5 cm hoogte van de print','D-D: plattegrond op 20 cm hoogte van de print'),('kastjes voor (ingevuld), kern in het midden, opvangvat rechtsachter (reconstructie)','de vier ridders om de schacht'))):V.put(b,300+i*980,yb);V.lab(300+i*980+266,yb+533+12,t,s)
     V.im.save(UIT+'/02-doorsneden.png')
 def uiteen():
     """Alles uit elkaar, gezien van linksvoor: daar staan de acht zuiltjes en de drie stangen."""
@@ -64,6 +64,8 @@ def uiteen():
         m=re.match(r'(wand_[a-z]+|opschrift)_([vral])\d$',n);z=re.match(r'(zuil_rood|zuil_goud|leeuw|stang)_([vl])\d?$',n)
         if n.startswith('platform'):return (*[14*c for c in HK[n[-2:]]],-75)
         if n.startswith('koppel'):return 0,0,-35
+        if n.startswith(('kastje_','kastfles_')):return 0,-6,0   # de kastjes schuiven een klein stukje achter de voorwand uit
+        if n.startswith('deur_'):return 0,-82,0
         if m:return W[m[2]][0]*45,W[m[2]][1]*45,0
         if n=='stang_hoek':return -115,-150,75
         if z:return W[z[2]][0]*115,W[z[2]][1]*115,(60 if z[1]=='stang' else 0)
@@ -79,7 +81,7 @@ def uiteen():
     M=[m for m in scene(ZON,sh) if not m['key'].startswith('nopje')];k=1.75;v=ortho_view(-28,(-330,330,-190,1035),k,el=22)
     b=kleurbeeld(M,v,schaduw=False,bg=PAP);V=Vel(1700,2375,'Uit elkaar getrokken','Alle printstukken in volgorde van bouwen, van onder naar boven, gezien van linksvoor. De klikpennen (nopjes) zijn weggelaten.');V.put(b,60,150)
     P=lambda x,y,z:(np.array([x,y,z])@np.array(v['r']),(1035-np.array([x,y,z])@np.array(v['u']))*k+150)
-    L=[P(*p)[1:]+(t,) for p,t in(((66,75,957),'maagd met spons'),((77,106,886),'vuldop (reconstructie)'),((66,75,847),'deksel en plateau'),((66,75,774),'reservoir, hol'),((66,75,682),'drie wapens en drie dierenkoppen,\nwapenkern van binnen hol'),((66,40,629),'aanvoer naar de koppen\n(reconstructie)'),((66,75,594),'leeuwenschaal'),((66,75,492),'schacht en vier ridders'),((66,75,404),'ridderbasis'),((66,75,337),'trommel'),((75,-75,577),'drie kommen, zink van binnen,\nmet afvoergaatjes (reconstructie)'),((75,-75,492),'flessenringen op etag\u00e8res'),((137,-137,360),'drie afvoerbuizen (reconstructie)'),((110,-110,284),'vier flessenbladen'),((120,-120,228),'toonbank in vier delen'),((66,64,150),'opvangvat met kraan en drie schuine\nbuizen in de kast (reconstructie)'),((120,-165,60),'wanden: links en voor met panelen,\nrechts en achter vlak'),((122,-255,60),'acht leeuwenzuiltjes:\nvier voor, vier links'),((122,-258,170),'drie messing stangen'),((130,-150,-71),'voetplaat in vier delen'))]
+    L=[P(*p)[1:]+(t,) for p,t in(((66,75,957),'maagd met spons'),((77,106,886),'vuldop (reconstructie)'),((66,75,847),'deksel en plateau'),((66,75,774),'reservoir, hol'),((66,75,682),'drie wapens en drie dierenkoppen,\nwapenkern van binnen hol'),((66,40,629),'aanvoer naar de koppen\n(reconstructie)'),((66,75,594),'leeuwenschaal'),((66,75,492),'schacht en vier ridders'),((66,75,404),'ridderbasis'),((66,75,337),'trommel'),((75,-75,577),'drie kommen, zink van binnen,\nmet afvoergaatjes (reconstructie)'),((75,-75,492),'flessenringen op etag\u00e8res'),((137,-137,360),'drie afvoerbuizen (reconstructie)'),((110,-110,284),'vier flessenbladen'),((120,-120,228),'toonbank in vier delen'),((66,64,150),'opvangvat met kraan en drie schuine\nbuizen in de kast (reconstructie)'),((120,-165,60),'wanden: links en voor met panelen,\nrechts en achter vlak'),((60,-203,30),'zes deurtjes; erachter drie kastjes\nmet flesjes (ingevuld)'),((122,-255,60),'acht leeuwenzuiltjes:\nvier voor, vier links'),((122,-258,170),'drie messing stangen'),((130,-150,-71),'voetplaat in vier delen'))]
     L.sort();y0=0
     for c,t in L:
         y=max(c,y0+44);V.d.line((1185,c,1215,c,1250,y,1285,y),fill=DIM,width=2);r=t.split('\n')

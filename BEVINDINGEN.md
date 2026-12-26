@@ -28,6 +28,8 @@ gelden steeds gezien vanaf het standpunt van de fotograaf.
 | 15 | De koppen aan het reservoir zijn leeuwen, en geen spuiters | Leeuwen: groot. Geen spuiters: redelijk |
 | 16 | Amsterdam 1875-1876, Philadelphia 1876, Arnhem februari 1878, Parijs 1878, Arnhem 1879 | Groot |
 | 17 | Boven het gordijn op foto 3 zitten sierlijsten en een gewelf met rozetten | Aanwezig: groot. Maten: geschat |
+| 20 | Het voetstuk had kasten voor de voorraad, misschien achter de zes panelen aan de voorkant | Kasten: zeker. Dat juist die panelen deurtjes waren: mogelijk |
+| 21 | Achtentwintig extra krantenberichten nuanceren het verhaal van Parijs, de wapens en de oprichting | Per punt verschillend |
 
 **Wie zag wat?** Olaf Janssen vond foto 3, de stereofoto en de plattegrond. Hij merkte op dat:
 
@@ -637,11 +639,45 @@ niet compleet, dan is die overgeslagen. Van de twee artikelen in het Arnhems His
 [voorleesteksten](scripts/website/voorleesteksten).
 
 **De gele markering.** Wanneer elk woord klinkt, komt uit het stemmodel zelf. Waar het op de scan staat, is gevonden met tekstherkenning en daarna naast de voorgelezen tekst
-gelegd. Van de bijna 3.500 woorden zijn er ruim 3.370 zo herkend. De rest is ingevuld op de open plek tussen twee buurwoorden, en negen woorden kregen geen plek. Bij de twee
+gelegd. Van de 6.086 woorden zijn er 5.754 zo herkend. De rest is ingevuld op de open plek tussen twee buurwoorden, en 60 woorden kregen geen plek. Dat zijn vooral jaartallen. Bij de twee
 lange artikelen loopt de markering niet over de scan, maar over de tekst onder de eerste afbeelding.
 
 **Het plafond** buiten het beeld van foto 3 is ingevuld: cassettes met rozetten, een glaskap en een halfrond venster. De glaskap volgt foto's van de grote zaal van het Paleis voor Volksvlijt, zoals
 [RP-F-F01712-B](https://commons.wikimedia.org/w/index.php?search=RP-F-F01712-B) in het Rijksmuseum. Of de fontein in die zaal stond, is niet zeker.
+
+## 20. Kastjes met deurtjes in het voetstuk
+
+De Arnhemsche Courant van 9 november 1875 schrijft dat een deel van het voetstuk het water opvangt, "terwijl de kasten daaromhenen tot
+bergplaatsen strekken". De Java-bode van 21 december 1875 neemt dat bijna letterlijk over. Er waren dus kasten in het voetstuk. **Zeker.**
+
+Op foto 1 en op het ontwerp zitten aan de voorkant zes panelen, twee aan twee tussen de vier zuiltjes met leeuwen. **Zeker.** Die indeling past
+bij dubbele deurtjes. **Mogelijk.** Scharnieren, knoppen of een slot zijn niet te zien, maar de panelen zijn op de foto erg donker.
+
+**Ingevuld** zijn: dat juist deze panelen open konden, de draairichting, de diepte van circa 30 cm, de twee planken en welke flesjes er stonden.
+Links, midden en rechts staan dezelfde soorten als erboven. Dat koos Olaf. Het opvangvat staat rechtsachter en zit de kastjes niet in de weg.
+
+## 21. Wat de extra krantenberichten toevoegen
+
+Voor de website zijn 28 berichten extra uitgeknipt, 8 over de fontein en 20 over de fabriek. Ze staan met link in de
+[tabel](bronnen/kranten/README.md) en op de krantenpagina van de website. Dit valt op naast de twee artikelen:
+
+- **De wapens.** [Het vaderland van 1 januari 1876](https://resolver.kb.nl/resolve?urn=MMKB23:001400001:mpeg21:a00012) noemt Nederland, *Arnhem* en Keulen. De berichten van eind
+  december 1875 noemen Nederland, Keulen en Amerika. Een vergissing van de verslaggever is mogelijk. Het model volgt de meerderheid.
+- **Verguld.** Hetzelfde bericht noemt het beeld bovenop "een verguld vrouwenbeeld".
+- **Drie of vier dragers.** Het Utrechtsch provinciaal en stedelijk dagblad van 13 juni 1878 telt in Parijs drie beelden. In december 1875 waren het er vier.
+  Zie ook [bevinding 9](#9-drie-of-vier-ridders).
+- **Parijs was niet alleen kritiek.** Het vaderland van 13 juni 1878 zag de hele dag dames naar de fontein komen. Andere kranten klagen over de kleuren:
+  "schelle gele en roode kleuren", "al de kleuren van den regenboog". Achter de fontein hing vlaggendoek, en ernaast stond een kleine fontein.
+- **Eén en dezelfde fontein.** Gerard Keller schrijft in het Soerabaijasch handelsblad van 21 augustus 1879 dat de fontein in Arnhem dezelfde is als in
+  Philadelphia en Parijs.
+- **De prent.** De grote advertentie met de lijntekening stond al op 14 oktober 1876 in de Arnhemsche Courant.
+- **De oprichting.** De vergunning uit december 1873 noemt alleen Van den Bergh. De akte met Verwaaijen is van 15 maart 1875 en werkt terug tot
+  1 oktober 1873.
+- **De prijs in Parijs.** Een advertentie uit 1879 claimt de hoogste bekroning. Het was een eervolle vermelding.
+- **Brand.** Op 28 januari 1898 brandde een eau-de-colognefabriek in de Menthenstraat uit. Waarschijnlijk was dat de zaak van de weduwe Rutgers, maar
+  dat is niet bewezen.
+- **Na 1879** is er geen bericht over de fontein gevonden. De fabriek deed in 1881 mee in Leeuwarden en in 1883 in Amsterdam, maar volgens Olaf wijst
+  niets erop dat de fontein daar stond.
 
 ## Hoe dit tot stand kwam
 

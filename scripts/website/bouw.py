@@ -148,7 +148,7 @@ def kranten():
 def knipsel(m):
     naam, _, bij = m[1].partition('|'); b = next((b for b in KRANT if b['naam'] == naam), None)
     if not b: print('knipsel ontbreekt:', naam); return ''
-    return f'<figure class="knipsel"><a href="{b["src"]}" data-krant="{naam}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt="Krantenbericht: {html.escape(b["titel"])}"><span>Lees het hele bericht</span></a><figcaption>{bij or html.escape(b["tekst"], quote=False)} <cite>{html.escape(b["titel"], quote=False)}</cite></figcaption></figure>'
+    return f'<figure class="knipsel{" laag" if b["maat"][0] > 1.35 * b["maat"][1] else ""}"><a href="{b["src"]}" data-krant="{naam}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt="Krantenbericht: {html.escape(b["titel"])}"><span>Lees het hele bericht</span></a><figcaption>{bij or html.escape(b["tekst"], quote=False)} <cite>{html.escape(b["titel"], quote=False)}</cite></figcaption></figure>'
 
 def krantbladen(_):
     return '\n'.join(f'<li><a class="blad" href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt="Krantenbericht: {html.escape(b["titel"])}"></a><div><h3>{html.escape(b["titel"], quote=False)}</h3><p>{html.escape(b["tekst"], quote=False)}</p><p><a class="knop" href="{b["src"]}" data-krant="{b["naam"]}">Lees of beluister het bericht</a></p><p class="herkomst"><a href="{b["url"]}">{html.escape(b["bij"], quote=False)}</a></p></div></li>' for b in KRANT)
@@ -157,7 +157,7 @@ def krantmuur(_):
     uit, jaar = [], None
     for b in KRANT:
         if b['dag'][0] != jaar: uit.append(('</ul></section>' if jaar else '') + f'<section class="jaar"><h2 id="j{b["dag"][0]}">{b["dag"][0]}</h2><ul>'); jaar = b['dag'][0]
-        uit.append(f'<li data-soort="{b["soort"]}"><a href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt=""><strong>{html.escape(b["titel"], quote=False)}</strong><span>{html.escape(b["tekst"], quote=False)}</span></a></li>')
+        uit.append(f'<li data-soort="{b["soort"]}"{' class="laag"' if b["maat"][0] > 1.35 * b["maat"][1] else ""}><a href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt=""><strong>{html.escape(b["titel"], quote=False)}</strong><span>{html.escape(b["tekst"], quote=False)}</span></a></li>')
     return ''.join(uit) + '</ul></section>'
 
 KRANT = []

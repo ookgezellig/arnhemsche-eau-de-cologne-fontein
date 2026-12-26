@@ -285,14 +285,14 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 /* Het verhaal */
 .stuk{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:1.5rem 4rem;padding:3rem 0;border-top:1px solid rgb(42 26 22/.18)}
 .stuk h3{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:.5em}.stuk>div:first-child p:last-child{margin-bottom:0}
-.stuk>div:last-child{display:flex;gap:1.4rem;align-items:flex-start}.stuk figure{flex:1 1 0;min-width:0}
+.stuk>div:last-child{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:flex-start}.stuk figure{flex:1 1 40%;min-width:0}.stuk figure:nth-child(3):not(.laag) a{max-height:14rem}
 .stuk figcaption{font-size:1.05rem;line-height:1.35}cite{display:block;font-style:normal;font-size:.95rem;opacity:.75;margin-top:.15em}
 .stuk .los a{display:inline-block;max-width:100%;text-decoration:none;box-shadow:0 0 0 1px rgb(42 26 22/.25)}.stuk .los img{display:block;width:auto;max-width:100%;max-height:27rem}
 .los a span{display:block;background:var(--gordijn);color:#fff;font-weight:700;font-size:1.05rem;line-height:1.1;padding:.7rem .9rem}.los a:hover span{text-decoration:underline}
 .knipsel a{position:relative;display:block;overflow:hidden;max-height:23rem;text-decoration:none;box-shadow:0 0 0 1px rgb(42 26 22/.25)}
 .knipsel img{width:100%}.knipsel a span{position:absolute;inset:auto 0 0;padding:3.5rem .9rem .8rem;font-weight:700;font-size:1.05rem;line-height:1.1;color:#fff;background:linear-gradient(transparent,rgb(42 18 15/.88) 62%)}
 .knipsel a:hover span{text-decoration:underline}
-.knipsel:has(img[src*=advertentie]) a{max-height:none}.knipsel:has(img[src*=advertentie]) a span{position:static;display:block;background:var(--gordijn);padding:.7rem .9rem}
+.knipsel.laag a{max-height:none}.knipsel.laag a span{position:static;display:block;background:var(--gordijn);padding:.7rem .9rem}
 
 .artikelen,.maken,.krantmuur ul{list-style:none;margin:0;padding:0;display:grid;gap:2.4rem 2rem}.artikelen,.maken{grid-template-columns:repeat(3,minmax(0,1fr))}
 .artikelen img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;box-shadow:0 0 0 1px rgb(42 26 22/.2)}.artikelen h3{margin:1rem 0 .3em}.artikelen p{margin-bottom:.8em}.artikelen .herkomst{border-color:rgb(42 26 22/.2);margin:0}
@@ -301,7 +301,7 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 /* De krantenpagina */
 .krantenpagina{padding:2.5rem 0 5rem}.jaar{padding:1.2rem 0 2.6rem}.jaar h2{margin-bottom:1.2rem}
 .krantmuur ul{grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr))}
-.krantmuur a{display:block;text-decoration:none;line-height:1.35}.krantmuur img{width:100%;height:14rem;object-fit:cover;object-position:top;box-shadow:0 0 0 1px rgb(42 26 22/.25);margin-bottom:.7rem}.krantmuur img[src*=advertentie]{object-fit:contain;background:#e9e4d8}
+.krantmuur a{display:block;text-decoration:none;line-height:1.35}.krantmuur img{width:100%;height:14rem;object-fit:cover;object-position:top;box-shadow:0 0 0 1px rgb(42 26 22/.25);margin-bottom:.7rem}.krantmuur .laag img{object-fit:contain;background:#e9e4d8}
 .krantmuur strong{display:block;margin-bottom:.2em}.krantmuur span{font-size:1.1rem}.krantmuur a:hover strong{text-decoration:underline}
 
 /* De lezer: een bericht over de pagina heen */

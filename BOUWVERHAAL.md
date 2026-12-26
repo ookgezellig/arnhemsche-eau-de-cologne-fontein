@@ -88,6 +88,11 @@ Elke maat staat er twee keer: vet hoe groot het is op de print, dun hoe groot he
 Van elk printstuk is er een werkblad met drie aanzichten, een doorsnede en maten:
 [beelden/bouwtekeningen/delen](beelden/bouwtekeningen/delen).
 
+Olaf las in de krant dat de kasten in het voetstuk als bergplaats dienden. Daarom kunnen de zes panelen aan de voorkant nu open: drie keer
+twee deurtjes, met daarachter een ondiep kastje met twee planken en drie rijen flesjes achter elkaar. De zuiltjes met leeuwen staan er vlak
+voor. Daarom gaan niet alle deurtjes even ver open: van 67 tot 90 graden. In het printmodel draaien ze op stukjes paperclip. Wat hiervan
+uit bronnen komt, staat in [bevinding 20](BEVINDINGEN.md#20-kastjes-met-deurtjes-in-het-voetstuk).
+
 ## 7. Zelf aanpassen
 
 | Stap | Opdracht |

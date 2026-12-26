@@ -34,7 +34,7 @@ De ware maten zijn schattingen. Zie [bevinding 6](BEVINDINGEN.md#6-de-ware-groot
 
 | Map | Wat |
 |---|---|
-| [3d-modellen/printen/3mf](3d-modellen/printen/3mf) | 57 printstukken met kleuren, in printstand. De naam eindigt op het aantal keer printen |
+| [3d-modellen/printen/3mf](3d-modellen/printen/3mf) | 72 printstukken met kleuren, in printstand. De naam eindigt op het aantal keer printen |
 | [3d-modellen/printen/stl](3d-modellen/printen/stl) | Dezelfde vormen per kleurdeel, voor wie zelf wil indelen |
 | [beelden/bouwtekeningen](beelden/bouwtekeningen) | Aanzichten, doorsneden, uit elkaar getrokken beeld en een werkblad per printstuk |
 

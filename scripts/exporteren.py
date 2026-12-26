@@ -29,6 +29,11 @@ def groepen(P):
         n,f=p['name'],p['key']
         m=re.match(r'(wand_\w+?|opschrift)_([vral])(\d)$',n);z=re.match(r'(zuil_rood|zuil_goud|leeuw)_([vral]\d)$',n)
         v=re.match(r'wand_vlak_([ra])(\d)$',n)
+        vk=re.search(r'_v(\d)',n);zij=lambda:'midden' if vk[1]=='2' else 'zij'   # de voorwand met deurtjes, zie scripts/kastjes.py
+        if f.startswith('kastwand') or (n.startswith('opschrift_v') and any(q['key'].startswith('kastwand') for q in P)):G.setdefault('voorwand_'+{'1':'arnhemsche','2':'eau-de-cologne','3':'fabriek'}[vk[1]],collections.OrderedDict()).setdefault('',[]).append(p);continue
+        if n.startswith('deur_'):G.setdefault('deurtje_'+zij()+'_'+{'l':'links','r':'rechts'}[n[-1]],collections.OrderedDict()).setdefault(vk[1],[]).append(p);continue
+        if n.startswith('kastje_'):G.setdefault('kastje_'+zij(),collections.OrderedDict()).setdefault(vk[1],[]).append(p);continue
+        if n.startswith('kastfles_'):G.setdefault(f.rsplit('_',1)[0].replace('_','-').replace('flessenrij-','flessenrij_'),collections.OrderedDict()).setdefault(n[-4:],[]).append(p);continue
         if v:g=('wandpaneel_vlak_'+{'1':'links','2':'midden','3':'rechts'}[v[2]],v[1])
         elif m:g=('wandpaneel_'+{'1':'arnhemsche','2':'eau-de-cologne','3':'fabriek'}[m[3]],m[2])
         elif z:g=({'v1':'zuiltje_hoek_voor','l4':'zuiltje_hoek_links'}.get(z[2],'zuiltje'),z[2])

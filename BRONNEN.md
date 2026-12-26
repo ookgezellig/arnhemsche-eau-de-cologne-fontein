@@ -69,6 +69,8 @@ de foto te leggen en kunnen enkele tientallen beeldpunten afwijken. Op de websit
 | Flessen op de toonbank | 820–2860, 2610–3130 | geen |
 | Leeuwen, zuiltjes en reling | 740–2970, 2690–3700 | ontwerp 0–110, 1776–2176 |
 | Kast, panelen en letters | 840–2870, 2790–3660 | ontwerp 157–581, 1823–2153 |
+| Deurtjes aan de voorkant | 1080–2900, 2880–3620 | ontwerp 157–581, 1823–2153: zes panelen in drie paren, zonder zichtbaar beslag |
+| Kastjes met planken achter de deurtjes | niet te zien | Arnhemsche Courant 9 november 1875 en Java-bode 21 december 1875: kasten als bergplaats; indeling en flesjes ingevuld |
 | Vrouw | geen | ontwerp 44–220, 1650–2156 |
 | Vuldop, buizen, opvangvat, kraan | geen | **geen beeld.** Redenering uit de krant van 9 november 1875, zie [bevinding 14](BEVINDINGEN.md#14-hoe-het-water-liep) |
 | Platform, kern, klikverbindingen | geen | geen: alleen nodig voor de print |
@@ -87,7 +89,7 @@ De beschrijvingen komen uit [deel 1 van het artikel](https://commons.wikimedia.o
 | Drie geëmailleerde kommen met twee verdiepingen flesjes eronder | Ja |
 | Levend groen en bloemen | Nee, plaats en soort zijn niet bekend |
 | Een balustrade gedragen door "oud-Hollandsche leeuwen" | Ja, aan de voorkant en de linkerkant. Op de foto loopt de balustrade niet rondom |
-| Een voetstuk met kasten voor de voorraad | Ja |
+| Een voetstuk met kasten voor de voorraad | Ja, aan de voorkant: drie keer twee deurtjes met planken erachter. Dat juist die panelen open konden, is ingevuld |
 
 ## Hoe zeker is elk onderdeel?
 

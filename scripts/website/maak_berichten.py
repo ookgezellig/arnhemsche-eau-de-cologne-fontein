@@ -7,6 +7,7 @@ from PIL import Image
 W = Path(__file__).resolve().parents[2]; BRON, UIT = W / 'bronnen/kranten', W / 'site/beelden/kranten'
 KB = 'https://resolver.kb.nl/resolve?urn='
 NVDD, AC, ZH, RN = 'Het nieuws van den dag: kleine courant', 'Arnhemsche Courant', "Dagblad van Zuidholland en 's Gravenhage", 'Rotterdamsch Nieuwsblad'
+MEER = json.loads((W / 'scripts/kranten/meer_berichten.json').read_text('utf-8'))
 B = [ # bestand, krant, datum, pagina, link, noot in deel 1, samenvatting
  ('1875-11-09-arnhemsche-courant', AC, '9 november 1875', 1, KB + 'MMKB08:000086642:mpeg21:p001', '36 en 38', 'De uitvoerigste beschrijving: zes meter hoog, drie spuiters tussen het groen, geëmailleerde kommen en een voorraad van 300 liter. De zinkfabriek van Van der Made maakte hem.'),
  ('1875-11-10-dagblad-van-zuidholland', ZH, '10 november 1875', 1, KB + 'MMKB19:000884114:mpeg21:p00001', None, 'Deze krant noemt het materiaal: een fontein ‘van zink’, met kommen die schitteren van goud en email.'),
@@ -81,6 +82,15 @@ def main():
         L.append({'src': src, 'wand': wand, 'maat': im.size, 'titel': f'{krant}, {datum}', 'kaart': [datum, krant.split(':')[0]], 'tekst': tekst, 'staat': staat, 'duiding': duiding, 'plek': plek, 'url': url, 'bij': f'p. {p}, ' + ('Collectie Zeeland' if 'hdl.handle.net' in url else 'Delpher')})
     (W / 'site/berichten.js').write_text('// Gemaakt door scripts/website/maak_berichten.py\nexport const BERICHTEN = ' + json.dumps(L, ensure_ascii=False, indent=1) + ';\n', 'utf-8')
     print(len(L), 'berichten,', sum(p.stat().st_size for p in UIT.glob('*-muur.jpg')) // 1024, 'kB op de muur,', sum(p.stat().st_size for p in UIT.glob('*.jpg')) // 1024, 'kB samen')
+def meer():
+    """Berichten die alleen op de krantenpagina en in het verhaal staan, niet aan de muur van de 3D-zaal."""
+    L = []
+    for b in MEER:
+        im = Image.open(BRON / (b['bestand'] + '.jpg')).convert('RGB'); src = f"site/beelden/kranten/{b['bestand']}.jpg"
+        if im.width > 1400: im = im.resize((1400, round(im.height * 1400 / im.width)), 3)
+        im.save(W / src, quality=82, optimize=True, progressive=True)
+        L.append({'src': src, 'maat': im.size, 'soort': b['soort'], 'titel': f"{b['krant']}, {b['datum']}", 'kaart': [b['datum'], b['krant']], 'kort': b['kort'], 'tekst': b['samenvatting'], 'staat': b['staat'], 'duiding': b['duiding'], 'plek': b['plek'][0].lower() + b['plek'][1:].rstrip('.'), 'url': b['url'], 'bij': f"p. {b['pagina']}, Delpher"})
+    (W / 'site/meer-berichten.js').write_text('// Gemaakt door scripts/website/maak_berichten.py uit scripts/kranten/meer_berichten.json\nexport const MEER = ' + json.dumps(L, ensure_ascii=False, indent=1) + ';\n', 'utf-8'); print(len(L), 'berichten erbij')
 def tabel():
     """De controletabel: per bericht of het gelukt is, met link naar de krantenpagina en de uitsnede."""
     r = []
@@ -89,7 +99,16 @@ def tabel():
         r.append(f'| {noot or "nieuw"} | [{krant}, {datum}, p. {p}]({url}) | Ja | {uit} | {plek[0].upper() + plek[1:]} | {tekst} |')
     KRANT = [('38', 'De Tijd, 24 december 1958, p. 16', KB + 'ddd:011234393:mpeg21:p016', 'Noemt de maagd met de spons en de plateaus met flacons.'), ('38', 'Nieuwsblad van het Noorden, 21 januari 1972, p. 31', KB + 'ddd:011016266:mpeg21:p031', 'Bijschrift bij de ontwerptekening, met het reservoir op vier ridders en de maagd.')]
     for noot, t, url, tekst in KRANT: r.append(f'| {noot} | [{t}]({url}) | Gevonden, niet opgenomen | geen | | {tekst} |')
-    (BRON / 'README.md').write_text(KOP + '\n'.join(r) + STAART, 'utf-8')
+    (BRON / 'README.md').write_text(KOP + '\n'.join(r) + '''
+
+## Meer berichten, over de fontein en over de fabriek
+
+Deze berichten staan op de krantenpagina en in het verhaal, maar hangen niet in de 3D-zaal. De noten horen bij het artikel dat erbij staat.
+`Geen` betekent: er is geen noot bekend waarin dit bericht wordt genoemd.
+
+| Noot | Krant | Over | Uitsnede | Plek op de pagina | Wat erin staat |
+|---|---|---|---|---|---|
+''' + '\n'.join(f"| {b['noot'] or 'Geen'} | [{b['krant']}, {b['datum']}, p. {b['pagina']}]({b['url']}) | {b['soort']} | [{b['bestand']}.jpg]({b['bestand']}.jpg) | {b['plek']} | {b['samenvatting']} |" for b in MEER) + STAART, 'utf-8')
 KOP = """# Krantenberichten over de fontein
 
 De originele berichten bij de noten 34 tot en met 39, 52 en 63 uit deel 1 van het artikel in het
@@ -114,4 +133,4 @@ STAART = """
   Arnhemsche Courant van 26 juli, het Venloosch weekblad en De Grondwet. Die zijn niet uitgeknipt.
 - Uitknippen: `python scripts/kranten/knip_berichten.py`. Website en deze tabel: `python scripts/website/maak_berichten.py`.
 """
-if __name__ == '__main__': main(); tabel()
+if __name__ == '__main__': main(); meer(); tabel()

@@ -7,6 +7,8 @@ const ZIJDE = { v: 'aan de voorkant', l: 'aan de linkerkant', r: 'aan de rechter
 
 export function deel(naam) {
   const m = r => naam.match(r); let k;
+  if (k = m(/^deur_.*_(v\d)_[lr]$/)) return 'deur_' + k[1];
+  if (k = m(/^(?:kastje|kastfles)_.*?_(v\d)/)) return 'kastje_' + k[1];
   if (k = m(/^(?:wand|opschrift)_(?:.*_)?([vlra]\d)$/)) return 'wand_' + k[1];
   if (k = m(/^zuil_(?:.*_)?([vl]\d)$/)) return 'zuil_' + k[1];
   if (k = m(/^blad_(vl|vr|al|ar)$/)) return 'blad_' + k[1];
@@ -25,6 +27,7 @@ export function deel(naam) {
 
 const rechts = 'De rechterkant en de achterkant staan op geen enkele foto. Hoe ze eruitzagen is een aanname.';
 const kleur = 'De vorm volgt de foto. De kleur komt van de tekening van Cuypers of is gekozen.';
+const kastje = 'Volgens de krant dienden de kasten in het voetstuk als bergplaats. Wat erin stond, hoe diep ze waren en hoeveel planken erin zaten, staat nergens. Dat is ingevuld.';
 const TEKST = [
   [/^wapen_nl/, 'Het wapen van Nederland', 'Een gouden leeuw op blauw, met een koninklijke kroon. Op het lint eronder staat de spreuk <i>Je maintiendrai</i>: ik zal handhaven.', 'Dit schild is op de foto goed te zien. De kleuren zijn die van het echte rijkswapen.'],
   [/^wapen_vs/, 'Het wapen van de Verenigde Staten', 'Het wapen van het gastland. De wereldtentoonstelling van 1876 in Philadelphia vierde dat de Verenigde Staten honderd jaar onafhankelijk waren.', 'Dat dit wapen erop zat, staat in krantenberichten van toen. De plek op de fontein en de vorm zijn ingevuld.'],
@@ -52,7 +55,12 @@ const TEKST = [
   [/^leeuw_/, 'Leeuwtje', 'Zulke leeuwtjes droegen de stang rond de toonbank. De krant noemde ze ‘oud-Hollandsche leeuwen’.', 'Er stonden er vier aan de voorkant en vier aan de linkerkant. Zo is het op de foto te zien.'],
   [/^zuil_/, 'Gedraaid zuiltje', 'Op elk zuiltje zit een leeuwtje dat de stang rond de toonbank draagt.', kleur],
   [/^stang/, 'De stang', 'Een stang langs de voorkant en de linkerkant, gedragen door de leeuwtjes. Hij hield bezoekers op een kleine afstand van de flessen.', 'De stang is op de foto te zien. Waarvoor hij diende, is een vermoeden.'],
-  [/^wand_[vl]/, 'Paneel van het voetstuk', 'De zijkant van het grote voetstuk, met de naam van de fabriek erboven: Arnhemsche Eau de Cologne Fabriek. Binnenin was ruimte voor een voorraad flessen.', kleur + ' Of de panelen open konden, is niet zeker.'],
+  [/^deur_/, 'Deurtjes in het voetstuk', 'Achter deze twee panelen zit een ondiep kastje met flesjes. Klik op de deurtjes om ze open of dicht te doen.', 'De krant schreef in 1875 dat de kasten in het voetstuk als bergplaats dienden. Op de foto staan de panelen twee aan twee, maar scharnieren, knopjes of een slot zijn niet te zien. Dat juist deze panelen open konden, is dus ingevuld.'],
+  [/^kastje_v1/, 'Het linkerkastje', 'Een ondiep kastje met twee planken. Hier staan dezelfde flesjes als links op de etagère: onderin tonvormige, bovenin vierkante met een grote kap.', kastje],
+  [/^kastje_v2/, 'Het middelste kastje', 'Een ondiep kastje met twee planken. Hier staan dezelfde flesjes als midden voor op de toonbank: rechthoekige onderin en kegelvormige daarboven.', kastje],
+  [/^kastje_v3/, 'Het rechterkastje', 'Een ondiep kastje met twee planken. Hier staan dezelfde flesjes als rechts op de etagère: slanke, lichte flesjes met groene en rode etiketten.', kastje],
+  [/^wand_v/, 'Voorwand van het voetstuk', 'De voorkant van het grote voetstuk, met de naam van de fabriek erboven: Arnhemsche Eau de Cologne Fabriek. Tussen de zuiltjes zitten drie keer twee deurtjes.', kleur + ' Dat de panelen open konden, is ingevuld.'],
+  [/^wand_l/, 'Paneel van het voetstuk', 'De linkerkant van het grote voetstuk, met de naam van de fabriek erboven: Arnhemsche Eau de Cologne Fabriek.', kleur + ' Of de panelen hier ook open konden, is niet bekend. In dit model zitten ze vast.'],
   [/^wand_/, 'Vlakke wand van het voetstuk', 'De achterste twee kanten van het voetstuk zijn in dit model vlak gelaten.', rechts],
   [/^hoekstijl/, 'Hoek van het voetstuk', 'Een stijl die twee wanden met elkaar verbindt.', kleur],
   [/^toevoer/, 'De toevoer naar de spuitmonden', 'Door deze buisjes loopt het reukwater van het reservoir naar de drie spuitende dierenkoppen. Een pomp is niet nodig, want het reservoir staat hoger.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
@@ -60,7 +68,7 @@ const TEKST = [
   [/^afvoer/, 'De afvoer van de opvangkom', 'Uit elke opvangkom loopt het gebruikte reukwater door een buis naar beneden. Vanaf daar loopt het schuin naar het vat in het voetstuk.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
   [/^opvangvat/, 'Het opvangvat', 'In dit zinken vat in het voetstuk komt al het gebruikte reukwater samen. Met een emmer kon het weer naar boven.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
   [/^aftapkraan/, 'Het kraantje', 'Met dit kraantje kon het vat worden leeggetapt, om het reservoir bovenin opnieuw te vullen.', 'Dat er zoiets in de fontein zat, is waarschijnlijk: volgens de krant werd het gebruikte reukwater in het voetstuk opgevangen. Hoe het eruitzag, staat in geen enkele bron. Dit is een reconstructie.'],
-  [/^kern/, 'De binnenkant van het voetstuk', 'In het echte voetstuk werd het gebruikte reukwater opgevangen en stond een voorraad flessen.', 'Hoe het er vanbinnen uitzag, is niet bekend. Dit blok geeft het model stevigheid.'],
+  [/^kern/, 'De binnenkant van het voetstuk', 'In het echte voetstuk werd het gebruikte reukwater opgevangen en was er bergruimte in kasten.', 'Hoe het er vanbinnen uitzag, is niet bekend. Dit blok geeft het model stevigheid.'],
   [/^platform/, 'De voetplaat', 'De plaat waar alles op staat. In het echt was die ongeveer 3,5 meter breed, in dit model 27 centimeter.', 'De breedte is gemeten op een plattegrond van de tentoonstelling.'],
   [/^koppel/, 'Verbindingsstukjes', 'Hiermee worden de vier delen van de voetplaat aan elkaar geklikt.', 'Deze stukjes horen bij het printmodel en zaten niet in de echte fontein.'],
   [/^nop/, 'Klikverbindingen', 'Met deze nopjes moeten de onderdelen in elkaar passen.', 'Ze horen bij het printmodel en zaten niet in de echte fontein.'],
@@ -76,6 +84,9 @@ const EXTRA = [
   [/^wapenkern/, ['foto-wapen_nl', 'Op de foto zit dit deel achter de wapens', FOTO]],
   [/^blad_ar/, ['foto-blad_vr', 'Niet zichtbaar op de foto. De flessen rechtsvoor waren het voorbeeld', FOTO]],
   [/^wapen_vs/, ['wapen-vs', 'Voorbeeld: hedendaags wapen van de Verenigde Staten']],
+  [/^kastje_v1/, ['foto-ring_b_onder_vl', 'De flesjes linksvoor op de foto waren het voorbeeld', FOTO]],
+  [/^kastje_v2/, ['foto-blad_vl', 'De flesjes op de toonbank waren het voorbeeld', FOTO]],
+  [/^kastje_v3/, ['foto-ring_a_onder_vr', 'De flesjes rechtsvoor op de foto waren het voorbeeld', FOTO]],
   [/^ring|^etage/, ['ontwerp-etage', 'Ontwerp van Cuypers', ONTWERP]],
   [/^blad/, ['ontwerp-flessen', 'Ontwerp van Cuypers', ONTWERP]],
   [/^kom/, ['ontwerp-kom', 'Ontwerp van Cuypers', ONTWERP]],
@@ -87,7 +98,7 @@ const EXTRA = [
   [/^schaal/, ['ontwerp-schaal', 'Ontwerp van Cuypers', ONTWERP]],
   [/^(leeuw_|stang)/, ['ontwerp-leeuw', 'Ontwerp van Cuypers', ONTWERP]],
   [/^zuil_/, ['ontwerp-zuil', 'Ontwerp van Cuypers', ONTWERP]],
-  [/^wand_[vl]/, ['ontwerp-paneel', 'Ontwerp van Cuypers', ONTWERP]],
+  [/^(wand_[vl]|deur_)/, ['ontwerp-paneel', 'Ontwerp van Cuypers', ONTWERP]],
   [/^(wand_[ra]|hoekstijl_ar|platform|trommel)/, ['plan-fontein', 'De fontein op de plattegrond uit 1876', PLAN]],
   [/^dame/, ['ontwerp-dame', 'Ontwerp van Cuypers', ONTWERP]],
 ];
@@ -102,7 +113,8 @@ const HERKOMST = {
 function beelden(groep) {
   const uit = [], soort = groep.replace(/_(?:[a-z]{2}|[vlra]?\d)$/, ''), pad = n => `site/beelden/delen/${n}.jpg`;
   if (FOTO_DEEL.includes(groep)) uit.push({ src: pad('foto-' + groep), bij: 'Dit onderdeel op de foto uit 1875 of 1876', naar: 'site/beelden/' + FOTO });
-  else if (!/^(wand|hoekstijl_ar|platform|wapen|kern|blad_ar|koppel|nop|dame|toevoer|vuldop|afvoer|opvangvat|aftapkraan)/.test(groep)) { const g = FOTO_DEEL.find(f => f.startsWith(soort + '_')); if (g) uit.push({ src: pad('foto-' + g), bij: 'Niet zichtbaar op de foto. Dit is een soortgelijk onderdeel', naar: 'site/beelden/' + FOTO }) }
+  else if (/^deur_v/.test(groep)) uit.push({ src: pad('foto-wand_' + groep.slice(5)), bij: 'Deze twee panelen op de foto uit 1875 of 1876', naar: 'site/beelden/' + FOTO });
+  else if (!/^(wand|kastje|hoekstijl_ar|platform|wapen|kern|blad_ar|koppel|nop|dame|toevoer|vuldop|afvoer|opvangvat|aftapkraan)/.test(groep)) { const g = FOTO_DEEL.find(f => f.startsWith(soort + '_')); if (g) uit.push({ src: pad('foto-' + g), bij: 'Niet zichtbaar op de foto. Dit is een soortgelijk onderdeel', naar: 'site/beelden/' + FOTO }) }
   for (const [n, bij, naar] of (EXTRA.find(e => e[0].test(groep)) || []).slice(1)) uit.push({ src: pad(n), bij, naar: naar && 'site/beelden/' + naar });
   // voor de vergroting: de hele bron, waar die uit komt en waar de uitsnede zit
   return uit.map(b => ({ ...b, groot: b.naar || b.src, scherp: SCHERP.includes(b.naar) ? b.naar.replace('bronnen/', 'bronnen/groot/') : undefined, herkomst: HERKOMST[b.naar?.replace('site/beelden/', '')] || 'Moderne tekening, gebruikt als voorbeeld voor de vorm en de kleuren.', vak: PLEK_IN_BRON[b.src.match(/([^/]+)\.jpg$/)[1]] }));
@@ -110,6 +122,6 @@ function beelden(groep) {
 
 export function uitleg(groep) {
   const [, titel, tekst, bron] = TEKST.find(t => t[0].test(groep)) || [0, 'Onderdeel', 'Een onderdeel van de fontein.', ''];
-  const p = groep.match(/_(vl|vr|al|ar)$/), w = groep.match(/^wand_([vlra])\d$/);
+  const p = groep.match(/_(vl|vr|al|ar)$/), w = groep.match(/^(?:wand|deur|kastje)_([vlra])\d$/);
   return { groep, titel, tekst: tekst.replace(/\u00ad/g, ''), bron, opFoto: FOTO_DEEL.includes(groep), beelden: beelden(groep), plek: p ? PLEK[p[1]] : w ? ZIJDE[w[1]] : '' };
 }

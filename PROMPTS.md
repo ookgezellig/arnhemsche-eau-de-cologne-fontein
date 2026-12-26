@@ -3505,3 +3505,98 @@ Dat zet ik er nu in.
 **Claude** (02:30)
 
 Firefox en het grote scherm zijn nu foutloos. Ik controleer de telefoonbreedte nog één keer en zet het online.
+
+
+### Prompt 146 (02:30)
+
+> *[afbeelding]*
+>
+> Kijk, ik zie hier het krantenartikel, dat wordt in een soort viewer getoond. Hè? Ik lees het hele bericht. Maar die plaat die ernaast staat van die fontein, dat is gewoon een los ding. Dat wordt niet in een viewer getoond. Dat is een beetje raar. Ze willen het ook in de viewer kunnen tonen. Dus dat het ook dat beeld ook goed bekeken kan worden.
+
+
+### Prompt 147 (02:31)
+
+> *[afbeelding]*
+>
+> deze pop, dat moet natuurlijk de Arnhemsche eau de cologne fontein zijn. En ik wil ook een soort logootje hebben voor deze website, dus maak een soort icoontje van die eau de cologne fontein. En als ik daar dan op klik, die wil ik dan links van de tekst, de Arnhemsche eau de cologne fontein hebben in de kop. Dus als ik daar dan op klik, dat ik terug naar de homepage ga, zeg maar. Dus ja, die kop kan wat beter. Ja, en de footer vind ik ook wat. De opmaak van de footer vind ik ook wat kaal of zo. Daar kom ik later op terug.
+
+
+**Claude** (02:32)
+
+Alleen de oude naam in de kop en het ontbrekende logo nog. Ik teken het icoontje naar de vorm van de fontein: maagd, reservoir, twee kommen met stralen en het voetstuk.
+
+
+**Claude** (02:33)
+
+Het icoontje is meteen herkenbaar. Ik maak de arm van de maagd nog wat fijner, zorg dat het menu nergens afbreekt, en zet het dan online.
+
+
+**Claude** (02:35)
+
+De nieuwe indeling staat [live op de site](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). De bouwplaat, de extra krantenberichten en de kastdeurtjes zijn nog niet klaar. Daar werk ik nu aan verder.
+
+**De homepage**
+- Bovenaan staat de fontein in 3D. Daaronder volgt het verhaal in negen korte hoofdstukken, geschreven naar jouw twee artikelen, met de originele krantenberichten ernaast.
+- Daarna komen de schuif, het bronmateriaal, je artikelen en "Maak de fontein zelf". De schuif heet nu "Van oude foto naar 3D".
+- Bij het verhaal en bij je artikelen staat dat je onderzoek naar de jaren na 1897 nog loopt en nog niet gepubliceerd is.
+- De foto's en tekeningen naast het verhaal openen nu ook in een viewer, waarin je kunt inzoomen en bladeren.
+
+**De andere pagina's**
+- **Kranten:** alle 17 berichten op volgorde, om te lezen of te beluisteren.
+- **Details:** elk onderdeel met foto, ontwerp en vaak ook het model, de zes soorten flessen en alle maten.
+- **Zelf maken:** 3D-printen en Lego.
+- **Achtergrond:** het bouwverhaal, de bevindingen en de bronnen hebben nu elk een eigen taak. De twee tabellen van de homepage zijn naar de bronnenpagina verhuisd.
+- **Het gesprek:** ons hele gesprek als chat, met jou rechts en mij links.
+
+**Kop en voet**
+- De kop blijft in beeld en heeft nu de volledige naam, met een logo van de fontein. Een klik daarop brengt je naar de homepage.
+- De voet staat onderaan elke pagina, met links naar de belangrijkste pagina's. De opmaak laat ik zo tot jij erop terugkomt.
+
+**Voorlezen en maten**
+- De stem leest ongeveer een kwart sneller. De snelheid gaat van 0,75 tot 1,5 keer.
+- Je kunt vooruit en terug springen, en een gele markering loopt mee met de tekst.
+- Bij de maten staat nu steeds "print" of "echt". De 15 cm tussen de kommen op de print is 1,92 m in het echt. De 27 cm is het hele voetstuk, in het echt 3,46 m.
+
+Ik heb de site getest in Chrome, ook op telefoonbreedte, en de belangrijkste pagina's in Firefox. Op een echte telefoon heb ik niet getest, en de stem heb ik niet zelf kunnen beluisteren.
+
+De uitleg over het Paleis voor Volksvlijt komt niet uit jouw artikelen, maar van [Wikipedia](https://en.wikipedia.org/wiki/Paleis_voor_Volksvlijt) en het [Rijksmuseum](https://www.rijksmuseum.nl/nl/collectie/node/Paleis-voor-Volksvlijt--f4a30841ee41e5b222030b5cc1f6dee8). Lees dat stukje dus even na.
+
+
+**Claude** (02:36)
+
+De extra krantenberichten zijn binnen: 28 stuks. Ik zet ze nu in de krantenpagina en het verhaal.
+
+
+**Claude** (02:37)
+
+Prachtige vondsten, vooral de grote advertentie van 14 oktober 1876 met een prent van de werkende fontein. Een krant uit Parijs blijkt bovendien wél positief. Dat verwerk ik in het verhaal.
+
+
+**Claude** (02:37)
+
+De kastdeurtjes zijn ook klaar. Ik zet de knop erin, werk de documenten bij en bekijk het resultaat zelf.
+
+
+**Claude** (02:39)
+
+De kastjes zien er goed uit. Alleen het logo laadt hier niet. Dat controleer ik meteen, ook op de live site.
+
+
+**Claude** (02:39)
+
+Het logo werkt live gewoon. Alleen mijn eigen testserver kende dit bestandstype niet, en dat herstel ik. Intussen loopt de tekstherkenning voor de gele markering.
+
+
+**Claude** (02:41)
+
+Dit is precies wat ik zocht: het verhaal met de echte berichten ernaast. Lage advertenties worden nog lelijk afgesneden, dat los ik op.
+
+
+### Prompt 148 (02:41)
+
+> krantenartikelen die je nu gevonden hebt, zijn die allemaal op basis van de bronnen in de 2 artikelen die ik geschreven heb? Heb je er dan zelf helemaal uit Delft voor geknipt?
+
+
+**Claude** (02:42)
+
+Ziet er goed uit. Ik zet ook op de krantenpagina welke berichten uit jouw artikelen komen en welke er nieuw bij zijn, en leg alles vast.
