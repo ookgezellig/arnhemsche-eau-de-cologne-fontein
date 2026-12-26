@@ -154,6 +154,29 @@ iemand zacht een willekeurig artikel voorlezen.
 Later kwamen er een knop voor het bovenaanzicht en een uitgang bij. In de zaal zat nog geen deur. De witte flessen leken op moderne melkflessen; ze zien er nu uit als
 steengoed, en ook de verf en het metaal zijn minder glad. Waarom, staat in [bevinding 2](BEVINDINGEN.md#2-zes-soorten-flessen).
 
+### De zaal overgedaan
+
+De eerste zaal was voor een groot deel verzonnen. Alleen een strook boven het gordijn staat op foto 3, en de rest was erbij bedacht: een zwaar stenen plafond met sterren, dichte muren en een deur met Uitgang erop.
+Olaf vond dat terecht veel te massief. Het Paleis voor Volksvlijt was juist gietijzer en glas. Hij stuurde beelden met rode cirkels om de hoge doorgangen en de vlaggen.
+
+Daarna zijn de beschrijvingen van 124 beelden op Wikimedia Commons doorgenomen, en de kranten nog eens gelezen. Drie foto's uit 1864 laten de grote zaal scherp genoeg zien om de zuilen, de galerij, de bogen en het
+dak na te bouwen. Een tekening van een zijzaal leverde iets onverwachts op. Daar zit een boog in met een rij ronde vlakken, en die lijkt sterk op de boog boven het gordijn op foto 3. De foto is dus waarschijnlijk in een zijzaal
+van het paleis gemaakt. Zeker is dat niet.
+
+![Het glazen dak, de zuilen en de vlaggen van de grote zaal, Wegner en Mottu, 1864](bronnen/paleis/wegner-mottu-osim-2263.jpg)
+
+*De grote zaal in 1864, gefotografeerd door Wegner en Mottu. Publiek domein, via Wikimedia Commons.*
+
+Er waren twee problemen. De zijzaal van foto 3 had pleisterwerk, terwijl Olaf de zuilen en het glas van de grote zaal wilde. Ze staan nu samen in één zaal, en dat is een keuze. Boven het gordijn is in de fotostand
+nog steeds precies te zien wat op de foto staat. Het tweede probleem was de ruimte: de zuilen stonden voor de krantenberichten. Ze zijn verschoven naar de plekken ertussen, en dat is voor elke zuil en elk bericht nagemeten.
+
+[Bevinding 17](BEVINDINGEN.md#17-de-zaal-achter-de-fontein) zet per onderdeel de bron naast wat er is ingevuld.
+
+### Zoeken
+
+Met 60 berichten, twee artikelen en negen pagina's werd het lastig iets terug te vinden. De zoekpagina doorzoekt alle tekst en verdeelt de resultaten over twee tabbladen: kranten en publicaties, en de site zelf. De index wordt
+gemaakt als de site wordt gebouwd. Zoeken gebeurt in je eigen browser, dus wat je intikt gaat nergens heen.
+
 Lang draaide de website alleen om het 3D-model. Olaf miste het belangrijkste: waarom is die fontein gemaakt? Wie de site opent, weet niets van een parfumfabriek
 in Arnhem of van het Paleis voor Volksvlijt. De voorpagina vertelt daarom nu eerst het verhaal, geschreven naar zijn twee artikelen en met de oude krantenberichten
 ernaast. De kranten, de onderdelen met hun maten en het zelf maken kregen elk een eigen pagina. Alles over de reconstructie zelf staat op de achtergrond, en is via

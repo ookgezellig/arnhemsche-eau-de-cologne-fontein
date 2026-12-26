@@ -7,6 +7,9 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Website**
 
+- De zaal is opnieuw gemaakt naar foto's van het Paleis voor Volksvlijt: gietijzeren zuilen, een galerij, een glazen dak, vlaggen en een open doorgang. Het stenen plafond en de deur zijn weg. Op verzoek van Olaf hangen er ook vlaggen met de wapens van Arnhem, Gelderland en Amsterdam.
+- Nieuw: [zoeken](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/zoeken.html) in alle pagina's, alle krantenberichten en de twee artikelen.
+- Het bronmateriaal op de voorpagina heeft paginanummers en een schuif. De foto's en tekeningen staan in een nieuwe volgorde.
 - Bij Plek van de fotograaf ligt de oude foto over het 3D-model, met een schuif. Helemaal links kun je het model draaien. Dat kan ook bij de schuif lager op de pagina.
 - De voet heeft het logo, de datum van de laatste update en een uitleg over de rechten.
 - De voorpagina vertelt nu het verhaal van de fontein. Kranten, details en zelf maken hebben een eigen pagina.

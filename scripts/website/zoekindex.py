@@ -1,0 +1,55 @@
+"""Maakt site/zoekindex.json: de tekst van alle pagina's, alle krantenberichten en de twee artikelen. Wordt aangeroepen door bouw.py.
+
+Elk stuk: g = 'bron' (kranten en publicaties) of 'site', k = waar het staat, t = titel, u = adres, x = tekst.
+De tekst van de krantenberichten is die van de voorleesstem: dezelfde woorden, in de spelling van nu.
+"""
+import html, json, pathlib, re, unicodedata
+import fitz
+W = pathlib.Path(__file__).resolve().parents[2]; TEKST = W / 'scripts/website/voorleesteksten'
+NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'maak.html': 'Zelf maken', 'kranten.html': 'Kranten', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'gesprek.html': 'Het gesprek'}
+
+def schoon(t):
+    return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'</?(?:a|b|i|em|strong|span|time|code|cite)\b[^>]*>', '', t))))).strip()
+
+def pagina(f):
+    """Knipt een pagina op de tussenkoppen; elk stuk verwijst naar de kop, of anders naar het onderdeel waar het in staat."""
+    t = f.read_text('utf-8'); i = re.search(r'<main\b|<section\b', t).start(); t = re.sub(r'<(script|style|svg)\b.*?</\1>|<!--.*?-->|<nav\b.*?</nav>', '', t[i:t.index('<footer class="sitevoet"')], flags=re.S)
+    t = re.sub(r'<ul class="rij" id="krantbladen".*?</ul>|<div class="krantmuur">.*?</ul></section></div>', '', t, flags=re.S) # de berichten zelf staan al bij de bronnen
+    uit, anker, titel, stuk = [], '', NAAM[f.name], []
+    def klaar():
+        x = schoon(' '.join(stuk))
+        if len(x) > 20: uit.append(dict(g='site', k=NAAM[f.name], t=titel, u=f.name + ('#' + anker if anker else ''), x=x))
+    for d in re.split(r'(<h[1-4]\b.*?</h[1-4]>|<(?:section|article|div)\b[^>]*>)', t, flags=re.S):
+        if m := re.match(r'<h[1-4]\b([^>]*)>(.*)</h', d, re.S):
+            if f.name == 'gesprek.html' and (q := re.match(r'(Olaf|Claude|Keuzes van Olaf)\b', schoon(m[2]))): klaar(); stuk = []; titel = f'{q[1]}, {dag[0]}' if dag[0] else q[1]; continue
+            klaar(); stuk = []; titel = schoon(m[2]); a = re.search(r'\bid="([^"]+)"', m[1]); anker = a[1] if a else anker; dag[0] = titel if f.name == 'gesprek.html' else ''
+        elif re.match(r'<(section|article|div)', d):
+            if a := re.search(r'\bid="([^"]+)"', d): klaar(); stuk = []; anker = a[1]
+        else: stuk.append(d)
+    klaar(); return uit
+dag = ['']
+
+def kranten(lijst):
+    """Titel, tekst en samenvatting van elk bericht. lijst komt uit bouw.py."""
+    T = {}
+    for f in TEKST.glob('*.txt'):
+        for n, x in re.findall(r'^## (\S+)\n(.*?)(?=^## |\Z)', f.read_text('utf-8'), re.S | re.M): T[n] = schoon(x)
+    uit = []
+    for b in lijst:
+        x = T.get(b['naam']); 
+        if not x: print('geen volledige tekst voor de zoekfunctie:', b['naam'])
+        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst'])))
+    return uit
+
+def artikelen(delen):
+    uit = []
+    for nr, (f, url) in enumerate(zip(sorted((W / 'bronnen').glob('AHT*.pdf')), delen), 1):
+        for i, p in enumerate(fitz.open(f), 1):
+            x = schoon(re.sub(r'(\w)[-\u00ad]\s*\n\s*(?=[a-zà-ÿ])', r'\1', p.get_text()))
+            if len(x) > 80: uit.append(dict(g='bron', k='Artikel van Olaf Janssen', t=f'De Arnhemsche Eau de Colognefabriek, deel {nr}, blad {i} van de pdf', u=url.replace('/wiki/File:', '/wiki/Special:FilePath/') + f'#page={i}', x=x))
+    return uit
+
+def maak(lijst, delen):
+    r = kranten(lijst) + artikelen(delen) + [s for n in NAAM for s in pagina(W / n)]
+    (W / 'site/zoekindex.json').write_text(json.dumps(r, ensure_ascii=False, separators=(',', ':')), encoding='utf-8', newline='\n')
+    print('zoekindex.json', len(r), 'stukken,', sum(s['g'] == 'bron' for s in r), 'uit kranten en publicaties')

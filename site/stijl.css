@@ -385,3 +385,11 @@ body:has(.chat){background:#e9e6dc}
 .bladen-bouwplaat p{margin:.2rem 0 0}
 .bladen-bouwplaat p a{display:inline-block;margin-right:.9rem;padding:.3rem 0;text-decoration:underline}
 .twee+h3{margin-top:2rem}
+/* zoeken */
+.sitekop .zoekknop a{min-width:44px;justify-content:center}
+.zoeken{padding-top:2rem;padding-bottom:3.5rem}.zoeken form label{display:block;font-weight:700;margin-bottom:.4rem}.zoeken form div{display:flex;gap:.5rem;max-width:46rem;margin-bottom:1.6rem}
+.zoeken input{flex:1;min-width:0;height:52px;padding:0 .9rem;border:2px solid var(--inkt);background:#fff;color:var(--inkt);font:400 1.2rem/1 "Alegreya Sans",sans-serif;border-radius:0}.zoeken .wissel{margin-bottom:1rem}
+.treffers{list-style:none;padding:0;margin:0 0 1.5rem;max-width:52rem}.treffers a{display:block;padding:1rem 0;border-top:1px solid rgb(42 26 22/.2);color:inherit;text-decoration:none}.treffers small,.treffers strong,.treffers span{display:block}
+.treffers small{font-size:1rem}.treffers strong{font:600 1.45rem/1.2 Grenze,serif;margin:.1rem 0 .25rem}.treffers a:hover strong{text-decoration:underline}.treffers mark{background:#f0d28c;color:inherit;padding:0 .08em}.treffers span{overflow-wrap:anywhere}.zoekhulp{max-width:46rem;font-size:1.05rem}
+.meer[hidden]{display:none}
+@media (max-width:360px){.sitekop li a{padding:0 .05rem;font-size:.85rem}.sitekop .zoekknop a{min-width:28px}.sitekop .zoekknop svg{width:18px}}

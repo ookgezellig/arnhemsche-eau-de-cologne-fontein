@@ -3988,3 +3988,201 @@ Draaien werkt nu op beide formaten. Nu wachten op de laatste bouwstap van de fre
 **Claude** (10:41)
 
 Alles klopt; alleen een beetje ruimte boven de freesplaten. Dan zet ik het online.
+
+
+**Claude** (10:43)
+
+De bestanden staan op GitHub, maar de site is nog niet ververst. Ik kijk waar dat op wacht.
+
+
+**Claude** (10:43)
+
+Alles wat je vroeg staat nu [online](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/). Ik heb het getest op een groot scherm en op telefoonformaat, maar niet op een echte telefoon.
+
+- **Freesmachine:** er zijn nu vier platen als SVG en DXF, met een [handleiding](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/frezen/arnhemsche-eau-de-cologne-fontein-frezen.pdf). In de binnenhoeken zitten kleine ronde hapjes, omdat een ronde frees daar niet helemaal in komt. In de berekening passen alle delen. Er is nog niets echt gefreesd, dus begin met de pasproef op plaat 1.
+- **Plek van de fotograaf:** de oude foto ligt nu half over de fontein. Schuif je helemaal naar links, dan kun je het 3D-model draaien. Dat werkt ook bij de schuif lager op de pagina.
+- **Lego-doos:** hij is dikker en heeft een los deksel op een rode bak. Met de knop "Doos open" schuift het deksel eraf en zie je zakjes en een bouwboekje. Die inhoud heb ik verzonnen. Je kunt de doos nog steeds draaien, en de voorkant is hetzelfde.
+- **Volgorde:** bouwplaat, 3D-printen, hout, Lego. Dat geldt ook onderaan de homepage, waar de houten versie nu bij staat.
+- **Footer:** daar staan nu het logo, je naam met een duidelijke spatie, de datum van de laatste update en een korte uitleg over de rechten. De link gaat naar een tabel per soort materiaal.
+- **Gesprekspagina:** je zes nieuwe beelden staan erbij.
+
+**Voor jou om aan te vullen:** in [BRONNEN-UITZOEKEN.md](BRONNEN-UITZOEKEN.md) staan alle bronnen waar nog iets ontbreekt, met een lege kolom voor de link. Bovenaan staan de Cuba-foto's en de ontwerptekening van Cuypers. Zet daar ook de naam van de instelling bij, want die staat nog nergens in het project.
+
+Van drie beelden weten we nog niet of je ze mag gebruiken: de foto uit 1879 van het Gelders Archief en de moderne tekeningen van de wapens van Keulen en de Verenigde Staten. Die staan ook in de lijst.
+
+
+### Prompt 166 (10:49)
+
+> ![Schermafbeelding van de oude zaal op de website, met de deur met Uitgang erboven rood omcirkeld](site/beelden/gesprek/3f37c92e.webp)
+>
+> ![Oude foto van een tentoonstelling in het Paleis voor Volksvlijt, met zuilen en een galerij. Een hoge boogvormige opening is rood omcirkeld](site/beelden/gesprek/9b372300.webp)
+>
+> ![Tekening van Willem Hekking van een zijzaal van het Paleis voor Volksvlijt. De hoge doorgang rechts is rood omcirkeld](site/beelden/gesprek/9309aa43.webp)
+>
+> ![Foto van de grote zaal van het Paleis voor Volksvlijt met een glazen tongewelf. De vlaggen langs het dak zijn rood omcirkeld](site/beelden/gesprek/551cd315.webp)
+>
+> ![Foto van slanke gietijzeren zuilen en galerijen in het Paleis voor Volksvlijt](site/beelden/gesprek/bc318059.webp)
+>
+> ![Uitsnede van een foto van het glazen dak in het Paleis voor Volksvlijt, met de rij vlaggen rood omcirkeld](site/beelden/gesprek/0a19a138.webp)
+>
+> https://commons.wikimedia.org/wiki/File:Amsterdam,_interieur_Paleis_voor_Volksvlijt_met_planten,_RP-F-F14305.jpg + https://commons.wikimedia.org/wiki/File:Emrik_en_Binger_(1830-1916),_Afb_010097004467.jpg + https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior + https://commons.wikimedia.org/wiki/File:Gezicht_op_het_interieur_van_het_Paleis_voor_Volksvlijt_in_Amsterdam,_RP-F-F11674.jpg + https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior#/media/File:Wegner_en_Mottu,_Afb_B00000029360.jpg + https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior#/media/File:Willem_Hekking,_Afb_KOG-AA-2-24-507.jpg  + https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior#/media/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg + https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior#/media/File:Wegner_en_Mottu,_Afb_OSIM00001002264_(cropped).jpg + https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior#/media/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg + https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior#/media/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg Hallo, wat ik hier gedaan heb, ik wil iets meer die zaal waarin die fontein staat, ik wil er iets meer, het lijkt nu een hele afgesloten zaal zeg maar, dus ik wil wat meer onderzoek doen naar hoe die zaal er echt had kunnen uitzien. Dus ik heb wat foto's van het interieur van het Paleis van Volksvlijt ingeplakt en ik heb ook een categorie op Wikimedia Commons waar interieurfoto's beschikbaar zijn. En ten eerste, die deur die je gemaakt hebt, het is onwaarschijnlijk dat het zo'n soort deur was. Want als ik op foto's of tekeningen van dat paleis kijk, zijn dat allemaal open deuren, zeg maar, hoog. En al dan niet met een soort boog aan de bovenkant. Ten tweede is het wel aardig om in de zaal ook wat, zeg maar, bovenaan de muren, zeg maar, wat vlaggen neer te hangen. Doe maar de vlag van Nederland uit die tijd en misschien de Amsterdamse vlag. Er werd veel vlagvertoon gedaan in 1876. Ja, en ik denk ook dat die zaal wat meer zuilen had of zo. Net als je op een van die foto's ziet. Van die gietijzeren zuilen. Dus ja, onderzoek zelf in die Commons categorie een soort reconstructie. Het komt natuurlijk wel handig uit dat we in het huidige model allemaal muren hebben waar we die krantenartikelen op geplakt hebben. Dus hou dat maar even zo. En je ziet ook op die foto's trouwens dat de bovenkant, zeg maar, de dak van het paleis, dat komt wel aardig in de richting, hè, met van dat glas en van dat gietijzeren werk en zo. Dus dat zit wel aardig goed, maar misschien kan je daar toch nog eens een keer naar kijken wat je op basis van de foto's die je in die Commons categorie vindt, zelf kunt zien. Maar het gaat dus vooral om die vlaggen, die deur, zeg maar. En misschien was die zaal wat meer, met veel meer gietijzeren kolommen dan we nu doen. Hou wel voldoende ruimte over om al die krantenartikelen en zo. Dat vind ik wel een leuk idee, om die aan de muur te houden. Maar misschien kan je zelf ook nog aanvullend onderzoek doen naar het interieur van het Paleis van Volksvlijt. Om die zaalweergave wat historisch correcter te maken. Leg dit ook allemaal vast in de bronnen en de keuzes. En in het bouwverhaal. Dus dat we echt onderzoek hebben gedaan naar het interieur van het Paleis van Volksvlijt. En dat we dan ook zoveel mogelijk de zaal volgens de waarheid, de werkelijkheid uit die tijd hebben proberen vorm te geven in het 3D-model.
+
+
+**Claude** (10:49)
+
+Goed idee, dit zoek ik eerst goed uit. Ik haal alle beelden uit de Commons-categorie op en bekijk hoe de zaal nu in elkaar zit.
+
+
+### Prompt 167 (10:52)
+
+> ![Schermafbeelding van de oude zaal op de website, met een stenen plafond vol sterren](site/beelden/gesprek/e6c7457a.webp)
+>
+> Ja, als ik nu het dak van het paleis, zoals het nu in het 3D-model zie, vergelijk met de foto's van het daadwerkelijke interieur van het Paleis van Volksvlijt, dan is het huidige model veel te massief. Dat is veel te steenachtig, er zit veel te veel steen in. Het was veel meer gietijzer, veel ranker, veel gotischer, zeg maar. Meer gietijzer, meer smeedijzer, ranke pilaren, veel glas. En in het huidige model is het heel veel, bijvoorbeeld die vierkantjes met die sterren erin. Dit is te massief, zeg maar, voor die tijd. Dus dat moet je wel aanpassen, ja. Dus pas die zaal aan. Meer naar de werkelijkheid.
+
+
+**Claude** (10:52)
+
+Ik heb de code van de zaal doorgenomen en leg nu de foto's uit de Commons-categorie naast elkaar.
+
+
+**Claude** (10:55)
+
+Goede bronnen. De grote zaal was 112 bij 31 meter, met zijzalen ernaast. Commons vraagt om tien minuten rust, dus ik stop dat ophalen en lees intussen de andere pagina's.
+
+
+**Claude** (10:55)
+
+Nu de belangrijkste ontbrekende beelden, rustig een voor een: de zijzalen, de galerij en de grote hal.
+
+
+**Claude** (10:58)
+
+Ik heb genoeg foto's om te bouwen. Nu lees ik eerst de code van de zaal.
+
+
+### Prompt 168 (10:59)
+
+> ![Schermafbeelding van Het bronmateriaal op de voorpagina, met de pijlen en 1 van 60 rood omcirkeld](site/beelden/gesprek/fe1ad1d2.webp)
+>
+> Hier bij die berichten, die krantenberichten navigator, zeg maar. Er staat nu een knopje van 1 van 60 en als je op dat knopje doet ga je naar 2 en dan weer 3. Dat is oké, maar het is wel onhandig als je in één keer naar bericht 50 wil of zo. Dan moet je 50 keer op dat knopje duwen. Dus zou je een soort slider kunnen maken. Zeg maar knopje van pagina 1, 2, 3 en dan 4 en dan stippeltje, stippeltje. En dan 30 en dan 31 en dan stippeltje, stippeltje en dan 58, 59, 60. Dus een soort paginering. Of een slider waarmee je ook in één keer, als je aan die slider trekt naar veel verder gelegen bronnen, de 40, 50, kan gaan. Het is nu wat onhandig. Voorts zou ik die 2 knoppen omdraaien. Je hebt dus foto's en tekeningen en krantenberichten. Dat staat nu links op de pagina. En de paginering met de 2 pijltjes staat rechts. Ik zou dat misschien omdraaien. Want ja, misschien ook niet. Misschien wel, ja. Draai maar om. Dat is misschien wat handiger. Ja, en ik zie ook dat hij nu onthoudt waar je gebleven bent. Dus als ik bij foto's en tekeningen op pagina 3 van 8 sta. En ik ga vervolgens naar de krantenberichten. Daar ben ik op pagina 13 van 60. En ik ga weer terug naar foto's en tekeningen, dat hij dan nog steeds op 3 voor 8 staat. Is het zo? Ja, volgens mij is het zo dat de krantenartikelen chronologisch geordend zijn. Wat betreft de volgorde van de foto's en de tekeningen. Ik zou eerst die foto van de fontein, de scherpste bron, zeg maar, die nemen. Dan de presentatietekening van Kuipers op 2, die staat nu op positie 5. Want dat zijn de 2 belangrijkste bronnen. Dan zou ik nemen de lijntekening, die nu op positie 4 staat. De maagd en de kast op de tekening, die zou je na de hele presentatietekening van Kuipers. En de foto van de wereldtentoonstelling, dat stereogram. En de plattegrond van het Nederlands paviljoen op de wereldtentoonstelling. Waarbij 120 de fontein is. Die zou ik achteraan in de carousel zetten. En dan helemaal achteraan de fontein in Arnhem in 1879. Dus ik denk dat dan de opbouw, de volgorde van deze bronnen het meest logisch is. Dus werk daar ook aan.
+
+
+**Claude** (10:59)
+
+Eerst de bladerknoppen, daarna bouw ik verder aan de zaal.
+
+
+**Claude** (11:00)
+
+Het bladeren werkt: van 1 naar 50 in één beweging, en elke rij onthoudt de plek. Dat zet ik alvast online. Daarna de zaal.
+
+
+### Prompt 169 (11:03)
+
+> Hey, die figuren in de ruimte die je hebt gemaakt. Dus die vrouw met die kinderwagen en die kinderen en die mannen met hoge hoeden. Ik zie dat je dat gebaseerd hebt op echt bestaande bronnen. Dat noem je in je bronnenverhaal. Ik zal er even heen gaan. Bronnen en keuzes. Even kijken hoor. Ik ben dat ergens tegengekomen. Je had het over de gracieuze en waar je die kinderwagen ook gevonden had. Misschien bij details of zo. Waar stond dat ook alweer? Even kijken hoor. Kijk, stond dat bij bevindingen misschien? Ja, ik heb dat ergens gezien. Je had het over je verantwoordde je over waar je de kleren van die figuren vandaan had gehaald. Kan je dat even terugzoeken voor mij?
+
+
+**Claude** (11:04)
+
+Dit lijkt al veel meer op het Paleis. Ik werk een paar dingen bij: in de fotostand steekt een randje zuil uit, en linksboven moet het pleisterwerk van de foto blijven staan.
+
+
+### Prompt 170 (11:04)
+
+> Ja, ik bedenk me net ook, misschien is een zoekfunctie wel handig om wel toe te voegen, zodat we ook in de tekst van de site kunnen zoeken. Bijvoorbeeld, ik zocht net naar de gracieuse en kon dat niet vinden. Dus het zou handig zijn om ook even een zoekfunctie in te bouwen, waar we dus alle pagina's in de site ook kunnen doorzoeken. Neem daarbij ook de tekst van alle krantenartikelen mee in de zoekindex. Dus ik wil ook in die krantenartikelen kunnen zoeken. En misschien moet je dan in de zoekresultaten 2 tabbladen maken van in krantenartikelen. Of in artikelen, in publicaties. Hè. Dat kan ook die 2 PDF-bestanden die ik zelf geschreven heb. En het andere tabblad of zo in de site. Of in deze site. Of in deze app. Zoiets. Maar een zoekfunctie zou wel handig zijn.
+
+
+**Claude** (11:05)
+
+De zaal staat er goed bij en de fotostand klopt weer met de oude foto. De zoekfunctie zet ik als stap op de lijst. Eerst controleer ik of elk bericht vrij hangt en of het beeld soepel blijft.
+
+
+**Claude** (11:06)
+
+Twee berichten hangen precies achter een zuil. Ik schuif de zuilen naar de tussenruimtes en laat daarna automatisch nameten of er echt geen zuil voor een lijst staat.
+
+
+**Claude** (11:07)
+
+Geen zuil staat meer voor een bericht, en rondlopen werkt. Nu vergelijk ik de snelheid met de oude zaal.
+
+
+**Claude** (11:08)
+
+Even snel als de oude zaal. Er zijn intussen nieuwe foto's binnen; die bekijk ik nog, want ze kunnen uitmaken in welke zaal de fontein stond.
+
+
+**Claude** (11:08)
+
+Nu de zoekfunctie: de index maak ik bij het bouwen van de site, zodat hij altijd meeloopt met de teksten.
+
+
+**Claude** (11:10)
+
+De nieuwe foto's helpen: ook in de grote zaal waren de muren achter de zuilen gewoon wit gepleisterd. Dat klopt dus met de zaal zoals ik die heb gebouwd. Ik leg nu het onderzoek vast.
+
+
+**Claude** (11:11)
+
+Geen persoonlijke gegevens in de beelden. Ik zet ze erbij, bouw de site en draai alle tests.
+
+
+**Claude** (11:14)
+
+De tests kregen de voorpagina niet geladen. Ik kijk of de testserver vastzit.
+
+
+### Prompt 171 (11:14)
+
+> ![Schermafbeelding van de nieuwe zaal op de website, met een glazen dak, zuilen en vlaggen van Nederland en Amsterdam](site/beelden/gesprek/f59c73ee.webp)
+>
+> Hey, ik zie nu dat je in het model allemaal vlaggen hebt gedaan. Dat is super nice, super mooi. Zou je misschien ook de vlag van Gelderland en als Arnhem een stadsvlag heeft of een wapen of zo, het wapen van de stad Arnhem, zou je dat ook op een van die vlaggen willen zetten of op meerdere vlaggen? Maar ik vind het echt, wauw, het is echt heel nice geworden zeg. Ja, fantastisch. Het is echt heel mooi geworden, die gallery hier. Ja. Het is wel een soort invulling, maar ja, echt stukken beter weer. Dankjewel. Het ziet er goed uit.
+
+
+**Claude** (11:14)
+
+De testserver werkt weer; ik draai de zware tests straks in kleinere groepjes. Eerst zoek ik de vlaggen uit.
+
+
+**Claude** (11:15)
+
+De twee tekeningen op Commons zijn publiek domein. Ik kijk of ik ze als beeld op het golvende doek kan leggen, net als de krantenberichten.
+
+
+**Claude** (11:16)
+
+Ik trek de omtrek van de adelaar en de leeuwen over en laat die meegolven met het doek.
+
+
+**Claude** (11:17)
+
+De adelaar en de leeuwen hangen er mooi bij. De linkerleeuw is alleen iets te krap afgesneden en er staan twee losse randjes op; die haal ik weg.
+
+
+### Prompt 172 (11:19)
+
+> ![Schermafbeelding van de bronnen bij de kleding van de bezoekers, met de links naar de modeplaten](site/beelden/gesprek/7eec4fb5.webp)
+>
+> net over die gracieuze. Ik heb het al gevonden. Wat me dan wel aardig lijkt in het 3D-model, als je dan op een van die poppetjes klikt, of op die kinderwagen, dat je dan gewezen wordt op die bronnen. Dus bijvoorbeeld als je een van die jurken, ik meen dat je zo'n paarse jurk van zo'n vrouw te zien in 3D. Dat je dan ook echt de bron waar die jurk te zien is, zeg maar. Of dat in de gracieuze is, of de Monitora della Moda. Dus dat de bezoekers van de app echt kunnen zien van, oh, deze jurk is echt op historische voorbeeld gebaseerd. En je maakt nu een soort zoekqueries, zoals deze.https://commons.wikimedia.org/w/index.php?search=RP-P-2009-2858&ns0=1&ns6=1&ns12=1&ns14=1&ns100=1&ns106=1 Naar Wikimedia Commons, maar ik denk dat je naar de exacte afbeeldingen moet gaan linken. Dat kunnen er dan 1 of 2 of meerdere zijn in ieder geval. Ik zie dat ook gebeuren bij de gracieuze bijvoorbeeld.https://commons.wikimedia.org/w/index.php?search=RP-P-OB-103.070 Ja, dan doe je ook een query in Wikimedia Commons. Terwijl eigenlijk de enige relevante afbeelding daar, deze is. https://commons.wikimedia.org/wiki/File:De_Gracieuse,_Ge%C3%AFllustreerde_Aglaja,_1876_Mod%C3%A8les_de_la_Maison_(..),_RP-P-OB-103.070.jpg Deze die ik nu inplak. Daar heb jij je informatie vandaan gehaald, hè? Dus wees zowel in die bronvermelding waarvan ik een screenshotje heb ingeplakt, als ook in die hoe gaan we dat doen? Een soort dus als je met je muis op het poppetje klikt, dan krijg je een soort pop-upje. Net als je nu op de als je met je muis over een krantenartikel op de muur gaat, dan zie je ook zo'n pop-up verschijnen. En misschien is dat dan ook wel handig bij die figuren. Dat kan je bijvoorbeeld ook doen bij die kinderwagen. Die heb je ook ergens vandaan gehaald, zie ik. Even kijken, waar zeg je dat? De kinderwagen in het Science Museum. Oh ja, dat is deze, hè? Dat is Hier heb jij je kinderwagen op gebaseerd. https://collection.sciencemuseumgroup.org.uk/objects/co25484/victorian-three-wheeled-double-childs-perambulator Kinderwagen uit 1870. Ik zie wel dat die kinderwagen er anders uitziet dan in het 3D-model. Ja, best wel anders. Dus zou je naar die afbeelding van de Victorian Three-Wheeled Double Charge Perambulator willen kijken. En dat in het 3D-model aanpassen. Ja, dus wees iets. En je noemt ook het Fashion Institute of Technology. Ja, oké. Ik zie ook dat daar heb je ook informatie vandaan gehaald, ja. Dus ga aan deze functionaliteit werken in de app nou.
+
+
+**Claude** (11:20)
+
+De zaal en het zoeken doorstaan de tests. Ik zet dat alvast online, draai de rest van de tests en bekijk intussen de echte kinderwagen.
+
+
+### Prompt 173 (11:21)
+
+> ![Schermafbeelding van het hoofdstuk over de bezoekers op de website, met de tabel en de links naar de bronnen](site/beelden/gesprek/3f0008a9.webp)
+>
+> Ja, en dus dit deel, dat staat over die bezoekers op de website. Dat staat nu bij nieuwe bevindingen. Maar ik denk dat dat logisch is bij bronnen. Omdat dit, het gaat over hoe heb je de 3D-model gemaakt. En dit is de kleren en zo, dat is een van de bronnen. En ik zou het ook niet bezoekers van de bezoekers op de website. Ik zou dat meer zeggen, de figuren in het 3D-model of zo. De bezoekers op de website, dat ben ik bijvoorbeeld, als ik de website bezoek, als ik deze app bezoek. Maar ik zou zeggen meer de figuren in het 3D-model of zo. Dus kijk inderdaad in die bevindingen of daar stukken tussen staan die misschien beter in de bronnen, in de pagina bronnen en keuzes thuis horen.
+
+
+**Claude** (11:21)
+
+De exacte titels stonden nog in mijn eigen aantekeningen, inclusief twee platen met kinderkleding. Ik haal ze op en bekijk welke bevindingen moeten verhuizen.
+
+
+**Claude** (11:23)
+
+Alle tests van zaal, vlaggen en zoeken zijn goed. Ik zet dat nu online en bouw daarna verder aan de figuren.

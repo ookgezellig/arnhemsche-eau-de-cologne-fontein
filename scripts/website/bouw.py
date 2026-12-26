@@ -8,6 +8,7 @@ Kent koppen, alinea's, lijsten, tabellen, citaten, codeblokken, beelden, links, 
 """
 import datetime, html, json, pathlib, re
 from PIL import Image
+import zoekindex
 W = pathlib.Path(__file__).resolve().parents[2]
 REPO = 'https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein'
 PAGINAS = {'BOUWVERHAAL.md': 'bouwverhaal.html', 'BEVINDINGEN.md': 'bevindingen.html', 'BRONNEN.md': 'bronnen.html', 'PRINTEN.md': 'printen.html', 'PROMPTS.md': 'gesprek.html'}
@@ -114,7 +115,7 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 </head>
 <body>
 <a class="spring-naar" href="#inhoud">Naar de inhoud</a>
-<header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul>{lijstje(menu, naam)}</ul></nav></div></header>
+<header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul>{lijstje(menu, naam)}<li class="zoekknop"><a href="zoeken.html" title="Zoeken"{" aria-current=page" if naam == "zoeken.html" else ""}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span class="alleen-voor">Zoeken</span></a></li></ul></nav></div></header>
 {inhoud}
 <footer class="sitevoet"><div class="maat">
  <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
@@ -176,7 +177,7 @@ def pagina(f):
     for s in set(re.findall(r'(?:src|href)="((?!https?:|#|data:|mailto:)[^"#?]+)', t)):
         if not (W / s).exists() and s not in KLAAR: print(f.name, 'verwijst naar iets dat er niet is:', s)
     frame(f.name, titel, t.strip(), 'scripts/website/paginas/' + f.name, om); print(f.name)
-KLAAR = {'index.html', 'kranten.html', 'details.html', 'maak.html', *PAGINAS.values()}
+KLAAR = {'zoeken.html', 'index.html', 'kranten.html', 'details.html', 'maak.html', *PAGINAS.values()}
 
 # Het gesprek, uit PROMPTS.md, als berichten onder elkaar
 def klikbaar(t):
@@ -226,6 +227,7 @@ def gesprek():
     sprong = '<p class="dagen">Spring naar ' + ' '.join(f'<a href="#d{a}">{d}</a>' for a, d in dagen) + '</p>'
     js = """<script>
 for (const b of document.querySelectorAll('.bericht.lang')) { const k = document.createElement('button'); b.classList.add('dicht'); k.type = 'button'; k.textContent = 'Lees verder'; k.setAttribute('aria-expanded', false); k.onclick = () => { const d = b.classList.toggle('dicht'); k.textContent = d ? 'Lees verder' : 'Inklappen'; k.setAttribute('aria-expanded', !d); if (d) b.scrollIntoView({ block: 'nearest' }) }; b.append(k) }
+{ const d = location.hash.match(/^#(p\\d+)/), a = d && document.getElementById(d[1]); if (a) for (const b of [a, a.nextElementSibling]) b?.classList.contains('dicht') && b.querySelector('button')?.click() } // vanuit de zoekresultaten: meteen helemaal open
 document.querySelector('#alleen').onchange = e => document.querySelector('.chat').classList.toggle('alleen', e.target.checked);
 </script>
 <script type="module">
@@ -241,3 +243,4 @@ if __name__ == '__main__':
     for b, n in PAGINAS.items():
         if n != 'gesprek.html': document(b, n) if (W / b).exists() else print('nog niet klaar:', b)
     gesprek()
+    zoekindex.maak(KRANT, [DEEL1, DEEL2])

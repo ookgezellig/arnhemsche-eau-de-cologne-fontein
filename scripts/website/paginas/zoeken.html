@@ -1,0 +1,15 @@
+<!-- titel: Zoeken -->
+<!-- omschrijving: Zoek in alle pagina's van deze site, in de krantenberichten en in de artikelen over de Arnhemsche Eau de Cologne-fontein. -->
+<div class="paginakop"><div class="maat"><h1>Zoeken</h1><p>Zoek in de hele tekst van {{aantal}} krantenberichten en andere bronnen, in de twee artikelen van Olaf Janssen en in alle pagina’s van deze site.</p></div></div>
+<main id="inhoud" class="maat zoeken">
+<form role="search" action="zoeken.html"><label for="zoekveld">Waar zoek je naar?</label><div><input id="zoekveld" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Bijvoorbeeld Gracieuse of zinkfabriek"><button class="knop">Zoek</button></div></form>
+<div class="wissel" role="group" aria-label="Waarin zoeken"><button type="button" data-groep="bron" aria-pressed="true">In kranten en publicaties<span></span></button><button type="button" data-groep="site" aria-pressed="false">Op deze site<span></span></button></div>
+<p class="zoekstand" role="status"></p>
+<ol class="treffers"></ol>
+<button type="button" class="knop meer" hidden>Toon meer resultaten</button>
+<p class="zoekhulp">De krantenberichten zijn doorzoekbaar in de spelling van nu, met getallen als woorden. Zet woorden tussen aanhalingstekens om ze precies achter elkaar te vinden.</p>
+</main>
+<script type="module">
+import { zoekpagina } from './site/zoek.js';
+zoekpagina(document.querySelector('.zoeken'));
+</script>

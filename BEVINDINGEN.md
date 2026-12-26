@@ -569,15 +569,16 @@ omdat er nog auteursrecht op kan rusten: [De Tijd, 24 december 1958](https://res
 
 ## 17. De zaal achter de fontein
 
-Op foto 3 is boven het gordijn een deel van de zaal te zien. De website toont die zaal.
+Op foto 3 is boven het gordijn een deel van de zaal te zien. In de fotostand toont de website dat stuk zoals op de foto. De rest van de zaal volgt andere beelden van het
+Paleis voor Volksvlijt.
 
 | Te zien op foto 3 | Ingevuld op de website |
 |---|---|
 | Een sierlijst met een band van bladeren en een eierlijst | De exacte maten. Ze zijn teruggerekend uit de foto en dus geschat |
 | Daarboven een tweede lijst met een tandlijst, met panelen ertussen | De patronen in detail, en alle kleuren |
-| Een gewelf met een gordelboog met ronde rozetten | Het verloop van het tongewelf over de hele zaal, en twee herhaalde gordelbogen |
+| Een gewelf met een gordelboog met ronde rozetten | Hoe het gewelf verderop liep |
 | Een lichte boog in de hoek bij het gordijn | De kraagstenen |
-| Fries: stijlen op circa 1,88 m van elkaar (geschat), donkere schaduwnaden en kleine haakjes op de lijst | Dat de fries langs alle muren doorloopt |
+| Fries: stijlen op circa 1,88 m van elkaar (geschat), donkere schaduwnaden en kleine haakjes op de lijst | Hoe de fries buiten beeld doorliep |
 | Lambrisering: een geprofileerde bovenlijst met meerdere lijnen, en rechts een paneel met een dubbele bies | De herhaling om de 1,88 m, gelijk met de stijlen in de fries |
 | Zijmuur: dunne, lichte, getrapte lijnen, horizontaal en verticaal, ongeveer een halve meter uit elkaar | Het exacte verloop van de lijnen, en dezelfde afwerking op de andere muren |
 | Vloer: licht en vlekkerig, met strepen en krassen evenwijdig aan de rechterzijmuur | Planken van 19 cm breed en 3,6 m lang, de kleur, de nerf en het vuil |
@@ -588,10 +589,60 @@ niet naar de camera toe en zijn dus geen vertekening van de foto.
 **De zijmuur** had mogelijk een oude wandbespanning, of pleister met scheuren. Welke van de twee is onzeker. Olaf Janssen merkte op dat het patroon
 gekarteld en verouderd is, en geen strak ruitpatroon.
 
-Of dit het Paleis voor Volksvlijt is, staat niet op de foto. Vergelijken met andere foto's van dat gebouw kan dat uitwijzen.
+### Is dit het Paleis voor Volksvlijt?
 
-**De uitgang** aan het eind van de rechtermuur is verzonnen. Geen bron laat zien waar de deuren zaten of hoe ze eruitzagen. De omlijsting is ontworpen in de stijl van
-de sierlijsten op de foto.
+**Waarschijnlijk wel, en dan in een zijzaal. Bewezen is het niet.** Op de foto zelf staat geen plaats.
+
+![Links de boog en de lijsten op foto 3, rechts die op de tekening van Hekking](bronnen/paleis/vergelijking-foto-hekking.jpg)
+
+*Links foto 3, boven het gordijn. Rechts een uitsnede uit Hekkings tekening van een zijzaal van het Paleis voor Volksvlijt, 1864.*
+
+| Aanwijzing | Wat het zegt |
+|---|---|
+| Een krant van [28 december 1875](kranten.html#1875-12-28-nieuws-van-den-dag) schrijft dat de fontein in een van de zalen van het paleis stond | Het kan dus een andere zaal zijn dan de grote |
+| Een krant van [4 september 1876](kranten.html#1876-09-04-dagblad-van-zuidholland) noemt "de naakte wanden van het Paleis voor Volksvlijt" | Kale muren passen bij de gepleisterde zaal op foto 3 |
+| [Tekening van Willem Hekking jr.](https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-507.jpg), 1864, van een zijzaal | Een boog met een rij grote ronde vlakken, een zware lijst onder de aanzet en een glad gepleisterd gewelf. Foto 3 heeft ze ook |
+| [Stereofoto van Andries Jager](https://commons.wikimedia.org/wiki/File:Frederiksplein_-_Paleis_voor_Volksvlijt_(interieur)-001.jpg), omstreeks 1865, van een tentoonstelling in het paleis | Een gepleisterd gewelf met een strook dakramen, op een zware lijst |
+
+Er zijn ook verschillen. Hekking tekende rond de boog een brede band met ranken, en die is op foto 3 niet te zien. Zijn tekening is bovendien een schets met waterverf, dus maten kun je er niet uit halen.
+Een foto van een zijzaal met dezelfde lijsten als op foto 3 zou het kunnen bewijzen. Zo'n foto uit een ander gebouw, bijvoorbeeld in Arnhem, zou het weerleggen.
+
+### Hoe zag het Paleis voor Volksvlijt er vanbinnen uit?
+
+Het gebouw van architect Cornelis Outshoorn stond aan het Frederiksplein in Amsterdam. Het ging open op 16 augustus 1864 en brandde in april 1929 af. Het bestond vooral uit gietijzer en glas. De
+grote zaal was ongeveer 112 bij 31 meter en had [aan weerszijden vier bijzalen](https://www.amsterdamopdekaart.nl/1850-1940/Frederiksplein/Paleis_voor_Volksvlijt).
+
+Op Wikimedia Commons staan 124 beelden van het interieur. De beschrijvingen daarvan zijn doorgenomen, en ongeveer de helft van de beelden is bekeken. Deze zijn gebruikt:
+
+| Te zien | Bron | In de zaal op de website |
+|---|---|---|
+| Slanke zuilen, vier in een bundel, met bladeren bovenaan en een vierkante voet | Foto's van Wegner en Mottu, 1864: [1](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg), [2](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg), [3](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg) | Rijen zuilen, anderhalve meter van de muur |
+| Een galerij met een opengewerkte balustrade en een ijzeren vakwerkligger eronder | Dezelfde drie foto's | Een galerij langs drie muren |
+| Opengewerkte ijzeren bogen tussen de zuilen | Dezelfde drie foto's | Bogen boven de galerij |
+| Een glazen dak op dunne ijzeren ribben, met zwaardere bogen vol ronde openingen ertussen | Foto 2 en 3, en [RP-F-F01712-B](https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg) | Een glazen tongewelf met dunne ribben en twee zware bogen |
+| Een groot waaiervormig raam in de eindmuur, met een krans van cirkels | Foto 2 en 3, en Hekking | Hetzelfde raam in beide eindmuren |
+| Gladde, lichte muren achter de zuilen | Foto 1 en 3 | Pleisterwerk. Daar hangen de krantenberichten |
+| Een houten vloer met lange planken | Foto 2 en 3 | Een plankenvloer |
+| Hoge doorgangen zonder zichtbare deur | Foto 1 en Hekking | Een open doorgang van 3,35 meter hoog, met de volgende zaal erachter |
+| Vlaggen aan schuine stokken, hoog langs het dak | Foto 2 en 3, en de [kleurenprent van de inwijding](https://commons.wikimedia.org/wiki/File:Emrik_en_Binger_(1830-1916),_Afb_010097004467.jpg) | Vlaggen op dezelfde plek |
+
+**Wat hier is gekozen of ingevuld:**
+
+- **De combinatie.** Foto 3 past het best bij een gepleisterde zijzaal. De zuilen, de galerij en het glazen dak komen uit de grote zaal. Een zaal waarin alles zo bij elkaar stond, is op geen enkele bron te zien.
+- **De maten.** De zaal op de website is veel kleiner dan de grote zaal. De zuilen staan waar ruimte is tussen de krantenberichten.
+- **De doorgang.** De boog erboven en de plek zijn gekozen. Hekking tekende een rechte bovenkant.
+- **De kleuren.** De foto's zijn eenkleurig, dus die zijn geschat.
+- **De vlaggen.** Bij de opening in 1864 hingen er vlaggen van meer landen. Hoe het er in 1876 bij hing, is niet bekend. De helft is hier Nederlands. De vlaggen van Amsterdam, Arnhem en
+  Gelderland zijn een toevoeging: geen beeld laat zien dat die er hingen. De Amsterdamse is rood, wit en zwart met het stadswapen in het midden. De [vlag met drie kruisen is pas sinds 1975 officieel](https://nl.wikipedia.org/wiki/Vlag_van_Amsterdam).
+
+| Vlag | Nu | Op de website |
+|---|---|---|
+| Arnhem | Wit en blauw met een gestileerde adelaar, [omstreeks 1970 vastgesteld](https://nl.wikipedia.org/wiki/Vlag_van_Arnhem) | Het stadswapen als vlag: een zilveren adelaar met twee koppen op blauw. Dat [wapen is sinds 1816 officieel](https://nl.wikipedia.org/wiki/Wapen_van_Arnhem) en de adelaar staat al op zegels uit 1281 |
+| Gelderland | Blauw, geel en zwart, [vastgesteld in 1953](https://nl.wikipedia.org/wiki/Vlag_van_Gelderland) | Het wapen als vlag: links een gouden leeuw op blauw, rechts een zwarte leeuw op goud. Die twee leeuwen [horen al eeuwen bij Gelre](https://nl.wikipedia.org/wiki/Wapen_van_Gelderland) |
+
+Of deze wapens in 1876 ook echt als vlag werden gebruikt, is niet gevonden. De adelaar en de leeuwen zijn overgetrokken van [moderne tekeningen](bronnen/vlaggen/README.md).
+
+Op de website stond eerder een gesloten zaal met een stenen plafond vol sterren en een deur met het woord Uitgang. Die waren verzonnen en zijn weg.
 
 **Geen reconstructie** zijn de ingelijste berichten aan de muur, de indeling ervan en de bordjes eronder. Die zijn voor de website bedacht. De
 bordjes zijn vrij ontworpen in de geest van 1876, met het lettertype Old Standard (licentie OFL).
@@ -644,8 +695,7 @@ niet compleet, dan is die overgeslagen. Van de twee artikelen in het Arnhems His
 gelegd. Van de 6.086 woorden zijn er 5.754 zo herkend. De rest is ingevuld op de open plek tussen twee buurwoorden, en 60 woorden kregen geen plek. Dat zijn vooral jaartallen. Bij de twee
 lange artikelen loopt de markering niet over de scan, maar over de tekst onder de eerste afbeelding.
 
-**Het plafond** buiten het beeld van foto 3 is ingevuld: cassettes met rozetten, een glaskap en een halfrond venster. De glaskap volgt foto's van de grote zaal van het Paleis voor Volksvlijt, zoals
-[RP-F-F01712-B](https://commons.wikimedia.org/w/index.php?search=RP-F-F01712-B) in het Rijksmuseum. Of de fontein in die zaal stond, is niet zeker.
+**De zaal** om de bezoekers heen staat in [bevinding 17](#17-de-zaal-achter-de-fontein).
 
 ## 20. Kastjes met deurtjes in het voetstuk
 
