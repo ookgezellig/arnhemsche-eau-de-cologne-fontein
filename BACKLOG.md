@@ -70,6 +70,8 @@ Voorbereid, nog niet geüpload. Eerst controleert Olaf Janssen alles met de hand
 - **Uploaden:** `python scripts/commons/upload.py commons-akkoord.json` is een proef. Met `--echt` wordt er geüpload,
   na inloggen door Olaf.
 
+Bronnen waar nog een link of recht ontbreekt, staan in [BRONNEN-UITZOEKEN.md](BRONNEN-UITZOEKEN.md). Olaf vult die aan.
+
 ## 8. Losse eindjes bij de noten van deel 2
 
 - **Nog geen uitsnede:** noot 9 (Middelburgsche Courant, 6 september 1878; de Zeeuwse krantenbank vraagt om een controle door een mens),
@@ -82,13 +84,13 @@ Voorbereid, nog niet geüpload. Eerst controleert Olaf Janssen alles met de hand
 
 ## 9. De fontein op andere manieren maken
 
-Klaar zijn de 3D-print, het ontwerp van steentjes, de bouwplaat van karton en de houten versie voor een lasersnijder.
+Klaar zijn de 3D-print, het ontwerp van steentjes, de bouwplaat van karton en de houten versie voor een lasersnijder en een freesmachine.
 Geen ervan is al echt gebouwd.
 
 **Eerst proberen:** één standaard van karton, en de pasproef op houten plaat 1. Open de DXF-bestanden ook in het programma van de
 lasersnijder; dat is nog niet gedaan.
 
-**Freesmachine:** een versie met ronde uitsparingen in de binnenhoeken, zodat hoekige lippen ook in gefreesde gleuven passen.
+**Freesmachine:** de pasproef frezen, en de DXF-bestanden openen in een CAM-programma. Bruggetjes en snelheden stelt de gebruiker daar zelf in.
 
 Andere ideeën:
 

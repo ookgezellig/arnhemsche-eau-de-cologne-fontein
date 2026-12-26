@@ -89,22 +89,33 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .draai>img,.draai>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.draai>img:not(:only-child){visibility:hidden}
 .dozen figcaption{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:.6rem}.dozen button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;padding:.75em 1em;min-height:44px;min-width:44px;cursor:pointer}.dozen button:hover{background:var(--goud)}.dozen button:disabled{opacity:.45;cursor:default}
 .sleep{text-align:center;max-width:none;margin:1rem 0 2.4rem}
-.doos{--k:1;--c:calc(1cqw*var(--k));position:absolute;left:calc(50cqw - 36*var(--c));top:calc(57cqw - 48*var(--c));width:calc(72*var(--c));height:calc(96*var(--c));transform-style:preserve-3d}.kant{position:absolute;overflow:hidden;background:#1a1110;backface-visibility:hidden}.kant img{display:block;width:100%;height:100%;max-width:none}
-.voorkant,.achterkant{inset:0;transform:translateZ(calc(7.6*var(--c)))}.achterkant{transform:rotateY(180deg) translateZ(calc(7.6*var(--c)))}.links,.rechts{left:calc(28.4*var(--c));top:0;width:calc(15.2*var(--c));height:calc(96*var(--c));transform:rotateY(-90deg) translateZ(calc(36*var(--c)))}.rechts{transform:rotateY(90deg) translateZ(calc(36*var(--c)))}
-.kant.boven,.kant.onder{left:0;top:calc(40.4*var(--c));width:calc(72*var(--c));height:calc(15.2*var(--c));background:#2b1e1c;transform:rotateX(90deg) translateZ(calc(48*var(--c)))}.kant.onder{background:#0d0808;transform:rotateX(-90deg) translateZ(calc(48*var(--c)))}
-.kant i{position:absolute;inset:0;background:linear-gradient(rgba(8,4,4,var(--d,0)),rgba(8,4,4,var(--d,0))),linear-gradient(105deg,transparent 35%,rgba(255,240,220,.13) 48%,rgba(255,240,220,.13) 52%,transparent 65%) var(--g,50%) 0/300% 100%}.kant.boven i,.kant.onder i{background:none}
+.doos{--k:1;--c:calc(1cqw*var(--k));position:absolute;left:calc(50cqw - 36*var(--c));top:calc(57cqw - 48*var(--c));width:calc(72*var(--c));height:calc(96*var(--c));transform-style:preserve-3d}.doos .stuk{position:absolute;inset:0;transform-style:preserve-3d}
+.kant{position:absolute;overflow:hidden;background:#120c0b;backface-visibility:hidden}.kant img{display:block;width:100%;height:100%;max-width:none;object-fit:cover}.kant i{position:absolute;inset:0;background:linear-gradient(rgba(8,4,4,var(--d,0)),rgba(8,4,4,var(--d,0))),linear-gradient(105deg,transparent 35%,rgba(255,240,220,.13) 48%,rgba(255,240,220,.13) 52%,transparent 65%) var(--g,50%) 0/300% 100%}
+/* het deksel is bedrukt, de bak eronder is rood; in de lange kanten van het deksel zit een uitsparing voor je duim */
+.kant.dek.boven{background:#2e211f}.kant.dek.onder{background:#0d0808}.kant.bak{background:#8a231d}.kant.bak.boven{background:#a83a30}.kant.bak.onder{background:#4d120f}.kant.boven i,.kant.onder i,.kant.in i{background:none}
+.kant.bak.zij i{background:linear-gradient(rgba(8,4,4,var(--d,0)),rgba(8,4,4,var(--d,0)))}.kant.bak.links i{border-right:0}
+.kant.zij.dek.links,.kant.zij.dek.rechts{--duim:radial-gradient(circle calc(5*var(--c)) at var(--dx) 50%,transparent 97%,#000);mask:var(--duim);-webkit-mask:var(--duim)}.kant.zij.dek.links{--dx:0%}.kant.zij.dek.rechts{--dx:100%}
+.kant.in{background:#b48a5c}.kant.dek.in{background:#cdb591}.kant.dek.in:not(.bodem){background:#b9a07b}.kant.in.bodem i{background:none;box-shadow:inset 0 0 calc(6*var(--c)) rgba(30,14,4,.7)}
+.kant.zij img{object-fit:fill}
+.kant.rand{background:none;border:calc(.7*var(--c)) solid #d8c19b}.kant.rand i{display:none}
 .schim{position:absolute;left:50%;bottom:1.5cqw;width:88cqw;height:9cqw;transform:translateX(-50%) scaleX(var(--b,1));background:radial-gradient(ellipse at center,rgba(0,0,0,.5),transparent 68%)}
-.twee.boven{align-items:start}
-@media (max-width:820px){.dozen{grid-template-columns:minmax(0,30rem);justify-content:center;gap:2rem}}
+.twee.boven{align-items:start}#frezen{margin-top:3rem}
+@media (max-width:820px){
+ .lang{display:none}.dozen{grid-template-columns:minmax(0,30rem);justify-content:center;gap:2rem}}
 .twee{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 3.5rem;align-items:center}
 
 /* Schuif tussen foto en model */
 .schuif{position:relative;max-width:640px;margin-inline:auto;--s:50%}
 .schuif img{width:100%}
 .schuif .over{position:absolute;inset:0;clip-path:inset(0 0 0 var(--s))}
-.schuif .streep{position:absolute;top:0;bottom:0;left:var(--s);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.schuif .streep{position:absolute;top:0;bottom:0;left:var(--s);width:3px;margin-left:-1.5px;background:#fff;cursor:ew-resize;touch-action:none}
 .schuif .streep::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff linear-gradient(90deg,transparent 46%,var(--rood) 46% 54%,transparent 54%)}
-.schuif input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.schuif{cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}.schuif img{pointer-events:none}
+.schuif input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.schuif .oud{position:absolute;inset:0;height:100%;clip-path:inset(0 calc(100% - var(--s)) 0 0)}
+.schuif canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}.schuif canvas:active{cursor:grabbing}
+.schuif.levend{cursor:auto}.schuif.levend .streep{background:none}.schuif.levend .streep::after{box-shadow:0 0 0 2px var(--rood)}
+.fotolaag{position:absolute;inset:0;container-type:size;display:grid;place-items:center;pointer-events:none;z-index:1}.fotolaag .schuif{width:min(100cqw,100cqh*1368/1790);aspect-ratio:1368/1790;max-width:none;margin:0;pointer-events:auto}.fotolaag .schuif.levend{pointer-events:none}.fotolaag .streep{pointer-events:auto}
 .schuif:has(input:focus-visible){outline:3px solid var(--goud);outline-offset:3px}
 
 /* Bronmateriaal */
@@ -269,9 +280,9 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 .sitekop li a{white-space:nowrap;display:flex;align-items:center;min-height:44px;padding:0 .8rem;font-size:1.15rem}
 .sitekop li a:hover,.sitekop .merk:hover{color:#fff}.sitekop [aria-current]{color:var(--goud);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
 .sitevoet{background:var(--gordijn);color:#f4e6cf;padding:3rem 0 2.5rem;font-size:1.1rem}
-.sitevoet .maat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 3rem}
+.sitevoet .maat{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:2rem 2.5rem}.voetmerk a{display:block;text-decoration:none;color:var(--goud)}.voetmerk img{height:7.5rem;width:auto}.voetmerk strong{display:block;font:600 1.45rem/1.15 Grenze,serif;margin-top:.8rem;max-width:12em}.naam{word-spacing:.16em}
 .sitevoet h2{font-size:1.5rem;color:var(--goud);margin-bottom:.5rem}.sitevoet ul{list-style:none;margin:0;padding:0}.sitevoet li a{display:inline-block;padding:.3em 0}
-.sitevoet a:hover{color:var(--goud)}.sitevoet p{grid-column:1/-1;margin:0;max-width:none;border-top:1px solid rgb(244 230 207/.25);padding-top:1.2rem}
+.sitevoet a:hover{color:var(--goud)}.sitevoet .slot{grid-column:1/-1;border-top:1px solid rgb(244 230 207/.25);padding-top:1.2rem}.sitevoet p{margin:0 0 .7rem;max-width:78ch}.sitevoet p:last-child{margin:0}
 .paginakop{background:var(--gordijn);color:#f4e6cf;padding:2.4rem 0 2.2rem}
 .paginakop .maat{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:1rem 3rem;align-items:end}.paginakop h1{font-size:clamp(2.5rem,5vw,4.2rem)}.paginakop p{margin:0}.paginakop a:hover{color:var(--goud)}
 .achterbalk ul,.ankers ul{margin-top:0;margin-bottom:0}
@@ -298,7 +309,7 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 
 .artikelen,.maken,.krantmuur ul{list-style:none;margin:0;padding:0;display:grid;gap:2.4rem 2rem}.artikelen,.maken{grid-template-columns:repeat(3,minmax(0,1fr))}
 .artikelen img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;box-shadow:0 0 0 1px rgb(42 26 22/.2)}.artikelen h3{margin:1rem 0 .3em}.artikelen p{margin-bottom:.8em}.artikelen .herkomst{border-color:rgb(42 26 22/.2);margin:0}
-.maken a{display:block;height:100%;background:#fff;text-decoration:none}.maken img{width:100%;aspect-ratio:1;object-fit:contain;padding:1rem;background:#faf8f2}.maken strong{display:block;font:600 1.8rem/1.1 Grenze,serif;padding:1rem 1.2rem .2rem}.maken span{display:block;padding:0 1.2rem 1.3rem}.maken a:hover strong{color:var(--rood);text-decoration:underline;text-decoration-thickness:1px}
+.maken{grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem 1.4rem}.maken a{display:block;height:100%;background:#fff;text-decoration:none}.maken img{width:100%;aspect-ratio:1;object-fit:contain;padding:1rem;background:#faf8f2}.maken strong{display:block;font:600 1.8rem/1.1 Grenze,serif;padding:1rem 1.2rem .2rem}.maken span{display:block;padding:0 1.2rem 1.3rem}.maken a:hover strong{color:var(--rood);text-decoration:underline;text-decoration-thickness:1px}
 
 /* De krantenpagina */
 .krantenpagina{padding:2.5rem 0 5rem}.jaar{padding:1.2rem 0 2.6rem}.jaar h2{margin-bottom:1.2rem}

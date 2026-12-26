@@ -13,6 +13,7 @@ import { BERICHTEN } from './site/berichten.js';
 import { prent } from './site/prent.js';
 import { ARTIKELEN } from './site/artikelen.js';
 import { VOORLEZEN } from './site/voorlezen.js';
+import { fotoschuif, MIDDEN } from './site/fotoschuif.js';
 // De bronnen in de carrousel openen in dezelfde vergroting
 const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent, herkomst: l.querySelector('.herkomst').textContent, ...(/advertentie/.test(l.querySelector('a.blad').href) ? (({ url, bij, plek }) => ({ url, bij, plek }))(BERICHTEN.find(b => b.src.includes('advertentie'))) : l.querySelector('.herkomst a') ? { url: l.querySelector('.herkomst a').href, bij: l.querySelector('.herkomst a').textContent } : {}) }));
 // aan de linkermuur van de zaal: het ontwerp, de prent en de foto, uit dezelfde lijst als de carrousel
@@ -21,22 +22,23 @@ document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => {
 const $ = i => document.getElementById(i), toneel = $('toneel');
 const vinger = matchMedia('(pointer:coarse)').matches, TEKST = {
   lopen: vinger ? 'Loop met de knop rechts en sleep om rond te kijken. Tik op de vloer om erheen te lopen, of op een onderdeel of bericht voor uitleg.' : 'Klik eerst in de zaal. Loop met W A S D of de pijltjes, sleep om rond te kijken en scrol om vooruit te gaan. Met Q en E, of slepen met rechts, loop je om de fontein. Klik op een onderdeel of een bericht voor uitleg.',
-  draaien: 'Sleep om te draaien. Tik op een onderdeel voor uitleg.', foto: 'Dit is het beeld van de oude foto.' };
+  draaien: 'Sleep om te draaien. Tik op een onderdeel voor uitleg.', foto: 'Links de oude foto, rechts het model. Schuif helemaal naar links en je kunt het 3D-model draaien.', rond: 'Sleep om de fontein te draaien. Schuif de knop naar rechts voor de oude foto.' };
 let wijze = 'lopen';
 const druk = (k, a) => k.setAttribute('aria-pressed', a);
 const zicht = () => { const z = F.zicht; document.querySelectorAll('[data-stijl]').forEach(k => druk(k, k.dataset.stijl === z.stijl)); druk($('uiteen'), !!z.doel); druk($('deuren'), z.deuren) };
-const toonWijze = w => { wijze = w; toneel.classList.toggle('lopen', w === 'lopen' && $('deel').hidden); $('stuur').hidden = w !== 'lopen' || !$('deel').hidden; $('zoom').hidden = w === 'foto'; $('kanten').hidden = !$('deel').hidden; $('uitleg').textContent = TEKST[w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
-const kies = w => { F.wijze(w); toonWijze(w) };
-let F, indeling, middelste, leeshulp = () => { };
+const toonWijze = w => { wijze = w; toneel.classList.toggle('lopen', w === 'lopen' && $('deel').hidden); $('stuur').hidden = w !== 'lopen' || !$('deel').hidden; $('zoom').hidden = w === 'foto' && !boven?.levend; $('fotolaag').hidden = w !== 'foto' || !$('deel').hidden; $('kanten').hidden = !$('deel').hidden; $('uitleg').textContent = TEKST[w === 'foto' && boven?.levend ? 'rond' : w]; document.querySelectorAll('[data-wijze]').forEach(k => druk(k, k.dataset.wijze === w)); zicht() };
+const kies = w => { if (w === 'foto') { F.wijze('foto'); boven.zet(MIDDEN) } else F.wijze(w); toonWijze(w) };
+let F, boven, indeling, middelste, leeshulp = () => { };
 // het kader om het gekozen onderdeel in de hele fontein, op een breed scherm
 const plek = (gesplitst, k) => {
-  toneel.classList.toggle('gesplitst', gesplitst); $('uitleg').textContent = $('deel').hidden ? TEKST[wijze] : F?.blad >= 0 ? (gesplitst ? 'Scrol in het bericht om het te lezen. Klik links op een ander bericht of een onderdeel.' : 'Scrol in het bericht om het te lezen.') : gesplitst ? 'Sleep in elk beeld om te draaien. Tik links op een ander onderdeel.' : k ? 'Sleep om de fontein te draaien. Tik op een ander onderdeel.' : 'Sleep om het onderdeel te draaien.';
+  toneel.classList.toggle('gesplitst', gesplitst); $('uitleg').textContent = $('deel').hidden ? TEKST[wijze === 'foto' && boven?.levend ? 'rond' : wijze] : F?.blad >= 0 ? (gesplitst ? 'Scrol in het bericht om het te lezen. Klik links op een ander bericht of een onderdeel.' : 'Scrol in het bericht om het te lezen.') : gesplitst ? 'Sleep in elk beeld om te draaien. Tik links op een ander onderdeel.' : k ? 'Sleep om de fontein te draaien. Tik op een ander onderdeel.' : 'Sleep om het onderdeel te draaien.';
   const w = $('wijzer'); w.hidden = !k || (k[2] * k[3] > .3 && !k[4]); if (!k) return;
   const r = 6, b = $('zaal').clientWidth, h = $('zaal').clientHeight; w.style.cssText = `left:${k[0] * b - r}px;top:${k[1] * h - r}px;width:${k[2] * b + 2 * r}px;height:${k[3] * h + 2 * r}px`;
 };
 const tekst = t => { const e = document.createElement('i'); e.textContent = t; return e.innerHTML };
 let wasBlad = false;
 const gekozen = d => {
+  if (d && wijze === 'foto') wijze = 'lopen'; // vanuit het beeld van de foto een onderdeel gekozen: daarna sta je gewoon in de zaal
   const was = !$('deel').hidden, w = d?.blad >= 0 ? WAND[d.blad] : null; $('deel').hidden = !d; toneel.classList.toggle('metblad', !!w); indeling?.(); middelste(w); toonWijze(!d && wasBlad ? 'lopen' : wijze); wasBlad = !!w; $('deeldicht').textContent = w ? 'Terug naar de zaal' : 'Terug naar de fontein';
   if (w) d = { ...d, titel: w.titel, plek: `${d.blad + 1} van ${WAND.length} aan de muur`, tekst: `<strong>${w.artikel && !w.knop ? 'Wat er staat' : w.galerij ? 'Wat je ziet' : 'Wat er staat'}</strong><br>${tekst(w.staat)}</p><p><strong>Onze duiding</strong><br>${tekst(w.duiding)}`, beelden: [], bron: '' };
   if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
@@ -49,6 +51,15 @@ const gekozen = d => {
   document.querySelectorAll('[data-deel]').forEach(k => { const uit = !(k.dataset.deel < 0 ? d.vorige : d.volgende); if (uit && document.activeElement === k) $('deeltitel').focus({ preventScroll: true }); k.style.visibility = uit ? 'hidden' : '' });
   if (!was) requestAnimationFrame(() => { const k = document.querySelector('.metstem:not([hidden]) .lees'); (k?.offsetParent ? k : $('deeltitel')).focus({ preventScroll: true }) }); // bij een artikel meteen op de voorleesknop, voor wie met het toetsenbord of een schermlezer werkt
 };
+// Dezelfde schuif lager op de pagina. Staat die helemaal links, dan verhuist het 3D-beeld van boven tijdelijk daarheen, want twee keer laden is te zwaar.
+function onderaan() {
+  const vak = $('schuif'), doek = $('zaal'), thuis = doek.parentNode; let weg = null, ziet = false;
+  const haal = () => { if (weg || !ziet || document.fullscreenElement) return; if (!$('deel').hidden) F.kies(null); const { wijze: _, alleen, ...stand } = F.staat; weg = { wijze, stand: { ...stand, doel: [...stand.doel] }, stijl: F.zicht.stijl, uiteen: F.zicht.doel }; F.wijze('foto'); F.wijze('rond'); F.stand({ alleen: true }); vak.insertBefore(doek, vak.querySelector('.streep')); $('tip').hidden = true; $('schuiftekst').textContent = 'Sleep om de fontein te draaien. Schuif de knop naar rechts voor de foto.' };
+  const breng = () => { if (!weg) return; const w = weg; weg = null; thuis.prepend(doek); F.stand({ alleen: false }); if (w.wijze === 'foto') kies('foto'); else { F.wijze(w.wijze); if (w.stijl !== 'dekkend') F.stijl(w.stijl); if (w.uiteen) F.uiteen(true); F.stand(w.stand); zicht() } $('schuiftekst').textContent = 'Schuif helemaal naar links en je kunt het 3D-model draaien.' };
+  new IntersectionObserver(l => { ziet = l.at(-1).isIntersecting; if (ziet && onder.levend) haal(); if (!ziet) breng() }, { threshold: .15 }).observe(vak);
+  onder.haal = haal; onder.breng = breng; if (onder.levend) haal();
+}
+const onder = fotoschuif($('schuif'), { levend: () => onder.haal?.(), foto: () => onder.breng?.() });
 try {
   middelste = prent(document.querySelector('.vak'), ja => leeshulp(ja));
   F = window.F = await start($('zaal'), { voortgang: v => $('voortgang').value = v, gekozen, plek, deuren: v => druk($('deuren'), v), berichten: WAND, bericht: n => F.kies('blad_' + n), heel: () => { if (wijze === 'draaien') { if (F.los) { F.blijf(true); toonWijze('lopen') } else kies('lopen') } }, wijst: (n, x, y) => { // korte uitleg bij de muis
@@ -56,6 +67,12 @@ try {
     t.style.left = `${Math.max(8, Math.min(x + 18, z.clientWidth - b - 8))}px`; t.style.top = `${y + 22 + h > z.clientHeight - 8 ? Math.max(8, y - h - 14) : y + 22}px`;
   } });
   indeling = panelen(toneel, F.verdeel);
+  // De schuif over het beeld van de fotograaf. Helemaal links komt het 3D-model tot leven en kun je het draaien.
+  const levend = () => { F.wijze('rond'); toonWijze('foto') };
+  boven = fotoschuif($('schuifboven'), { levend: () => { if (wijze === 'foto') levend() }, foto: () => { if (wijze === 'foto') { F.wijze('foto'); toonWijze('foto') } } });
+  // wie naast de foto in het beeld sleept, wil draaien: de foto schuift dan vanzelf weg
+  $('zaal').addEventListener('pointerdown', () => { if (wijze === 'foto' && !boven.levend && !F.staat.alleen) { const terug = boven; levend(); terug.naar(0) } }, true);
+  onderaan();
   $('laad').remove(); $('balk').hidden = $('vol').hidden = false; kies('lopen');
   document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => { kies(k.dataset.wijze); if (wijze === 'lopen') $('zaal').focus({ preventScroll: true }) });
   // transparant, skelet en uit elkaar: de fontein zonder zaal. Terug naar dekkend en heel is terug naar de zaal.
@@ -72,7 +89,7 @@ try {
   const st = $('stok'), kn = st.firstElementChild, zet = (x, y) => { const l = Math.max(1, Math.hypot(x, y)); x /= l; y /= l; kn.style.transform = `translate(${x * 34}px,${y * 34}px)`; F.stok(x, y) };
   const lees = e => { const r = st.getBoundingClientRect(); zet((e.clientX - r.left - r.width / 2) / 45, (e.clientY - r.top - r.height / 2) / 45) };
   st.onpointerdown = e => { st.setPointerCapture(e.pointerId); lees(e) }; st.onpointermove = e => { if (st.hasPointerCapture(e.pointerId)) lees(e) }; st.onpointerup = st.onpointercancel = () => zet(0, 0);
-  $('begin').onclick = () => F.begin();
+  $('begin').onclick = () => wijze === 'foto' ? F.wijze('rond') : F.begin();
   // Volledig scherm: de hele pagina gaat erin en alleen het toneel blijft over. Zo blijven de vergroting en de lezer werken. Waar de browser het niet kan (iPhone) vult het toneel het venster.
   const heel = document.documentElement, vol = v => { heel.classList.toggle('vol', v); const n = v ? 'Volledig scherm sluiten' : 'Volledig scherm'; $('vol').title = n; $('vol').setAttribute('aria-label', n); if (!v) window.scrollTo(0, 0) };
   $('vol').onclick = async () => { if (heel.classList.contains('vol')) { if (document.fullscreenElement) await document.exitFullscreen(); vol(false) } else { vol(true); try { await heel.requestFullscreen({ navigationUI: 'hide' }) } catch { } } $('zaal').focus({ preventScroll: true }) };
@@ -91,7 +108,4 @@ try {
   $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); klank ||= await import('./site/geluid.js'); klink(); if (hoorbaar) setTimeout(() => { if (hoorbaar && klank.geluidskaart()) leesZaal() }, 2500); else stil() };
   setInterval(() => { if (klank) klink() }, 200); document.addEventListener('visibilitychange', klink);
 } catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Lees hieronder het verhaal van de fontein.</p>' }
-</script>
-<script>
-document.querySelector('#schuif input').addEventListener('input', e => document.getElementById('schuif').style.setProperty('--s', e.target.value + '%'));
 </script>

@@ -6,7 +6,7 @@ Pas dus die bestanden aan en niet de html in de hoofdmap.
 Eigen kleine omzetter, zodat er niets geïnstalleerd hoeft te worden (alleen Pillow, voor de beeldmaten).
 Kent koppen, alinea's, lijsten, tabellen, citaten, codeblokken, beelden, links, vet, cursief en code.
 """
-import html, json, pathlib, re
+import datetime, html, json, pathlib, re
 from PIL import Image
 W = pathlib.Path(__file__).resolve().parents[2]
 REPO = 'https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein'
@@ -89,6 +89,7 @@ MENU = [('index.html#verhaal', 'Verhaal'), ('index.html#zaal3d', '3D-model'), ('
 ACHTER = [('bouwverhaal.html', 'Bouwverhaal', 'Hoe is het 3D-model gemaakt?'), ('bevindingen.html', 'Bevindingen', 'Wat weten we nu over de echte fontein?'),
           ('bronnen.html', 'Bronnen en keuzes', 'Waar berust het model op, en wat is ingevuld?'), ('gesprek.html', 'Het gesprek', 'Wat zeiden Olaf en Claude tegen elkaar?')]
 ICOON = "site/beelden/logo.svg"
+VANDAAG = datetime.date.today(); MAANDNAAM = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 COMMONS = 'https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._'
 DEEL1, DEEL2 = COMMONS + 'Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf', COMMONS + 'Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf'
 
@@ -116,10 +117,13 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 <header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul>{lijstje(menu, naam)}</ul></nav></div></header>
 {inhoud}
 <footer class="sitevoet"><div class="maat">
+ <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
  <div><h2>De fontein</h2><ul>{lijstje(menu, naam)}</ul></div>
  <div><h2>Over de reconstructie</h2><ul>{lijstje([(u, t) for u, t, _ in ACHTER], naam)}</ul></div>
- <div><h2>Zelf verder zoeken</h2><ul><li><a href="{DEEL1}">Artikel van Olaf Janssen, deel 1</a></li><li><a href="{DEEL2}">Artikel van Olaf Janssen, deel 2</a></li><li><a href="{REPO}">Alle bestanden op GitHub</a></li></ul></div>
- <p>Het onderzoek naar de fontein is van Olaf Janssen. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
+ <div><h2>Zelf verder zoeken</h2><ul><li><a href="{DEEL1}">Artikel van <span class="naam">Olaf Janssen</span>, deel 1</a></li><li><a href="{DEEL2}">Artikel van <span class="naam">Olaf Janssen</span>, deel 2</a></li><li><a href="{REPO}/blob/main/BRONNEN-UITZOEKEN.md">Bronnen die we nog zoeken</a></li><li><a href="{REPO}">Alle bestanden op GitHub</a></li></ul></div>
+ <div class="slot"><p>Het onderzoek naar de fontein is van <span class="naam">Olaf Janssen</span>. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
+ <p><strong>Rechten.</strong> Niet alles op deze site is vrij te gebruiken. Een deel is publiek domein en de artikelen van <span class="naam">Olaf Janssen</span> hebben de licentie CC BY-SA. Van enkele beelden zoeken we de rechten nog uit. <a href="bronnen.html#rechten">Bekijk eerst wat er per bron geldt</a></p>
+ <p>Laatste update: <time datetime="{VANDAAG.isoformat()}">{VANDAAG.day} {MAANDNAAM[VANDAAG.month - 1]} {VANDAAG.year}</time></p></div>
 </div></footer>
 </body>
 </html>

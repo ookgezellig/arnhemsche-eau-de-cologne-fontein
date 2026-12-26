@@ -3881,3 +3881,110 @@ De houten versie is klaar. Ik bekijk eerst alle platen.
 **Claude** (04:41)
 
 Geen wapens, lege handen en alles past netjes op de platen. Nu op de site ermee.
+
+
+**Claude** (04:42)
+
+Eén fout voor het online gaat: de links naar SVG en DXF zouden de beeldviewer openen in plaats van downloaden. Die herstel ik.
+
+
+**Claude** (04:44)
+
+De houten versie is klaar en staat nu ook online, als vierde manier onder [Zelf maken](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/maak.html#hout).
+
+- **Wat het is:** 116 delen uit 4 platen triplex van 60 bij 30 cm en 3 mm dik. Je steekt ze in elkaar en schildert ze daarna. De fontein wordt 37,6 cm hoog.
+- **Lijm:** alleen de randen van de drie kommen en het bovenste plateau lijm je vast.
+- **Wat je krijgt:** per plaat een snijbestand (SVG en DXF), en een handleiding van 4 pagina's met stappen en een onderdelenlijst.
+
+**Er is nog niets gesneden.** Volgens de berekening passen alle delen, maar of ze echt klemmen, weet je pas na een proef. Snijd daarom eerst de pasproef op plaat 1. De DXF-bestanden zijn nog niet geopend in een programma voor lasersnijders. De reling is dun en breekt snel.
+
+De bestanden zijn voor een **lasersnijder**. Een freesmachine maakt geen scherpe binnenhoeken, dus daarvoor is een aangepaste versie nodig. Die staat op de [backlog](BACKLOG.md), net als de andere ideeën om de fontein te maken.
+
+De documentatie is ook hiervoor bijgewerkt, en alles staat in de repo.
+
+
+### Prompt 162 (10:19)
+
+> Maak ook de versie voor de freesmachine
+
+
+**Claude** (10:20)
+
+Ik maak een freesversie van de houten fontein: dezelfde delen, met uitsparingen in de binnenhoeken zodat de tanden passen. Figuren houden lege handen.
+
+
+### Prompt 163 (10:24)
+
+> ![De drie manieren om de fontein te maken op de homepage: 3D-printen, Lego en bouwplaat](site/beelden/gesprek/51befd3d.webp)
+>
+> ![Het 3D-model bovenaan de site, met de knop Plek van de fotograaf rood omcirkeld](site/beelden/gesprek/c10bd1c9.webp)
+>
+> ![De schuif met links de oude foto en rechts het 3D-model](site/beelden/gesprek/720dd708.webp)
+>
+> ![De schuif helemaal naar links, met de knop rood omcirkeld](site/beelden/gesprek/60b6aea4.webp)
+>
+> Goedemorgen. Het is vandaag 26 december 2026, tweede kerstdag. En we gaan de sessie van gisteren voortzetten. Dus doe hetzelfde als gisteren. Leg dit hele gesprek ook weer vast in het gespreksverslag. Elk plaatje dat ik inplak, dat moet ook uiteindelijk op de website komen. En ik ga je nu wat feedback geven over wat tot nu toe op de site staat. Het eerste is dit ingeplakt plaatje. Je hebt drie manieren hier. 3D-printen, Lego en de bouwplaat. En ik zie ook dat je onder de zelfmaken tab ook al een CNC-versie hebt gemaakt. Die zie ik hier in dit scherm nog niet terug, in dit gedeelte. Voorts, die Lego, dat lijkt niet echt op een doos. Het is meer een soort boek of zo. Die Lego verpakking, die zwarte die je kan draaien. Dus ik wil dat er meer als een soort doos uitziet. Het mag ook wel wat dikker. Dus het moet echt een herkenbare deksel op zitten of zo. Want nu lijkt het niet echt op een doos die je zou kunnen openmaken. Het is meer een soort gesloten ding of zo. Meer een soort boek eigenlijk. Dus ik wil dat je daar meer een doosvormgeving van maakt. Die je echt zou kunnen open doen. Dan houden we wel 3D te draaien. En de voorkant is verder prima. Maar het gaat even juist om de vormgeving van de doos. Ja, even kijken. Had ik verder nog opmerkingen? Oh ja, bij het 3D-model. Kijk, als ik dit even inplak, dan krijg je dus dit. En als je nou naar de plek van de fotograaf gaat, dus deze knop, die ik nou inplak, dan zou het nice zijn om daar dan die slider ook aan te bieden. Dus deze. Dus die je lager op de pagina ook aanbiedt. Dus dat is dit ding. En wat dan mooi zou zijn, is als je dan de slider helemaal naar links hebt staan. Dus als volgt. Hier zie je, ik geef even met een rode cirkeltje aan dat de slider helemaal naar links zou staan. Dat dan automatisch het 3D-model getriggerd wordt. En dat geldt zowel in de 3D-animatie bovenaan als wat lager op de pagina, op de locatie waar die slider al stond. Dus als je die slider helemaal naar links haalt, dat dan het model zeg maar ook echt tot leven komt. Dus dat je dan op plek van de fotograaf en dat je dan een slider krijgt waarmee je dus de foto en het 3D-model samen kan bekijken. En dan dat als de slider helemaal naar links is, dat je dan het 3D-model kunt doen. Want als ik nu op de knop de plek van de fotograaf, als ik daar op sta, die view, dan kan ik niet het 3D-model draaien nu. Of is het bevroren, zeg maar. En dat wil ik dus niet hebben. Eigenlijk wil dat die slider, zeg maar, aanstaat. En de standaard locatie van die slider, als je de plek van de fotograaf gekozen hebt, dat moet zeg maar halverwege over de fontein zijn. Zodat je meteen kan zien, oh, hier is iets te doen. Dus zou je daarmee aan de slag kunnen gaan.
+
+
+**Claude** (10:24)
+
+Ik pak deze punten op naast de freesversie. Eerst kijk ik hoe de doos, de schuif en het 3D-model nu gemaakt zijn.
+
+
+### Prompt 164 (10:26)
+
+> ![Het menu van Zelf maken, met in rood de gewenste volgorde: bouwplaat 1, 3D-printen 2, hout 3, Lego 4](site/beelden/gesprek/c825f143.webp)
+>
+> qua volgorde van die zelfmaakdingen zouden we eerst de bouwplaat kunnen doen, dan 3D printen, dan de laser snijden, CNC'en en als vierde pas de Lego. Want Lego, dat bestaat eigenlijk, dat kan je niet maken. En een bouwplaat is relatief makkelijk te maken, hè? Dat kan je gewoon printen. 3D printen, dat is ook nog wel relatief eenvoudig. Dat CNC'en, dat is iets moeilijker. En de Lego doos, die bestaat eigenlijk helemaal niet. Dus die moet niet de hoogste prioriteit krijgen. Dus dan kan je deze volgorde aanpassen. En ook op de homepage van de app onderaan. Ook in die volgorde graag.
+
+
+**Claude** (10:27)
+
+Ik ben nu de schuif in het 3D-model aan het bouwen. Daarna volgen de doos, de nieuwe volgorde en de freesversie.
+
+
+### Prompt 165 (10:29)
+
+> ![De voet van de website met de drie rijen links](site/beelden/gesprek/0c49a8a3.webp)
+>
+> Hey, ik zit nu even ook naar de footer te kijken. Ik wil dat je het logo van de Arnhemsche eau de cologne fontein ook in die footer zet. Ik wil dat je mijn naam, Olaf Jansen met een spatie spelt. Ik wil een laatste update ook hebben. Een laatste datum van update mag er ook in. Ik weet niet of je dat al expliciet gedaan hebt, maar ik wil ook dat er een pagina komt ja, je hebt al dat je in ieder geval linkt naar de rechte pagina. Daar moet ik ook vanuit de footer, dus dat is deze URL. http://localhost:8138/bronnen.html#rechten Deze. Dus wat kan je doen? Een soort disclaimer eigenlijk, hè? Dus dat er of alles is publiek domein of CC by SE, Wikimedia Commons. Ja, en misschien kunnen we. Er is ook een soort hele grote bronnenlijst. Bronnen en keuzes. Oh ja, die is er al. Kan jij nog een overzichtje maken in een apart MD-bestand van alle bronnen die ik nog moet uitzoeken, bijvoorbeeld die Cuba-foto's. Dat zijn die ontwerptekeningen van Pierre Kuipers. Daar heb ik wel links van. Ik weet waar die liggen, in welke instelling. Dan moet ik even een link op toevoegen. Dus overal waar ik nog extra links kan doen. Even kijken, nog meer voor de footer. Nee, zoek vooral ook even, ja, voeg nog wel dat logo ook even toe.
+
+
+**Claude** (10:30)
+
+De schuif werkt boven en onder. Nu de doos en de footer.
+
+
+**Claude** (10:32)
+
+De doos heeft nu een los deksel, een rode bak en een knop om hem open te doen. Nu de volgorde, de footer en het bronnenoverzicht.
+
+
+**Claude** (10:35)
+
+Ik bekijk de geplakte beelden op persoonlijke gegevens en controleer intussen de freesbestanden en de pagina's.
+
+
+**Claude** (10:36)
+
+De beelden bevatten niets persoonlijks. Terwijl de freeshandleiding rendert, test ik de schuif op telefoonformaat en bekijk ik de nieuwe stukken van de site.
+
+
+**Claude** (10:37)
+
+Dat ziet er goed uit. Op de telefoon valt Lego buiten het menu, dus dat kort ik daar in. Dan de schuiftest op telefoonformaat, met de juiste argumenten.
+
+
+**Claude** (10:37)
+
+Op de telefoon werkt de schuif, maar het draaien lager op de pagina lijkt terug te springen. Dat zoek ik uit.
+
+
+**Claude** (10:39)
+
+Draaien werkt nu op beide formaten. Nu wachten op de laatste bouwstap van de freeshandleiding.
+
+
+**Claude** (10:41)
+
+Alles klopt; alleen een beetje ruimte boven de freesplaten. Dan zet ik het online.

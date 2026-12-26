@@ -1,9 +1,13 @@
-<!-- titel: Maak de Eau de Cologne-fontein zelf: 3D-print, Lego, karton of hout -->
-<!-- omschrijving: Bouw de verdwenen parfumfontein van Cuypers na met een 3D-printer, met steentjes, van karton of van hout. -->
-<div class="paginakop"><div class="maat"><h1>Maak de fontein zelf</h1><p>Alle bestanden kun je gratis downloaden. Het ontwerp is af, maar nog niemand heeft het in het echt gebouwd. Jij kunt de eerste zijn.</p></div></div>
-<nav class="ankers" aria-label="Manieren"><ul class="maat"><li><a href="#printen">3D-printen</a></li><li><a href="#steentjes">Lego</a></li><!--als site/beelden/bouwplaat/gebouwd.webp--><li><a href="#bouwplaat">Bouwplaat</a></li><!--/als--><li><a href="#hout">Hout</a></li></ul></nav>
+<!-- titel: Maak de Eau de Cologne-fontein zelf: van karton, 3D-print, hout of Lego -->
+<!-- omschrijving: Bouw de verdwenen parfumfontein van Cuypers na van karton, met een 3D-printer, van hout of met steentjes. -->
+<div class="paginakop"><div class="maat"><h1>Maak de fontein zelf</h1><p>Alle bestanden kun je gratis downloaden. De makkelijkste manier staat bovenaan. Nog niemand heeft de fontein in het echt gebouwd. Jij kunt de eerste zijn.</p></div></div>
+<nav class="ankers" aria-label="Manieren"><ul class="maat"><!--als site/beelden/bouwplaat/gebouwd.webp--><li><a href="#bouwplaat">Bouwplaat</a></li><!--/als--><li><a href="#printen">3D-printen</a></li><li><a href="#hout">Hout<span class="lang">: lasersnijden en frezen</span></a></li><li><a href="#steentjes">Lego</a></li></ul></nav>
 <main id="inhoud">
-<section id="printen"><div class="maat twee">
+<!--als site/beelden/bouwplaat/gebouwd.webp--><section id="bouwplaat"><div class="maat">
+{{deel:bouwplaat}}
+</div></section>
+<!--/als-->
+<section class="vlak" id="printen"><div class="maat twee">
  <div>
   <h2>3D-printen</h2><br>
   <p>De geprinte fontein wordt 44 centimeter hoog, op een voetstuk van 27 bij 27 centimeter. De echte was bijna dertien keer zo groot. De delen klikken in elkaar met losse pennen. De stang is een metalen staafje van 2 millimeter.</p>
@@ -15,18 +19,14 @@
  <a class="plaat" data-titel="Uit elkaar getrokken" href="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2375" alt="Alle delen van het model boven elkaar, uit elkaar getrokken"></a>
 </div></section>
 
+<section id="hout"><div class="maat">
+{{deel:hout}}
+</div></section>
 <section class="vlak" id="steentjes"><div class="maat">
  <div class="inl"><h2>Van Lego, in 2390 steentjes</h2><p>Hoe zou de fontein eruitzien als bouwdoos? We hebben hem steen voor steen ontworpen, met alle flesjes, de leeuwen, de ridders en de drie wapens.</p></div>
 {{deel:stenen}}
 </section>
 
-<!--als site/beelden/bouwplaat/gebouwd.webp--><section id="bouwplaat"><div class="maat">
-{{deel:bouwplaat}}
-</div></section>
-<!--/als-->
-<section class="vlak" id="hout"><div class="maat">
-{{deel:hout}}
-</div></section>
 </main>
 <script type="module">
 import { doos, fontein } from './site/steentjes.js';

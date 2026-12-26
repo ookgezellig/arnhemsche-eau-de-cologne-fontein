@@ -188,10 +188,20 @@ inzending te zien zijn, worden niet nagemaakt.
 
 ## Rechten
 
-- **Foto 3:** publiek domein (albuminedruk, 1875–1876, maker onbekend).
-- **Handelsmerk:** publiek domein volgens Wikimedia Commons.
-- **Krantenberichten uit 1875 tot 1879:** uitsneden uit Delpher en Krantenbank Zeeland. De stukken uit 1958 en 1972 zijn alleen gelinkt.
-- **Artikelen:** deel 1 CC BY-SA 3.0, deel 2 CC BY-SA 4.0, volgens Wikimedia Commons.
+Niet alles in dit project is vrij te gebruiken. Dit is wat we per soort weten.
 
-Over de licentie van dit project is nog niet beslist. Controleer ook de rechten op de foto van het
-Gelders Archief, de scans van de tekeningen en de moderne wapentekeningen voordat je ze hergebruikt.
+| Materiaal | Wat er geldt |
+|---|---|
+| Foto 3 uit de Koninklijke Verzamelingen (1875 of 1876, maker onbekend) | Publiek domein, volgens Wikimedia Commons |
+| Handelsmerk uit 1876 | Publiek domein, volgens Wikimedia Commons |
+| Krantenberichten uit de negentiende eeuw, uit Delpher en Krantenbank Zeeland | Waarschijnlijk vrij door hun ouderdom. Dat is nog niet per bericht gecontroleerd |
+| Krantenberichten uit de twintigste eeuw | Per bericht nagaan. De stukken uit 1958 en 1972 zijn daarom alleen gelinkt |
+| Artikelen van Olaf Janssen | Deel 1 en het artikel uit 2018: CC BY-SA 3.0. Deel 2: CC BY-SA 4.0. Noem de naam van de maker en deel onder dezelfde licentie |
+| Stereofoto uit Philadelphia, plattegrond, lijntekening en ontwerp van Cuypers | De originelen zijn uit 1875 en 1876. De rechten op de scans zijn nog niet nagegaan |
+| Foto uit 1879, Gelders Archief | **Nog niet bekend.** Vraag het na bij het archief |
+| Moderne tekeningen van het wapen van Keulen en het grootzegel van de Verenigde Staten | **Nog niet bekend** |
+| Computerstemmen | Gemaakt met gegevens onder CC BY 4.0, zie de tabel bovenaan |
+| Het 3D-model, de bouwbestanden en deze website | **Nog geen licentie gekozen** |
+
+Wil je iets hergebruiken waarvan de rechten niet bekend zijn, vraag het dan eerst na bij de instelling. Wat we nog uitzoeken, staat in
+[BRONNEN-UITZOEKEN.md](BRONNEN-UITZOEKEN.md).

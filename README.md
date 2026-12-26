@@ -47,6 +47,7 @@ Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 |---|---|---|
 | Bouwplaat, 7 vellen A4 en 2 vellen uitleg, 25,5 cm hoog | [bouwplaat](bouwplaat) | Nog niet nagebouwd |
 | Lasersnijbestanden voor 4 platen triplex van 3 mm, 37,6 cm hoog, met handleiding | [lasersnijden](lasersnijden) | Nog niet gesneden |
+| Freesbestanden (CNC) voor dezelfde houten fontein, met handleiding | [frezen](frezen) | Nog niet gefreesd |
 | Ontwerp van 2390 steentjes, 42,4 cm hoog | [ontwerp/steentjes](ontwerp/steentjes) | Nog niet gebouwd |
 
 ## Bekijken
@@ -68,6 +69,7 @@ BEVINDINGEN.md    nieuwe bevindingen over de fontein, met zekerheid
 BOUWVERHAAL.md    hoe het model ontstond
 PRINTEN.md        hoe je het print en in elkaar zet
 BRONNEN.md        bronnen, verschillen en keuzes
+BRONNEN-UITZOEKEN.md  bronnen waar nog een link of recht ontbreekt
 PROMPTS.md        het gesprek
 CHANGELOG.md      wat er per dag is veranderd
 BACKLOG.md        wat nog open staat
@@ -77,6 +79,7 @@ bronnen/          artikelen, foto's, tekeningen en krantenberichten, ongewijzigd
   bekijken/       GLB van het geheel
 bouwplaat/        de fontein van karton, als pdf
 lasersnijden/     de fontein van hout: SVG, DXF en handleiding
+frezen/           dezelfde houten fontein voor een freesmachine
 commons/          voorstel voor Wikimedia Commons, met een pagina om het te controleren
 beelden/
   bouwtekeningen/ aanzichten, doorsneden en werkbladen per deel

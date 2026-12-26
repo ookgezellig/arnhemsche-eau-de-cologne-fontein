@@ -174,7 +174,7 @@ Olaf wilde weten hoe de fontein eruit zou zien als grote Lego-doos. Het ontwerp 
 - **Wat niet is nagerekend:** of het stevig genoeg is, in welke volgorde je bouwt, en of elk steentje in deze kleur bestaat. Enkele onderdelen zijn bedacht, zoals de drakenkoppen en de bedrukte wapenschilden.
 - **Vereenvoudigd:** de panelen, de leeuwen en de ridders. Het aantal flesjes is niet dat van de echte fontein.
 - **Op de website** kun je de doos en het steentjesmodel ronddraaien en van dichtbij bekijken. Daar zijn de ronde steentjes iets hoekiger dan op de plaatjes, zodat het ook op een telefoon soepel loopt.
-- **De doos** bestaat alleen op de website. Er staat bewust geen LEGO-logo op, want dat is een beschermd merk en dit is geen product van de LEGO Groep.
+- **De doos** heeft een los deksel en kan open. Erin liggen een bouwboekje en vijf zakjes; die inhoud is verzonnen. Hij bestaat alleen op de website. Er staat bewust geen LEGO-logo op, want dat is een beschermd merk en dit is geen product van de LEGO Groep.
 
 Zelf opnieuw maken, met een lokale server in de hoofdmap:
 
@@ -182,6 +182,8 @@ Zelf opnieuw maken, met een lokale server in de hoofdmap:
 python scripts/steentjes/bouw.py
 python scripts/steentjes/render.py http://127.0.0.1:8138 beeldenmap
 python scripts/steentjes/doos.py http://127.0.0.1:8138 beeldenmap
+python scripts/steentjes/binnenkant.py
+python scripts/steentjes/doosbeeld.py http://127.0.0.1:8138
 ```
 
 De [onderdelenlijst](ontwerp/steentjes/onderdelenlijst.csv) is een CSV-bestand.
@@ -211,3 +213,15 @@ voor een lasersnijder: 116 delen uit 4 platen triplex van 600 bij 300 bij 3 mm. 
 - **Zwakke plek:** de reling is ongeveer 4 mm dik en breekt snel.
 
 Opnieuw maken: `python scripts/lasersnijden.py`.
+
+### Voor een freesmachine
+
+Een frees is rond en laat in elke binnenhoek een beetje hout staan. Een hoekige lip past daar dan niet in. De [freesbestanden](frezen) hebben
+daarom in alle 932 rechte binnenhoeken een klein rond hapje, voor een frees van 2 mm of dunner.
+
+- **Wat is nagerekend:** wat een frees van 2 mm laat staan. Met dat hout zijn de delen weer in elkaar gezet: alle lippen passen en niets loopt door elkaar.
+  Zonder hapjes zou de frees geen enkele van die hoeken halen.
+- **Wat is aangepast:** meer ruimte tussen de delen en langs de rand. De breedte van de frees is niet verrekend, want dat doet het programma van de machine.
+- **Wat niet is nagerekend:** bruggetjes, snelheid en diepte. Er is nog niets gefreesd.
+
+Opnieuw maken: `python scripts/frezen.py`.

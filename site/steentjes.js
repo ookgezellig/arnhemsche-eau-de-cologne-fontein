@@ -34,21 +34,42 @@ const kort = (nu, wil) => wil + Math.round((nu - wil) / (2 * Math.PI)) * 2 * Mat
 const zodra = (el, f) => { const o = new IntersectionObserver(l => { if (l.some(e => e.isIntersecting)) { o.disconnect(); f() } }, { rootMargin: '300px' }); o.observe(el) };
 const inZicht = (el, f) => { const o = new IntersectionObserver(l => { if (l.some(e => e.isIntersecting)) { o.disconnect(); f() } }, { threshold: .55 }); o.observe(el) };
 
+// De doos: een bak met een los deksel dat er van voren overheen schuift. Maten in delen van de breedte van het vak.
+const B = 72, H = 96, DIEP = 28, DEKSEL = 17, KARTON = .7;
 export function doos(el, knoppen) {
   zodra(el, async () => {
-    const map = new URL('./beelden/steentjes/', import.meta.url), d = document.createElement('div'); d.className = 'doos';
-    const beelden = await Promise.all(['voorkant', 'achterkant', 'links', 'rechts'].map(async n => { const i = new Image(); i.src = new URL(`kant-${n}.webp`, map); i.alt = ''; i.draggable = false; await i.decode(); return [n, i] })).catch(() => null); if (!beelden) return;
-    const vlak = {}; for (const [n, i] of [...beelden, ['boven'], ['onder']]) { const v = vlak[n] = document.createElement('div'); v.className = 'kant ' + n; if (i) v.append(i); const g = document.createElement('i'); v.append(g); d.append(v) }
-    const schim = document.createElement('div'); schim.className = 'schim'; el.replaceChildren(schim, d);
-    const s = { a: rustig ? .42 : -.5, b: .09 }, N = { voorkant: 0, rechts: Math.PI / 2, achterkant: Math.PI, links: -Math.PI / 2 }; let maatk = 1;
+    const map = new URL('./beelden/steentjes/', import.meta.url), maak = (k, ouder) => { const e = document.createElement('div'); e.className = k; ouder?.append(e); return e }, d = maak('doos');
+    const beelden = Object.fromEntries(await Promise.all(['voorkant', 'achterkant', 'links', 'rechts', 'binnenkant'].map(async n => { const i = new Image(); i.src = new URL(`kant-${n}.webp`.replace('kant-binnenkant', 'binnenkant'), map); i.alt = ''; i.draggable = false; await i.decode(); return [n, i] })).catch(() => [])); if (!beelden.voorkant) return;
+    // een vlak van b bij h, met het midden in het midden van de doos; h0 is de draaiing opzij, voor de belichting
+    const licht = [], deksel = maak('stuk', d), bak = maak('stuk', d);
+    const vlak = (ouder, soort, b, h, plaats, h0, beeld) => { const v = maak('kant ' + soort, ouder), s = v.style, c = n => `calc(${n}*var(--c))`; s.width = c(b); s.height = c(h); s.left = c((B - b) / 2); s.top = c((H - h) / 2); s.transform = plaats.replace(/\{([^}]+)\}/g, (_, n) => c(n)); if (beeld) v.append(beelden[beeld]); const g = document.createElement('i'); v.append(g); if (h0 !== null) licht.push([g, h0]) };
+    // schaal: een open doos van b bij h, van achter (z0) tot voor (z1); dicht is de kant met de bodem
+    const Q = Math.PI / 2, schaal = (ouder, soort, b, h, z0, z1, dicht, plaat, kanten) => {
+      const m = (z0 + z1) / 2, l = z1 - z0, k = KARTON, z = dicht > 0 ? z1 : z0;
+      vlak(ouder, soort, b, h, dicht > 0 ? `translateZ({${z}})` : `translateZ({${z}}) rotateY(180deg)`, dicht > 0 ? 0 : 2 * Q, plaat);
+      for (const [n, x, r, h0] of [['links', -1, -90, -Q], ['rechts', 1, 90, Q]]) { vlak(ouder, `${soort} zij ${n}`, l, h, `translate3d({${x * b / 2}},0,{${m}}) rotateY(${r}deg)`, h0, kanten?.[n]); vlak(ouder, soort + ' in', l, h, `translate3d({${x * (b / 2 - k)}},0,{${m}}) rotateY(${-r}deg)`, null) }
+      for (const [y, r, n] of [[-1, 90, 'boven'], [1, -90, 'onder']]) { vlak(ouder, `${soort} ${n}`, b, l, `translate3d(0,{${y * h / 2}},{${m}}) rotateX(${r}deg)`, null); vlak(ouder, soort + ' in', b, l, `translate3d(0,{${y * (h / 2 - k)}},{${m}}) rotateX(${-r}deg)`, null) }
+      vlak(ouder, soort + ' in bodem', b - k, h - k, dicht > 0 ? `translateZ({${z - k}}) rotateY(180deg)` : `translateZ({${z + k}})`, null, dicht > 0 ? null : 'binnenkant');
+      vlak(ouder, soort + ' rand', b, h, dicht > 0 ? `translateZ({${z0}}) rotateY(180deg)` : `translateZ({${z1}})`, null); // de rand van het karton
+    };
+    schaal(bak, 'bak', B - 1.8, H - 1.8, -DIEP / 2, DIEP / 2 - .9, -1, 'achterkant');
+    schaal(deksel, 'dek', B, H, DIEP / 2 - DEKSEL, DIEP / 2, 1, 'voorkant', { links: 'links', rechts: 'rechts' });
+    const schim = maak('schim'); el.replaceChildren(schim, d);
+    const s = { a: rustig ? .5 : -.5, b: .13, open: 0 }; let maatk = 1, wil = 0, lus = 0;
+    const vloei = (x, a, b) => { x = klem((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x) };
     const teken = () => {
       const k = s.z > 1.35 ? 3 : 1; if (k !== maatk) { maatk = k; d.style.setProperty('--k', k) } // van dichtbij groter opmaken en terugschalen: dan tekent de browser hem scherp
-      d.style.transform = `translate(${s.px.toFixed(2)}px, ${s.py.toFixed(2)}px) scale3d(${(s.z / k).toFixed(4)}, ${(s.z / k).toFixed(4)}, ${1 / k}) rotateX(${-s.b}rad) rotateY(${s.a}rad)`; schim.style.opacity = klem(2.2 - 1.2 * s.z, 0, 1); schim.style.setProperty('--b', (.62 + .38 * Math.abs(Math.cos(s.a))).toFixed(3));
+      // openen: eerst komt het deksel naar voren, dan schuift het opzij en komt het naast de bak te staan
+      const p = vloei(s.open, 0, .5), q = vloei(s.open, .35, 1), c = n => `calc(${n.toFixed(3)}*var(--c))`, m = s.z / k * (1 - .4 * q);
+      deksel.style.transform = `translate3d(${c(-40 * q)},0,${c(30 * p - 24 * q)}) rotateY(${(-.12 * q).toFixed(3)}rad)`; bak.style.transform = `translateX(${c(40 * q)})`;
+      d.style.transform = `translate(${s.px.toFixed(2)}px, ${s.py.toFixed(2)}px) scale3d(${m.toFixed(4)}, ${m.toFixed(4)}, ${(m).toFixed(4)}) rotateX(${-s.b}rad) rotateY(${s.a}rad)`;
+      schim.style.opacity = klem(2.2 - 1.2 * s.z, 0, 1) * (1 - q); schim.style.setProperty('--b', (.72 + .28 * Math.abs(Math.cos(s.a))).toFixed(3));
       // licht van linksvoor: een kant die wegdraait wordt donkerder, en over de grote vlakken schuift een glans
-      for (const n in N) { const h = s.a + N[n], l = Math.max(0, Math.cos(h + .5)), g = vlak[n].lastChild; g.style.setProperty('--d', (.42 * (1 - l)).toFixed(3)); g.style.setProperty('--g', (50 - Math.sin(h) * 130).toFixed(1) + '%') }
+      for (const [g, h0] of licht) { const h = s.a + h0, l = Math.max(0, Math.cos(h + .5)); g.style.setProperty('--d', (.42 * (1 - l)).toFixed(3)); g.style.setProperty('--g', (50 - Math.sin(h) * 130).toFixed(1) + '%') }
     };
-    const draai = draaibaar(el, s, { bmin: -.35, bmax: .75, zmax: 4, teken }); teken(); if (!rustig) inZicht(el, () => draai.naar(.42));
-    for (const k of knoppen) k.addEventListener('click', () => k.dataset.zoom ? draai.zoom(+k.dataset.zoom) : draai.naar(kort(s.a, +k.dataset.naar), .09)); window.DOOS = s;
+    const draai = draaibaar(el, s, { bmin: -.35, bmax: .75, zmax: 4, teken }); teken(); if (!rustig) inZicht(el, () => { if (!wil) draai.naar(.5) });
+    const knop = knoppen.find(k => 'open' in k.dataset), openen = v => { wil = v ? 1 : 0; knop.setAttribute('aria-pressed', !!v); knop.textContent = v ? 'Doos dicht' : 'Doos open'; if (rustig) { s.open = wil; teken(); return } let t0 = performance.now(); cancelAnimationFrame(lus); const stap = t => { const dt = klem(t - t0, 0, 50) / 1300; t0 = t; s.open = wil ? Math.min(1, s.open + dt) : Math.max(0, s.open - dt); teken(); if (s.open !== wil) lus = requestAnimationFrame(stap) }; lus = requestAnimationFrame(stap) };
+    for (const k of knoppen) k.addEventListener('click', () => { if (k === knop) { openen(!wil); draai.naar(kort(s.a, wil ? .3 : .5), wil ? .16 : .13) } else if (k.dataset.zoom) draai.zoom(+k.dataset.zoom); else draai.naar(kort(s.a, +k.dataset.naar), .13) }); knop.disabled = false; window.DOOS = s;
   });
 }
 

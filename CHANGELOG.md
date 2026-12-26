@@ -7,6 +7,8 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Website**
 
+- Bij Plek van de fotograaf ligt de oude foto over het 3D-model, met een schuif. Helemaal links kun je het model draaien. Dat kan ook bij de schuif lager op de pagina.
+- De voet heeft het logo, de datum van de laatste update en een uitleg over de rechten.
 - De voorpagina vertelt nu het verhaal van de fontein. Kranten, details en zelf maken hebben een eigen pagina.
 - Het 3D-model kan op volledig scherm, met alle knoppen erbij.
 - Het voetstuk heeft kastjes met deurtjes.
@@ -16,11 +18,15 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Zelf maken**
 
+- De volgorde loopt nu van makkelijk naar moeilijk: bouwplaat, 3D-printen, hout en als laatste Lego. Ook op de voorpagina, waar de houten versie erbij is gekomen.
+- Nieuw: freesbestanden (CNC) voor de houten fontein, met hapjes in de binnenhoeken. Nog niet proefgefreesd.
+- De Lego-doos is dikker, heeft een los deksel en kan open.
 - Nieuw: een bouwplaat van karton, 7 vellen met delen en 2 vellen uitleg. Nog niet nagebouwd.
 - Nieuw: een houten versie voor de lasersnijder, 116 delen uit 4 platen triplex. Nog niet proefgesneden.
 
 **Bronnen**
 
+- Nieuw: [BRONNEN-UITZOEKEN.md](BRONNEN-UITZOEKEN.md), een werklijst van bronnen waar nog een link of recht ontbreekt. De rechten staan nu per soort materiaal in BRONNEN.md.
 - 49 uitsneden bij de noten van deel 2 van het artikel. Alle uitsneden staan in één map, met gelijke bestandsnamen.
 - Het controleoverzicht voor Wikimedia Commons telt nu 94 berichten. Er is nog niets geüpload.
 - Nieuwe bevindingen over de afloop van de rechtszaken met Elbers en over de fabriek na 1897.

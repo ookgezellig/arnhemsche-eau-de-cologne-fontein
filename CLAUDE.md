@@ -40,6 +40,7 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - Bekijk wijzigingen op een groot scherm en op telefoonformaat voordat je ze online zet.
 - Voorgelezen berichten krijgen alleen de mannenstem.
 - Gebruik geen officieel LEGO-logo. Zeg bij elke bouwmanier eerlijk of die al is uitgeprobeerd.
+- Zelf maken staat overal van makkelijk naar moeilijk: bouwplaat, 3D-printen, hout, Lego.
 - Figuren en wapenschilden krijgen geen zwaarden, pijlen of andere wapens.
 
 ## Wikimedia Commons

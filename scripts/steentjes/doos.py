@@ -1,4 +1,4 @@
-"""Maakt de afbeeldingen van de doos en het model voor de website.
+"""Maakt de afbeeldingen van de kanten van de doos en van het model voor de website. Daarna: binnenkant.py en doosbeeld.py.
 
     python scripts/steentjes/doos.py <adres van de lokale server> <map met beelden uit render.py>
 """
@@ -15,12 +15,8 @@ UIT = REPO / 'site/beelden/steentjes'
 def main():
     adres, bron = sys.argv[1].rstrip('/'), Path(sys.argv[2]); UIT.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
-        b = p.chromium.launch(); s = b.new_page(viewport={'width': 1240, 'height': 1420}, device_scale_factor=1.5)
-        s.route('**/__UIT__/*', lambda r: r.fulfill(path=str(bron / r.request.url.rsplit('/', 1)[1])))
-        s.goto(adres + '/scripts/steentjes/doos.html', wait_until='domcontentloaded'); s.wait_for_function('window.klaar'); s.evaluate('Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]).then(() => 1)'); s.wait_for_timeout(500)
-        for n in ('voor', 'achter'):
-            im = Image.open(io.BytesIO((s.evaluate('n => { for (const e of document.querySelectorAll(".beeld")) e.hidden = e.id !== n }', n), s.screenshot(omit_background=True, timeout=60000))[1])); im.save(UIT / f'doos-{n}.webp', quality=88, method=4)
-        s.close(); s = b.new_page(viewport={'width': 1240, 'height': 1420}, device_scale_factor=2.4); s.route('**/__UIT__/*', lambda r: r.fulfill(path=str(bron / r.request.url.rsplit('/', 1)[1])))
+        b = p.chromium.launch()
+        s = b.new_page(viewport={'width': 1240, 'height': 1420}, device_scale_factor=2.4); s.route('**/__UIT__/*', lambda r: r.fulfill(path=str(bron / r.request.url.rsplit('/', 1)[1])))
         s.goto(adres + '/scripts/steentjes/doos.html', wait_until='domcontentloaded'); s.wait_for_function('window.klaar'); s.evaluate('Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode())]).then(() => 1)')
         # de kanten los, scherp genoeg om op in te zoomen, voor de draaibare doos op de website
         s.add_style_tag(content='.beeld{perspective:none!important}.doos{transform:none!important;left:0!important;top:0!important}.v{transform:none!important;left:0!important;top:0!important}.schim,.front:after{display:none!important}')
