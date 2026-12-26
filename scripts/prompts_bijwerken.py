@@ -5,7 +5,14 @@ Gebruik: python scripts/prompts_bijwerken.py <logboek.jsonl> [meer logboeken ...
 Neemt alleen over wat in het gesprek te lezen was: de ingesproken prompts, de
 antwoorden op keuzevragen en de antwoorden van Claude. Technische context die de
 app meestuurt, gereedschapsuitvoer en gedachten van Claude blijven eruit.
+
+Geplakte beelden komen in site/beelden/gesprek. Een beeld wordt pas getoond als het in
+scripts/gesprek_beelden.json staat: met "alt" (nagekeken, met een omschrijving) of met
+"weg" (niet tonen, met de reden). Nieuwe beelden noemt het script, om eerst na te kijken.
 """
+import base64
+import hashlib
+import io
 import json
 import re
 import sys
@@ -16,12 +23,40 @@ KOP = """# Prompts
 
 Dit is het gesprek waarin dit project is gemaakt, in volgorde. De prompts van Olaf
 zijn grotendeels ingesproken en letterlijk overgenomen, met spraakherkenningsfouten
-en al ("Kuipers" is bijvoorbeeld Cuypers). Meegestuurde beelden staan als
-*[afbeelding]*. Tijden zijn lokale tijd.
+en al ("Kuipers" is bijvoorbeeld Cuypers). Meegestuurde beelden staan
+erbij. Tijden zijn lokale tijd.
 
 Dit bestand wordt gemaakt met `scripts/prompts_bijwerken.py`. Pas het niet met de
 hand aan, want dan raken wijzigingen verloren.
 """
+
+
+HOOFD = Path(__file__).resolve().parent.parent
+LIJST = HOOFD / "scripts" / "gesprek_beelden.json"
+BEELDEN = json.loads(LIJST.read_text(encoding="utf-8")) if LIJST.exists() else {}
+NIEUW = []
+
+
+def beeld(blok):
+    """Bewaart een nagekeken beeld voor de website en geeft de verwijzing in Markdown."""
+    ruw = base64.b64decode((blok.get("source") or {}).get("data") or "")
+    if not ruw:
+        return "*[afbeelding]*"
+    naam = hashlib.md5(ruw).hexdigest()[:8]
+    keus = BEELDEN.get(naam)
+    if not keus:
+        NIEUW.append((naam, ruw))
+        return "*[afbeelding]*"
+    if "weg" in keus:
+        return f"*[afbeelding weggelaten: {keus['weg']}]*"
+    doel = HOOFD / "site" / "beelden" / "gesprek" / f"{naam}.webp"
+    if not doel.exists():
+        from PIL import Image
+        doel.parent.mkdir(parents=True, exist_ok=True)
+        im = Image.open(io.BytesIO(ruw)).convert("RGB")
+        im.thumbnail((1600, 1600))
+        im.save(doel, quality=80)
+    return f"![{keus['alt']}](site/beelden/gesprek/{naam}.webp)"
 
 
 def schoon(tekst):
@@ -45,7 +80,7 @@ def tekst_van(inhoud):
         if blok.get("type") == "text":
             delen.append(blok["text"])
         elif blok.get("type") == "image":
-            delen.append("*[afbeelding]*")
+            delen.append(beeld(blok))
     return "\n\n".join(delen)
 
 
@@ -104,6 +139,12 @@ def main():
     doel = Path(__file__).resolve().parent.parent / "PROMPTS.md"
     doel.write_text("\n".join(uit), encoding="utf-8", newline="\n")
     print(f"{doel.name}: {nummer} prompts")
+    if NIEUW:
+        import tempfile
+        for naam, ruw in dict(NIEUW).items():
+            f = Path(tempfile.gettempdir()) / f"gesprek-{naam}.png"
+            f.write_bytes(ruw)
+            print("nog nakijken, niet getoond:", f)
     # dezelfde tekst als leesbare pagina op de website
     sys.path.insert(0, str(Path(__file__).resolve().parent / "website"))
     from bouw import gesprek

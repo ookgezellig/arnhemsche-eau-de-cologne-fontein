@@ -2,8 +2,8 @@
 
 Dit is het gesprek waarin dit project is gemaakt, in volgorde. De prompts van Olaf
 zijn grotendeels ingesproken en letterlijk overgenomen, met spraakherkenningsfouten
-en al ("Kuipers" is bijvoorbeeld Cuypers). Meegestuurde beelden staan als
-*[afbeelding]*. Tijden zijn lokale tijd.
+en al ("Kuipers" is bijvoorbeeld Cuypers). Meegestuurde beelden staan
+erbij. Tijden zijn lokale tijd.
 
 Dit bestand wordt gemaakt met `scripts/prompts_bijwerken.py`. Pas het niet met de
 hand aan, want dan raken wijzigingen verloren.
@@ -14,9 +14,9 @@ hand aan, want dan raken wijzigingen verloren.
 
 ### Prompt 1 (09:49)
 
-> *[afbeelding]*
+> ![Artikeltekst over het ontwerp van Cuypers](site/beelden/gesprek/964d5cc4.webp)
 >
-> *[afbeelding]*
+> ![Artikeltekst met de beschrijving van de fontein](site/beelden/gesprek/f9086bb6.webp)
 >
 > Hi. Goedemorgen. In de folder waar je toegang toe hebt, daar staan 2 pdf-bestanden. En in de folder media, en in de subfolders van folder staan allerlei tekeningen en foto's van een fontein, de zogenaamde arnhemsche eau de cologne fontein. Door Kuipers. In die pdf's kan je lezen hoe die fontein eruit zag. Hoe groot die was, dat wordt daar ook uitgelegd. En ja, hoe die, er staat vooral in het eerste artikel staat een beschrijving. En wat mijn doel is om het eerste artikel, dat is van AHT 36-4. Maar wat mijn doel is om aan de hand van de opnames in de mediafolder een 3D reconstructie van deze fontein te gaan maken. En met name in de folder waar die heet Cuba HT103 presentatietekening, daar staan hoge resolutie opnames van het originele ontwerp van deze fontein. En ook in dit bestand, wat ik nu wil inplakken,P1080393_cropped_cleaned.jpg dit bestand daar zie je een tekening van die fontein. Dus ik wil dat je al die tekeningen heel goed analyseert. Kijk ook in de andere folders die in de media folder zitten. Bijvoorbeeld in die Cuba D103 documentatiefolder, daar zie je ook tekeningen van die fontein. Je hebt ook in de Cuba foto's fonteinfolder zie je fotografische opname van de fontein. Maar die presentatietekeningen dat is de hoogste resolutie. Daar zie je dus allerlei kleuren, hoe de fontein gekleurd was. Je ziet daar ook op een van de tekeningen dus dat is deze een detail deze foto.20180223_115646.jpg daar zie je links zie je daar een vrouw staan, dus dan kan je ook zien ongeveer hoe hoog die fontein was. Dat wordt ook in dat artikel uitgelegd. In het artikel wordt ook uitgelegd welke wapenschilden er op die fontein te zien waren. Je kan ook op die presentatietekening de letters zien. Dan zie je Arnhemsche eau de cologne fabriek staat daar geloof ik op de fontein afgebeeld. Dus ik wil dat je aan de slag gaat met een eerste iteratie. Dat doet het helemaal perfect. Maak een 3D-model van deze fontein. Zodat ik omheen kan lopen. Ik doe dat ook op de afmeting. Voor mij was het ding 1 meter of 5 bij 5 of 6 bij 6 en 5 meter hoog. Maar dat wordt uitgelegd in dat artikel. Ik zal voor de zekerheid even een screenshotje even copy-pasten. Ik heb zelf dat artikel geschreven, dus ja, dus hij was hier plakken. Ja, het is niet minder dan 6 meter hoog. Dat ding, schijnbaar. Hier, het tweede screenshot wat ik hier plak. Daar wordt ook uitgelegd hoe die fontein eruit zag. Hè, met wapenschilden van Nederland, de Verenigde Staten en de stad Keulen. 4 middeleeuwse ridderbeelden die tombroegers uit slangenbekken van drakenkoppen in het groen verborgen. Stoten geparfumeerde stralen. Die werden dan opgevangen in geëmailleerde Griekse schone vazen. Ook wel tongen genoemd. En de flesjes werden als etagères tentoongesteld. Er staat ook de afmetingen. Hè. De ruim 5 meter brede vierkant voetstuk. Dat was bijna 2 L hoog, dus dat gaat puur over de onderkant van die fontein. Die was dus 2 L hoog. Hij moet geschitterd hebben van goud en email. En de omringende balustrades werden gedragen door oud-Hollandse leeuwen, staat er gelezen. Dus ja, misschien kan je in dat artikel nog meer aanwijzingen vinden hoe die fontein eruit zag. Maar ik denk aan de hand van de beelden die ik deel hier, kan je een redelijk goede kleurenreconstructie maken van deze fontein. Ja, dat is mijn eerste. Ik wil dat je het hele maakproces heel goed documenteert. Hoe je dit helemaal gaat maken. Dat je ook een Git versiebeheer zeg maar, op dit repo gaat toepassen. En uiteindelijk wil ik ook, maar dat moet je maar in een to-do-lijst zetten, ergens in de readme of zo. Ik wil ook een animatie hebben van hoe die fontein eruit gezien moet hebben. En uiteindelijk, maar dat is nog een apart project, wil ik ook een reconstructie maken van het paviljoen, van het Nederlands paviljoen tijdens de wereldtentoonstelling in Philadelphia in 1876. Die ook in dat artikel, het eerste artikel, de eerste PDF beschreven wordt. Maar dat zijn dus die werkende animatie van die fontein en de reconstructie van het Nederlandse paviljoen waar die fontein dan te zien was in Philadelphia. Dat zijn 2 aparte dingen. Ik wil die fontein kunnen 3D printen en dat wil ik in kleur kunnen doen en ook best wel groot zeg maar. Bijvoorbeeld, nou ja, 30. Zeg maar dat voetstuk was 5 bij 5 meter en ik wil daar een 3D print van 30 bij 30 centimeter of zo, dus dat is best wel fors denk ik. En dan, als de fontein 6 meter hoog was, dan moet die fontein wel ook dus vergelijkbaar hoog geprint moeten worden op schaal. En het moet dus wel in allerlei losse onderdelen. Dus ik wil dat je het hele 3D-model wat je gaat bouwen, dat je dat zoveel mogelijk in losse onderdelen voor mij gaat printen of gaat ontwerpen. En dan ga ik even wat onderdelen van die fontein voor je specificeren, die ik dan graag los geprint zou willen hebben uiteindelijk. Ik neem hier de tijd voor hoor, dit heeft geen haast zeg maar, dit werkt er een ding, dit is nu morgen klaar. Dus dan kan je denken aan als losse onderdelen, ja, die eau de cologne flesjes die je op de foto ziet. De onderkant kan je misschien in losse panelen doen, die kommen waar het water opgevangen werd, dat zijn 3 losse onderdelen. Die maag bovenop met die spons in haar hand, dat kan een los onderdeel zijn. Die wapenschilden kun je bijvoorbeeld losdenken. Die 4 middeleeuwse ridders, dat zou je los kunnen doen. Dus ik wil eigenlijk dat 3D-model allemaal in onderdeeltjes kunnen printen. Een soort Lego eigenlijk. En dat dan in elkaar kunnen klikken. Dus misschien kan je ook nadenken over Lego-achtige nopjes. Of dat je in ieder geval in elkaar kan klikken. Bijvoorbeeld die flesjes, dat daar een soort Lego-achtig nopje onder zit. Die flesjes, of als je al die flesjes als 1 onderdeel print, dat ik dat aan elkaar kan klikken. Zodat ik dus die fontein in delen kan 3D printen. Dan in elkaar kan klikken. Als je nou denkt, bijvoorbeeld ik zie die balustrade, wat die
 
@@ -132,7 +132,7 @@ Als het grote model klaar is, kunnen we aan de hand daarvan kiezen welke details
 
 ### Prompt 8 (10:06)
 
-> *[afbeelding]*
+> ![De map van het project met twee pdf's en de map media](site/beelden/gesprek/884e911c.webp)
 >
 >
 >
@@ -163,7 +163,7 @@ De website maak ik als het model klaar is. Ik zet niets online: publiceren op Gi
 
 ### Prompt 9 (10:07)
 
-> *[afbeelding]*
+> ![Tekening van het Erasmusbeeld in aanzichten met maten](site/beelden/gesprek/d89bcfd1.webp)
 >
 > voor dat standbeeld van Erasmus heb je het soort tekening gemaakt wat je nu in de bijlage ziet. Ik zou het ook wel mooi vinden als je ook dit soort tekeningen en ook dwarsdoorsneden en zo voor de fontein zou kunnen maken.
 
@@ -326,9 +326,9 @@ Bij het printen valt het gebrek aan scherpte trouwens mee: de maagd wordt ongeve
 
 ### Prompt 15 (10:36)
 
-> *[afbeelding]*
+> ![Het wapen van Keulen](site/beelden/gesprek/e5d097be.webp)
 >
-> *[afbeelding]*
+> ![Zoekresultaten met het wapen van de Verenigde Staten](site/beelden/gesprek/24c530b2.webp)
 >
 >
 >
@@ -355,7 +355,7 @@ Hierna volgen de printcontrole, de repo en de bouwtekeningen.
 
 ### Prompt 16 (10:38)
 
-> *[afbeelding]*
+> ![De vrouw op de ontwerptekening](site/beelden/gesprek/dd46f0df.webp)
 >
 >
 >
@@ -406,9 +406,9 @@ Verwacht geen fijn beeldhouwwerk. Ik bouw de figuren op uit de korrelige foto en
 
 ### Prompt 18 (10:44)
 
-> *[afbeelding]*
+> ![Foto uit 1879 met de top van de fontein omcirkeld](site/beelden/gesprek/a9a96ce4.webp)
 >
-> *[afbeelding]*
+> ![Het reservoir in het model, met de rand omcirkeld](site/beelden/gesprek/5b47b0af.webp)
 >
 >
 >
@@ -442,9 +442,9 @@ Weet je van welke tentoonstelling en uit welk jaar deze foto is, en heb je het o
 
 ### Prompt 19 (10:50)
 
-> *[afbeelding]*
+> ![Bijschrift bij de foto van Musis Sacrum uit 1879](site/beelden/gesprek/d86b584f.webp)
 >
-> *[afbeelding]*
+> ![Artikeltekst over de wapenschilden in 1879, omcirkeld](site/beelden/gesprek/3b5039ce.webp)
 >
 >
 >
@@ -548,7 +548,7 @@ Deze versie sla ik op zodra ik de figuren nog een keer heb bekeken.
 
 ### Prompt 25 (11:13)
 
-> *[afbeelding]*
+> ![Een vroege versie van het 3D-model](site/beelden/gesprek/93d7fa8b.webp)
 >
 >
 >
@@ -688,7 +688,7 @@ Hierna volgen de printbestanden, de bouwtekeningen met doorsneden, het bouwverha
 
 ### Prompt 30 (11:42)
 
-> *[afbeelding]*
+> ![Het wapen van Nederland en de ridders op de ontwerptekening](site/beelden/gesprek/b15b2712.webp)
 >
 >
 >
@@ -738,7 +738,7 @@ Ik doe eerst de ridders die de schaal dragen en daarna de flesjes. Dan volgen de
 
 ### Prompt 32 (11:52)
 
-> *[afbeelding]*
+> ![De plateaus en kommen op de prent](site/beelden/gesprek/70ec1661.webp)
 >
 > net zei over die flesjes, als je kijkt naar de folder Cuba D103 documentatie, dus dat zijn die lijntekeningen. Als je dan helemaal inzoomen op de foto, de lijntekening die eindigt op 434.pg. Ik denk dat dat een tekening is die gemaakt is naar aanleiding van die foto. Ik zal even een screenshotje inplakken, zodat we zeker weten dat we het over hetzelfde hebben. Deze. Kijk, als je daar kijkt, dan zie je inderdaad dat de flesjes linksvoor anders zijn dan de flesjes rechts, het boek rechts op de twee etages die er staan. Net zei de flesjes rechts, die zijn een beetje hoog en langwerpiger. De flesjes rechts links voor, die zijn kort en van glas en wat rechthoekig. Ik denk dat die foto getekend is, of deze tekening gemaakt is aan die foto. En je ziet op dit beeld zie je ook iets meer de randdecoratie van die schalen, van die 3 opslagschalen. Dus kijk daar ook nog eens een keer naar. Kijken of ik nog andere details kan uitzetten.
 
@@ -907,19 +907,19 @@ De tekeningen zijn mooi geworden. Ik zet ze op de site, samen met de printbestan
 
 ### Prompt 35 (13:27)
 
-> *[afbeelding]*
+> ![Overzicht van de artikelen op Wikimedia Commons](site/beelden/gesprek/9d858493.webp)
 >
-> *[afbeelding]*
+> ![De soorten flesjes op de foto, omcirkeld](site/beelden/gesprek/271d656e.webp)
 >
-> *[afbeelding]*
+> ![Het reservoir op de foto, met de knoppen omcirkeld](site/beelden/gesprek/9c952b7e.webp)
 >
-> *[afbeelding]*
+> ![Het paneel aan de voorkant op de foto, omcirkeld](site/beelden/gesprek/38f5cdbd.webp)
 >
-> *[afbeelding]*
+> ![De panelen aan de zijkant op de foto, omcirkeld](site/beelden/gesprek/6d22b71a.webp)
 >
-> *[afbeelding]*
+> ![De letters ARNHEMSCHE op de foto](site/beelden/gesprek/4207a1c6.webp)
 >
-> *[afbeelding]*
+> ![De drakenkoppen op de foto, omcirkeld](site/beelden/gesprek/85ef7370.webp)
 >
 > " bronnen\media\CUBAFotosFontein\Etalage_der_Arnhemsche_Eau_de_Colognefabriek_te_Arnhem,_bestemd_voor_de_Wereldtentoonstelling_te_Philadelphia_in_1876.jpg" + https://commons.wikimedia.org/wiki/File:Etalage_der_Arnhemsche_Eau_de_Colognefabriek_te_Arnhem,_bestemd_voor_de_Wereldtentoonstelling_te_Philadelphia_in_1876.jpg + https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125 + https://koninklijkeverzamelingen.nl/collectie-online/objects/43125 + https://commons.wikimedia.org/wiki/Olaf_Janssen#Onderzoek_Arnhemsche_Eau_de_Colognefabriek Hey, kan je mij horen of zo? Bluetooth. Kijk, kan je mij horen zo? Ja, we zijn verbonden. Hey, ik heb net even iets hierboven gezet. Ik heb net aan de repo op de D-schijf heb ik net een hoge resolutie afbeelding van die eau de cologne fontein toegevoegd. Die heb ik gevonden uit de koninklijke verzamelingen, waarvan ik de links ook heb ingeplakt. Dus aan de hand van die, en die heb ik ook wel naar Wikimedia Commons gekopieerd, zoals je kan zien aan de URL, de Wikimedia Commons URL. Maar wat tof is, nu kan je dus aan de hand van die hoge resolutiebeelden, die we dus nog niet hadden, kan je het model veel verfijnen. Want dit is hoe het er dus echt uitzag. Dus je kan bijvoorbeeld die eau de cologne flesjes, ja, die kan je veel beter modelleren. Nou, je ziet inderdaad dat er dus andere flesjes waren. Ik zal even een screenshotje inplakken van de diverse flesjes. We zien bijvoorbeeld de kleine hoge flesjes, de grotere hoge flesjes. Een soort, ja, wat is dit? Dat zijn een soort kegelvormige flesjes, die kapt natuurlijk boven ook. En dan hebben we ook nog rechthoekige flesjes. En dan hebben we ook nog andere soorten flesjes, een soort glazen buk lijkt erop te zitten. Dus dat zijn allemaal diverse soorten flesjes die ze waarbij gehad moeten hebben. Ik plak het even in. Dan kan je op de foto kan je dat detecteren. Misschien dat je nog andere soorten flesjes ziet. Als je er zelf dus aangegeven hebt met de cirkel. Ja, misschien staat er onder de kom links voor staan op die twee rijen staan ook nog verschillende flesjes. Ja, onder de kom links achter zeg maar, of dat ook weer andere flesjes zouden kunnen zijn. Dus ja, kijk zelf hoe je dat analyseert. En je ziet hier ook op die hoge resolutie foto zie je dus ook weten wat er op die bassins, die 3 opvangbakken gestaan moet hebben. En je krijgt ook wel echt een beter beeld van hoe dat bovenstuk van die fontein en het wapenschild van Nederland en ook de maagd met de schons bovenop. En hier zie je dus aan de bovenkant van dat brede stuk, ik zal er even een shot in plakken. Dus die knopjes hadden dus ornamentering en ook in de ornamentering aan de onderkant van het brede deel. Dus dat is waar ik nu nog een screenshot heb ingeplakt. Daar zie je dus ook nog meer details nu. Dus je kan echt heel veel detail uit deze foto halen. En kijk ook vooral naar de omgeving. Het paleis van de Volksleid, dus hoe de vloer was en zo. Van die leeuwen. De leeuwen zitten met de kopjes naar buiten toe, zeg maar. De leeuwen die de balustrade-stang vasthouden. Ik meen. Ja, kijk, wat je ziet op deze foto ook. Dit deel. Ik zal het even aanwijzen hier. Het lijkt een soort deurtje te zijn inderdaad, hè, waar we het al eerder over hadden. Het lijkt een soort deuropening te zijn. Ja, daar stonden in die kast, was bekend dat daar ook koopwaar stonden. En daar zit ook nog een leuk detail hier zo. Dat heb ik ook niet eerder gezien. Als je naar dit deel van de kast kijkt, dan zie je hier een soort houten stokken of zo. Stuks, of hier misschien wel. Het lijkt dan ook dat dat iets van een soort deur of stop was of zo, een stangetje in ieder geval. Ja, dus dat zijn allemaal leuke extra gegevens. En wat ik ook mee te zien, ik wil even een screenshot van maken. Dat er ook nog iets van ornamentering zit links en rechts van het woord Arnhemsche en de overige woorden. Dat zie ik ook op die foto. Dus ja, ik zou zeggen, kijk heel goed naar die foto. En je ziet ook nog, ik wil even een screenshot inlasten, die bekjes van die schuimmonden. Dat zijn ook een soort kopjes die daar uitsteken. Dus ga lekker aan de slag met deze hoge resolutiefoto. In de Wikimedia Commons categorie over mij, Olaf Jansen, daar zie je nog 2 PDF-bestanden. Dat zijn de PDF-bestanden die ik al beschikbaar had. Maar het gaat erom dat je even die op de website, dat je die even linkt. Dus dat je die URL's naar die bestanden even opneemt.
 
@@ -966,7 +966,7 @@ Ook als negatief, maar zonder cirkel, dus die gebruik ik. Nu de pagina zelf.
 
 ### Prompt 38 (13:35)
 
-> *[afbeelding]*
+> ![De voetstukken van de zuilen op de foto, omcirkeld](site/beelden/gesprek/2563916f.webp)
 >
 >
 >
@@ -1016,7 +1016,7 @@ Ik ga nu verder met de flessen, vogels op de kommen, ridders, leeuwenkoppen in d
 
 ### Prompt 39 (13:45)
 
-> *[afbeelding]*
+> ![Stereofoto uit Philadelphia, gespiegeld](site/beelden/gesprek/177c9888.webp)
 >
 > Hier nog even een foto ingeplakt, een stereofoto van hoe de fontein er in Philadelphia in 1876 bij stond. Dit is een foto in spiegelbeeld. Dat kan je ook zien aan de letters, de teksten links en rechts van de foto. Dus je ziet inderdaad ook aan deze foto dat die hoge zaal, die stond niet in het midden. Die stond inderdaad, als je voor de fontein zou staan, zou die rechtsachter staan. En je ziet op de foto ook dat hoge deel erbovenuit tornen. En je ziet inderdaad ook dat er 4 zeiltjes aan de voorkant waren. Dus ik weet niet wat je verder nog aan deze foto's kunt afleiden, maar dit is wel een situatiebeeld hoe de fontein erbij heeft gestaan. Ja, wat kan je op de to-do-lijst zetten? Dat hoeft nu nog niet. Dat je ook een reconstructie maakt van deze scène. Dus alsof je hier aan zou komen lopen. Ik heb nog meer opnames van deze situatie. Dit was in de main building van die wereldtentoonstelling. In het Nederlands paviljoen. Dus ik kan je ook nog allerlei gegevens geven over dat Nederlands paviljoen. En nog andere foto's uit het paviljoen. Aan de hand waarvan je een reconstructie van dit paviljoen zou moeten kunnen maken. Maar zet dat maar in de backlog of zo. Als je die nog niet hebt aangemaakt. Maar dan maak ik een backlog over. Dus ik wil ook een geanimeerde fontein hebben. Hè? Dat is ook een item. En ook een reconstructie van de fontein in dit paviljoen in Philadelphia. En dat ook de andere objecten die je op de foto ziet. Dat we die ook gaan proberen na te maken in 3D. Maar dat is dus voor later.
 
@@ -1062,7 +1062,7 @@ De foto staat ook in de carrousel op de website. Ik ga verder met de berekening 
 
 ### Prompt 41 (13:49)
 
-> *[afbeelding]*
+> ![Stereofoto van de Nederlandse afdeling in Philadelphia](site/beelden/gesprek/67ec4594.webp)
 >
 > Dit is nog een verbeterde foto van, ik denk op meer hoge resolutie, van de stand van de eau de cologne fontein in het Nederlands paviljoen. Dus gebruik deze ook.
 
@@ -1098,9 +1098,9 @@ Ik meet nu hoe ver de zuil achter de kommen staat en verfijn het model verder. J
 
 ### Prompt 42 (13:55)
 
-> *[afbeelding]*
+> ![Plattegrond uit 1876 met de fontein omcirkeld](site/beelden/gesprek/5bd3715d.webp)
 >
-> *[afbeelding]*
+> ![De lijst bij de plattegrond, met nummer 120 omcirkeld](site/beelden/gesprek/71edca41.webp)
 >
 > @"Plattegrond-NLAfdeling.pdf"
 > hierin heb geplakt is een pdf-bestand met daarin een plattegrond van het Nederlands paviljoen tijdens die tentoonstelling, die wereldtentoonstelling. En je ziet aan het ene screenshot, daar zie je dus de fontein staan, die heb ik een rood cirkeltje. En je ziet inderdaad dat die hoge zuil, die ik met die 4 streepjes heb aangegeven in dat screenshot, inderdaad niet in het midden stond, rechtsachter. Dus dat kunnen we nu als definitief bevestigd beschouwen. En je ziet aan nummer 120, dat staat ook in de legenda van die kaart, dat dus inderdaad de inzending van het Nederlands paviljoen was. Dus ik heb nog veel meer materiaal over die reconstructie van dat Nederlands paviljoen. Er ook nog tekst erbij en zo en verslagen, maar die zal ik dan later, als we dat als apart project of als apart onderdeel binnen dit project doen, zal ik later met je delen. Maar dit gaat dus inderdaad over de bevestiging dat de fontein niet symmetrisch was wat betreft de plaatsing van de 3 schalen ten opzichte van die hoofdzuil.
@@ -1143,7 +1143,7 @@ De reeks maatstrepen pakt steeds dezelfde streep. Ik laat hem alleen echte opeen
 
 ### Prompt 45 (13:59)
 
-> *[afbeelding]*
+> ![De plattegrond van de Nederlandse afdeling](site/beelden/gesprek/eec9fd0c.webp)
 >
 > screenshotje ingemaakt. Dat is wederom een nieuwe bevinding die ik nog niet ontdekt had. Dat er inderdaad hier een schaalbalk te zien was op deze afbeelding. En dat je dus aan de hand van die schaalbalk de grootte van de fontein, nummertje 120 in het screenshotje, kan afberekenen. Dus dat is echt heel nice. Dankjewel daarvoor.
 
@@ -1256,7 +1256,7 @@ Dat raakt ook de schaal: die zou dan eerder 1 op 13 zijn dan 1 op 12. Ik reken d
 
 ### Prompt 49 (14:13)
 
-> *[afbeelding]*
+> ![Het blok over printen op een vroege versie van de website](site/beelden/gesprek/9079fb28.webp)
 >
 > website, dat explosiediagram, bij Printem zelf, dat moet je nog aanpassen, hè, want daar staan nog zeiltjes om de hele basis van de fontein heen. Terwijl we constateerden dat er alleen zeiltjes voor en links aanwezig waren. Dus dat moet je nog wel even aanpassen. Vergeet dat niet. Vervolgens, als ik nog naar de website kijk, dan zie ik bij de carousel met 10 beelden erin. De tweede foto. Dus die heet dezelfde foto, andere afdruk. Die mag weg. Dat voegt niks toe ten opzichte van de hoge resolutie foto van de eerste. Het paviljoen in Philadelphia, de derde foto, die is prima. Ook de plattegrond is goed. Die lijntekening is oké. Die lijntekening uit de katholieke illustratie, ja, die is eigenlijk hetzelfde, hè? Dus kies of nummer 5 of nummer 6, is dat zelf. Die presentatietekening van Kuipers, die is goed. Die detail van die maagd en van die kasteltekening en van de fontein in Arnhem, die zijn ook allemaal goed.
 
@@ -1499,7 +1499,7 @@ Ik heb de volgorde omgedraaid. Zodra de voetplaat van 27 centimeter klopt, zet i
 
 ### Prompt 57 (15:35)
 
-> *[afbeelding]*
+> ![Het model uit elkaar in de 3D-app](site/beelden/gesprek/8493de83.webp)
 >
 >
 >
@@ -1508,9 +1508,9 @@ Ik heb de volgorde omgedraaid. Zodra de voetplaat van 27 centimeter klopt, zet i
 
 ### Prompt 58 (15:37)
 
-> *[afbeelding]*
+> ![De achterkant van de fontein op een vroege website](site/beelden/gesprek/e0eb3662.webp)
 >
-> *[afbeelding]*
+> ![De lege muur bij het lopen achter de fontein](site/beelden/gesprek/4bf123fb.webp)
 >
 > En wat ik trouwens ook zie als ik op de website rond dat model loop, als ik dan achter de fontein wil kijken, dan knal ik op de muur. Om dat even te laten zien. Kijk, als ik dus daar wil gaan staan waar ik de rode cirkel heb neergezet. En ik doe dat. Dan zie ik vervolgens dit. Ik zie een hele beige muur. Dat wil ik natuurlijk niet. Ik wil gewoon de achterkant van de fontein kunnen zien.
 
@@ -1532,7 +1532,7 @@ Nu klopt het beeld. Ik controleer nog de telefoon, werk de maten in de tekst bij
 
 ### Prompt 59 (15:41)
 
-> *[afbeelding]*
+> ![De fontein platgedrukt in beeld](site/beelden/gesprek/b74068b6.webp)
 >
 >
 >
@@ -1551,7 +1551,7 @@ In Chromium klopt de verhouding. Ik kijk of ik Firefox van deze computer los van
 
 ### Prompt 60 (15:42)
 
-> *[afbeelding]*
+> ![De flesjes in het model, omcirkeld](site/beelden/gesprek/2ebfb007.webp)
 >
 > de flesjes, als ik op de hoge resolutie foto kijk, dit lijkt een soort piramidevormige flesjes zoals je ze nu gerenderd hebt. Als ik die op de foto bekijk, dan zijn ze wel, dan lijken ze rond, zeg maar. Dus niet piramidevormig, maar meer een soort afgeknotte kegelvormig.
 
@@ -1585,7 +1585,7 @@ Ik maak ze nu rond, van licht glas en met een ovaal in reliëf. Daarna werk ik h
 
 ### Prompt 61 (15:48)
 
-> *[afbeelding]*
+> ![De voeten van de ridders op de foto, omcirkeld](site/beelden/gesprek/d58216bc.webp)
 >
 >
 >
@@ -1628,7 +1628,7 @@ Ik werk dit nu uit, samen met de ronde flesjes, en vergelijk het steeds op deze 
 
 ### Prompt 62 (15:51)
 
-> *[afbeelding]*
+> ![De knop op het reservoir op de foto, omcirkeld](site/beelden/gesprek/3b4d89df.webp)
 >
 >
 >
@@ -1749,7 +1749,7 @@ Precies wat je bedoelde: het onderdeel staat meteen in dezelfde kijkrichting als
 
 ### Prompt 67 (16:17)
 
-> *[afbeelding]*
+> ![Het deksel van het reservoir met de bronbeelden, omcirkeld](site/beelden/gesprek/ae239e61.webp)
 >
 > hier dat deksel. Het gaat even om die twee plaatjes rechts, dus die foto en die tekening. Als je er nu op klikt, dan opent hij voor mij een nieuwe tab. Maar ik wil dat in een lightbox code. Dat komt. Dus dat je een overlay krijgt en dat je dan het originele foto in die lightbox ziet. En dan wil ik ook, als er twee foto's zijn, dat je ook op het niveau van die lightbox kunt doorklikken naar de volgende foto. En dan wil ik ook in die lightbox een onderschrift hebben bij elk van die foto's. Ik zie nu nog bijvoorbeeld in het 3D-model van die deksel dat het grijs is, zeg maar. Dat ziet er nog heel erg plasticachtig uit. Ik wil uiteindelijk natuurlijk moet het echt op zink gaan lijken, of iets wat daarop lijkt. Maar dat komt in de volgende iteratie wel. Maar ik wil nu wel die lightbox dat die wel snel geïmplementeerd wordt.
 
@@ -1771,7 +1771,7 @@ De lightbox werkt op computer en telefoon. Ik zet alles online.
 
 ### Prompt 68 (16:22)
 
-> *[afbeelding]*
+> ![Het reservoir als los onderdeel](site/beelden/gesprek/5ac2c103.webp)
 >
 > Ik denk dat die deconstructie van het reservoir niet helemaal klopt. Ik denk dat ook het deel waar die ridders tegenaan zitten, dat wat erachter zit, zeg maar, dat ook waar die misschien waar die ridders op staan of zo. Dat lijkt een soort verhoging te zijn. Kijk. Waar die ridders op staan inderdaad, dus dat hele rode ding. Dus waar die schilden aan zitten, waar die ridders op staan, die hele buis daarachter. Dus waar die schilden op staan en die hele buis daarachter, dat het hele reservoir was, zeg maar. Alles bij elkaar. En niet alleen die foto, video en screenshots.
 
@@ -1847,7 +1847,7 @@ Goed nieuws: de verfijnde versie is klaar om te beoordelen. Ik vergelijk die eer
 
 ### Prompt 71 (16:28)
 
-> *[afbeelding]*
+> ![De foto met een kader om een kom](site/beelden/gesprek/a26f35fb.webp)
 >
 > Als je nu in die lightbox gedaan hebt, dus dat je met een kader het detail van de foto aangeeft, dat vind ik echt super goed. Alleen de randkleur van dat kader is misschien wat te flats. Dat zou je meer helder geel moeten doen of zo, of misschien roze of rood, in ieder geval een opvallende kleur. Maar dat je op elke foto inderdaad even uitlicht van wat zien we, waar staat het, in middel van een kader, dat vind ik echt super goed.
 
@@ -1864,7 +1864,7 @@ Dat lijkt echt veel meer op de foto. Ik test het zwaardere model en zet het onli
 
 ### Prompt 72 (16:29)
 
-> *[afbeelding]*
+> ![De knoppen Vorige en Volgende, omcirkeld](site/beelden/gesprek/2f287ae3.webp)
 >
 > met dit knopje of dit screenshotje bedoel. Misschien kan je die 3 knopjes bovenaan zetten als het past. Eerst vorige, dan terug naar de fontein en dan volgende. Of 3 naast elkaar. Dus als er geen volgende vorige zijn, dan moet je die knopjes niet tonen. En die knopjes moeten dus altijd op dezelfde plek blijven staan, zodat je er vlot doorheen kan klikken. Je hebt nu zie ik sync gemodelleerd. Ja, dit is uit 1875 dit ding gemaakt, dus ik weet niet of de smeedtechnieken toen al dermate goed waren om te smeden, om dat sync te maken, dat het allemaal zo heel glad was. Dus misschien moet het iets, ja wat zeg je, ambachtelijker of zo, of Victoriaanser uitzien. Dat weet ik wat goed van makelij is. Misschien kan je dat zien.
 
@@ -1886,7 +1886,7 @@ Dit is precies goed: hij opent haarscherp op de ridders, met het roze kader. All
 
 ### Prompt 74 (16:35)
 
-> *[afbeelding]*
+> ![De opvangkom naast de uitleg](site/beelden/gesprek/244d9898.webp)
 >
 > aardig zou zijn om, als we nu een detail bekijken, even een screenshot, dat je ook links even de hele fontein ziet en dan even een kadertje of zo, of een highlight zeg maar, of een maskertje om het object wat we op dat moment aan het bekijken zijn. Dat is denk ik wel nice om dat te hebben, zodat je altijd weet waar dit object in context te zien is. En dat geeft ook veel meer houvast dan nu, als je nu op een onderdeel klikt, dan krijg je eigenlijk een nieuw scherm. En je moet nu dan ook op de knop terug naar de fontein klikken om dan weer terug te gaan. Als het kan, zou je dan ook een 3D beweegbare fontein, eigenlijk ook de hele fontein, naast dat voorwerp. Dus je krijgt dan een scherm met 3 delen, je krijgt de hele fontein die bewegen is, dan krijg je het individueel gekozen voorwerp. En daarna rechts de uitleg over het voorwerp. Ik weet niet of dat gaat passen op mobiel. Misschien moet je het alleen doen als het scherm breed genoeg is. Ja, doe het zo, maar als het scherm breed genoeg is, dus typisch in de browser, doe dan zo'n doe dan 3 delen, hè, dus de fontein van het 3D-model, het losse onderdeel wat je bekijkt, en dan de uitleg erbij met de afbeeldingen en een lightbox. En dan kan die knop terug naar de fontein kan dan weg. En als het scherm smaller wordt, dan doe dan 2 delen. Dus alleen het individuele voorwerp wat je dan in 3D kan bekijken en de uitleg rechts. En dan bovenaan de uitleg rechts komt dan wel de knop terug naar de fontein te stellen.
 
@@ -1908,7 +1908,7 @@ Op een breed scherm reageert het beeld in deze test helemaal niet meer op klikke
 
 ### Prompt 75 (16:41)
 
-> *[afbeelding]*
+> ![De binnenkant van de opvangkom](site/beelden/gesprek/ca85f477.webp)
 >
 > Wat hier goed aan is, die opvangkom, als ik de binnenkant bekijk, dan lijkt het een beetje gehobbeld en zing en een beetje gepatineerd, zeg maar. En als ik dan bijvoorbeeld de buitenkant bekijk, die vergulde zijde, die is dan heel glad. Het lijkt wel echt op veel kunstige plastic. Dus daar moet je nog wel aan werken. Dus dat dat ook dezelfde bolderige, licht, ambachtelijke uitstraling krijgt als de binnenkant van het opvangpak. En dat geldt natuurlijk voor alle andere onderdelen voor de fontein ook. Hè.
 
@@ -1925,7 +1925,7 @@ Snelheid is opgelost: 20 ms per beeld, sneller dan wat nu online staat. De maagd
 
 ### Prompt 76 (16:47)
 
-> *[afbeelding]*
+> ![Drie vakken met rode lijnen waar de grenzen moeten komen](site/beelden/gesprek/e7993b32.webp)
 >
 > Dan zou je ook, als er 2 of 3 gedeeltes zijn in dit scherm, zou het leuk zijn als je dan de grenzen tussen die secties zou kunnen verslepen. Dus dat er verticale slepers komen. En ook dat je bepaalde één of meerdere van die panes kan inklappen met zo'n inklapsymbool. Dus dat het dan dichtklapt, zeg maar. Dus stel ik wil alleen het 3D-beeldje in het midden zien en de uitleg rechts. Dat ik dan het 3D-model wat helemaal links staat, dat ik dat kan inklappen, zeg maar. Of ik wil alleen het 3D-model zien en de uitleg rechts, dat ik het middenste deel kan dichtklappen. Dat er een smalle verticale balkje komt of zo, waarin dan dat beeldje, dat middenste stuk dichtgeklapt is. Dus het zijn een soort folding panes die je dan
 
@@ -2046,7 +2046,7 @@ In het model komt daarom wat de foto laat zien: een schild met een kroonachtig b
 
 ### Prompt 82 (18:04)
 
-> *[afbeelding]*
+> ![De advertentie van 5 januari 1876](site/beelden/gesprek/b29c6e13.webp)
 >
 > https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002 - Het nieuws van den dag : kleine courant, 05-01-1876 pagina 2: Hier zien we een uitsnede van de aankondiging uit de krant, uit de kleine krant van 5 januari 1876. Als je verwijst dat het eerste deel van dat artikel over de klantbrief, de PDF, die verwijst hiernaar. Dat is een uitsnede van dat stukje van de krantenadvertentie. En ik zou het leuk vinden om deze advertentie, zeg maar, in de website op te nemen. Eigenlijk in dat UB-model. Dus als je dan bijvoorbeeld op de muur rechts van het gordijn of zo, als je daar dan een heel grote advertentie zou kunnen plakken, dat de bezoekers wat context hebben waar dit, wat hier te zien is. Dus een hele grote versie van de advertentie geplakt op de muur rechts naast de tijd.
 
@@ -2098,11 +2098,11 @@ Nu het nieuwe model met het watersysteem naar de website: plekken in het explosi
 
 ### Prompt 83 (18:17)
 
-> *[afbeelding]*
+> ![De noten bij het artikel op Wikimedia Commons](site/beelden/gesprek/842ae59e.webp)
 >
-> *[afbeelding]*
+> ![Het zoekformulier van Delpher](site/beelden/gesprek/65f6778c.webp)
 >
-> *[afbeelding]*
+> ![Noot 38 bij het artikel, omcirkeld](site/beelden/gesprek/c35d4e5d.webp)
 >
 > Nu nog een taak geven. In het eerste deel dan in het van die PDF of het bestand of comments dus, PDF bestand pagina.https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf Ja, staan op die pagina staan allemaal verwijzingen bijvoorbeeld naar krantenartikelen. Als je daar ziet AC, dan is dat de Arnhemsche Courant. En zou je nou via de Chrome browser zou je kunnen kijken in de Delver, zou je die artikelen kunnen opzoeken. Dus dat doe je dan door in Delver het uitgebreid zoekformulier in te vullen. Dat betekent niet dat je rechtstreeks bij die artikelen kan. De URL van het uitgebreid zoekformulier. De kranten. Even JavaScript element lijkt het. En je kan in het uitgebreid zoekformulier zou jij dan de titel willen invullen. Dan kan je de titel, je kan de krantentitel openklappen en invullen. Dan zou je dan door die krant heen kunnen bladeren op zoek naar het krantenartikel wat genoemd wordt. En dan moet je dan kijken naar de tekst die in de PDF genoemd wordt. En die moet dan ook in dat artikel voorkomen. Op de krantenpagina. En als jij denkt, nou ik heb die advertentie of dat stukje tekst gevonden, zou je dat dan zo groot mogelijk willen inzoomen, zeg maar, en dan uitknippen en opslaan in het repo. Wat mijn idee is, en dan moet je misschien een aparte agent voor opstarten. Mijn idee is om dan in de 3D-rendering van het paleis van Volksvlijt dan allemaal berichten te hangen dus aan de muur. Dus je kan dan door die zaal heen gaan lopen. Waar nu bijvoorbeeld de advertentie van de krantenadvertentie die net in hebben gezet staat, daarnaast allerlei krantenberichten die dan verslag doen van de tentoonstelling in Philadelphia. En ja, waar dus de uitspraken over die fontein, dan wordt er bijvoorbeeld gezegd, kijk hoor, wat zeggen we dan bijvoorbeeld? Dat zijn dan voetnoten 38 en verder. Ja, hier. De beschrijving en uiterlijk en functie van de fontein. Dit is een belangrijk stukje. Een screenshotje maken. Dit staat op de pagina. Dat ga je maar lezen. En hier zie je dus hoe die fontein eruit ziet. Ik ben dus op zoek naar de originele krantenadvertenties waarin dat gezegd wordt. En die wil ik dan graag in die 3D-zaal van het paleis van Volksvlijt dus opgehangen hebben. Dus ja, kan je kijken of het lukt om die advertenties te vinden en ze zo groot mogelijk uit te snijden en ze dan ergens in het repo te zetten. En kan je dan even een tabel maken met per advertentie of het wel of niet gelukt is, zodat ik het zelf kan controleren.
 
@@ -2174,9 +2174,9 @@ De site van Zeeland weigert mijn script. Die pagina bekijk ik daarom gewoon in C
 
 ### Prompt 87 (18:32)
 
-> *[afbeelding]*
+> ![Eerste deel van het bericht uit Goes](site/beelden/gesprek/0c4365a6.webp)
 >
-> *[afbeelding]*
+> ![Tweede deel van het bericht uit Goes](site/beelden/gesprek/c06d37a2.webp)
 >
 > https://zoeken.collectiezeeland.nl/issue/ngc/1876-01-07/edition/0/page/1?nav_id=1-0&index=&id=332096879 de 2 screenshots die ik hier heb ingeplakt zijn uit die wat ik net eigenlijk via Productie Zeeland. Dus dit is de nieuwe Voetse Courant van 7 januari 1876. En ik heb die 2 screenshots over de fontein heb ik even handmatig ingeplakt. Zorg dat ze even groot worden, plak die dingen aan elkaar. Zorg dat ze even groot worden en dat ze ook aan de muur van het Paleis van Volksvrijheid komen te hangen. Wat je trouwens wel moet doen bij elk elke advertentie aan de muur, daaronder moet een link komen of iets van bronvermelding of zo. Nou, doe dat maar in de aparte viewer. Dus als je op die advertentie klikt, dan wil ik wel een URL hebben van waar die advertentie precies te zien is. Dus als je dan op die link klikt, dan ga je in één keer naar Delft of naar Productie Zeeland. Die link heb ik net ingeplakt. De eerste advertentie. Kijken hoe lang de link kan. Oh ja. Deze, hè. https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002 Dus wat je hier ziet, dit is dus de bronvermelding van die eerste advertentie uit de kleine courant van 5 januari 18.
 
@@ -2283,7 +2283,7 @@ Nuttig om te weten: de scans zijn van zichzelf minder breed dan de 6000 pixels d
 
 ### Prompt 93 (18:48)
 
-> *[afbeelding]*
+> ![Het bericht uit Goes in de vergroting](site/beelden/gesprek/4fe95d12.webp)
 >
 > bij de reconstructie wel nice zijn als je de advertenties in chronologische volgorde zou hangen. In die hal van het paleis van het volksgelijk. Dus laat die eerste maar staan, hè, die allereerste advertentie. En de advertenties daarna, die zijn denk ik wel handig om chronologisch te doen. En zet in de lightbox, zeg maar, of in dit schermpje als dit, ik zal het even inplakken. Dus in dit scherm. Op basis van de tekst in de advertentie maak ik ook even een kleine samenvatting waar dit artikel dan over gaat. Hè. Misschien heb je dat al gedaan. Ja, en je hebt ook gezegd waar op de pagina die advertentie te vinden is. Heel goed, dat is heel fijn. Doe dat ook voor alle beelden. Hè. En in die tabel, of dat formulier dat je van mij gaat maken, die tabel, zet dat ook de locatie van de advertentie binnen de pagina neer. Dus ik vind dat wel leuk om dat ook te controleren. Dus doe dat alvast. Dus in het formulier dan moet dus checken of inderdaad de advertenties staan waar je zegt dat ze staan en de pagina.
 
@@ -2360,14 +2360,14 @@ Het overtypen is klaar; de zetfouten uit 1875 heb ik bewust laten staan. Nu de u
 
 ### Prompt 97 (19:01)
 
-> *[afbeelding]*
+> ![Het plafond op de foto, omcirkeld](site/beelden/gesprek/01b2be0f.webp)
 >
 > Denk me net. Aan de muur hangen nu ook die stereofoto van Philadelphia en de plattegrond van het Nederlandse paviljoen. Haal die maar weg. Die kunnen we beter in de reconstructie van het paviljoen, wat nog op de backlog staat. Nee. Dus dit moet alleen gaan over de fontein, zoals die afgebeeld is. Ja, dit is. Even kijken, als ik daar opklik. Ja, nee, dat snappen mensen niet. Laat die foto, die laatste twee maar weg, inderdaad. Dus die stereofoto van Philadelphia en het Nederlands paviljoen. Dat is inderdaad goed. Hey, en ik zie ook in het model, als je op die hoge resolutiefoto kijkt, van de fotografische opname, dan zie je eigenlijk boven bij het gordijn, zie je, ik zal even kijken, daar zie je een soort een fotootje maken. Een shotje. Er is een soort ornamentering daarachter, op de zijmuur of zo, daar zie je wat meer detail. Hier zo. Ik zou ook graag dat in het 3D-model opgenomen zien worden.
 
 
 ### Prompt 98 (19:03)
 
-> *[afbeelding]*
+> ![Krantenberichten aan de muur van de zaal](site/beelden/gesprek/1aaaab3b.webp)
 >
 > Wat ook wel handig is als je zo voor zo'n advertentie staat, hè, in die hal, dat als je dan met de muis als je met je muis er overheen gaat, dat je dan al even een korte uitleg krijgt. Of misschien ook alleen over dat bordje of zo. Wat je, zeg maar, een soort samenvatting van die advertentie. Wat je zo al ziet. Waar de advertentie in kernachtige beschrijving over gaat. Dus eigenlijk wat je ook al in de overlay, zeg maar, doet als je die advertentie verder zelf bespreekt. Dus even kort, want anders moet je helemaal openklikken. Want je wil snel kunnen beoordelen. Ja, vind ik dit interessant om te lezen. Even een kleine mouse over erbij.
 
@@ -2379,7 +2379,7 @@ Stereofoto en plattegrond gaan eraf, het kaartje bij de muis komt erbij. Ik maak
 
 ### Prompt 99 (19:04)
 
-> *[afbeelding]*
+> ![De naambordjes onder de lijsten, omcirkeld](site/beelden/gesprek/f7c8e231.webp)
 >
 > woordjes. Die vind ik ook niet helemaal in 1876 stijl, zeg maar. Dan mag wat historisch correcter, zeg maar. Dat moet meer aansluiten bij de stijl, de vormgeving van pak een beetje 1876. Dus hoe dat in het Paleis van Volksgeleid ongeveer uitgevoerd zou kunnen hebben. Dat waren misschien, ik vind de grootte van de bordjes wel goed, alleen de rand of zo en misschien een beetje, ja, licht vergeeld of zo, ik weet het niet. Iets ouder. En misschien ook met een soort sier elementje eromheen, een krulletje of zo.
 
@@ -2401,7 +2401,7 @@ Het formulier en de proefupload werken. De ridders staan nu duidelijk beter op h
 
 ### Prompt 100 (19:10)
 
-> *[afbeelding]*
+> ![De advertentie van 5 januari 1876 in de vergroting](site/beelden/gesprek/85d7934e.webp)
 >
 > Deze advertentie die is van begin 1876, terwijl andere advertenties uit 1875 al zijn. Dus ik wil toch dat deze in chronologische volgorde komt te staan. Die moet gewoon netjes tussen alle andere advertenties. Dus dat die advertenties van 1875 toch eerst gaan.
 
@@ -2423,7 +2423,7 @@ De rij klopt nu: rechts 9 november tot 31 december 1875, achterin vanaf 5 januar
 
 ### Prompt 101 (19:16)
 
-> *[afbeelding]*
+> ![De bordjes onder de lijsten, omcirkeld](site/beelden/gesprek/3fef5407.webp)
 >
 > Het is wel mooi om de bordjes wel gecentreerd onder de lijsten te hangen. Dus in het midden van de lijst. De verticale afstand tussen lijst en bordje is wel mooi. Alleen het bordje moet dus wel gecentreerd zijn op het midden van de lijst.
 
@@ -2435,13 +2435,13 @@ Het nieuwe model klopt, ook uit elkaar. Nu vastleggen en online zetten.
 
 ### Prompt 102 (19:22)
 
-> *[afbeelding]*
+> ![De muur naast de fontein op de foto, omcirkeld](site/beelden/gesprek/8510f63b.webp)
 >
-> *[afbeelding]*
+> ![Het gordijn en het plafond op de foto](site/beelden/gesprek/fe311eec.webp)
 >
-> *[afbeelding]*
+> ![De sierlijst op de muur op de foto](site/beelden/gesprek/cf4e85dc.webp)
 >
-> *[afbeelding]*
+> ![De muur rechts op de foto, omcirkeld](site/beelden/gesprek/2656dec1.webp)
 >
 > Een idee-reconstructie. De vloer vind ik nog te wit, de structuurloos. Ga je eens op het beeld kijken, op die foto, wat voor soort vloer dat zou kunnen zijn. Dat lijkt precies marmoleum of zo. Nee, het lijken houten planken te zijn. Er lopen groeven over de vloer. Dus het is of hout of groeven. Ik zie ook dat. Kijk hoor. De lambrisering aan de onderkant van de vloer. Even inzoomen. Dit is. Kijk, deze. Dus de lambrisering, daar lijkt structuur in te zitten. Hè? Daar lijkt een soort schotjes in te zitten. De lambrisering in het 3D-model heel vlak is. Zeg maar. Ik denk dat even aan de bovenkant. Hier. Je moet eigenlijk best wel veel structuur te zien. Dus dat kan je ook meenemen in het modelleren. En de lambrisering aan de bovenkant. Kijk je ook even. Ik zie hier, er zit ook nog wat structuur in, lijkt het. Dat is aan de onderkant. Pak het nu in. Dus maak de zaal wat minder klinisch, zeg maar. Wat de vloer en de muren wat aangeklederd. Maar heb je die zijpaneeltjes van de zaal heb je wel goed gevangen. Het lijkt alsof de foto ook zo te zijn. Met van die. Ja, het is niet zo recht. Kijk, het is een beetje gekarteleerd of zo. Een foto van de zijmuur plak. Ja, zo. Die pak ik er nou in. Ik heb een rode kringel gezet om waar de zijmuur zit. Dan is dat niet een heel net ruitpatroon, zeg maar. Dat lijkt wat, ja, gekarteleerd, verouderd of zo. Niet heel strak, hè? Dus dat wil ik dat je dat graag overneemt in het 3D.
 
@@ -2534,7 +2534,7 @@ Gordijn en knop werken zoals bedoeld. Ik test nog of je met schuiven alsnog onde
 
 ### Prompt 104 (20:35)
 
-> *[afbeelding]*
+> ![Een wit vlak naast het gordijn in het model](site/beelden/gesprek/9aedcd1c.webp)
 >
 > Bijvoorbeeld, op een gegeven moment, als ik zeg maar, te schuin of te dicht bij de muur kom en ik kijk langs de muur, dan verdwijnt de muur, dan wordt die wit, zoals je in de screenshot ziet. Dat wil ik niet. Ik wil gewoon dat je de muur eigenlijk blijft zien. En je kijkt steeds de muur blijft zien, dus hoe parallel je er ook aan gaat bewegen. En misschien is het ook wel aardig om niet alleen die vrouw hier af te beelden, maar ook gewoon mensen. Dus mensen die dus in 1875, 1876, dus je moet even zeg maar wat vrouwen, wat mannen, kinderen misschien, stelletjes met klederdracht uit die tijd. Dus je moet onderzoek doen naar hoe zag Nederlandse klederdracht er in 1875 ongeveer uit. En aan de hand daarvan kan je dan poppetjes maken. Misschien moet je ze dan niet rondom de fontein positioneren, maar bijvoorbeeld langs de muren. Of kijkend naar de advertenties, zeg maar. Het moet wat levendiger worden, zeg maar. Misschien kan je ook een kinderwagen uit die tijd of zo modelleren, een moeder met een kind. Dus dat het wat levend, dat het paleis van Volksvrijheid wat levendiger eruit ziet. Wel mensen die naar de fontein kijken en wijzen. En ook misschien wat geroezemoes van mensen op de achtergrond. Zodat er wat leven in deze scène komt. En als ik dan, stel er staat iemand voor een advertentie aan de muur. En als ik daar dan heen loop, dan moet die persoon verdwijnen, zeg maar. Of opzij stappen in ieder geval. Maar beter kan hij gewoon denk ik verdwijnen. Dus ja, dat lijkt me een mooie toevoeging. En ik zag eerst dat er ook een stand was om de fontein aan en uit te zetten. Die lijkt verdwenen in de app. Dan zou je die terug willen brengen.
 
@@ -2546,7 +2546,7 @@ De testgroep op de achtergrond is klaar. Ik bekijk de uitslag en de nieuwe muurw
 
 ### Prompt 105 (20:36)
 
-> *[afbeelding]*
+> ![Een wit plafond in de zaal, omcirkeld](site/beelden/gesprek/d7cf9e02.webp)
 >
 > Het plafond van de ruimte in de app is helemaal wit, ook vlak. Dus misschien kan je dan een eigen invulling geven aan hoe zo'n plafond er ongeveer uitgezien moet hebben. En dat dan in de app gebruiken. Even een screenshotje doen. Kijk, dan zie je dat het plafond heel wit is en geen structuur bevat. Dus misschien kan je vinden hoe dat er ongeveer uitgezien kan hebben.
 
@@ -2573,9 +2573,9 @@ Het plafond staat: cassettes met rozetten en een glaskap, zoals in het echte Pal
 
 ### Prompt 108 (20:44)
 
-> *[afbeelding]*
+> ![De drie vakken bij een onderdeel](site/beelden/gesprek/372f5490.webp)
 >
-> *[afbeelding]*
+> ![Een krantenbericht in de vergroting](site/beelden/gesprek/0a589df3.webp)
 >
 > Wat er nu gebeurt, je hebt nu 3 panes voor de fontein als je een object aanklikt. Maar het is nu eigenlijk wel raar dat wanneer je een krantenartikel aan de muur aanklikt, je dit krijgt. En dus dit. Terwijl je zou ook dat krantenartikel kunnen tonen in de middelste pane. En dan de uitleg die nu onder het krantenartikel staat, in de rechterpane kunnen tonen. Dus dat je de krantenartikelen aan de muur en de objecten van de fontein gelijkwaardig behandeld zijn. Natuurlijk kan je die krantenartikelen niet 3D roteren, uiteraard niet, maar ik wil eigenlijk een soort unified interface hebben. Dus of je nou op een krantenartikel klikt, of op een eau de cologne fontein onderdeel, of op een plaatje van de fontein op de andere muur, dat moet eigenlijk hetzelfde triggeren als wanneer je op een fontein onderdeel klikt. Zou je dat zo kunnen bouwen?
 
@@ -2587,9 +2587,9 @@ Het plafond staat: cassettes met rozetten en een glaskap, zoals in het echte Pal
 
 ### Prompt 110 (20:47)
 
-> *[afbeelding]*
+> ![De schuif tussen foto en model, met verschillen omcirkeld](site/beelden/gesprek/2cc1996c.webp)
 >
-> *[afbeelding]*
+> ![De schuif met het gordijn omcirkeld](site/beelden/gesprek/f3d1ab16.webp)
 >
 > Hier zien we een screenshot van die slider, zeg maar. Die schuif. En je ziet daar dat dan het net niet klopt. Weet je wel, je ziet een wandelisering bijvoorbeeld op de foto en op de 3D-rendering, die zie je niet aansluiten. Dat is wel de bedoeling is natuurlijk. En je ziet bijvoorbeeld ook dat de maagd lijkt te verspringen als ik er met een schuifje overheen ga. En ook de linkerkant van de fontein, die lijkt wat veranderd. En wat ik ook zie, ik ga even een screenshotje doen nog. Kijk, dat gordijn in het 3D-model, dat kan echt wel stukken mooier of realistischer geanimeerd worden. Het gaat nu toch niet meer open en dicht, dat hebben we uitgezet. Dus je kan het veel realistischer animeren. Dus zou je goed willen kijken of je inderdaad wel het model, dat heel goed de originele foto volgt. Misschien moet de camerastand iets aanpassen van het model. Maar ik wil dat het echt vrijwel naadloos in elkaar overgaat, zeg maar.
 
@@ -2626,7 +2626,7 @@ Water en bezoekers staan klaar als vorm. Nu koppel ik ze aan de zaal.
 
 ### Prompt 111 (21:06)
 
-> *[afbeelding]*
+> ![De knop Terug naar de fontein, omcirkeld](site/beelden/gesprek/fcc6eabf.webp)
 >
 > Als ik nu terug naar de fontein klik en ik sta in een krantenartikel, dan zou ik verwachten dat ik terug ga naar het vooraanzicht van het krantenartikel op de muur. Maar ik ga nu terug naar de hele fontein, dus dat is niet zo logisch.
 
@@ -2913,7 +2913,7 @@ Dat hangt precies zoals je vroeg, en alles past op de muren. Nu de laatste tests
 
 ### Prompt 121 (22:33)
 
-> *[afbeelding]*
+> ![De vrouw als grijs vlak in de stand Transparant](site/beelden/gesprek/b791a9a5.webp)
 >
 > in de transparante stand, en ook in de skeletstand, de vrouw die wordt niet goed gerenderd. Dus daar moet je nog aan werken.
 
@@ -2925,7 +2925,7 @@ Gevonden: voor de lijnen van de vrouw las de code haar punten met de verkeerde t
 
 ### Prompt 122 (22:35)
 
-> *[afbeelding]*
+> ![Een artikel waarbij de schuifbalk ontbreekt](site/beelden/gesprek/07c1219e.webp)
 >
 > Ik wil in het middenstuk, waar nu de artikelen zijn, wil ik ook een scrollbar hebben. Want nu moet ik, als ik het hele beeld opvraag, dan wordt de lettertype te klein. En ik moet nu echt met mijn muis zeg maar slepen om het hele artikel te kunnen lezen. En ik wil gewoon een fatsoenlijke scrollbar hebben. Zodat ik kan zien wat er staat. De scrollbar bij waar de uitleg staat aan de rechterkant is ook niet heel handig. Omdat hij tegen de scrollbar van de browser aan zit. Dus er moet echt wat meer spatiëring tussen. Dus kan je dat aanpassen.
 
@@ -2952,7 +2952,7 @@ De vrouw is nu in beide standen goed te zien. Nu lees ik van elk bericht de eers
 
 ### Prompt 124 (22:39)
 
-> *[afbeelding]*
+> ![De rode pdf-tekens op de artikelen, omcirkeld](site/beelden/gesprek/48783c8e.webp)
 >
 > Nou, hier hoeft dat niet. Die rode PDF-iconen boven, dat hoeft niet. De titel trouwens, op het bordje, daar wil ik wel mijn naam bij hebben. Dus artikel door Olaf Jansen. En misschien, doe ook maar de titel van het artikel. En de auteur, dus dat ben ik. En ook voor dat krantenartikel, dat lange, dan wil ik ook de titel van het artikel ook op het bordje hebben. Dus kijken, wordt het dan heel groot? Ja. En op die foto van 1875 de maat voor de vorm. Dat onderschrift. Doe maar eens dat dit in het paleis van Volkskrant was. Dus loop even al die onderschriften nog na van die plaatjes. Ontwerp van P.J. Kuipers, de bron voor de kleuren. De bron voor de kleuren hoeft hij niet te melden.
 
@@ -3013,11 +3013,11 @@ De browser staat open naast ons gesprek, met de nieuwste versie op `http://local
 
 ### Prompt 126 (23:04)
 
-> *[afbeelding]*
+> *[afbeelding weggelaten: foto van een LEGO-doos, de rechten zijn van LEGO]*
 >
-> *[afbeelding]*
+> *[afbeelding weggelaten: foto van een LEGO-doos, de rechten zijn van LEGO]*
 >
-> *[afbeelding]*
+> *[afbeelding weggelaten: foto van een LEGO-doos, de rechten zijn van LEGO]*
 >
 > Hey, misschien is het wel leuk om even even iets uit de backlog naar voren te halen. Ik denk dat we in ieder geval even genoeg hebben gewerkt aan de fontein en de zaal. Zou jij een Lego-doos, een technisch Lego-doos kunnen gaan ontwerpen? En het ontwerp daarvan is alleen een soort afbeelding, zeg maar, dus nog geen inhoud te hebben. Maar wel natuurlijk de fontein in Lego-blokjes proberen te vangen. En dan een ontwerp, zeg maar, aan de website toevoegen. Dus je kan hem dan 3D printen. Daar is een diagram voor. Maar ik wil ook graag daaronder dan dat je hem ook in Lego zou kunnen bestellen. En dan moet je ook uitrekenen hoeveel stukjes die doos dan zou hebben. Dus je dan even te denken aan bijvoorbeeld 'de Eiffeltorendoos van Lego. Ja, bijvoorbeeld deze. Kijk, ik laat hem eventjes. Kijk, hier, ik heb nu een mock-up van een Lego-doos van de Eiffeltoren ingepakt. Die kan ook nog even in Barcelona. Kijk, dit is dus een model van de Sagrada Familia. Dus zoiets zou je ook kunnen proberen te maken van de Lego, van de fontein. Dan kan ik even de doos laten zien. Een shotje. Kijk, hier hebben ook een Lego doos van de Sagrada Familia ingeplakt. Dus ga daar maar eens lekker mee aan de slag. En als je dan klaar bent, voer dat toe aan de website.
 
@@ -3029,7 +3029,7 @@ Leuk, die LEGO-versie stond al op de backlog. Ik kijk eerst wat daar staat en wa
 
 ### Prompt 127 (23:06)
 
-> *[afbeelding]*
+> ![De knoppen voor de aanzichten, omcirkeld](site/beelden/gesprek/97004332.webp)
 >
 > Ik denk trouwens, zou je ook de view van boven kunnen toevoegen. We hebben nu voor, links, rechts, achter, maar ook van boven is interessant. Het is niet zo makkelijk om nu naar boven, dus een bovenaanzicht van de fontein of 3D te krijgen.
 
@@ -3191,7 +3191,7 @@ Ik heb de pagina getest in Chrome en Firefox en op telefoonformaat, maar niet op
 
 ### Prompt 134 (23:44)
 
-> *[afbeelding]*
+> ![De zes berichten naast de uitgang](site/beelden/gesprek/956c5dac.webp)
 >
 > nu dat je alle advertenties naar elkaar toe hebt gewogen, zeg maar. Dan hangen ze allemaal tegen elkaar, terwijl er links nog zat plek is. Dus doe alles meer naar links, die 6 advertenties, en dat er ook weer wat ruimte tussen de lijsten komt, zeg maar. Dus meer ademruimte. En maak dus gebruik van de ruimte links. Hè.
 
@@ -3330,7 +3330,7 @@ De tekstherkenning leest de oude kranten verrassend goed. Nu koppel ik die woord
 
 ### Prompt 140 (01:44)
 
-> *[afbeelding]*
+> ![De maten op de plattegrond, omcirkeld](site/beelden/gesprek/6e3031b5.webp)
 >
 > Ik wil even naar de afmeting moeten kijken, want je zegt dat 150 bij 150 mm. Dat is 15 centimeter. Dan staat er 1,92 meter. De buitenmaat van de voetplaat is 27 bij 27 centimeter. Dus die millimeters en die meters, dat klopt niet. Dus je moet ja, dus bekijk er even naar, want dat is heel raar. Het lijkt elkaar tegen te spreken.
 
@@ -3392,11 +3392,11 @@ Firefox werkt ook. Ik zet dit online; de laatste werkbladen volgen zodra ze gete
 
 ### Prompt 142 (02:06)
 
-> *[afbeelding]*
+> ![De tabel met artikel en model naast elkaar](site/beelden/gesprek/3bf4dce3.webp)
 >
-> *[afbeelding]*
+> ![De tabel met wat we weten en wat is ingevuld](site/beelden/gesprek/457a1f12.webp)
 >
-> *[afbeelding]*
+> ![Dit gesprek als kale tekst](site/beelden/gesprek/51ff9a60.webp)
 >
 > Wat ik eigenlijk mis in de hele site is echt het hele verhaal achter de eau de cologne fontein. Dus zoals ik dat in de 2 PDF-artikelen heb geschreven. Van ja, waarom is die fontein gemaakt? Wat is de aanleiding? Hè? Dan moet je het over de eau de cologne fabriek hebben. En dat ze indruk wilden maken. Dus je moet eigenlijk die 2 artikelen lezen. En ja, dan een verhaal. Het verhaal van de fontein. Dat moet je eigenlijk uitleggen. Want nu wordt er alleen maar. Je komt in één keer binnen in die zaal. In het paleis van Volksvlijt. Je weet verder niks over die fontein. Je weet niks over het paleis van Volksvlijt. Want je hebt als bezoeker je hebt helemaal geen kennis. Je moet eerst veel meer context krijgen van waar kijk ik nou naar. En ik wil ook de site wat anders gaan indelen. Dus bijvoorbeeld een aantal tabbladen of zo, of een aantal secties van het verhaal van de fontein. Dan het hele 3D-model, zeg maar, wat we nu hebben. Dan ook nog een aparte sectie met alle krantenartikelen die met de fontein te maken hebben. En dat zijn er misschien meer dan nu alleen op de muur hangt. Want ik wil ook dat die krantenartikelen gewoon allemaal te lezen zijn als je niet in die 3D-animatie zit. Hè, dat er gewoon een soort gallery komt of een soort carousel met al die krantenartikelen. En ik wil dat verhaal over die eau de cologne fabriek en over die fontein, dat wil ik ook geïllustreerd hebben met de originele krantenartikelen. En ik wil ook nog een tabblad hebben of zo met van maak de fontein zelf. Dat kan dus door 3D te printen. Of de steentjes Lego. Maar je hebt ook van die kartonnen bouwpakketten. Ik zal even een voorbeeldje zoeken. Dat zijn van die grote bouwpakketten van de bekende gebouwen of zo. Bouwplaten heet die dingen geloof ik. Bouwplaten. Hij is aan het zoeken nu. Noem eens een karton, een bouwplaat. Even zoeken hoor. Bouwplaat van huisje of zo. Bouwplaat van Eiffeltoren of zo. Zo'n plaat die je dan zelf kan uitsnijden uit karton en samen kan stellen. Dus dat zou wel leuk zijn om toe te voegen, dat mensen dat printen of zo. Ik moet even een goed voorbeeld hebben. Ik zeg die gekleurde bouwplaten. Bouwplaat van een auto. Ja, daar moet je even naar zoeken. Het is in ieder geval wel uit karton en dan kan je zo uitsnijden en dan omvouwen. En dan kan je zo'n ding maken. En misschien kan je ook nog iets maken van... Nee, laat maar zo. Dus je krijgt een aparte sectie op de website van bouw de eau de cologne fabriek. Dus op de eau de cologne fontein. 3D printen, Lego en een bouwplaat. Ja, en er staat ook nog deze bijvoorbeeld, deze sectie. Ik weet niet of die hier op de goede plek is. Op de homepage, deze musicplak. Ik weet niet of dat nu helemaal de goede plek is om deze informatie te geven. En wat we hebben ingevuld, deze. Deze, dat is misschien ook niet helemaal hier op zijn plek. Dat zijn meer, zeg maar, ja, dat hoort misschien weer bij het bouwverhaal of zo. De verantwoording. Dus ik zag dat je in het bouwverhaal en in de bronnen, dan leg je heel veel verantwoording af van hoe dit model tot stand is gekomen, dat 3D-model. Dus ik denk dat dit soort informatie daar beter op zijn plek is. De homepage moet echt het verhaal van de eau de cologne fontein vertellen. Dat die replica, die 3D-model van die paleis van Volksvlijt, is leuk om te beginnen. Die slider, dat is leuk. Ik zou alleen dan een andere titel, dus de titel de foto als meetlat. Dat is misschien niet de meest vertellende titel. En het meten van dat ding, dat is ook weer over het bouwproces. Hè? Dus dat soort dingen wil ik eigenlijk niet op de homepage. Wel het bronmateriaal, dat mag wel uitgebreider. Dus meer bronnen, zeg maar. En ook de krantenartikelen die we net noemden. Dus die nu op de muur hangen. De muur van het paleis van Volksvlijt. Dus dat soort artikelen mag ook in de bronnencarousel. En inderdaad de fontein in de krant, die 2 artikelen die ik zelf geschreven heb, die mogen erbij. Die mogen in een aparte sectie. En de 6 soorten flessen. Ja, misschien moet je iets maken van een aparte pagina of een tab met details van de fontein of zo. Dus daar ga je ook in op de flessen, daar ga je in op die ridders, daar ga je in op de voet, daar ga je in op alle afmetingen, zeg maar, van de fontein. Die is bijna 6 meter hoog, dus er zit een sectie op de pagina waar alle afmetingen staan. Dus zeg maar, de soort detaildiscussie van de hele fontein. Ik denk dat dat op een achterliggende pagina moet komen. Dus niet primair. Dus ik denk dat er eigenlijk 4 functies op de homepage moeten komen. Die fontein, zoals die nu staat, bovenaan, dat 3D-model. Dan het verhaal achter de fontein. Dan het bronmateriaal. Misschien kan je dat verhaal en dat bronmateriaal combineren. Mijn artikelen, 2 artikelen. En maak de fontein zelf. Hè? Dus 3D printen, Lego of een bouwplaat. En alle andere informatie die mag wel naar de achtergrond. Dus ik zou ook eens kijken naar tentoonstelling te Philadelphia de fontein zal opwerpen en waarvan het reservoir 300 liter bevatten kan. Een dag lang kan de fontein dit wel niet in het water uitspuiten, dat in het voetstuk wordt opgevangen. Dus ik zou hand van Kuipers te bezichtigen maken. Die laatste is nu nog te zien op het Binnenhof in Den Haag. Dus ik zou ook eens kijken naar het bouwverhaal, de bevindingen, de bronnen. En ik zie nu trouwens dat het hele gesprek het ziet er nou zo uit. Dat is echt platte tekst. Nou, daar mag wel Oh, die platte tekst, ja. De platte tekst van de prompts, die is nou helemaal opgemaakt. Daar mag wel wat opmaak bij. Misschien een soort WhatsApp-app of Signal-achtige of WhatsApp-achtige conversatie. Dus ik spreek wat in, Claude antwoordt. En zo dus in een grote tijdlijn, zeg maar, het hele gesprek vastleggen. Ja, kijk dus goed naar de verhouding tussen het bouwverhaal, de bevindingen en de bronnen. En neem alle pagina's ook in de footer van de site op. Ik wil gewoon een vaste footer hebben eigenlijk van de site, die dus op alle pagina's terugkomt. En misschien is de header, misschien de vaste header is ook wel aardig, denk ik. Dus kijk nu vooral naar de structuur van de website.
 
@@ -3428,9 +3428,9 @@ De foto levert prachtige details op. Nu schrijf ik de bouwer, de beelden en de p
 
 ### Prompt 143 (02:12)
 
-> *[afbeelding]*
+> ![De knop voor de snelheid, omcirkeld](site/beelden/gesprek/c59c3e85.webp)
 >
-> *[afbeelding]*
+> ![De zin over de kasten in de Java-bode, omcirkeld](site/beelden/gesprek/a25bf825.webp)
 >
 > Ik zit even naar het voorlezen te kijken. Ik denk dat maximaal 1,5 keer snelheid, dat wel genoeg is. Dat gaat al heel snel. Dus van 0,75 tot 1,5. Alles daarboven, de 1,75, dat doet het. Ja, en nog wat. Kijk, ik lees in dit artikel dat de kasten, dus in het voetstuk van de fontein, hier zo, de kasten in het voetstuk van de fontein, die dienen dus als bergplaatsen, deze hier. Hoewel de kast daaromheen tot bergplaats strekte van de eau de Arnhem. Dus je moet ook in het model dan eigenlijk een aantal, ja, dat je een deurtje kan open doen en dat daar een paar planken achter het deurtje waar dan ook weer eau de cologne flesjes op te zien zijn. En dat moet dus ook weer helemaal in het model opgenomen worden, dus ook in de transparante en de skeleton view en ook in het geëxplodeerde model. Dus dat is nog een extra laag, dus doe maar dan, ja, doe dit alleen aan de voorkant van de fontein. Zoals de witte dame links staat, dus daar doe maar in het midden een soort, in het model een deurtje wat je dan kan openen. Dan moet je even goed kijken op de foto's, of dat te zien is. Ja, op de 3 deurtjes aan de voorkant, zeg maar, van het model. Je hebt 4 leeuwen en daar zitten 3 deuren tussen, of 3 paarddeuren, dus 3 keer 2 openstaande deurtjes. Dus met een beetje vrijheid, ik weet niet zeker, maar dat moet dus open kunnen. En daarachter wil ik dan planken hebben, doe maar, ik denk 2 planken of zo, of 1 plank. Een beetje afhankelijk van de hoogte van de flesjes, hoe je die inschat. 1 of 2 planken waarin dan verschillende soorten flesjes staan. En dan doen, zeg maar, kijk dan naar de etagères. Dus in het rechterkastje staan dezelfde flesjes als op de rechter etagère. In het middelste kastje staan dezelfde flesjes als je midden voorziet op het plateau. En de flesjes die op de rechter etagère staan. En daaronder, die wil ik dan ook in het linkerkastje hebben, in het rechterkastje. Dus de flesjes links op de etagère, die moeten in het linkerkastje. De flesjes midden op de fontein, op het plateau, die moeten in het middelste kastje. En het soort flesjes rechts, dat zijn dus die flesjes met die groene en rode etiketten. Die moeten dus in het rechterkastje. En ik wil die kastjes open kunnen maken, zeg maar. Want zo schijnt dat gewerkt te hebben. Dan moet je ook rekening houden met dat reservoir wat daarin zit, om het water op te vangen. Dat moet natuurlijk daarachter komen. Dus die kastjes hoeven niet heel diep te zijn, hoor. Dat er een aantal flesjes achter elkaar kunnen komen te staan.
 
@@ -3492,7 +3492,7 @@ De testserver zelf kan de drukte niet aan en verbreekt verbindingen. Ik neem een
 
 ### Prompt 145 (02:29)
 
-> *[afbeelding]*
+> ![De alinea over 1897, omcirkeld](site/beelden/gesprek/28e78217.webp)
 >
 > de jaren van de fabriek na 1897. Ik ben aan het onderzoek bezig, dat heb ik best wel ver uitgezocht. Alleen daar heb ik nog geen publicaties over gedaan. Dus dat zit nog in het vat. Dus dat kan je wel zeggen hier, dat het onderzoek naar de fabriek nog lopende is. Maar dat er nog niet een deel 3 of een deel 4 van deze geschiedenis gepubliceerd is.
 
@@ -3509,14 +3509,14 @@ Firefox en het grote scherm zijn nu foutloos. Ik controleer de telefoonbreedte n
 
 ### Prompt 146 (02:30)
 
-> *[afbeelding]*
+> ![De ontwerptekening naast het verhaal, omcirkeld](site/beelden/gesprek/7d9e49db.webp)
 >
 > Kijk, ik zie hier het krantenartikel, dat wordt in een soort viewer getoond. Hè? Ik lees het hele bericht. Maar die plaat die ernaast staat van die fontein, dat is gewoon een los ding. Dat wordt niet in een viewer getoond. Dat is een beetje raar. Ze willen het ook in de viewer kunnen tonen. Dus dat het ook dat beeld ook goed bekeken kan worden.
 
 
 ### Prompt 147 (02:31)
 
-> *[afbeelding]*
+> ![De naam boven aan de site](site/beelden/gesprek/f22eb9d7.webp)
 >
 > deze pop, dat moet natuurlijk de Arnhemsche eau de cologne fontein zijn. En ik wil ook een soort logootje hebben voor deze website, dus maak een soort icoontje van die eau de cologne fontein. En als ik daar dan op klik, die wil ik dan links van de tekst, de Arnhemsche eau de cologne fontein hebben in de kop. Dus als ik daar dan op klik, dat ik terug naar de homepage ga, zeg maar. Dus ja, die kop kan wat beter. Ja, en de footer vind ik ook wat. De opmaak van de footer vind ik ook wat kaal of zo. Daar kom ik later op terug.
 
@@ -3600,3 +3600,73 @@ Dit is precies wat ik zocht: het verhaal met de echte berichten ernaast. Lage ad
 **Claude** (02:42)
 
 Ziet er goed uit. Ik zet ook op de krantenpagina welke berichten uit jouw artikelen komen en welke er nieuw bij zijn, en leg alles vast.
+
+
+### Prompt 149 (02:43)
+
+> https://commons.wikimedia.org/wiki/Category:Arnhemsche_Eau_de_Cologne-fabriek Kan je kijken of de krantenartikelen die je nu zelf gevonden hebt, of daar overlap tussen zit met de krantenartikelen die je in deze categorie Wikimedia Commons aantreft. Mocht je nou download deze beelden dan ook, mocht je die nog niet gedaan hebben. Je ziet bijvoorbeeld het fabrieksmerk van Weduwe F. Rutgers. Dat kan je downloaden. De advertentie goedkoop en fris eau de cologne, eau d'Anvers, eau d'Arnhem. Dus kijk daarin en misschien op basis van de namen die je daarin ziet, kan je ook weer in Delver gaan zoeken. Bijvoorbeeld ook die oranje advertentie van de naam van de berg in het Nieuw Arnhems adresboek van 1898. Die zie je bijvoorbeeld. Dus bekijk deze advertenties en kijk of je de blurgers ziet met wat je al zelf gedownload hebt. En zo niet, voeg die advertenties en krantenpixels dan toe aan het repository samen bij de andere kranten.
+
+
+**Claude** (02:44)
+
+De deurtjes en de 28 berichten staan online. Nu bekijk ik jouw categorie op Commons.
+
+
+**Claude** (02:44)
+
+Elf beelden hebben we al, en een aantal nog niet. Die bekijk ik nu met de volledige beschrijving, samen met de onderliggende categorie over de fontein.
+
+
+**Claude** (02:46)
+
+De vorige versie staat goed online. Nu zoek ik in Delpher naar de vindplaatsen van deze advertenties en met de namen verder.
+
+
+**Claude** (02:47)
+
+Veel nieuws, vooral over de jaren na 1897. Ik lees de kansrijkste berichten.
+
+
+**Claude** (02:47)
+
+Grote vondst: in 1898 stond de weduwe Rutgers met haar fabriek op de tentoonstelling van Vrouwenarbeid, en in 1905 neemt ene Oudshoorn de zaak over. Ik volg ook die naam nog.
+
+
+**Claude** (02:48)
+
+Dit is mooi materiaal: ik heb nu het spoor van de fabriek tot en met de opheffing op 1 mei 1937. Ik knip de tien beste berichten uit en haal de vindplaats van de overige advertenties op.
+
+
+**Claude** (02:50)
+
+Rechts op die foto lijkt sierlijke tekst aan de wand te hangen. Dat bekijk ik van dichtbij, samen met de proefuitsneden.
+
+
+**Claude** (02:50)
+
+De tekst op de foto is te onscherp om er iets zeker over te zeggen. Ik stel de uitsneden precies af en haal ook het merk en de advertentie voor Indië op.
+
+
+**Claude** (02:51)
+
+Bijna goed. Ik haal het merk uit de Staatscourant en leg dan alle uitsneden definitief vast.
+
+
+**Claude** (02:52)
+
+Alles leesbaar. Nu het merk en de laatste gegevens uit jouw noten.
+
+
+### Prompt 150 (02:52)
+
+> Ik zit even naar het gesprek te kijken, die pagina. Dus het gesprek met Claude, tussen Claude en mij. Ik heb ook best wel vaak screenshotjes ingeplakt. Dat wordt wel vermeld, ja, dat ik afbeeldingen heb meegestuurd. Kun jij die afbeeldingen terughalen? Dat ze ook in dat gesprek getoond kunnen worden. En als ik URL's inplak in de conversatie, dan wil ik wel dat die ook de gesprekspagina ook klikbaar zijn. Ja, dus vooral dat je de afbeeldingen, de screenshotjes die ik gecopy-paste heb, dat je die er terug in kan zetten. Zover je die nog onthouden hebt.
+
+
+**Claude** (02:52)
+
+Eerst haal ik je schermafbeeldingen uit het logboek terug en bekijk ze allemaal.
+
+
+**Claude** (02:53)
+
+Alle 82 beelden zijn er nog. Ik bekijk ze stuk voor stuk op persoonlijke gegevens.

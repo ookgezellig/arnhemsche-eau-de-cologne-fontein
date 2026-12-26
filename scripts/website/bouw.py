@@ -175,28 +175,58 @@ def pagina(f):
 KLAAR = {'index.html', 'kranten.html', 'details.html', 'maak.html', *PAGINAS.values()}
 
 # Het gesprek, uit PROMPTS.md, als berichten onder elkaar
+def klikbaar(t):
+    """Maakt kale webadressen klikbaar in al veilig gemaakte tekst; adressen van de eigen computer niet."""
+    def f(m):
+        u = m[0]; eind = ''
+        while u[-1] in '.,;:!?)\'"*`' or u.endswith('&quot;') or u.endswith('&gt;'):
+            k = 6 if u.endswith('&quot;') else 4 if u.endswith('&gt;') else 1
+            if u[-1] == ')' and u.count('(') >= u.count(')'): break
+            u, eind = u[:-k], u[-k:] + eind
+        return m[0] if re.match(r'https?://(localhost|127\.)', u) else f'<a href="{u}">{u}</a>{eind}'
+    return re.sub(r'https?://[^\s<>"]+', f, t)
+
+def buiten_links(h):
+    """Past klikbaar() toe op de tekst tussen de tags, maar niet in bestaande links of code."""
+    uit, diep = [], 0
+    for d in re.split(r'(<[^>]+>)', h):
+        if d.startswith('<'):
+            if re.match(r'<(a|code|pre)\b', d): diep += 1
+            elif re.match(r'</(a|code|pre)>', d): diep -= 1
+            uit.append(d)
+        else: uit.append(d if diep else klikbaar(d))
+    return ''.join(uit)
+
 def gesprek():
     r = (W / 'PROMPTS.md').read_text(encoding='utf-8').replace('\r', ''); uit, n, dagen = [], 0, []
     kop = re.compile(r'^(?:## (\d\d-\d\d-\d{4})|### Prompt (\d+) \((\d\d:\d\d)\)|\*\*(Claude|Keuzes van Olaf)\*\* \((\d\d:\d\d)\))$', re.M); k = list(kop.finditer(r))
     MND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
     for i, m in enumerate(k):
-        t = r[m.end():k[i + 1].start() if i + 1 < len(k) else len(r)].strip()
+        t = r[m.end():k[i + 1].start() if i + 1 < len(k) else len(r)].strip(); beelden = ''
         if m[1]:
             d, md, j = map(int, m[1].split('-')); dag = f'{d} {MND[md - 1]} {j}'; dagen.append((m[1], dag)); uit.append(f'<h2 id="d{m[1]}">{dag}</h2>'); continue
         if m[2]:
             n += 1; t = '\n'.join(q[1:].strip() if q.startswith('>') else q for q in t.split('\n'))
-            h = ''.join('<p class="plaatje">Afbeelding meegestuurd</p>' if a.strip() == '*[afbeelding]*' else f'<p>{html.escape(a.strip(), quote=False)}</p>' for a in re.split(r'\n\s*\n', t) if a.strip())
+            blok = [a.strip() for a in re.split(r'\n\s*\n', t) if a.strip()]; foto = [re.fullmatch(r'!\[(.*?)\]\((\S+?)\)', a) for a in blok]
+            for f in filter(None, foto):
+                with Image.open(W / f[2]) as im: b_, h_ = im.size
+                beelden += f'<a href="{f[2]}" data-titel="Meegestuurd door Olaf"><img loading="lazy" src="{f[2]}" width="{b_}" height="{h_}" alt="{html.escape(f[1])}"></a>'
+            h = ''.join(f'<p class="plaatje">{html.escape(a.strip("*[]").replace("afbeelding", "Afbeelding", 1))}</p>' if a.startswith('*[afbeelding') else f'<p>{klikbaar(html.escape(a, quote=False))}</p>' for a, f in zip(blok, foto) if not f)
             wie, tijd, soort, id_ = 'Olaf', m[3], 'olaf', f' id="p{m[2]}"'
         else:
-            h, _ = omzetten(t); h = re.sub(r'<h[1-4][^>]*>(.*?)</h[1-4]>', r'<p><strong>\1</strong></p>', h); wie, tijd, soort, id_ = m[4], m[5], 'claude' if m[4] == 'Claude' else 'olaf keus', ''
+            h, _ = omzetten(t); h = buiten_links(h); h = re.sub(r'<h[1-4][^>]*>(.*?)</h[1-4]>', r'<p><strong>\1</strong></p>', h); wie, tijd, soort, id_ = m[4], m[5], 'claude' if m[4] == 'Claude' else 'olaf keus', ''
         lang = len(re.sub(r'<.*?>', '', h)) > 900
-        uit.append(f'<article class="bericht {soort}{" lang" if lang else ""}"{id_}><h3>{wie} <time>{tijd}</time></h3><div>{h}</div></article>')
+        uit.append(f'<article class="bericht {soort}{" lang" if lang else ""}"{id_}><h3>{wie} <time>{tijd}</time></h3>{f'<section class="beelden">{beelden}</section>' if beelden else ""}<div>{h}</div></article>')
     tel = sum('class="bericht claude' in u for u in uit)
     kopje = f'<div class="paginakop"><div class="maat"><h1>Het gesprek</h1><p>Zo is deze reconstructie gemaakt: Olaf sprak in wat hij wilde, Claude antwoordde en bouwde. Alles staat er letterlijk, {n} berichten van Olaf en {tel} van Claude. Spraakherkenning maakt fouten: “Kuipers” is bijvoorbeeld Cuypers.</p></div></div>'
     sprong = '<p class="dagen">Spring naar ' + ' '.join(f'<a href="#d{a}">{d}</a>' for a, d in dagen) + '</p>'
     js = """<script>
 for (const b of document.querySelectorAll('.bericht.lang')) { const k = document.createElement('button'); b.classList.add('dicht'); k.type = 'button'; k.textContent = 'Lees verder'; k.setAttribute('aria-expanded', false); k.onclick = () => { const d = b.classList.toggle('dicht'); k.textContent = d ? 'Lees verder' : 'Inklappen'; k.setAttribute('aria-expanded', !d); if (d) b.scrollIntoView({ block: 'nearest' }) }; b.append(k) }
 document.querySelector('#alleen').onchange = e => document.querySelector('.chat').classList.toggle('alleen', e.target.checked);
+</script>
+<script type="module">
+import { platen } from './site/platen.js';
+platen('.beelden a');
 </script>"""
     frame('gesprek.html', 'Het gesprek', f'{achterbalk("gesprek.html")}\n{kopje}\n<main class="chat" id="inhoud"><div class="chatbalk">{sprong}<label><input type="checkbox" id="alleen"> Toon alleen Olaf</label></div>\n' + '\n'.join(uit) + f'\n</main>\n{js}', 'PROMPTS.md', 'Het hele gesprek tussen Olaf Janssen en Claude waarin de fontein is nagebouwd')
     print('gesprek.html', n, 'berichten van Olaf,', tel, 'van Claude')

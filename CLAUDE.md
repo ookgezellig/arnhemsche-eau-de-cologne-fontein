@@ -15,6 +15,8 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - Pas `PROMPTS.md` niet met de hand aan.
 - Het bestand is bedoeld om openbaar te delen. Controleer op persoonlijke gegevens voordat
   je het commit.
+- Geplakte beelden komen ook op de gesprekspagina. Het script noemt nieuwe beelden; bekijk ze
+  eerst op persoonlijke gegevens en zet ze dan met een omschrijving in `scripts/gesprek_beelden.json`.
 - Je laatste antwoord staat er pas in als het script daarna nog eens draait. Dat gebeurt
   dus bij het volgende bericht.
 
