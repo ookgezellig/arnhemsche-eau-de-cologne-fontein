@@ -433,6 +433,7 @@ export async function start(doek, opties = {}) {
     const { z, b, h } = UITGANG, c = document.createElement('canvas'), x = c.getContext('2d'), y = h + .23, p = (a, q) => [K.x1 - .274, q, a]; c.width = 1024; c.height = 128; opschrift.hoeken = [p(z - b * .56, y + .12), p(z + b * .56, y + .12), p(z + b * .56, y - .12), p(z - b * .56, y - .12)];
     opschrift.maak = () => { x.fillStyle = '#e2d6bd'; x.fillRect(0, 0, 1024, 128); x.fillStyle = '#7a5a22'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = '700 92px "Old Standard", "Times New Roman", serif'; x.letterSpacing = '26px'; x.fillText('UITGANG', 525, 68); [opschrift.vao, opschrift.t] = plak(opschrift.hoeken, c); vuil = true };
   }
+  let vuil = true, laatst = 0;
   const hang = async b => { const i = new Image(); i.src = b.wand; await i.decode(); [b.vao, b.t] = plak(b.hoeken, i); if (b.kaart) b.bord = plak(b.kaartje, naambord(b.kaart, b.vet)); vuil = true };
   (async () => { try { await Promise.all(['700', 'italic 400'].map(g => document.fonts.load(`${g} 44px "Old Standard"`))) } catch { } opschrift.maak(); for (const b of bladen) try { await hang(b) } catch { } })(); // een voor een, na het model; een bericht verschijnt als het beeld er is
   // in het beeld van de oude foto hangen ze er niet, want daar gaat het om de vergelijking
@@ -466,7 +467,6 @@ export async function start(doek, opties = {}) {
   // y is de ooghoogte. vaart: huidige snelheid opzij en vooruit; duw: afstand die het muiswiel of de knop + nog vraagt; rond: draaien om de fontein
   const START = { x: -3.7, y: HOOG, z: 6.3, kijk: .56, op: .1 }, s = { wijze: 'lopen', a: -.42, b: .16, r: 10.6, doel: [.1, 2.2, 0], ...START }, BEGIN = { a: s.a, b: s.b, r: s.r, doel: [...s.doel] };
   const vaart = [0, 0, 0], houd = { rond: 0, hoogte: 0 }; let duw = 0, vanLopen = false, straal = 0;
-  let vuil = true, laatst = 0;
   const toets = new Set(), stok = { x: 0, y: 0 }, LOOP = ['w', 'a', 's', 'd', 'q', 'e', 'r', 'f', 'arrowup', 'arrowdown', 'arrowleft', 'arrowright', 'pageup', 'pagedown', 'shift'];
   function vrij(x, z) {
     const m = .32; if (x < K.x0 + m || x > K.x1 - m - .1 || z > K.z1 - m || z < K.z0 + m) return false;

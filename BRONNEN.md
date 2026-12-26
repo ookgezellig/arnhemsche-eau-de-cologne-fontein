@@ -73,6 +73,22 @@ de foto te leggen en kunnen enkele tientallen beeldpunten afwijken. Op de websit
 | Vuldop, buizen, opvangvat, kraan | geen | **geen beeld.** Redenering uit de krant van 9 november 1875, zie [bevinding 14](BEVINDINGEN.md#14-hoe-het-water-liep) |
 | Platform, kern, klikverbindingen | geen | geen: alleen nodig voor de print |
 
+## Wat de krant beschreef en wat het model toont
+
+De beschrijvingen komen uit [deel 1 van het artikel](https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf), p. 228 tot en met 230.
+
+| Volgens de kranten | In het model |
+|---|---|
+| Bovenop een verguld vrouwenbeeld, "een maagd", dat het hoofd met een spons bevochtigt | Ja |
+| Een reservoir voor zo'n 300 liter reukwater | Ja, de vorm volgt de foto |
+| De wapens van Nederland, de Verenigde Staten en Keulen | Ja. Op de scherpe foto is alleen dat van Nederland te zien. De stereofoto toont een tweede schild, waarschijnlijk Keulen |
+| Vier middeleeuwse ridders die het geheel dragen | Ja. Drie staan op de foto |
+| Drie slangen- of drakenkoppen die de stralen spuiten | Ja |
+| Drie geëmailleerde kommen met twee verdiepingen flesjes eronder | Ja |
+| Levend groen en bloemen | Nee, plaats en soort zijn niet bekend |
+| Een balustrade gedragen door "oud-Hollandsche leeuwen" | Ja, aan de voorkant en de linkerkant. Op de foto loopt de balustrade niet rondom |
+| Een voetstuk met kasten voor de voorraad | Ja |
+
 ## Hoe zeker is elk onderdeel?
 
 | Onderdeel | Uit een bron | Ingevuld |

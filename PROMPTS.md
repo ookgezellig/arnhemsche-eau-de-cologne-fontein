@@ -3388,3 +3388,120 @@ Acht van de acht keer goed. De eerdere misser kwam door mijn test: die klikte te
 **Claude** (02:04)
 
 Firefox werkt ook. Ik zet dit online; de laatste werkbladen volgen zodra ze getekend zijn.
+
+
+### Prompt 142 (02:06)
+
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> Wat ik eigenlijk mis in de hele site is echt het hele verhaal achter de eau de cologne fontein. Dus zoals ik dat in de 2 PDF-artikelen heb geschreven. Van ja, waarom is die fontein gemaakt? Wat is de aanleiding? Hè? Dan moet je het over de eau de cologne fabriek hebben. En dat ze indruk wilden maken. Dus je moet eigenlijk die 2 artikelen lezen. En ja, dan een verhaal. Het verhaal van de fontein. Dat moet je eigenlijk uitleggen. Want nu wordt er alleen maar. Je komt in één keer binnen in die zaal. In het paleis van Volksvlijt. Je weet verder niks over die fontein. Je weet niks over het paleis van Volksvlijt. Want je hebt als bezoeker je hebt helemaal geen kennis. Je moet eerst veel meer context krijgen van waar kijk ik nou naar. En ik wil ook de site wat anders gaan indelen. Dus bijvoorbeeld een aantal tabbladen of zo, of een aantal secties van het verhaal van de fontein. Dan het hele 3D-model, zeg maar, wat we nu hebben. Dan ook nog een aparte sectie met alle krantenartikelen die met de fontein te maken hebben. En dat zijn er misschien meer dan nu alleen op de muur hangt. Want ik wil ook dat die krantenartikelen gewoon allemaal te lezen zijn als je niet in die 3D-animatie zit. Hè, dat er gewoon een soort gallery komt of een soort carousel met al die krantenartikelen. En ik wil dat verhaal over die eau de cologne fabriek en over die fontein, dat wil ik ook geïllustreerd hebben met de originele krantenartikelen. En ik wil ook nog een tabblad hebben of zo met van maak de fontein zelf. Dat kan dus door 3D te printen. Of de steentjes Lego. Maar je hebt ook van die kartonnen bouwpakketten. Ik zal even een voorbeeldje zoeken. Dat zijn van die grote bouwpakketten van de bekende gebouwen of zo. Bouwplaten heet die dingen geloof ik. Bouwplaten. Hij is aan het zoeken nu. Noem eens een karton, een bouwplaat. Even zoeken hoor. Bouwplaat van huisje of zo. Bouwplaat van Eiffeltoren of zo. Zo'n plaat die je dan zelf kan uitsnijden uit karton en samen kan stellen. Dus dat zou wel leuk zijn om toe te voegen, dat mensen dat printen of zo. Ik moet even een goed voorbeeld hebben. Ik zeg die gekleurde bouwplaten. Bouwplaat van een auto. Ja, daar moet je even naar zoeken. Het is in ieder geval wel uit karton en dan kan je zo uitsnijden en dan omvouwen. En dan kan je zo'n ding maken. En misschien kan je ook nog iets maken van... Nee, laat maar zo. Dus je krijgt een aparte sectie op de website van bouw de eau de cologne fabriek. Dus op de eau de cologne fontein. 3D printen, Lego en een bouwplaat. Ja, en er staat ook nog deze bijvoorbeeld, deze sectie. Ik weet niet of die hier op de goede plek is. Op de homepage, deze musicplak. Ik weet niet of dat nu helemaal de goede plek is om deze informatie te geven. En wat we hebben ingevuld, deze. Deze, dat is misschien ook niet helemaal hier op zijn plek. Dat zijn meer, zeg maar, ja, dat hoort misschien weer bij het bouwverhaal of zo. De verantwoording. Dus ik zag dat je in het bouwverhaal en in de bronnen, dan leg je heel veel verantwoording af van hoe dit model tot stand is gekomen, dat 3D-model. Dus ik denk dat dit soort informatie daar beter op zijn plek is. De homepage moet echt het verhaal van de eau de cologne fontein vertellen. Dat die replica, die 3D-model van die paleis van Volksvlijt, is leuk om te beginnen. Die slider, dat is leuk. Ik zou alleen dan een andere titel, dus de titel de foto als meetlat. Dat is misschien niet de meest vertellende titel. En het meten van dat ding, dat is ook weer over het bouwproces. Hè? Dus dat soort dingen wil ik eigenlijk niet op de homepage. Wel het bronmateriaal, dat mag wel uitgebreider. Dus meer bronnen, zeg maar. En ook de krantenartikelen die we net noemden. Dus die nu op de muur hangen. De muur van het paleis van Volksvlijt. Dus dat soort artikelen mag ook in de bronnencarousel. En inderdaad de fontein in de krant, die 2 artikelen die ik zelf geschreven heb, die mogen erbij. Die mogen in een aparte sectie. En de 6 soorten flessen. Ja, misschien moet je iets maken van een aparte pagina of een tab met details van de fontein of zo. Dus daar ga je ook in op de flessen, daar ga je in op die ridders, daar ga je in op de voet, daar ga je in op alle afmetingen, zeg maar, van de fontein. Die is bijna 6 meter hoog, dus er zit een sectie op de pagina waar alle afmetingen staan. Dus zeg maar, de soort detaildiscussie van de hele fontein. Ik denk dat dat op een achterliggende pagina moet komen. Dus niet primair. Dus ik denk dat er eigenlijk 4 functies op de homepage moeten komen. Die fontein, zoals die nu staat, bovenaan, dat 3D-model. Dan het verhaal achter de fontein. Dan het bronmateriaal. Misschien kan je dat verhaal en dat bronmateriaal combineren. Mijn artikelen, 2 artikelen. En maak de fontein zelf. Hè? Dus 3D printen, Lego of een bouwplaat. En alle andere informatie die mag wel naar de achtergrond. Dus ik zou ook eens kijken naar tentoonstelling te Philadelphia de fontein zal opwerpen en waarvan het reservoir 300 liter bevatten kan. Een dag lang kan de fontein dit wel niet in het water uitspuiten, dat in het voetstuk wordt opgevangen. Dus ik zou hand van Kuipers te bezichtigen maken. Die laatste is nu nog te zien op het Binnenhof in Den Haag. Dus ik zou ook eens kijken naar het bouwverhaal, de bevindingen, de bronnen. En ik zie nu trouwens dat het hele gesprek het ziet er nou zo uit. Dat is echt platte tekst. Nou, daar mag wel Oh, die platte tekst, ja. De platte tekst van de prompts, die is nou helemaal opgemaakt. Daar mag wel wat opmaak bij. Misschien een soort WhatsApp-app of Signal-achtige of WhatsApp-achtige conversatie. Dus ik spreek wat in, Claude antwoordt. En zo dus in een grote tijdlijn, zeg maar, het hele gesprek vastleggen. Ja, kijk dus goed naar de verhouding tussen het bouwverhaal, de bevindingen en de bronnen. En neem alle pagina's ook in de footer van de site op. Ik wil gewoon een vaste footer hebben eigenlijk van de site, die dus op alle pagina's terugkomt. En misschien is de header, misschien de vaste header is ook wel aardig, denk ik. Dus kijk nu vooral naar de structuur van de website.
+
+
+**Claude** (02:08)
+
+Ik zoek nu welke krantenberichten nog ontbreken, bekijk de plaatjes in je artikelen en controleer de feiten over het Paleis voor Volksvlijt.
+
+
+**Claude** (02:09)
+
+Twee stukken kunnen los van de site worden gemaakt: de bouwplaat en het zoeken naar meer krantenberichten. Die laat ik naast elkaar lopen, terwijl ik zelf de nieuwe indeling en het verhaal maak.
+
+
+**Claude** (02:11)
+
+Ik vul de opdracht voor de kranten nog aan, zodat de nieuwe berichten ook voorgelezen kunnen worden, en lees de drie achtergronddocumenten op overlap.
+
+
+**Claude** (02:11)
+
+Nu bouw ik het nieuwe geraamte: één vaste kop en voet voor alle pagina's, en daarna de pagina's zelf.
+
+
+**Claude** (02:12)
+
+De foto levert prachtige details op. Nu schrijf ik de bouwer, de beelden en de pagina's.
+
+
+### Prompt 143 (02:12)
+
+> *[afbeelding]*
+>
+> *[afbeelding]*
+>
+> Ik zit even naar het voorlezen te kijken. Ik denk dat maximaal 1,5 keer snelheid, dat wel genoeg is. Dat gaat al heel snel. Dus van 0,75 tot 1,5. Alles daarboven, de 1,75, dat doet het. Ja, en nog wat. Kijk, ik lees in dit artikel dat de kasten, dus in het voetstuk van de fontein, hier zo, de kasten in het voetstuk van de fontein, die dienen dus als bergplaatsen, deze hier. Hoewel de kast daaromheen tot bergplaats strekte van de eau de Arnhem. Dus je moet ook in het model dan eigenlijk een aantal, ja, dat je een deurtje kan open doen en dat daar een paar planken achter het deurtje waar dan ook weer eau de cologne flesjes op te zien zijn. En dat moet dus ook weer helemaal in het model opgenomen worden, dus ook in de transparante en de skeleton view en ook in het geëxplodeerde model. Dus dat is nog een extra laag, dus doe maar dan, ja, doe dit alleen aan de voorkant van de fontein. Zoals de witte dame links staat, dus daar doe maar in het midden een soort, in het model een deurtje wat je dan kan openen. Dan moet je even goed kijken op de foto's, of dat te zien is. Ja, op de 3 deurtjes aan de voorkant, zeg maar, van het model. Je hebt 4 leeuwen en daar zitten 3 deuren tussen, of 3 paarddeuren, dus 3 keer 2 openstaande deurtjes. Dus met een beetje vrijheid, ik weet niet zeker, maar dat moet dus open kunnen. En daarachter wil ik dan planken hebben, doe maar, ik denk 2 planken of zo, of 1 plank. Een beetje afhankelijk van de hoogte van de flesjes, hoe je die inschat. 1 of 2 planken waarin dan verschillende soorten flesjes staan. En dan doen, zeg maar, kijk dan naar de etagères. Dus in het rechterkastje staan dezelfde flesjes als op de rechter etagère. In het middelste kastje staan dezelfde flesjes als je midden voorziet op het plateau. En de flesjes die op de rechter etagère staan. En daaronder, die wil ik dan ook in het linkerkastje hebben, in het rechterkastje. Dus de flesjes links op de etagère, die moeten in het linkerkastje. De flesjes midden op de fontein, op het plateau, die moeten in het middelste kastje. En het soort flesjes rechts, dat zijn dus die flesjes met die groene en rode etiketten. Die moeten dus in het rechterkastje. En ik wil die kastjes open kunnen maken, zeg maar. Want zo schijnt dat gewerkt te hebben. Dan moet je ook rekening houden met dat reservoir wat daarin zit, om het water op te vangen. Dat moet natuurlijk daarachter komen. Dus die kastjes hoeven niet heel diep te zijn, hoor. Dat er een aantal flesjes achter elkaar kunnen komen te staan.
+
+
+**Claude** (02:13)
+
+Genoteerd. De snelheid pas ik meteen aan. De kastdeurtjes laat ik naast de nieuwe website maken, want dat zijn andere bestanden.
+
+
+**Claude** (02:14)
+
+Nu de pagina's zelf, te beginnen met de homepage en het verhaal.
+
+
+**Claude** (02:18)
+
+De opbouw werkt. Ik haal de witte kieren onder de kop weg, en test tegelijk de telefoonbreedte en het lezen van berichten.
+
+
+**Claude** (02:20)
+
+Op de telefoon klopt het. Eén artikel bleef op het grote scherm leeg, dat zoek ik uit. Daarna werk ik de documentatie bij.
+
+
+**Claude** (02:21)
+
+De artikelen worden goed getoond. De bouwplaat, extra kranten en kastdeurtjes zijn nog niet klaar. De nieuwe indeling zet ik daarom nu al online, zodat je die kunt bekijken.
+
+
+**Claude** (02:22)
+
+Nog één fout: op telefoonbreedte wordt iets te vroeg gebruikt. Die los ik eerst op.
+
+
+**Claude** (02:22)
+
+De fout zat er al langer: soms is een afbeelding klaar voordat de zaal dat is. Ik zet alleen mijn eigen, geteste bestanden online, dus zonder het halve werk aan de deurtjes.
+
+
+**Claude** (02:23)
+
+`_deurtest.html` hoort er niet bij, die haal ik eruit. Daarna test ik precies de versie die online gaat, ook in Firefox.
+
+
+### Prompt 144 (02:27)
+
+> Ik meen mij te herinneren dat in 1881 de fontein ook nog een keer gebruikt is. Volgens mij staat dat in het tweede deel van de artikelen. Even kijken hoor. Kijken. Oh nee, er staat vermoedelijk is de fontein niet in Leeuwarden te zien geweest. Ze hebben dus wel deelgenomen aan de eau de cologne fontein heeft wel deelgenomen in het harmoniegebouw in Leeuwarden. Want de fontein in Leeuwarden werd nergens genoemd, dus dat zal niet geweest zijn, want het heeft misschien te maken met de ontbinding van een vennootschap. En ook bij de Amsterdamse tentoonstelling in 1883, daar heb ik geen aanwijzingen voor de aanwezigheid van de fontein kunnen vinden. Dus, nee, dat hoef je het over, daar zijn ook geen krantenartikelen van.
+
+
+**Claude** (02:27)
+
+Dat laat ik zo. Ik wacht nu op de controle in Firefox.
+
+
+**Claude** (02:28)
+
+De testserver zelf kan de drukte niet aan en verbreekt verbindingen. Ik neem een stevigere en test opnieuw.
+
+
+### Prompt 145 (02:29)
+
+> *[afbeelding]*
+>
+> de jaren van de fabriek na 1897. Ik ben aan het onderzoek bezig, dat heb ik best wel ver uitgezocht. Alleen daar heb ik nog geen publicaties over gedaan. Dus dat zit nog in het vat. Dus dat kan je wel zeggen hier, dat het onderzoek naar de fabriek nog lopende is. Maar dat er nog niet een deel 3 of een deel 4 van deze geschiedenis gepubliceerd is.
+
+
+**Claude** (02:29)
+
+Dat zet ik er nu in.
+
+
+**Claude** (02:30)
+
+Firefox en het grote scherm zijn nu foutloos. Ik controleer de telefoonbreedte nog één keer en zet het online.

@@ -1,23 +1,26 @@
 <!DOCTYPE html>
 <html lang="nl">
+<!-- Gemaakt met scripts/website/bouw.py uit scripts/website/paginas/index.html. Pas dat bestand aan, niet dit. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>De Arnhemsche Eau de Cologne-fontein in 3D</title>
-<meta name="description" content="Bekijk de verdwenen reclamefontein die P.J.H. Cuypers ontwierp voor de wereldtentoonstelling van 1876 in Philadelphia.">
-<meta property="og:title" content="De Arnhemsche Eau de Cologne-fontein in 3D">
-<meta property="og:description" content="Een verdwenen reclamefontein van P.J.H. Cuypers, teruggebouwd uit oude foto's en tekeningen.">
+<title>De Arnhemsche Eau de Cologne-fontein, het verhaal en het 3D-model</title>
+<meta name="description" content="In 1876 spoot in Philadelphia een bijna zes meter hoge fontein parfum. Lees waarom een fabriek uit Arnhem hem liet maken, en loop er in 3D omheen.">
+<meta property="og:title" content="De Arnhemsche Eau de Cologne-fontein, het verhaal en het 3D-model">
+<meta property="og:description" content="In 1876 spoot in Philadelphia een bijna zes meter hoge fontein parfum. Lees waarom een fabriek uit Arnhem hem liet maken, en loop er in 3D omheen.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233a1613'/%3E%3Cpath d='M5 9h22q-2 9-9 9v5h4v3H10v-3h4v-5Q7 18 5 9z' fill='%23dcb863'/%3E%3C/svg%3E">
+<link rel="icon" href="site/beelden/logo.svg">
 <link rel="stylesheet" href="site/stijl.css">
 </head>
 <body>
-<div class="scherm">
-<header class="kop">
+<a class="spring-naar" href="#inhoud">Naar de inhoud</a>
+<header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul><li><a href="#verhaal">Verhaal</a></li><li><a href="#zaal3d">3D-model</a></li><li><a href="kranten.html">Kranten</a></li><li><a href="details.html">Details</a></li><li><a href="maak.html">Zelf maken</a></li></ul></nav></div></header>
+<div class="scherm" id="zaal3d">
+<div class="kop">
 <div class="maat">
  <h1>De Arnhemsche Eau de Cologne-fontein</h1>
- <p>P.J.H. Cuypers ontwierp deze reclamefontein voor de wereldtentoonstelling van 1876 in Philadelphia. Van het bouwwerk zijn alleen oude beelden over. Hier staat het weer, en je kunt het van alle kanten bekijken.</p>
-</div></header>
+ <p>Amsterdam, januari 1876. In het Paleis voor Volksvlijt staat een bijna zes meter hoge fontein waar parfum uit spuit. Een fabriek uit Arnhem wil er de wereld mee veroveren. De fontein is verdwenen, maar hier loop je er weer omheen. <a href="#verhaal">Lees eerst het verhaal</a></p>
+</div></div>
 
 <div class="toneel" id="toneel">
  <div class="podium">
@@ -59,13 +62,86 @@
 </div>
 </div>
 
-<main>
-<section><div class="maat twee">
+<main id="inhoud">
+<section id="verhaal" class="verhaallijn"><div class="maat">
+ <div class="inl"><h2>Het verhaal van de fontein</h2><p>Waarom bouwt een kleine fabriek een parfumfontein zo hoog als twee kamers op elkaar? Olaf Janssen zocht het uit in oude kranten. Dit is het verhaal, met de berichten van toen. Klik op een bericht om het te lezen of te laten voorlezen.</p></div>
+
+ <article class="stuk">
+  <div><h3>Een kwartje entree</h3>
+  <p>In de eerste week van 1876 kun je in Amsterdam iets vreemds zien. Voor 25 cent mag je naar de ‘Monster-Etalage’ kijken: een reusachtige reclamefontein vol flesjes eau de cologne, bedacht door de architect Pierre Cuypers. Je moet er snel bij zijn, want na een paar dagen gaat hij op de boot naar Amerika.</p>
+  <p>Hij staat in het Paleis voor Volksvlijt, een enorme hal van ijzer en glas aan het Frederiksplein. ‘Volksvlijt’ betekent: de ijver van het volk. Het gebouw ging in 1864 open, naar het voorbeeld van het Crystal Palace in Londen, en liet zien wat fabrieken en kunstenaars konden maken. In 1929 brandde het af. Nu staat De Nederlandsche Bank er.</p>
+  <p>De zaal hierboven is nagemaakt van een foto die daar waarschijnlijk is genomen.</p></div>
+  <div><figure class="knipsel"><a href="site/beelden/bronnen/advertentie-1876.jpg" data-krant="advertentie-1876"><img loading="lazy" src="site/beelden/bronnen/advertentie-1876.jpg" width="1731" height="433" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 5 januari 1876"><span>Lees het hele bericht</span></a><figcaption>De advertentie: een paar dagen te zien, van 12 tot 4 uur. <cite>Het nieuws van den dag: kleine courant, 5 januari 1876</cite></figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>Water uit Arnhem, niet uit Keulen</h3>
+  <p>Eau de cologne betekent letterlijk: water uit Keulen. Wie in de negentiende eeuw lekker wilde ruiken, kocht het reukwater dan ook uit Duitsland. Twee ondernemers uit Arnhem vonden dat dat anders kon. Op 1 oktober 1873 begonnen Nicolaas van den Bergh en Theodoor Verwaaijen aan de Bergstraat de Arnhemsche Eau de Cologne Fabriek.</p>
+  <p>Hun eerste kistjes stonden bij een kapper in de Roggestraat, voor 4,50 gulden. Een vertegenwoordiger reisde het land door en binnen een paar jaar was het Arnhemse water te koop van Middelburg tot Dokkum. In de advertenties stond steeds hetzelfde: het doet voor het Keulse niet onder.</p>
+  <p>In maart 1876 mocht de fabriek zich van koning Willem III Koninklijk noemen. Er werkten toen ongeveer zestig mensen, de meesten vrouw.</p></div>
+  <div><figure class="los"><a href="site/beelden/paginas/handelsmerk-1876.jpg"><img loading="lazy" src="site/beelden/paginas/handelsmerk-1876.jpg" width="667" height="630" alt="Rond merk met twee wapenschilden, een helm en de letters B.V."><span>Bekijk groot</span></a><figcaption>Het handelsmerk uit 1876, met de letters van Van den Bergh en Verwaaijen. <cite>Arnhemsche Courant, 1 maart 1876</cite></figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>Opvallen in Philadelphia</h3>
+  <p>In 1876 bestonden de Verenigde Staten honderd jaar. Dat vierden ze met een wereldtentoonstelling in Philadelphia. Tussen mei en november kwamen er zo’n tien miljoen bezoekers. Ze zagen er de arm van het Vrijheidsbeeld, de telefoon van Alexander Graham Bell en ketchup van Heinz.</p>
+  <p>Voor fabrikanten was het een wedstrijd, met jury’s en medailles. Van den Bergh en Verwaaijen wilden daar winnen van Keulen. Maar hoe laat je tussen duizenden kramen een flesje reukwater opvallen? Niet met een vitrine. Ze hadden iets nodig waar niemand aan voorbij kon lopen.</p></div>
+  <div><figure class="los"><a href="site/beelden/bronnen/philadelphia-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/philadelphia-1876.jpg" width="2000" height="1221" alt="Stereofoto van de Nederlandse afdeling, met linksachter de fontein"><span>Bekijk groot</span></a><figcaption>De Nederlandse afdeling in Philadelphia. Linksachter steekt de fontein overal bovenuit. <cite>Stereofoto, Free Library of Philadelphia</cite></figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>De ‘Monster-Etalage’ van Cuypers</h3>
+  <p>Ze vroegen Pierre Cuypers, de architect die later het Rijksmuseum en het Centraal Station in Amsterdam zou bouwen. Hij ontwierp geen kraam, maar een compleet bouwwerk. De zinkfabriek van Van der Made in Arnhem maakte het.</p>
+  <p>Bovenop staat een vergulde vrouw die haar hoofd natmaakt met een spons vol reukwater. Onder haar voeten zit een reservoir van 300 liter, genoeg om een dag te spuiten. Daaronder hangen de wapens van Nederland, de Verenigde Staten en, een beetje brutaal, Keulen. Vier ridders dragen het geheel op hun rug.</p>
+  <p>Drie drakenkoppen spuiten het parfum in drie kommen. Daaronder staan honderden flesjes op ronde plateaus. Het gebruikte reukwater liep terug in het voetstuk, dat ook dienstdeed als bergkast. <a href="details.html">Bekijk alle onderdelen van dichtbij</a></p></div>
+  <div><figure class="knipsel"><a href="site/beelden/kranten/1875-11-09-arnhemsche-courant.jpg" data-krant="1875-11-09-arnhemsche-courant"><img loading="lazy" src="site/beelden/kranten/1875-11-09-arnhemsche-courant.jpg" width="1368" height="3711" alt="Krantenbericht: Arnhemsche Courant, 9 november 1875"><span>Lees het hele bericht</span></a><figcaption>De krant mocht al in november in de zinkfabriek kijken en schreef het meest uitgebreide verslag. <cite>Arnhemsche Courant, 9 november 1875</cite></figcaption></figure><figure class="los"><a href="site/beelden/bronnen/ontwerp-cuypers.jpg"><img loading="lazy" src="site/beelden/bronnen/ontwerp-cuypers.jpg" width="989" height="1500" alt="Gekleurde ontwerptekening van de fontein met drie waterstralen"><span>Bekijk groot</span></a><figcaption>Het ontwerp van Cuypers. De vrouw linksonder laat zien hoe groot het is.</figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>Natte zakdoeken en een keizerin</h3>
+  <p>Het werkte. Bezoeksters van de tentoonstelling hielden hun zakdoek bij de fontein om hem te laten besprenkelen, en kochten daarna een flesje. In juli kwamen de keizer en de keizerin van Brazilië langs. Zij kreeg een prachtig etui met alle soorten eau de cologne van de fabriek.</p>
+  <p>De jury gaf het reukwater de Eerste Medaille, voor de uitstekende kwaliteit en de lage prijs. Dat klinkt mooier dan het was, want de jury deelde heel veel medailles uit. In de advertenties thuis stond dat er natuurlijk niet bij.</p>
+  <p>Een klein geheim: tegen het eind van de zomer spoot er geen eau de cologne meer uit de fontein, maar gewoon water uit Philadelphia.</p></div>
+  <div><figure class="knipsel"><a href="site/beelden/kranten/1876-07-25-nieuws-van-den-dag.jpg" data-krant="1876-07-25-nieuws-van-den-dag"><img loading="lazy" src="site/beelden/kranten/1876-07-25-nieuws-van-den-dag.jpg" width="1406" height="2122" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 25 juli 1876"><span>Lees het hele bericht</span></a><figcaption>Een verslag uit Philadelphia, met het bezoek van de keizerin. <cite>Het nieuws van den dag: kleine courant, 25 juli 1876</cite></figcaption></figure><figure class="knipsel"><a href="site/beelden/kranten/1876-09-04-dagblad-van-zuidholland.jpg" data-krant="1876-09-04-dagblad-van-zuidholland"><img loading="lazy" src="site/beelden/kranten/1876-09-04-dagblad-van-zuidholland.jpg" width="906" height="1221" alt="Krantenbericht: Dagblad van Zuidholland en &#x27;s Gravenhage, 4 september 1876"><span>Lees het hele bericht</span></a><figcaption>Deze krant verklapte dat er gewoon water uit kwam. <cite>Dagblad van Zuidholland en 's Gravenhage, 4 september 1876</cite></figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>De man naast de fontein</h3>
+  <p>Bijna alle Nederlandse bedrijven lieten hun spullen door de organisatie verkopen. De Arnhemse fabriek stuurde een eigen man: Pieter Menso Starke, 31 jaar, geboren in het Groningse Blijham.</p>
+  <p>Die zomer was het in Philadelphia tot 42 graden. Juryleden gingen eerder naar huis en veel medewerkers werden ziek. Starke bleef op zijn post. Op 20 augustus 1876, twee dagen voor zijn verjaardag, overleed hij aan een zonnesteek. ‘Een schaduw van rouw’ hing over het Nederlandse paviljoen, schreef een journalist.</p>
+  <p>Een jaar later werd de fabriek hofleverancier van de keizer van Brazilië. Misschien kwam dat wel door het etui dat Starke had weggegeven.</p></div>
+  <div><figure class="knipsel"><a href="site/beelden/kranten/1876-09-22-nieuws-van-den-dag.jpg" data-krant="1876-09-22-nieuws-van-den-dag"><img loading="lazy" src="site/beelden/kranten/1876-09-22-nieuws-van-den-dag.jpg" width="1467" height="1105" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 22 september 1876"><span>Lees het hele bericht</span></a><figcaption>Het bericht over de dood van Starke, een ‘trouwe, onvermoeibare’ man. <cite>Het nieuws van den dag: kleine courant, 22 september 1876</cite></figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>‘Hard rood en leelijk groen’</h3>
+  <p>De fontein was stevig genoeg gemaakt om nog een keer mee te gaan. In februari 1878 stond hij even in Arnhem, waar de entree naar de armen ging. Daarna reisde hij door naar de wereldtentoonstelling in Parijs.</p>
+  <p>Daar viel het tegen. De Nederlandse afdeling kreeg veel kritiek en de fontein deelde daarin. Wat in 1876 nog sierlijk en smaakvol heette, was nu ‘hard rood en leelijk groen geverfd’. De schrijver kon nauwelijks geloven dat Cuypers dit had bedacht. Voor ons is hij een geluk: dankzij hem weten we welke kleuren de fontein had.</p></div>
+  <div><figure class="knipsel"><a href="site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.jpg" data-krant="1878-07-31-rotterdamsch-nieuwsblad"><img loading="lazy" src="site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.jpg" width="1144" height="1478" alt="Krantenbericht: Rotterdamsch Nieuwsblad, 31 juli 1878"><span>Lees het hele bericht</span></a><figcaption>De zuurste recensie die de fontein kreeg. <cite>Rotterdamsch Nieuwsblad, 31 juli 1878</cite></figcaption></figure><figure class="knipsel"><a href="site/beelden/kranten/1878-02-04-arnhemsche-courant.jpg" data-krant="1878-02-04-arnhemsche-courant"><img loading="lazy" src="site/beelden/kranten/1878-02-04-arnhemsche-courant.jpg" width="853" height="652" alt="Krantenbericht: Arnhemsche Courant, 4 februari 1878"><span>Lees het hele bericht</span></a><figcaption>Voor Parijs was de fontein nog even in Arnhem te zien. <cite>Arnhemsche Courant, 4 februari 1878</cite></figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>Nog één keer in Arnhem</h3>
+  <p>In 1879 hield Arnhem zelf een grote nationale tentoonstelling, in en om Musis Sacrum. De fontein deed weer mee, met nieuwe wapenschilden: Nederland, Arnhem en Brazilië. De kranten waren nu een stuk vriendelijker.</p>
+  <p>Daarna wordt het stil. Na 1879 komt de fontein niet meer voor in het nieuws. Misschien is hij afgebroken en is het zink omgesmolten, maar dat weten we niet.</p></div>
+  <div><figure class="los"><a href="site/beelden/bronnen/arnhem-1879.jpg"><img loading="lazy" src="site/beelden/bronnen/arnhem-1879.jpg" width="827" height="473" alt="Tentoonstellingszaal met in het midden de bovenkant van de fontein"><span>Bekijk groot</span></a><figcaption>De laatste foto. In het midden zie je de vergulde vrouw, van achteren. <cite>Gelders Archief, 1583-15296</cite></figcaption></figure><figure class="knipsel"><a href="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" data-krant="1879-08-25-rotterdamsch-nieuwsblad"><img loading="lazy" src="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" width="1180" height="1324" alt="Krantenbericht: Rotterdamsch Nieuwsblad, 25 augustus 1879"><span>Lees het hele bericht</span></a><figcaption>Het voetstuk is ‘verbazend plomp’, maar het geheel verrast. <cite>Rotterdamsch Nieuwsblad, 25 augustus 1879</cite></figcaption></figure></div>
+ </article>
+
+ <article class="stuk">
+  <div><h3>En de fabriek?</h3>
+  <p>In 1880 gingen Van den Bergh en Verwaaijen uit elkaar. Van den Bergh ging alleen verder, maar kreeg ruzie met zijn winkelier in Amsterdam. Die zaak kwam tot aan de Hoge Raad, en intussen ging hij failliet. In 1886 begon hij opnieuw, met alle oude medailles weer in de advertentie.</p>
+  <p>In 1897 verkocht hij de fabriek aan de weduwe Rutgers-Breijer. Tot 1937 bleef er Arnhemse eau de cologne bestaan. Naar die jaren na 1897 doet Olaf Janssen nog onderzoek. Daarover is nog niets gepubliceerd.</p>
+  <p>Een officieel bedrijfsarchief is er niet. Zonder de kranten zou bijna niemand dit verhaal nog kennen.</p></div>
+  <div><figure class="los"><a href="site/beelden/paginas/kaart-arnhem.jpg"><img loading="lazy" src="site/beelden/paginas/kaart-arnhem.jpg" width="552" height="430" alt="Plattegrond van Arnhem met een uitvergroting waarop Eau de Cologne Fabriek staat"><span>Bekijk groot</span></a><figcaption>De fabriek aan de Amsterdamsestraatweg, naast bierbrouwerij De Kroon. <cite>Plattegrond van Arnhem, vermoedelijk 1886, uit deel 2 van het artikel</cite></figcaption></figure></div>
+ </article>
+</div></section>
+
+<section class="vlak"><div class="maat twee">
  <div>
-  <h2>De foto als meetlat</h2><br>
-  <p>Uit deze foto is berekend waar de fotograaf stond. Vanaf precies die plek is ook het model afgebeeld.</p>
-  <p>Schuif heen en weer om te vergelijken. Waar het ontwerp en de foto van elkaar verschillen, volgt het model de foto.</p>
-  <p>De kleuren komen van de presentatietekening van Cuypers. Een krant vond de fontein in 1878 <a href="https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005">‘hard rood en leelijk groen geverfd’</a>. Dat past bij de tekening, maar waar welke kleur zat, is niet zeker.</p>
+  <h2>Van oude foto naar 3D</h2><br>
+  <p>Van de fontein zelf is voor zover bekend niets bewaard. Maar er is één heel scherpe foto. Schuif heen en weer en zie hoe het model eroverheen past.</p>
+  <p>De vorm komt van de foto. De kleuren komen van de tekening van Cuypers.</p>
+  <p><a class="knop" href="bouwverhaal.html">Lees hoe het model is gemaakt</a></p>
  </div>
  <figure>
   <div class="schuif" id="schuif">
@@ -74,12 +150,13 @@
    <span class="streep"></span>
    <input type="range" min="0" max="100" value="50" aria-label="Verschuif de grens tussen foto en model">
   </div>
-  <figcaption>Links de foto uit 1875 of 1876, vermoedelijk gemaakt in het Paleis voor Volksvlijt in Amsterdam. Rechts het model, waarvan het beeld hier plaatselijk iets is bijgetrokken om het verschil in camera op te vangen (<a href="bevindingen.html#18-foto-en-model-op-elkaar-gelegd">uitleg</a>). Foto: <a href="https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125">Koninklijke Verzamelingen</a>.</figcaption>
+  <figcaption>Links de foto uit 1875 of 1876, rechts het model vanaf dezelfde plek. Foto: <a href="https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125">Koninklijke Verzamelingen</a>.</figcaption>
  </figure>
 </div></section>
 
 <section class="donker" id="bronnen"><div class="maat">
- <div class="inl"><h2>Het bronmateriaal</h2><p>Van de fontein is niets bewaard. Het model berust op deze foto's, prenten en ontwerptekeningen, en op beschrijvingen in kranten uit die tijd.</p></div>
+ <div class="inl"><h2>Het bronmateriaal</h2><p>Blader door de foto’s, tekeningen en kranten waar het verhaal en het model op berusten. Klik op een beeld om het groot te zien. <a href="kranten.html">Bekijk alle kranten bij elkaar</a></p></div>
+ <div class="wissel" role="group" aria-label="Soort bron"><button type="button" data-bron="bladen" aria-pressed="true">Foto’s en tekeningen</button><button type="button" data-bron="krantbladen" aria-pressed="false">Krantenberichten</button></div>
  <div class="carrousel">
   <ul id="bladen" tabindex="0" aria-label="Bronbeelden, schuif opzij">
   <li>
@@ -119,97 +196,54 @@
    <div><h3>De fontein in Arnhem, 1879</h3><p>Drie jaar later steekt de bovenkant achter een vitrine uit, van achteren gezien. Zo weten we hoe de rug van de maagd eruitziet.</p><p class="herkomst">Gelders Archief, 1583-15296, overgenomen uit <a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">deel 2 van het artikel</a>.</p></div>
   </li>
   </ul>
-  <div class="bladeren"><button type="button" data-stap="-1" aria-label="Vorig beeld">←</button><span id="tel" aria-live="polite"></span><button type="button" data-stap="1" aria-label="Volgend beeld">→</button></div>
+  <ul id="krantbladen" tabindex="0" aria-label="Krantenberichten, schuif opzij" hidden>
+<li><a class="blad" href="site/beelden/kranten/1875-11-09-arnhemsche-courant.jpg" data-krant="1875-11-09-arnhemsche-courant"><img loading="lazy" src="site/beelden/kranten/1875-11-09-arnhemsche-courant.jpg" width="1368" height="3711" alt="Krantenbericht: Arnhemsche Courant, 9 november 1875"></a><div><h3>Arnhemsche Courant, 9 november 1875</h3><p>De uitvoerigste beschrijving: zes meter hoog, drie spuiters tussen het groen, geëmailleerde kommen en een voorraad van 300 liter. De zinkfabriek van Van der Made maakte hem.</p><p><a class="knop" href="site/beelden/kranten/1875-11-09-arnhemsche-courant.jpg" data-krant="1875-11-09-arnhemsche-courant">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:p001">p. 1, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1875-11-10-dagblad-van-zuidholland.jpg" data-krant="1875-11-10-dagblad-van-zuidholland"><img loading="lazy" src="site/beelden/kranten/1875-11-10-dagblad-van-zuidholland.jpg" width="868" height="1132" alt="Krantenbericht: Dagblad van Zuidholland en &#x27;s Gravenhage, 10 november 1875"></a><div><h3>Dagblad van Zuidholland en 's Gravenhage, 10 november 1875</h3><p>Deze krant noemt het materiaal: een fontein ‘van zink’, met kommen die schitteren van goud en email.</p><p><a class="knop" href="site/beelden/kranten/1875-11-10-dagblad-van-zuidholland.jpg" data-krant="1875-11-10-dagblad-van-zuidholland">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:p00001">p. 1, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1875-12-21-java-bode.jpg" data-krant="1875-12-21-java-bode"><img loading="lazy" src="site/beelden/kranten/1875-12-21-java-bode.jpg" width="1430" height="2848" alt="Krantenbericht: Java-bode, 21 december 1875"></a><div><h3>Java-bode, 21 december 1875</h3><p>Het bericht uit de Arnhemsche Courant haalde zelfs de krant in Batavia, het huidige Jakarta.</p><p><a class="knop" href="site/beelden/kranten/1875-12-21-java-bode.jpg" data-krant="1875-12-21-java-bode">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010485063:mpeg21:p004">p. 4, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1875-12-28-nieuws-van-den-dag.jpg" data-krant="1875-12-28-nieuws-van-den-dag"><img loading="lazy" src="site/beelden/kranten/1875-12-28-nieuws-van-den-dag.jpg" width="1217" height="1028" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 28 december 1875"></a><div><h3>Het nieuws van den dag: kleine courant, 28 december 1875</h3><p>De fontein staat in het Paleis voor Volksvlijt. De krant noemt de drie wapens, de vrouw bovenop, de vier beelden en de draken.</p><p><a class="knop" href="site/beelden/kranten/1875-12-28-nieuws-van-den-dag.jpg" data-krant="1875-12-28-nieuws-van-den-dag">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003">p. 3, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1875-12-29-dagblad-van-zuidholland.jpg" data-krant="1875-12-29-dagblad-van-zuidholland"><img loading="lazy" src="site/beelden/kranten/1875-12-29-dagblad-van-zuidholland.jpg" width="816" height="739" alt="Krantenbericht: Dagblad van Zuidholland en &#x27;s Gravenhage, 29 december 1875"></a><div><h3>Dagblad van Zuidholland en 's Gravenhage, 29 december 1875</h3><p>Een bericht uit Amsterdam over de etalage in het Paleis voor Volksvlijt.</p><p><a class="knop" href="site/beelden/kranten/1875-12-29-dagblad-van-zuidholland.jpg" data-krant="1875-12-29-dagblad-van-zuidholland">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB19:000884155:mpeg21:p00002">p. 2, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1875-12-31-arnhemsche-courant.jpg" data-krant="1875-12-31-arnhemsche-courant"><img loading="lazy" src="site/beelden/kranten/1875-12-31-arnhemsche-courant.jpg" width="1400" height="728" alt="Krantenbericht: Arnhemsche Courant, 31 december 1875"></a><div><h3>Arnhemsche Courant, 31 december 1875</h3><p>De Arnhemsche Courant is trots: de ‘sierlijke fontein met hare ornamenten’ komt uit de zinkfabriek van Van der Made.</p><p><a class="knop" href="site/beelden/kranten/1875-12-31-arnhemsche-courant.jpg" data-krant="1875-12-31-arnhemsche-courant">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB08:000086688:mpeg21:p002">p. 2, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/bronnen/advertentie-1876.jpg" data-krant="advertentie-1876"><img loading="lazy" src="site/beelden/bronnen/advertentie-1876.jpg" width="1731" height="433" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 5 januari 1876"></a><div><h3>Het nieuws van den dag: kleine courant, 5 januari 1876</h3><p>Een advertentie: voor een kwartje was de ‘Monster-Etalage’ een paar dagen te zien in het Paleis voor Volksvlijt in Amsterdam.</p><p><a class="knop" href="site/beelden/bronnen/advertentie-1876.jpg" data-krant="advertentie-1876">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002">p. 2, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1876-01-07-nieuwe-goessche-courant.jpg" data-krant="1876-01-07-nieuwe-goessche-courant"><img loading="lazy" src="site/beelden/kranten/1876-01-07-nieuwe-goessche-courant.jpg" width="1108" height="1005" alt="Krantenbericht: Nieuwe Goessche Courant, 7 januari 1876"></a><div><h3>Nieuwe Goessche Courant, 7 januari 1876</h3><p>Ook in Goes was het nieuws. Een winkelier daar kreeg het Arnhemse reukwater binnenkort in de verkoop.</p><p><a class="knop" href="site/beelden/kranten/1876-01-07-nieuwe-goessche-courant.jpg" data-krant="1876-01-07-nieuwe-goessche-courant">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://hdl.handle.net/21.12128/332096879">p. 1, Collectie Zeeland</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1876-05-15-nieuws-van-den-dag.jpg" data-krant="1876-05-15-nieuws-van-den-dag"><img loading="lazy" src="site/beelden/kranten/1876-05-15-nieuws-van-den-dag.jpg" width="1465" height="700" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 15 mei 1876"></a><div><h3>Het nieuws van den dag: kleine courant, 15 mei 1876</h3><p>Vijf dagen na de opening in Philadelphia: een verslaggever loopt langs ‘de fontein van Eau de Cologne van Arnhem’.</p><p><a class="knop" href="site/beelden/kranten/1876-05-15-nieuws-van-den-dag.jpg" data-krant="1876-05-15-nieuws-van-den-dag">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062539:mpeg21:p005">p. 5, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1876-07-25-nieuws-van-den-dag.jpg" data-krant="1876-07-25-nieuws-van-den-dag"><img loading="lazy" src="site/beelden/kranten/1876-07-25-nieuws-van-den-dag.jpg" width="1406" height="2122" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 25 juli 1876"></a><div><h3>Het nieuws van den dag: kleine courant, 25 juli 1876</h3><p>Uit Philadelphia: over wat ‘het vrouwelijk hart behaagde’, drie slangenkoppen die in drie vazen spuiten, en het cadeau voor de keizerin van Brazilië.</p><p><a class="knop" href="site/beelden/kranten/1876-07-25-nieuws-van-den-dag.jpg" data-krant="1876-07-25-nieuws-van-den-dag">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:p002">p. 2 en 3, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1876-09-04-dagblad-van-zuidholland.jpg" data-krant="1876-09-04-dagblad-van-zuidholland"><img loading="lazy" src="site/beelden/kranten/1876-09-04-dagblad-van-zuidholland.jpg" width="906" height="1221" alt="Krantenbericht: Dagblad van Zuidholland en &#x27;s Gravenhage, 4 september 1876"></a><div><h3>Dagblad van Zuidholland en 's Gravenhage, 4 september 1876</h3><p>De fontein was in Amsterdam ‘wat te bont van kleur’, maar deed het goed in Philadelphia. Het reukwater was intussen vervangen door gewoon water.</p><p><a class="knop" href="site/beelden/kranten/1876-09-04-dagblad-van-zuidholland.jpg" data-krant="1876-09-04-dagblad-van-zuidholland">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005">p. 5, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1876-09-22-nieuws-van-den-dag.jpg" data-krant="1876-09-22-nieuws-van-den-dag"><img loading="lazy" src="site/beelden/kranten/1876-09-22-nieuws-van-den-dag.jpg" width="1467" height="1105" alt="Krantenbericht: Het nieuws van den dag: kleine courant, 22 september 1876"></a><div><h3>Het nieuws van den dag: kleine courant, 22 september 1876</h3><p>Het droevige nieuws dat P.M. Starke, die namens de fabriek bij de fontein stond, is overleden in de grote hitte.</p><p><a class="knop" href="site/beelden/kranten/1876-09-22-nieuws-van-den-dag.jpg" data-krant="1876-09-22-nieuws-van-den-dag">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:010062663:mpeg21:p002">p. 2, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1877-03-24-arnhemsche-courant.jpg" data-krant="1877-03-24-arnhemsche-courant"><img loading="lazy" src="site/beelden/kranten/1877-03-24-arnhemsche-courant.jpg" width="1301" height="1361" alt="Krantenbericht: Arnhemsche Courant, 24 maart 1877"></a><div><h3>Arnhemsche Courant, 24 maart 1877</h3><p>Terug in Arnhem: een ‘kolossale vergulde beeldengroep’ uit de etalage van Philadelphia staat op een tentoonstelling in de Nutszaal.</p><p><a class="knop" href="site/beelden/kranten/1877-03-24-arnhemsche-courant.jpg" data-krant="1877-03-24-arnhemsche-courant">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:p002">p. 2, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1878-02-04-arnhemsche-courant.jpg" data-krant="1878-02-04-arnhemsche-courant"><img loading="lazy" src="site/beelden/kranten/1878-02-04-arnhemsche-courant.jpg" width="853" height="652" alt="Krantenbericht: Arnhemsche Courant, 4 februari 1878"></a><div><h3>Arnhemsche Courant, 4 februari 1878</h3><p>Een aankondiging: de etalage staat met ‘werkende Fonteinen’ in de grote zaal van het Nutsgebouw in Arnhem, voordat ze naar Parijs gaat.</p><p><a class="knop" href="site/beelden/kranten/1878-02-04-arnhemsche-courant.jpg" data-krant="1878-02-04-arnhemsche-courant">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB08:000095332:mpeg21:a0024">p. 2, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.jpg" data-krant="1878-07-31-rotterdamsch-nieuwsblad"><img loading="lazy" src="site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.jpg" width="1144" height="1478" alt="Krantenbericht: Rotterdamsch Nieuwsblad, 31 juli 1878"></a><div><h3>Rotterdamsch Nieuwsblad, 31 juli 1878</h3><p>Een zure bespreking van de wereldtentoonstelling in Parijs: het hele ding is ‘hard rood en leelijk groen geverfd’. Voor ons goud waard, want het gaat over de kleuren.</p><p><a class="knop" href="site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.jpg" data-krant="1878-07-31-rotterdamsch-nieuwsblad">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005">p. 5, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1878-10-07-dagblad-van-zuidholland.jpg" data-krant="1878-10-07-dagblad-van-zuidholland"><img loading="lazy" src="site/beelden/kranten/1878-10-07-dagblad-van-zuidholland.jpg" width="802" height="859" alt="Krantenbericht: Dagblad van Zuidholland en &#x27;s Gravenhage, 7 oktober 1878"></a><div><h3>Dagblad van Zuidholland en 's Gravenhage, 7 oktober 1878</h3><p>Ook deze krant vond er weinig aan: de fontein ‘bestaat uit een paar dunne straaltjes … water’.</p><p><a class="knop" href="site/beelden/kranten/1878-10-07-dagblad-van-zuidholland.jpg" data-krant="1878-10-07-dagblad-van-zuidholland">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=MMKB19:003585031:mpeg21:p00001">p. 1, Delpher</a></p></div></li>
+<li><a class="blad" href="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" data-krant="1879-08-25-rotterdamsch-nieuwsblad"><img loading="lazy" src="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" width="1180" height="1324" alt="Krantenbericht: Rotterdamsch Nieuwsblad, 25 augustus 1879"></a><div><h3>Rotterdamsch Nieuwsblad, 25 augustus 1879</h3><p>Op de tentoonstelling in Arnhem. Het voetstuk is ‘verbazend plomp’, maar de fontein zelf maakt een ‘verrassenden indruk’.</p><p><a class="knop" href="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" data-krant="1879-08-25-rotterdamsch-nieuwsblad">Lees of beluister het bericht</a></p><p class="herkomst"><a href="https://resolver.kb.nl/resolve?urn=ddd:011006498:mpeg21:p005">p. 5, Delpher</a></p></div></li>
+  </ul>
+  <div class="bladeren"><button type="button" data-stap="-1" aria-label="Vorig beeld">←</button><span class="tel" aria-live="polite"></span><button type="button" data-stap="1" aria-label="Volgend beeld">→</button></div>
  </div>
 </div></section>
 
-<section><div class="maat twee boven">
- <div>
-  <h2>De fontein in de krant</h2><br>
-  <p>Olaf Janssen verzamelde krantenberichten over de fontein in twee artikelen in het Arnhems Historisch Tijdschrift. Het eerste deel beschrijft op p. 228 tot en met 230 hoe de fontein eruitzag en werkte.</p>
-  <p><a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">Lees deel 1, over 1873 tot 1876</a><br>
-  <a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">Lees deel 2, over 1877 tot 1897</a></p>
- </div>
- <div class="rol"><table>
-  <tr><th>Volgens het artikel</th><th>In het model</th></tr>
-  <tr><td>Bovenop een verguld vrouwenbeeld, ‘een maagd’, dat het hoofd met een spons bevochtigt</td><td>Ja</td></tr>
-  <tr><td>Een reservoir voor zo'n 300 liter reukwater</td><td>Ja, de vorm volgt de foto</td></tr>
-  <tr><td>De wapens van Nederland, de Verenigde Staten en Keulen</td><td>Ja. Op de scherpe foto is alleen dat van Nederland te zien. De stereofoto toont een tweede schild, waarschijnlijk Keulen</td></tr>
-  <tr><td>Vier middeleeuwse ridders die het geheel dragen</td><td>Ja. Drie staan op de foto</td></tr>
-  <tr><td>Drie slangen- of drakenkoppen die de stralen spuiten</td><td>Ja</td></tr>
-  <tr><td>Drie geëmailleerde kommen met twee verdiepingen flesjes eronder</td><td>Ja</td></tr>
-  <tr><td>Levend groen en bloemen</td><td>Nee, plaats en soort zijn niet bekend</td></tr>
-  <tr><td>Een balustrade gedragen door ‘oud-Hollandsche leeuwen’</td><td>Ja, aan de voorkant en de linkerkant. Op de foto loopt de balustrade niet rondom</td></tr>
-  <tr><td>Een voetstuk dat ook bergkast was voor de voorraad</td><td>Ja, zonder deurtjes die open kunnen</td></tr>
- </table></div>
+<section id="artikelen"><div class="maat">
+ <div class="inl"><h2>De artikelen van Olaf Janssen</h2><p>Olaf Janssen zocht in Delpher, de krantenbank van de Koninklijke Bibliotheek. Zo haalde hij de geschiedenis van de fabriek en de fontein weer boven water. Zijn onderzoek naar de jaren na 1897 loopt nog. Een vervolg op deel 2 is nog niet gepubliceerd.</p></div>
+ <ul class="artikelen">
+  <li><a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf" data-artikel="2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant"><img loading="lazy" src="site/beelden/artikelen/2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant.jpg" alt=""></a><div><h3>Deel 1: 1873 tot 1876</h3><p>De oprichting, het succes in Nederland, de fontein van Cuypers en de reis naar Philadelphia.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant">Lees of beluister</button> <a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">Pdf op Wikimedia Commons</a></p><p class="herkomst">Arnhems Historisch Tijdschrift, december 2016</p></div></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf" data-artikel="2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant"><img loading="lazy" src="site/beelden/artikelen/2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant.jpg" alt=""></a><div><h3>Deel 2: 1877 tot 1897</h3><p>Parijs, Arnhem en Nederlands-Indië, de breuk tussen de eigenaren en de verkoop van de fabriek.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant">Lees of beluister</button> <a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">Pdf op Wikimedia Commons</a></p><p class="herkomst">Arnhems Historisch Tijdschrift, december 2017</p></div></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Artikel_Arnhemsche_Eau_de_Colognefontein_-_Krant_5_jaar_Delpher,_November_2018.jpg" data-artikel="2018-11-krant-5-jaar-delpher"><img loading="lazy" src="site/beelden/artikelen/2018-11-krant-5-jaar-delpher.jpg" alt=""></a><div><h3>Een welriekende fontein uit Arnhem</h3><p>Het hele verhaal in het kort, uit de krant bij vijf jaar Delpher.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2018-11-krant-5-jaar-delpher">Lees of beluister</button> <a href="https://commons.wikimedia.org/wiki/File:Artikel_Arnhemsche_Eau_de_Colognefontein_-_Krant_5_jaar_Delpher,_November_2018.jpg">Wikimedia Commons</a></p><p class="herkomst">Krant 5 jaar Delpher, november 2018</p></div></li>
+ </ul>
 </div></section>
 
-<section class="vlak"><div class="maat">
- <div class="inl"><h2>Zes soorten flessen</h2><p>Op de scherpe foto zijn de flessen goed uit elkaar te houden. Per plek staat er een andere soort.</p></div>
- <div class="flessen">
-  <figure><img loading="lazy" src="site/beelden/fles-a.jpg" width="800" height="600" alt="Uitvergroting van de flessen: hoog en rond"><figcaption><h3>Hoog en rond</h3>Een lange hals, met een breed etiket waarop een rond embleem staat. Ze staan er in verschillende maten.<br><em>Bij de kommen rechtsvoor en linksachter, en rechts op de toonbank</em></figcaption></figure>
-  <figure><img loading="lazy" src="site/beelden/fles-b1.jpg" width="800" height="600" alt="Uitvergroting van de flessen: tonvormig"><figcaption><h3>Tonvormig</h3>Glas met een buik, een licht etiket en een bolle stop. Er loopt een smalle band overheen.<br><em>Bij de kom linksvoor, onderste rij</em></figcaption></figure>
-  <figure><img loading="lazy" src="site/beelden/fles-b2.jpg" width="800" height="600" alt="Uitvergroting van de flessen: met grote glazen stop"><figcaption><h3>Met grote glazen stop</h3>Kleinere flesjes met een hoekige, geslepen stop.<br><em>Bij de kom linksvoor, bovenste rij</em></figcaption></figure>
-  <figure><img loading="lazy" src="site/beelden/fles-c.jpg" width="800" height="600" alt="Uitvergroting van de flessen: rechthoekig"><figcaption><h3>Rechthoekig</h3>Glas met schuine kanten en een hoog etiket met een figuur.<br><em>Linksvoor op de toonbank</em></figcaption></figure>
-  <figure><img loading="lazy" src="site/beelden/fles-d.jpg" width="800" height="600" alt="Uitvergroting van de flessen: kegelvormig"><figcaption><h3>Kegelvormig</h3>Helder glas, onderaan breed, met een ovaal in reliëf.<br><em>Vooraan in het midden van de toonbank</em></figcaption></figure>
-  <figure><img loading="lazy" src="site/beelden/fles-e.jpg" width="800" height="600" alt="Uitvergroting van de flessen: sierflessen"><figcaption><h3>Sierflessen</h3>Groter glaswerk, met één stop die op een figuurtje lijkt. De foto is hier overbelicht.<br><em>Om de hoek, links op de toonbank</em></figcaption></figure>
- </div>
- <br><p>Welke soort waar op de achterkant stond, is niet bekend. Daar is het model ingevuld.</p>
-</div></section>
-
-<section><div class="maat">
- <div class="inl"><h2>Bijna zes meter hoog</h2><p>Op de plattegrond uit 1876 is het voetstuk ongeveer 3,5 meter breed. Samen met de foto geeft dat een hoogte van zo'n 5,7 meter. Dat is een schatting: een krant schreef "ten minste 6 meter".</p></div>
- <a href="beelden/bouwtekeningen/01-aanzichten-met-maten.png"><img loading="lazy" src="beelden/bouwtekeningen/01-aanzichten-met-maten.png" width="2300" height="2290" alt="Bouwtekening met vooraanzicht, linkeraanzicht en bovenaanzicht. Bij elke maat staat hoe groot het is op de print en hoe groot bij de echte fontein"></a>
-</div></section>
-<section class="vlak"><div class="maat twee">
- <div>
-  <h2>Print hem zelf, in delen</h2><br>
-  <p>Het model is ongeveer 1 op 12,8: het voetstuk is 27 bij 27 centimeter en de maagd reikt tot 44 centimeter. De echte fontein was dus bijna dertien keer zo groot. De delen klikken in elkaar met losse pennen. De reling is een metalen staafje van 2 millimeter.</p>
-  <p>Er zijn 57 printbestanden met kleuren. Samen zijn dat 130 losse delen, want sommige moet je vaker printen. Alle delen passen op een printbed van 25 bij 25 centimeter.</p>
-  <p><strong>Nog niet getest:</strong> er is nog niets geprint. Begin met een klikpen en een klein onderdeel, en kijk of ze goed passen.</p>
-  <p><a href="bouwverhaal.html">Lees het bouwverhaal en de printaanwijzingen</a><br>
-  <a href="beelden/bouwtekeningen/02-doorsneden.png">Bekijk de doorsneden</a><br>
-  <a href="site/fontein.glb" download>Download het model van deze site, GLB (28 MB)</a></p>
- </div>
- <a href="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2375" alt="Alle delen van het model boven elkaar, uit elkaar getrokken"></a>
-</div></section>
-
-<section id="steentjes"><div class="maat">
- <div class="inl"><h2>De fontein van Lego, in 2390 steentjes</h2><p>Hoe zou de fontein eruitzien als bouwdoos? We hebben hem steen voor steen ontworpen, met alle flesjes, de leeuwen, de ridders en de drie wapens.</p></div>
- <div class="dozen">
-  <figure><div class="draai" id="doos3d" tabindex="0" role="group" aria-label="De doos. Draai hem rond met slepen of met de pijltjes"><img loading="lazy" src="site/beelden/steentjes/doos-voor.webp" width="1860" height="2130" alt="Voorkant van een zwarte bouwdoos met de fontein in steentjes. Er staat op: 2390 steentjes, 42 centimeter hoog, 350 flesjes"></div>
-   <figcaption><button type="button" data-naar="0.42">Voorkant</button><button type="button" data-naar="-2.75">Achterkant</button><button type="button" data-zoom="1.5" aria-label="Dichterbij">+</button><button type="button" data-zoom="0.667" aria-label="Verder weg">−</button></figcaption></figure>
-  <figure><div class="draai" id="steen3d" tabindex="0" role="group" aria-label="De fontein in steentjes. Draai hem rond met slepen of met de pijltjes"><img loading="lazy" src="site/beelden/steentjes/model.webp" width="1300" height="1495" alt="De fontein in steentjes, schuin van linksvoor, met de vrouw in het wit ernaast"></div>
-   <figcaption><button type="button" disabled data-naar="0">Voor</button><button type="button" disabled data-naar="3.1416">Achter</button><button type="button" disabled data-naar="-0.553" data-hoog="1.45">Boven</button><button type="button" disabled data-zoom="1.5" aria-label="Dichterbij">+</button><button type="button" disabled data-zoom="0.667" aria-label="Verder weg">−</button></figcaption></figure>
- </div>
- <p class="sleep">Sleep om te draaien. Zoom in met het muiswiel, met twee vingers of met de knoppen.</p>
- <div class="twee boven">
-  <div><p>Het model is 42 centimeter hoog en staat op een plaat van 32 bij 32 centimeter. Dat is ongeveer 1 op 14. De vrouw in het wit staat ernaast, op dezelfde schaal.</p>
-  <p>Er zijn 76 soorten steentjes in 13 kleuren nodig. De computer heeft nagerekend dat alles vastzit en dat er geen steentjes door elkaar lopen. Met echte steentjes is het nog niet gebouwd. Ook is niet nagegaan of elk steentje in deze kleur te koop is.</p></div>
-  <div><p><strong>Niet te koop:</strong> de doos bestaat alleen op deze pagina. Dit is een eigen ontwerp en geen product van de LEGO Groep, die er ook niets mee te maken heeft. LEGO is een merk van de LEGO Groep.</p>
-  <p><a href="ontwerp/steentjes/onderdelenlijst.csv" download>Download de lijst met alle steentjes, CSV</a></p></div>
- </div>
-</div></section>
-<section class="vlak"><div class="maat">
- <div class="inl"><h2>Wat we weten en wat is ingevuld</h2><p>Een reconstructie heeft altijd gaten. Dit zijn de grootste.</p></div>
- <div class="rol"><table>
-  <tr><th>Onderdeel</th><th>Bron</th></tr>
-  <tr><td>Vorm en opstelling aan de voorkant en linkerkant</td><td>De foto's</td></tr>
-  <tr><td>Details van ridders, wapens en sierbanden</td><td>De lijntekening, de presentatietekening en de foto's</td></tr>
-  <tr><td>Kleuren</td><td>De presentatietekening. Een krant noemt in 1878 rood en groen</td></tr>
-  <tr><td>Maten</td><td>Gemeten op de plattegrond uit 1876: het voetstuk is ongeveer 3,5 meter breed. De hoogte van zo'n 5,7 meter is geschat</td></tr>
-  <tr><td>Rechterkant, achterkant en vierde ridder</td><td>Ingevuld</td></tr>
-  <tr><td>Witte flessen</td><td>De foto laat zien dat ze licht en ondoorzichtig zijn. Dat het steengoed is, is een vermoeden</td></tr>
-  <tr><td>De zaal buiten het beeld van de foto, ook de uitgang</td><td>Ingevuld</td></tr>
- </table></div>
+<section class="vlak" id="maken"><div class="maat">
+ <div class="inl"><h2>Maak de fontein zelf</h2><p>Alle bestanden zijn gratis te downloaden.</p></div>
+ <ul class="maken">
+  <li><a href="maak.html#printen"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2375" alt=""><strong>3D-printen</strong><span>In kleur en in losse delen die in elkaar klikken, 44 centimeter hoog.</span></a></li>
+  <li><a href="maak.html#steentjes"><img loading="lazy" src="site/beelden/steentjes/doos-voor.webp" width="1860" height="2130" alt=""><strong>Van Lego</strong><span>Een ontwerp in 2390 steentjes, met een eigen doos.</span></a></li>
+ </ul>
 </div></section>
 </main>
 
-<footer><div class="maat">
- <p>Het onderzoek naar de fontein is van Olaf Janssen. Hij schreef erover in het Arnhems Historisch Tijdschrift, <a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">deel 1</a> (2016) en <a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">deel 2</a> (2017). Het 3D-model en deze site zijn in gesprek met Claude gemaakt, in 2026.</p>
- <p><a href="bouwverhaal.html">Bouwverhaal</a> · <a href="bevindingen.html">Bevindingen</a> · <a href="bronnen.html">Bronnen</a> · <a href="PROMPTS.md">Het hele gesprek</a></p>
-</div></footer>
-
+<!-- los van de zaal, zodat lezen en bladeren al werken terwijl de fontein nog laadt -->
+<script type="module">
+import { carrousel } from './site/carrousel.js';
+import { koppel } from './site/lezer.js';
+import { platen } from './site/platen.js';
+koppel(); platen('.los a'); carrousel(document.querySelector('.carrousel'), [...document.querySelectorAll('[data-bron]')]);
+</script>
 <script type="module">
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
@@ -218,8 +252,6 @@ import { BERICHTEN } from './site/berichten.js';
 import { prent } from './site/prent.js';
 import { ARTIKELEN } from './site/artikelen.js';
 import { VOORLEZEN } from './site/voorlezen.js';
-import { doos, fontein } from './site/steentjes.js';
-for (const [f, id] of [[doos, '#doos3d'], [fontein, '#steen3d']]) { const e = document.querySelector(id); f(e, [...e.parentNode.querySelectorAll('button')]) }
 // De bronnen in de carrousel openen in dezelfde vergroting
 const bladen = [...document.querySelectorAll('#bladen li')].map(l => ({ src: l.querySelector('a.blad').getAttribute('href'), scherp: /(foto-koninklijke-verzamelingen|ontwerp-cuypers)\.jpg$/.test(l.querySelector('a.blad').href) ? l.querySelector('a.blad').getAttribute('href').replace('bronnen/', 'bronnen/groot/') : undefined, titel: l.querySelector('h3').textContent, tekst: l.querySelector('p').textContent, herkomst: l.querySelector('.herkomst').textContent, ...(/advertentie/.test(l.querySelector('a.blad').href) ? (({ url, bij, plek }) => ({ url, bij, plek }))(BERICHTEN.find(b => b.src.includes('advertentie'))) : l.querySelector('.herkomst a') ? { url: l.querySelector('.herkomst a').href, bij: l.querySelector('.herkomst a').textContent } : {}) }));
 // aan de linkermuur van de zaal: het ontwerp, de prent en de foto, uit dezelfde lijst als de carrousel
@@ -291,17 +323,16 @@ try {
   leeshulp = ja => { if (ja) stil(); klank?.dempen(ja) };
   $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); klank ||= await import('./site/geluid.js'); klink(); if (hoorbaar) setTimeout(() => { if (hoorbaar && klank.geluidskaart()) leesZaal() }, 2500); else stil() };
   setInterval(() => { if (klank) klink() }, 200); document.addEventListener('visibilitychange', klink);
-} catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Bekijk de vergelijking met de foto hieronder.</p>' }
+} catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Lees hieronder het verhaal van de fontein.</p>' }
 </script>
 <script>
-{
- const ul = document.getElementById('bladen'), n = ul.children.length, tel = document.getElementById('tel');
- const nu = () => { const m = ul.scrollLeft + ul.clientWidth / 2; let b = 0, d = 1e9; [...ul.children].forEach((c, i) => { const a = Math.abs(c.offsetLeft - ul.offsetLeft + c.offsetWidth / 2 - m); if (a < d) { d = a; b = i } }); return b };
- const toon = () => { const i = nu(); tel.textContent = `${i + 1} van ${n}`; document.querySelector('[data-stap="-1"]').disabled = i === 0; document.querySelector('[data-stap="1"]').disabled = i === n - 1 };
- document.querySelectorAll('[data-stap]').forEach(k => k.onclick = () => { const c = ul.children[Math.min(n - 1, Math.max(0, nu() + +k.dataset.stap))]; ul.scrollTo({ left: c.offsetLeft - ul.offsetLeft - (ul.clientWidth - c.offsetWidth) / 2, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) });
- let w; ul.addEventListener('scroll', () => { clearTimeout(w); w = setTimeout(toon, 90) }, { passive: true }); toon();
-}
 document.querySelector('#schuif input').addEventListener('input', e => document.getElementById('schuif').style.setProperty('--s', e.target.value + '%'));
 </script>
+<footer class="sitevoet"><div class="maat">
+ <div><h2>De fontein</h2><ul><li><a href="#verhaal">Verhaal</a></li><li><a href="#zaal3d">3D-model</a></li><li><a href="kranten.html">Kranten</a></li><li><a href="details.html">Details</a></li><li><a href="maak.html">Zelf maken</a></li></ul></div>
+ <div><h2>Over de reconstructie</h2><ul><li><a href="bouwverhaal.html">Bouwverhaal</a></li><li><a href="bevindingen.html">Bevindingen</a></li><li><a href="bronnen.html">Bronnen en keuzes</a></li><li><a href="gesprek.html">Het gesprek</a></li></ul></div>
+ <div><h2>Zelf verder zoeken</h2><ul><li><a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">Artikel van Olaf Janssen, deel 1</a></li><li><a href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">Artikel van Olaf Janssen, deel 2</a></li><li><a href="https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein">Alle bestanden op GitHub</a></li></ul></div>
+ <p>Het onderzoek naar de fontein is van Olaf Janssen. Het 3D-model en deze site zijn in 2026 in gesprek met Claude gemaakt.</p>
+</div></footer>
 </body>
 </html>

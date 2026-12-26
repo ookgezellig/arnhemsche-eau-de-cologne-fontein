@@ -1,0 +1,38 @@
+<div class="toneel" id="toneel">
+ <div class="podium">
+ <div class="vak">
+ <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Sleep of gebruik de pijltjestoetsen om te bewegen."></canvas>
+ <div class="wijzer" id="wijzer" hidden></div>
+ <div class="tip" id="tip" role="tooltip" hidden><strong></strong><span></span></div>
+ <div class="stok" id="stok" aria-hidden="true"><i></i></div>
+ <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
+ </div>
+ <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
+  <div class="deelknoppen"><button type="button" data-deel="-1">Vorige</button><button type="button" id="deeldicht">Terug naar de fontein</button><button type="button" data-deel="1">Volgende</button></div>
+  <h2 id="deeltitel" tabindex="-1"></h2>
+  <p class="plek" id="deelplek"></p>
+  <div class="bronbeeld" id="bronbeeld"></div>
+  <div id="deeltekst"></div>
+  <p class="bron" id="deelbron"></p>
+ </aside>
+ </div>
+ <div class="balk" id="balk" hidden>
+  <div class="keuze" role="group" aria-label="Manier van kijken">
+   <button type="button" data-wijze="lopen" aria-pressed="true">Rondlopen</button>
+   <button type="button" data-wijze="foto" aria-pressed="false">Plek van de fotograaf</button>
+   <button type="button" id="muren">Langs de muren</button>
+  </div>
+  <div class="keuze" role="group" aria-label="Weergave">
+   <button type="button" data-stijl="dekkend" aria-pressed="true">Dekkend</button>
+   <button type="button" data-stijl="transparant" aria-pressed="false">Transparant</button>
+   <button type="button" data-stijl="skelet" aria-pressed="false">Skelet</button>
+  </div>
+  <div class="keuze" id="stuur" role="group" aria-label="Bewegen"><button type="button" data-houd="rond" data-kant="-1" aria-label="Linksom om de fontein" title="Linksom om de fontein (Q)">↻</button><button type="button" data-houd="rond" data-kant="1" aria-label="Rechtsom om de fontein" title="Rechtsom om de fontein (E)">↺</button><button type="button" data-houd="hoogte" data-kant="1" aria-label="Omhoog" title="Omhoog (R)">↑</button><button type="button" data-houd="hoogte" data-kant="-1" aria-label="Omlaag" title="Omlaag (F)">↓</button></div>
+  <div class="keuze" id="kanten" role="group" aria-label="De fontein van een kant bekijken"><button type="button" data-kantvan="voor">Voor</button><button type="button" data-kantvan="links">Links</button><button type="button" data-kantvan="achter">Achter</button><button type="button" data-kantvan="rechts">Rechts</button><button type="button" data-kantvan="boven">Boven</button></div>
+  <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button>
+  <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button><button type="button" id="begin">Beginstand</button></div>
+  <div class="keuze" role="group" aria-label="Leven in de zaal"><button type="button" id="water" aria-pressed="true" title="Zet de waterstralen aan of uit">Waterstralen</button><button type="button" id="geluid" aria-pressed="false" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen">Geluid</button></div>
+  <button type="button" id="nuvoor" class="nuvoor" hidden></button>
+  <span class="uitleg" id="uitleg" aria-live="polite"></span>
+ </div>
+</div>

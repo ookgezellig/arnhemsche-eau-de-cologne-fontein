@@ -104,6 +104,10 @@ def main():
     doel = Path(__file__).resolve().parent.parent / "PROMPTS.md"
     doel.write_text("\n".join(uit), encoding="utf-8", newline="\n")
     print(f"{doel.name}: {nummer} prompts")
+    # dezelfde tekst als leesbare pagina op de website
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "website"))
+    from bouw import gesprek
+    gesprek()
 
 
 if __name__ == "__main__":

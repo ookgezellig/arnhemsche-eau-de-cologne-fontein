@@ -5,13 +5,14 @@ Fabriek en die in 1876 op de wereldtentoonstelling in Philadelphia stond. Van de
 1879 niets meer bekend. Dit model is gemaakt naar foto's, een plattegrond, een prent, de ontwerptekening en
 krantenberichten, door Olaf Janssen samen met Claude, een AI-model, op 25 december 2026.
 
-**[Bekijk de fontein op de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/)**: draai eromheen, trek hem uit elkaar en tik op een
-onderdeel om de bron te zien.
+**[Bekijk de fontein op de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/)**: lees waarom hij werd gemaakt, loop er in 3D omheen,
+blader door de oude kranten of bouw hem zelf.
 
 ![Foto uit circa 1876 en het model vanaf hetzelfde standpunt](beelden/renders/foto-en-model.jpg)
 
 - **[Bevindingen](BEVINDINGEN.md):** wat het namaken aan nieuws over de fontein opleverde
-- **[Bouwverhaal](BOUWVERHAAL.md):** hoe het model ontstond, met bouwtekeningen en bouwvolgorde
+- **[Bouwverhaal](BOUWVERHAAL.md):** hoe het model ontstond, van de eerste foto tot de website
+- **[Printen en in elkaar zetten](PRINTEN.md):** printer, materiaal en bouwvolgorde
 - **[Bronnen en keuzes](BRONNEN.md):** wat zeker is, wat geschat is en wat is ingevuld
 - **[Alle vragen en antwoorden](PROMPTS.md)** uit het gesprek met Claude
 
@@ -29,7 +30,7 @@ De ware maten zijn schattingen. Zie [bevinding 6](BEVINDINGEN.md#6-de-ware-groot
 ## Printen
 
 **Er is nog niets geprint.** Maak eerst een proefstuk en laat iemand met printervaring meekijken. Lees
-[de aanwijzingen](BOUWVERHAAL.md#7-printen-en-in-elkaar-zetten).
+[de aanwijzingen](PRINTEN.md).
 
 | Map | Wat |
 |---|---|
@@ -55,7 +56,8 @@ Zie [BACKLOG.md](BACKLOG.md). De belangrijkste open punten zijn een proefprint, 
 ```
 README.md         dit overzicht
 BEVINDINGEN.md    nieuwe bevindingen over de fontein, met zekerheid
-BOUWVERHAAL.md    hoe het model ontstond en hoe je het bouwt
+BOUWVERHAAL.md    hoe het model ontstond
+PRINTEN.md        hoe je het print en in elkaar zet
 BRONNEN.md        bronnen, verschillen en keuzes
 PROMPTS.md        het gesprek
 BACKLOG.md        wat nog open staat
@@ -69,5 +71,5 @@ beelden/
   renders/        beelden van het model
 ontwerp/          bronbestanden van het model en de generator
 scripts/          export, tekeningen, metingen en website
-index.html, site/ de website
+*.html, site/     de website, gemaakt met scripts/website/bouw.py. Pas de html niet met de hand aan
 ```
