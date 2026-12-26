@@ -116,6 +116,8 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .carrousel h3{font-size:2rem;margin-bottom:.4em}
 .herkomst{font-size:1.05rem;padding-top:.8em;border-top:1px solid rgb(238 243 234/.35)}
 .bladeren{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-top:1.4rem}
+.bronbalk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 2rem;margin-bottom:1.2rem}.bronbalk .wissel,.bronbalk .bladeren{margin:0}
+@media (max-width:760px){.bronbalk .bladeren{width:100%;justify-content:space-between}}
 .bladeren span{min-width:5rem;text-align:center}
 .bladeren button{width:52px;height:52px;border:0;background:var(--goud);color:var(--inkt);font:700 1.5rem/1 "Alegreya Sans",sans-serif;cursor:pointer}
 .bladeren button:hover{background:#f0d28c}
@@ -350,3 +352,10 @@ body:has(.chat){background:#e9e6dc}
 @media print{.sitekop,.sitevoet,.ankers{display:none}}
 @media (min-width:821px) and (max-width:1060px){.sitekop .merk{font-size:1.3rem}.sitekop .merk img{height:2.6rem}.sitekop li a{padding:0 .5rem;font-size:1.05rem}}
 @media (max-width:380px){.sitekop li a{padding:0 .2rem;font-size:.95rem}}
+/* volledig scherm voor het 3D-model */
+.volknop{position:absolute;right:14px;bottom:14px;z-index:2;width:48px;height:48px;padding:10px;border:0;background:rgb(42 18 15/.78);color:#f6ecd9;cursor:pointer}.volknop:hover{background:var(--goud);color:var(--inkt)}
+.volknop svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4}.volknop .inw,.vol .volknop .uitw{display:none}.vol .volknop .inw{display:inline}
+.gesplitst .volknop{right:auto;left:calc(var(--grens) - 68px)}.metblad:not(.gesplitst) .volknop{display:none}
+@media (pointer:coarse){.toneel.lopen .volknop{bottom:calc(116px + 2.2rem)}}
+.vol{overflow:hidden}.vol .toneel{position:fixed;inset:0;z-index:40}.vol .toneel .vak{flex:1;height:auto;min-height:0}.vol .toneel canvas{touch-action:none}.vol .balk{max-height:42vh;overflow:auto;flex:none}
+@media (max-width:820px){.vol .podium .deel{flex:1;min-height:0}.vol .podium:has(>.deel:not([hidden]))+.balk{display:none}}

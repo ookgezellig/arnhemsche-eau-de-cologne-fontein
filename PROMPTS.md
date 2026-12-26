@@ -3670,3 +3670,86 @@ Eerst haal ik je schermafbeeldingen uit het logboek terug en bekijk ze allemaal.
 **Claude** (02:53)
 
 Alle 82 beelden zijn er nog. Ik bekijk ze stuk voor stuk op persoonlijke gegevens.
+
+
+**Claude** (02:55)
+
+De beelden staan erin en openen groot. Alleen de witruimte boven en onder is te ruim; die haal ik weg en dan zet ik het meteen online.
+
+
+**Claude** (02:56)
+
+De gesprekspagina is bijgewerkt. Nu schrijf ik de teksten bij de veertien nieuwe berichten.
+
+
+### Prompt 151 (02:57)
+
+> ![Noten 8 tot en met 11 van deel 2, met rode strepen bij de kranten](site/beelden/gesprek/db3297ac.webp)
+>
+> https://upload.wikimedia.org/wikipedia/commons/e/e0/De_Arnhemsche_Eau_de_Colognefabriek%2C_1873-1937%2C_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2%2C_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original Als je de deze pdf opvraagt, dan zie je in het notenapparaat op pagina 193 daaronder dan zie je bij heel veel noten, ik zal even een screenshotje in plakken, dan zie je dus kranten genoemd worden. En nu wordt er in het notenapparaat uitgelegd dat als er geen URL of website wordt genoemd, dan is het dus delver.nl. Dus zou jij op basis van alle noten die je in het notenapparaat ziet, het zijn er 53, zou jij kunnen kijken of jij die artikelen die allemaal in die noten staan, op Delver kan opzoeken en uitsnijden weer. Dat zou je al eerder gedaan hebt. Dat is redelijk goed gelukt. En ik moet kun je ze dan toevoegen aan die dat overzicht van alle artikelen die ik nog moet checken om nou weer de comments te uploaden. Wikimedia Commons. Te uploaden. Want ik wil dat wel checken voordat ik ze daar heen stuur. Dus je had al een lijst gemaakt met andere krantenartikelen die je gevonden had. Die wil ik ook nog controleren. Je zet ook dan weer erbij op welke plek op de pagina die advertentie te staan. Soms zou je iets niet aantreffen op de pagina die je denkt, maar dan is het 1 pagina later Er kunnen artikelen zijn die lopen over 2 pagina's door. Dus daar moet je ook even naar kijken. Maar in ieder geval trek alle noten die dus in het tweede deel van de tweede pdf genoemd worden, trek die er zoveel mogelijk uit. En als je nog andere URL's ziet en die werken nog, maak daar dan ook screenshots van. Maar vooral van Delft, want dat heeft prioriteit. Van Delft. Delpher
+
+
+### Prompt 152 (02:59)
+
+> Um, die screenshotjes die ik in het gesprek heb ingeplakt, waar kan ik die op de D-schijf in het repo vinden?
+
+
+**Claude** (03:00)
+
+Eerst kijk ik de verse uitsneden na en haal ik de 53 noten uit deel 2.
+
+
+**Claude** (03:03)
+
+Bijna alles staat in Delpher. Een paar noten zijn nog niet gevonden; ik zoek die gericht, en ook het Weekblad van het Regt en de drie regionale krantensites.
+
+
+### Prompt 153 (03:06)
+
+> ![De pijltjes onder de bronnen, met een pijl naar boven](site/beelden/gesprek/f1ac387d.webp)
+>
+> Die navigatieknopjes om van bron naar bron te springen, zou je die wat hoger op de pagina willen zetten. Nu moet ik steeds scrollen om naar onder te komen. Als ik dan ik heb ze liever bovenaan, zeg maar.
+
+
+**Claude** (03:07)
+
+Duidelijk: de pijltjes gaan naar de regel met "Foto's en tekeningen | Krantenberichten". Dat doe ik nu meteen, terwijl het zoeken doorloopt.
+
+
+**Claude** (03:09)
+
+In de gewone browser opent de Leidse krant wel, met een eigen downloadknop. Verder zoek ik de nummers van het Weekblad van het Regt op via hun volgorde.
+
+
+### Prompt 154 (03:11)
+
+> ![Een krantenadvertentie tussen de foto’s en tekeningen, omcirkeld](site/beelden/gesprek/15ef33e8.webp)
+>
+> Zouden alleen foto's en tekeningen te zien moeten zijn, maar ik zie er echt een krantenartikel staan daar. Ik wil het corrigeren. En dit artikel, als het nog niet bij krantenberichten staat, het daar toevoegen.
+
+
+**Claude** (03:11)
+
+Klopt, die hoort daar niet. Ik haal hem weg en kijk of hij bij de krantenberichten staat.
+
+
+**Claude** (03:15)
+
+Gevonden: De Tijd staat in Delpher met een bijzondere ij-letter in de naam. En de jaargangen 1883 en 1884 van het weekblad heb ik nu ook.
+
+
+### Prompt 155 (03:15)
+
+> ![De fontein in de website, met de kop erboven](site/beelden/gesprek/54197d03.webp)
+>
+> handig lijkt, is om die hele 3D fontein, om die ook fullscreen helemaal te kunnen zien. Nu volgens mij is die altijd ingebed in de site, zeg maar. Maar ik wil ook, om meer schermruimte te hebben, wil ik ook dat hele 3D-model eigenlijk fullscreen kunnen zien. Inclusief de knoppen eronder. Hè. Misschien moet je dan een soort knopje maken. Rechtsonder misschien. In het model dat je zegt, nou. Dus dan moet eigenlijk de header, zeg maar, met de arnhemsche eau de cologne fontein en de korte tekstje daarboven. Dus dat begint met Amsterdam, januari 1870. In het Paleis van Volksvlijt, etc. Dat moet dan verdwijnen als je dan op die fullscreen toggle klikt. Weet je, net als bij YouTube, zeg maar.
+
+
+**Claude** (03:15)
+
+Ik maak die knop eerst, want die is snel klaar. (De Zeeuwse krantenbank laat mij niet toe zonder mensencontrole, dus die sla ik over.)
+
+
+**Claude** (03:17)
+
+Werkt. Op een telefoon is er bij een open bericht te weinig ruimte, dus daar verberg ik dan de onderste knoppen. Daarna zet ik deze drie dingen meteen online.

@@ -56,7 +56,7 @@ try {
     t.style.left = `${Math.max(8, Math.min(x + 18, z.clientWidth - b - 8))}px`; t.style.top = `${y + 22 + h > z.clientHeight - 8 ? Math.max(8, y - h - 14) : y + 22}px`;
   } });
   indeling = panelen(toneel, F.verdeel);
-  $('laad').remove(); $('balk').hidden = false; kies('lopen');
+  $('laad').remove(); $('balk').hidden = $('vol').hidden = false; kies('lopen');
   document.querySelectorAll('[data-wijze]').forEach(k => k.onclick = () => { kies(k.dataset.wijze); if (wijze === 'lopen') $('zaal').focus({ preventScroll: true }) });
   // transparant, skelet en uit elkaar: de fontein zonder zaal. Terug naar dekkend en heel is terug naar de zaal.
   const los = () => { if (wijze === 'draaien') return; if (F.los && F.blad < 0) { F.blijf(false); toonWijze('draaien') } else kies('draaien') }, terug = () => { if (F.zicht.stijl === 'dekkend' && !F.zicht.doel && !F.zicht.uiteen && wijze === 'draaien') { if (F.los) { F.blijf(true); toonWijze('lopen') } else kies('lopen') } };
@@ -73,6 +73,11 @@ try {
   const lees = e => { const r = st.getBoundingClientRect(); zet((e.clientX - r.left - r.width / 2) / 45, (e.clientY - r.top - r.height / 2) / 45) };
   st.onpointerdown = e => { st.setPointerCapture(e.pointerId); lees(e) }; st.onpointermove = e => { if (st.hasPointerCapture(e.pointerId)) lees(e) }; st.onpointerup = st.onpointercancel = () => zet(0, 0);
   $('begin').onclick = () => F.begin();
+  // Volledig scherm: de hele pagina gaat erin en alleen het toneel blijft over. Zo blijven de vergroting en de lezer werken. Waar de browser het niet kan (iPhone) vult het toneel het venster.
+  const heel = document.documentElement, vol = v => { heel.classList.toggle('vol', v); const n = v ? 'Volledig scherm sluiten' : 'Volledig scherm'; $('vol').title = n; $('vol').setAttribute('aria-label', n); if (!v) window.scrollTo(0, 0) };
+  $('vol').onclick = async () => { if (heel.classList.contains('vol')) { if (document.fullscreenElement) await document.exitFullscreen(); vol(false) } else { vol(true); try { await heel.requestFullscreen({ navigationUI: 'hide' }) } catch { } } $('zaal').focus({ preventScroll: true }) };
+  document.addEventListener('fullscreenchange', () => vol(!!document.fullscreenElement));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && heel.classList.contains('vol') && !document.fullscreenElement && !document.querySelector('dialog[open]') && $('deel').hidden) vol(false) });
   // waterstralen en geluid; het geluid begint pas na een klik, want browsers en bezoekers willen geen geluid uit zichzelf
   let hoorbaar = false, klank = null; const klink = () => klank?.geluid(hoorbaar && F.inZicht() && !document.hidden, F.spuit, F.oor(), F.bezoekers);
   $('water').onclick = () => { F.water(!F.spuit); druk($('water'), F.spuit); klink() };
