@@ -163,6 +163,9 @@ Daarna zijn de beschrijvingen van 124 beelden op Wikimedia Commons doorgenomen, 
 dak na te bouwen. Een tekening van een zijzaal leverde iets onverwachts op. Daar zit een boog in met een rij ronde vlakken, en die lijkt sterk op de boog boven het gordijn op foto 3. De foto is dus waarschijnlijk in een zijzaal
 van het paleis gemaakt. Zeker is dat niet.
 
+De eerste versie van het ijzerwerk was nog erg eenvoudig: ringen in de hoeken van de bogen, korte zuilen boven en overal dezelfde kruisen. Olaf legde er twee foto's naast en wees op de bogen en op een bovenste verdieping die ontbrak.
+Daarop is het ijzerwerk nog een keer gemaakt, nu met ranken, gaatjes in de stijlen, een ander hek en boogramen boven de bogen.
+
 ![Het glazen dak, de zuilen en de vlaggen van de grote zaal, Wegner en Mottu, 1864](bronnen/paleis/wegner-mottu-osim-2263.jpg)
 
 *De grote zaal in 1864, gefotografeerd door Wegner en Mottu. Publiek domein, via Wikimedia Commons.*

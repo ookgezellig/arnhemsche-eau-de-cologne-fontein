@@ -465,8 +465,8 @@ export const ZAALUITLEG = {
   "soort": "paleis",
   "titel": "De galerij met balustrade",
   "kort": "Een opengewerkt hek boven een ijzeren ligger. Klik voor de bron.",
-  "tekst": "Langs de grote zaal liep een galerij, waar bezoekers van boven naar de tentoonstelling keken. Onder de vloer zit een ijzeren ligger met kruisen, en bij elke zuil ronde krullen. Het hek is opengewerkt.",
-  "vul": "Het patroon van het hek is vereenvoudigd. De hoogte van de galerij is geschat. Je kunt er in het model niet op.",
+  "tekst": "Rondom de zaal liep een galerij. De balustrade bestaat uit langwerpige lussen, met een voetstuk onder elke zuil. Onder de galerij zit een ijzeren ligger met groepjes kruisen en lange open vakken ertussen, en bij elke zuil een ronde rozet.",
+  "vul": "De maten zijn geschat, en de galerij is hier veel korter dan in het echt.",
   "beelden": [
    {
     "src": "bronnen/paleis/wegner-mottu-osim-2262.jpg",
@@ -499,8 +499,8 @@ export const ZAALUITLEG = {
   "soort": "paleis",
   "titel": "De ijzeren bogen",
   "kort": "Opengewerkte bogen tussen de zuilen. Klik voor de bron.",
-  "tekst": "Boven de galerij spannen opengewerkte bogen van zuil naar zuil. Ze dragen de rand waar het glazen dak begint.",
-  "vul": "Het patroon in de bogen is vereenvoudigd en de maten zijn geschat.",
+  "tekst": "Boven elke zuil zit een stijl met vierkante gaatjes. Daartussen staan ronde bogen. De hoeken naast de bogen zijn gevuld met smeedwerk van ranken en blaadjes. Ook van de zuil naar de muur loopt zo’n boog.",
+  "vul": "De ranken zijn nieuw getekend in dezelfde stijl. Ze volgen de foto niet blaadje voor blaadje.",
   "beelden": [
    {
     "src": "bronnen/paleis/wegner-mottu-osim-2264.jpg",
@@ -516,6 +516,35 @@ export const ZAALUITLEG = {
     "src": "bronnen/paleis/grote-zaal-rp-f-f01712-b.jpg",
     "bij": "De grote zaal, foto in het Rijksmuseum",
     "url": "https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
+ "bovenste": {
+  "soort": "paleis",
+  "titel": "De bovenste verdieping",
+  "kort": "Een balustrade met boogramen, naar een foto uit 1864. Klik voor de bron.",
+  "tekst": "Boven de bogen zat in het midden van het paleis nog een verdieping. Op de foto zie je een tweede balustrade, met daarachter groepjes van drie hoge boogramen. Zo viel er ook van opzij licht naar binnen.",
+  "vul": "Op de foto hoort deze verdieping bij het midden van de grote zaal, onder de koepel. Hier loopt ze rondom, en ze is lager dan in het echt.",
+  "beelden": [
+   {
+    "src": "bronnen/paleis/wegner-mottu-osim-2262.jpg",
+    "bij": "Bovenaan de foto: de extra verdieping. Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg"
+   },
+   {
+    "src": "bronnen/paleis/wegner-mottu-osim-2263.jpg",
+    "bij": "Boven de grote boog zie je dezelfde ramen. Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg"
    }
   ],
   "links": [

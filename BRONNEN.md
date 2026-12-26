@@ -202,8 +202,11 @@ In die categorie staan 124 beelden. De beschrijvingen daarvan zijn doorgenomen, 
 | Te zien | Bron | In de zaal op de website |
 |---|---|---|
 | Slanke zuilen, vier in een bundel, met bladeren bovenaan en een vierkante voet | Foto's van Wegner en Mottu, 1864: [1](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg), [2](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg), [3](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg) | Rijen zuilen, anderhalve meter van de muur |
-| Een galerij met een opengewerkte balustrade en een ijzeren vakwerkligger eronder | Dezelfde drie foto's | Een galerij langs drie muren |
-| Opengewerkte ijzeren bogen tussen de zuilen | Dezelfde drie foto's | Bogen boven de galerij |
+| Een galerij met een balustrade van langwerpige lussen. Eronder een ijzeren ligger met groepjes kruisen, open vakken en ronde rozetten | Dezelfde drie foto's | Een galerij langs drie muren, met hetzelfde soort hek en ligger |
+| Bovenste zuilen die bijna even lang zijn als de onderste | Foto 1 en 3 | Bovenste zuilen van ruim twee meter boven hun voetstuk. De onderste zijn vier meter |
+| Halfzuilen met bogen tegen de muur achter de galerij | Foto 1 | Bij elke zuil een dwarsboog naar de muur |
+| Ronde bogen met smeedwerk van ranken in de hoeken, en stijlen met een rij vierkante gaatjes | Dezelfde drie foto's | Bogen en stijlen boven de galerij, met ranken in dezelfde stijl |
+| Een bovenste verdieping met een tweede balustrade en boogramen in groepjes van drie | Foto 1 en 2 | Een lagere verdieping rondom, tussen de bogen en het dak |
 | Een glazen dak op dunne ijzeren ribben, met zwaardere bogen vol ronde openingen ertussen | Foto 2 en 3, en [RP-F-F01712-B](https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg) | Een glazen tongewelf met dunne ribben en twee zware bogen |
 | Een groot waaiervormig raam in de eindmuur, met een krans van cirkels | Foto 2 en 3, en Hekking | Hetzelfde raam in beide eindmuren |
 | Gladde, lichte muren achter de zuilen | Foto 1 en 3 | Pleisterwerk. Daar hangen de krantenberichten |
@@ -215,6 +218,8 @@ In die categorie staan 124 beelden. De beschrijvingen daarvan zijn doorgenomen, 
 
 - **De combinatie.** Foto 3 past het best bij een gepleisterde zijzaal. De zuilen, de galerij en het glazen dak komen uit de grote zaal. Een zaal waarin alles zo bij elkaar stond, is op geen enkele bron te zien.
 - **De maten.** De zaal op de website is veel kleiner dan de grote zaal. De zuilen staan waar ruimte is tussen de krantenberichten.
+- **Het patroon van de ranken.** De ranken zijn nieuw getekend. Ze vullen de hoeken zoals op de foto, maar volgen die niet blaadje voor blaadje.
+- **De bovenste verdieping.** Die hoort op de foto's bij het midden van de grote zaal, onder de koepel. Hier loopt ze rondom en is ze lager.
 - **De doorgang.** De boog erboven en de plek zijn gekozen. Hekking tekende een rechte bovenkant.
 - **De kleuren.** De foto's zijn eenkleurig, dus die zijn geschat.
 - **De vlaggen.** Bij de opening in 1864 hingen er vlaggen van meer landen. Hoe het er in 1876 bij hing, is niet bekend. Twee van de vijf zijn hier Nederlands. De vlaggen van Amsterdam, Arnhem en

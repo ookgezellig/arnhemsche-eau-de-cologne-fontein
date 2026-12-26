@@ -47,15 +47,28 @@ def kranten(lijst):
     for b in lijst:
         x = T.get(b['naam']); 
         if not x: print('geen volledige tekst voor de zoekfunctie:', b['naam'])
-        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst']), b=duim(b['naam'], lambda: Image.open(W / b['src']))))
+        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], n=b['naam'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst']), b=duim(b['naam'], lambda: Image.open(W / b['src']))))
     return uit
+
+BLAD = W / 'site/beelden/bladen'
+def blad(naam, p):
+    """Een bladzijde van de pdf als beeld, met de plek van elk woord in tienduizendsten, voor de roze markering in de kijker."""
+    f = BLAD / (naam + '.jpg'); BLAD.mkdir(parents=True, exist_ok=True)
+    if not f.exists(): Image.open(io.BytesIO(p.get_pixmap(dpi=150).tobytes('png'))).convert('RGB').save(f, quality=70, optimize=True, progressive=True)
+    b, h = p.rect.width, p.rect.height; L, los = [], False
+    for x0, y0, x1, y1, w, *_ in p.get_text('words'):
+        v = [round(x0 / b * 1e4), round(y0 / h * 1e4), round((x1 - x0) / b * 1e4), round((y1 - y0) / h * 1e4)]
+        if los and w[0].islower() and v[1] > L[-1][1][-1][1]: L[-1][0] = L[-1][0].rstrip('-\u00ad') + w; L[-1][1].append(v) # afgebroken woord
+        else: L.append([w, [v]])
+        los = len(w) > 1 and w[-1] in '-\u00ad'
+    f.with_suffix('.json').write_text(json.dumps(L, ensure_ascii=False, separators=(',', ':')), encoding='utf-8', newline='\n')
 
 def artikelen(delen):
     uit = []
     for nr, (f, url) in enumerate(zip(sorted((W / 'bronnen').glob('AHT*.pdf')), delen), 1):
         for i, p in enumerate(fitz.open(f), 1):
             x = schoon(re.sub(r'(\w)[-\u00ad]\s*\n\s*(?=[a-zà-ÿ])', r'\1', p.get_text()))
-            if len(x) > 80: uit.append(dict(g='bron', k='Artikel van Olaf Janssen', t=f'De Arnhemsche Eau de Colognefabriek, deel {nr}, blad {i} van de pdf', u=url.replace('/wiki/File:', '/wiki/Special:FilePath/') + f'#page={i}', x=x, b=duim(f'artikel-{nr}-{i:02}', lambda: Image.open(io.BytesIO(p.get_pixmap(dpi=60).tobytes('png'))))))
+            if len(x) > 80: blad(f'{nr}-{i:02}', p); uit.append(dict(g='bron', n=f'artikel-{nr}-{i:02}', k='Artikel van Olaf Janssen', t=f'De Arnhemsche Eau de Colognefabriek, deel {nr}, blad {i} van de pdf', u=url.replace('/wiki/File:', '/wiki/Special:FilePath/') + f'#page={i}', x=x, b=duim(f'artikel-{nr}-{i:02}', lambda: Image.open(io.BytesIO(p.get_pixmap(dpi=60).tobytes('png'))))))
     return uit
 
 def maak(lijst, delen):

@@ -4421,3 +4421,39 @@ Goed zo, de kinderwagen staat nu naast zijn echte voorbeeld. Eén ding valt me o
 **Claude** (12:01)
 
 Loos alarm: het is de wijzende arm van het jongetje in matrozenpak achter hem. De vijf kinderwagenbeelden staan er. Nu online.
+
+
+**Claude** (12:06)
+
+Wat een verschil, en het beeld op de plek van de fotograaf is niet veranderd. De muren achter de galerij waren in het echt licht gestuukt, dus die maak ik ook licht. Nu van dichtbij kijken.
+
+
+**Claude** (12:08)
+
+Dit lijkt nu echt op het Paleis: de ranken, de gaatjes in de stijlen, de kruisen onder de galerij en de verdieping met boogramen. Ik test nu alles en zoek de teksten op die mee moeten veranderen.
+
+
+### Prompt 184 (12:08)
+
+> ![Schermafbeelding: zoeken op zink geeft 7 resultaten, met rood omlijnd het plaatje bij het eerste bericht](site/beelden/gesprek/9ad0abdc.webp)
+>
+> ![Schermafbeelding: de kijker met de Arnhemsche Courant van 9 november 1875 en bovenaan 1 van 60](site/beelden/gesprek/92def1bd.webp)
+>
+> ![Schermafbeelding: de pagina met alle krantenberichten, die begint met een reclamekaart uit 1867](site/beelden/gesprek/bcae7b8d.webp)
+>
+> Ik zit even met dat zoeken te werken. Als ik zoek op het woord zink, zoals je in het eerste screenshot ziet, dan vind ik 7 krantenartikelen. Als ik vervolgens op de thumbnail van dat eerste artikel krijg, dan zie ik bovenaan 1 van 60 staan. Terwijl ik maar 7 artikelen gevonden heb. Dus ik zou daar alleen in die volgordelijkheid zou ik alleen de gevonden artikelen doen. Ik wil ook dat mijn zoekvraag gehighlight wordt op dat beeld. In dat artikel. Doe maar met roze. Want geel is voorbehouden aan de aangeven van waar de gesproken tekst is. En als ik vervolgens in die viewer op de knop sluiten druk, dan zou ik verwachten dat ik weer terug ga naar de zoekresultaten. Hè? Want daar kom ik vandaan. Maar ik kom dan opeens op de pagina die begint met 1876, waar die reclamekaart van Code te zien is. Dat vind ik onlogisch, want ik was aan het zoeken en ik wil dus in die zoekcontext blijven. Dus kan je dat aanpassen?
+
+
+### Prompt 185 (12:11)
+
+> Bij het zelf maken, ik geloof dat ik je verteld had dat ik zo'n lage model uit karton wil, hè? Of uit papier. Dus dat je de hele fontein in horizontale plakken snijdt. Die dan kan uit laten snijden en die dan op elkaar plakt. En dat je dan zo de hele fontein kan reconstrueren. Ja, ik weet, die zie ik nog niet terug op de site. Heb je daar al aan gewerkt?
+
+
+**Claude** (12:11)
+
+Het zoeken werkt nu zoals je wilt, op groot scherm en telefoon. Ik kijk de beelden na en zet dit samen met het ijzerwerk online. Daarna begin ik aan het lagenmodel van karton.
+
+
+**Claude** (12:12)
+
+Het roze werkt goed. Op de telefoon valt de knop Sluiten net buiten beeld, dus dat herstel ik meteen.
