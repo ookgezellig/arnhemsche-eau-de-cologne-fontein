@@ -7,6 +7,7 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Website**
 
+- In het verhaal staan links naar Wikipedia, bijvoorbeeld bij Pierre Cuypers, de keizer en keizerin van Brazilië, Blijham en Musis Sacrum.
 - Zoeken: een gevonden bericht opent nu op de zoekpagina zelf. Je bladert alleen door de resultaten, je zoekwoord is roze op de scan en Sluiten brengt je terug naar de resultaten. Ook de bladzijden uit de twee artikelen open je zo.
 - Het ijzerwerk in de zaal lijkt meer op de foto's uit 1864: ranken in de bogen, stijlen met gaatjes, langere bovenste zuilen, een ander hek en een extra verdieping met boogramen.
 - Wijs een figuur, een vlag of een stuk ijzerwerk in de zaal aan en je leest wat het is. Klik erop voor uitleg en de oude foto of plaat. Figuren en de kinderwagen kun je ronddraaien.
