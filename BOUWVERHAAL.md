@@ -198,3 +198,16 @@ Het resultaat is 25,5 cm hoog en 15,4 cm breed, op een schaal van ongeveer 1 op 
 - **Vereenvoudigd:** de vrouw, de ridders, de leeuwen en de wapens zijn plat. De ronde delen zijn kokers en kegels. Achter en rechts is ingevuld.
 
 Opnieuw maken: `python scripts/bouwplaat.py`.
+
+## 12. De fontein van hout
+
+Olaf vroeg om een versie van dunne houten platen die in elkaar klikken en die je kunt beschilderen. De [bestanden](lasersnijden) zijn gemaakt
+voor een lasersnijder: 116 delen uit 4 platen triplex van 600 bij 300 bij 3 mm. De fontein wordt 37,6 cm hoog, ongeveer 1 op 15.
+
+- **Hoe het werkt:** het voetstuk is een kist met vingers op de hoeken. De zuil is een kruis van twee platen, waar ronde schijven overheen zakken.
+- **Wat is nagerekend:** alle lippen vallen in een gleuf, geen delen lopen door elkaar, en overal blijft ruim 3 mm hout over. Dat klopt ook bij een dikte van 2,8 en 3,2 mm.
+- **Wat niet is nagerekend:** of het klemt, en of een lasersnijder de bestanden goed inleest. Er is nog niets gesneden.
+- **Vereenvoudigd:** de figuren zijn plat en van de flessen staat alleen de buitenste rij er. De figuren en wapenschilden zijn zonder zwaarden en pijlen.
+- **Zwakke plek:** de reling is ongeveer 4 mm dik en breekt snel.
+
+Opnieuw maken: `python scripts/lasersnijden.py`.

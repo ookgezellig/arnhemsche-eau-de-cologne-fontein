@@ -17,6 +17,7 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 **Zelf maken**
 
 - Nieuw: een bouwplaat van karton, 7 vellen met delen en 2 vellen uitleg. Nog niet nagebouwd.
+- Nieuw: een houten versie voor de lasersnijder, 116 delen uit 4 platen triplex. Nog niet proefgesneden.
 
 **Bronnen**
 

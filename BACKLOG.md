@@ -82,9 +82,13 @@ Voorbereid, nog niet geüpload. Eerst controleert Olaf Janssen alles met de hand
 
 ## 9. De fontein op andere manieren maken
 
-Klaar zijn de 3D-print, het ontwerp van steentjes en de bouwplaat van karton. Geen ervan is al echt gebouwd.
+Klaar zijn de 3D-print, het ontwerp van steentjes, de bouwplaat van karton en de houten versie voor een lasersnijder.
+Geen ervan is al echt gebouwd.
 
-**In de maak:** een bouwpakket van dunne houten platen, voor een lasersnijder of freesmachine. De delen klikken in elkaar en je kunt ze beschilderen.
+**Eerst proberen:** één standaard van karton, en de pasproef op houten plaat 1. Open de DXF-bestanden ook in het programma van de
+lasersnijder; dat is nog niet gedaan.
+
+**Freesmachine:** een versie met ronde uitsparingen in de binnenhoeken, zodat hoekige lippen ook in gefreesde gleuven passen.
 
 Andere ideeën:
 

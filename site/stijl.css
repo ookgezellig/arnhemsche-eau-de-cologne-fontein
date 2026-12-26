@@ -365,3 +365,8 @@ body:has(.chat){background:#e9e6dc}
 .bladen-bouwplaat a{display:block;text-decoration:none}
 .bladen-bouwplaat img{display:block;width:100%;height:auto;background:#fff;border:1px solid rgb(31 81 56/.35)}
 .bladen-bouwplaat span{display:block;margin-top:.45rem;font-size:1rem;line-height:1.35}
+.bladen-bouwplaat.breed{grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.bladen-bouwplaat.breed img{max-height:20rem;object-fit:contain}
+.bladen-bouwplaat p{margin:.2rem 0 0}
+.bladen-bouwplaat p a{display:inline-block;margin-right:.9rem;padding:.3rem 0;text-decoration:underline}
+.twee+h3{margin-top:2rem}

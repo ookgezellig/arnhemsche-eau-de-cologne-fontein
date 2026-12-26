@@ -41,11 +41,12 @@ De ware maten zijn schattingen. Zie [bevinding 6](BEVINDINGEN.md#6-de-ware-groot
 
 Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 
-## Van karton of steentjes
+## Van karton, hout of steentjes
 
 | Wat | Waar | Getest? |
 |---|---|---|
 | Bouwplaat, 7 vellen A4 en 2 vellen uitleg, 25,5 cm hoog | [bouwplaat](bouwplaat) | Nog niet nagebouwd |
+| Lasersnijbestanden voor 4 platen triplex van 3 mm, 37,6 cm hoog, met handleiding | [lasersnijden](lasersnijden) | Nog niet gesneden |
 | Ontwerp van 2390 steentjes, 42,4 cm hoog | [ontwerp/steentjes](ontwerp/steentjes) | Nog niet gebouwd |
 
 ## Bekijken
@@ -75,6 +76,7 @@ bronnen/          artikelen, foto's, tekeningen en krantenberichten, ongewijzigd
   printen/        3MF met kleuren en STL, in printstand
   bekijken/       GLB van het geheel
 bouwplaat/        de fontein van karton, als pdf
+lasersnijden/     de fontein van hout: SVG, DXF en handleiding
 commons/          voorstel voor Wikimedia Commons, met een pagina om het te controleren
 beelden/
   bouwtekeningen/ aanzichten, doorsneden en werkbladen per deel

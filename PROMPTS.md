@@ -3845,3 +3845,39 @@ De link klopt. Nu het gesprek bijwerken, de telling nakijken en testen.
 **Claude** (03:49)
 
 De gele markering valt goed. Nu committen en online zetten.
+
+
+**Claude** (03:53)
+
+Alles wat klaar was, staat nu [online](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) en in de repo. Alleen de houten versie is nog niet af; daar werk ik nu aan. Die komt er als vierde manier bij zodra ik de platen heb nagekeken.
+
+**Nieuw op de site**
+- **Bouwplaat:** onder [Zelf maken](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/maak.html#bouwplaat) staat een fontein van karton van 25,5 cm hoog, op 7 vellen met 2 vellen uitleg. Niemand heeft hem nog echt gebouwd.
+- **Kranten:** er staan nu 60 berichten op de krantenpagina. De 15 nieuwe hebben ook de voorleesstem, maar ik heb die niet zelf beluisterd.
+- **Volledig scherm** voor het 3D-model, en in de voet een link naar ons gesprek.
+
+**De noten van deel 2**
+- Er zijn 49 uitsneden. Alle krantenuitsneden staan nu samen in [bronnen/kranten](bronnen/kranten/), met gelijke namen.
+- Vier krantenbronnen ontbreken nog: uit de noten 9, 23, 47 en 52. Ook de schermafbeeldingen van de andere websites moeten nog. Beide staan op de backlog.
+- De link naar pbdoetmee.nl in noot 48 gaat nu naar een **online casino**. Die kun je beter niet meer gebruiken.
+
+**De zaak Elbers**
+In deel 2 bleef open hoe die afliep. De Hoge Raad deed in 1885 twee uitspraken: op 20 maart won Elbers de ene zaak, op 8 mei verloor hij de andere. Laat een jurist dit nalezen voordat je het publiceert. De details staan bij [bevinding 22](BEVINDINGEN.md#22-hoe-de-zaak-elbers-afliep).
+
+**Voor jou om na te kijken**
+In het [controleoverzicht](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/commons/controle.html) staan 94 berichten voor Wikimedia Commons. Nog eens 14 stonden er al. Ik heb niets geüpload.
+
+**Documentatie**
+README, backlog, CLAUDE.md, bevindingen en bouwverhaal zijn bijgewerkt. Er was nog geen changelog, dus die heb ik [gemaakt](CHANGELOG.md). Op de [backlog](BACKLOG.md) staan ook andere manieren om de fontein te maken, zoals een kijkdoos, zeep uit een gietvorm, borduren en Minecraft.
+
+De pagina's werken op groot scherm en op telefoonformaat. Op een echte telefoon heb ik niets getest.
+
+
+**Claude** (04:41)
+
+De houten versie is klaar. Ik bekijk eerst alle platen.
+
+
+**Claude** (04:41)
+
+Geen wapens, lege handen en alles past netjes op de platen. Nu op de site ermee.
