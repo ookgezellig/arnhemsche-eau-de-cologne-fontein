@@ -4186,3 +4186,238 @@ De exacte titels stonden nog in mijn eigen aantekeningen, inclusief twee platen 
 **Claude** (11:23)
 
 Alle tests van zaal, vlaggen en zoeken zijn goed. Ik zet dat nu online en bouw daarna verder aan de figuren.
+
+
+**Claude** (11:24)
+
+Online gezet. Nu maak ik uitsneden van elk voorbeeld.
+
+
+**Claude** (11:24)
+
+Dit zijn mooie, herkenbare voorbeelden. Nu bouw ik de kinderwagen na, geef ik elke figuur de kleuren van zijn plaat en maak ik het klikken en aanwijzen.
+
+
+### Prompt 174 (11:25)
+
+> ![Schermafbeelding: de vlaggen onder het glazen dak van de zaal](site/beelden/gesprek/fd24ad5e.webp)
+>
+> ![Schermafbeelding: de viewer met links de zaal, in het midden een krantenbericht en rechts de uitleg](site/beelden/gesprek/9bdcb60c.webp)
+>
+> ![Schermafbeelding: de rij vlaggen langs het glazen dak, met het rode gordijn rechts](site/beelden/gesprek/adb53e2c.webp)
+>
+> Ja, misschien is het ook wel aardig om, als je nou met je muis over deze vlaggen gaat, dat je eenzelfde soort functionaliteit krijgt als wanneer je met je muis over de krantenartikelen gaat op de muur. Dus dat je even een korte, welke vlag is dit? Wat staat erop afgebeeld? En als je dan op dat ding klikt, dat je naar deze functionaliteit gaat. Ik zal even een screenshotje inplakken hier. Dus dat je hier meer uitleg krijgt over de vlag, het wapen. En als het wapen van Arnhem is, dan wil je daar bijvoorbeeld iets meer informatie over tonen. Dat kan bijvoorbeeld van Wikipedia afkomstig zijn, als je een overeenkomstig Wikipedia artikel zoekt. Verder is het, denk ik, ook wel nice als je met je muis op iets van die gietijzeren delen klikt in de animatie, dat je dan ook wel daar ook uitleg over krijgt. Je moet even kijken, dat zeg maar, doe dat meer bovenin of zo. Dus op de balustrade of zo. En dat je dan ook de originele foto's, zoals ik die op Wikimedia Commons aangewezen heb, laat zien. Dus dan kan de gebruiker ook zien van, hey, dit is echt gebaseerd op echte foto's van het Paleis van Volksvlijt. En bijvoorbeeld dat glazen dak. Als je daar dan met je muis op klikt, dat is dan bijvoorbeeld in deze view. Ik zal even een screenshotje maken. Bijvoorbeeld zoiets. Dat je dan ook die foto's op Commons laat zien. Weer in die viewer-omgeving die we eerder hadden. Dat dit inderdaad op de werkelijkheid historisch correct gebaseerd is. Ja, dat lijkt me wel een mooie functionaliteit om toe te voegen. Dus werk daaraan. Dus een mouse over op die vlaggen en op interieurdelen van het Paleis van Volksvlijt, zodat dat ook echt overeenkomt met de daadwerkelijke foto's die we als bron hebben gemaakt. Neem dit dan ook weer op in de bronnen. Dus het interieur, de reconstructie van het interieur van het paleis in het 3D-model is gebaseerd op de bronnen die ik je eerder genoemd heb. Noem daarbij ook die categorie op Wikimedia Commons.
+
+
+**Claude** (11:27)
+
+Ik heb wat ik nodig heb. Nu bouw ik dat ene systeem: aanwijzen, aanklikken en de viewer, voor figuren, vlaggen en het gebouw.
+
+
+### Prompt 175 (11:28)
+
+> ![Schermafbeelding: de zoekpagina met één resultaat voor “grac”](site/beelden/gesprek/818f2914.webp)
+>
+> Ik heb ook nog wel iets te zeggen over het gebruikte lettertype en de vormgeving van de site. Op zich is het heel nice. Ik ben echt wel tevreden al. Alleen ik zoek een lettertype en een vormgeving die zoveel mogelijk 1876 benadert. Op zich is het wel redelijk goed wat we tot nu toe gedaan hebben. Maar kan je kijken of het misschien een ander lettertype is? Het moet er wel een open font zijn en het moet goed leesbaar zijn. En het moet ook op, zowel in de browser als op mobiel goed werken. Het moet ook toegankelijk zijn voor mensen met leesbeperkingen en zo. Het moet met screenreaders samenwerken. Maar desondanks kan je misschien kijken of je iets meer die 1876, dat historisch gevoel in het lettertype kan maken. Wat ik ook nog zat te denken, doe dat eerst maar. En ik weet ook niet, ik zou ook de hele site meer RESTful willen maken. Zodat niet elke, maar veel van de statussen in de site, dat die dus door een URL aangestuurd kunnen worden. Moet je even zelf een keuze inmaken. Er hoeft geen API gemaakt te worden voor deze site. Dat is iets te ver. Maar er mag iets meer URL-parameters qua reconstructie. Dus kijk of dat lukt. En als je denkt, nou dat is te doen, bouw het dan. Als je nog input van mij nodig hebt, laat het dan weten.
+
+
+**Claude** (11:29)
+
+De basis in het 3D-model staat. Ik koppel nu de viewer in de startpagina en neem het lettertype en de webadressen meteen mee in de planning.
+
+
+**Claude** (11:30)
+
+De kinderwagen lijkt nu echt op die uit het museum, met driewielige onderkant, vouwkap en franje. Nu de viewer.
+
+
+**Claude** (11:32)
+
+Elke figuur, elke vlag en elk gebouwdeel reageert, op één vrouw na die ik nog apart nakijk. Ik bekijk de schermen, maak het beeld van de kinderwagen en haal kandidaat-lettertypen op.
+
+
+### Prompt 176 (11:32)
+
+> ![Schermafbeelding: de zoekpagina met een rode lijn om de lege ruimte links van de resultaten](site/beelden/gesprek/d5607f89.webp)
+>
+> bij de zoekresultaten, bij de publicaties, kranten en publicaties, zou jij een heel klein thumbnailtje van die advertentie dan, of dat krantenberichtje, links van de zoekresultaten willen zetten?
+
+
+**Claude** (11:33)
+
+Goed dat ik keek: de knop voor volledig scherm springt naar het midden, een fout van mijn wijziging. Die herstel ik, en ik bekijk het zoekscript voor de kleine plaatjes.
+
+
+**Claude** (11:33)
+
+De kinderwagen klopt van alle kanten. Nu lettertype, webadressen en zoekplaatjes.
+
+
+### Prompt 177 (11:34)
+
+> En gisteren hadden we het ook over op nog andere manieren om de fontein zelf te maken. En je zei ook een model uit karton met laagjes of zo, had je het over. Dus dat je allemaal laagjes karton kan laten uitsnijden. En als je die dan allemaal op elkaar plakt, dat je dan de fontein zou krijgen. Zoiets geloof ik, hè? Haal ook nog even die andere manieren. Je had ook iets van een gipsgietmal of zo. Haal die ook nog even terug. Zodat ik kan kijken welke ik nog meer aan het zelf maken tabblad wil toevoegen.
+
+
+**Claude** (11:35)
+
+De lijst staat nog in de backlog. Ik lees hem terug en bouw de site opnieuw.
+
+
+**Claude** (11:36)
+
+De lettertypen die ik weghaalde blijken nodig voor de bouwplaat en de laserversie, dus die zet ik terug. Op telefoon is de naam bovenaan te breed; dat pas ik aan.
+
+
+**Claude** (11:36)
+
+Dit voelt meteen als drukwerk uit die tijd, en het leest prettig. Ik maak de titel op de startpagina weer twee regels en pas de kop op telefoon aan.
+
+
+### Prompt 178 (11:39)
+
+> ![Schermafbeelding: de kinderwagen in de viewer, twee keer hetzelfde beeld, rood omlijnd](site/beelden/gesprek/d33a68fb.webp)
+>
+> ![Schermafbeelding: de man met de hoge hoed in de viewer, met de plaat van twee hoeden rood omlijnd](site/beelden/gesprek/9e552788.webp)
+>
+> ![Schermafbeelding: de paarse japon in de viewer, met de modeplaat rood omlijnd](site/beelden/gesprek/0978e14c.webp)
+>
+> Ik zie dat er nu functionaliteit zit om bijvoorbeeld op deze kinderwagen te klikken. En dan het historisch voorbeeld te zien. En nu zie ik dat dat niet helemaal consequent lijkt geïmplementeerd. Kijk, want als ik plak nog even een screenshotje in deze. Kijk, als ik op de kinderwagen klik, dan krijg ik in het middelste deel en het rechterdeel van het scherm 2 keer die kinderwagen, terwijl ik in het uiterst rechtse paneel dat historische voorbeeld zou willen zien, dus van die site van het Science Museum. Terwijl als ik op die man klik met zijn hoge hoed, dan zie ik wel dat historisch voorbeeld. En ik zie alleen de hoed trouwens van de man, misschien. En in het midden daar, bij die hoge hoed, zie ik nu ook die historische tekening van die hoed. En niet zoals bij de kinderwagen, de 3D render van de hoge hoed. Ik kijk ook even, ja, dat zie ik ook bij de paarse japon uit de gracieuze. Dus misschien kan je dan, dat lijkt me wel aardig. Ja, dat is een goeie. Even kijken hoor, ik maak even een screenshotje. Kijk, dus dat je die figuurtjes ook 3D gaat renderen. We hebben de onderdelen van de fontein zijn nu 3D gerenderd. Dus als ik op een stukje fontein klik, dan krijg ik, dan kan ik in het middendeel van de viewer kan ik dat object ronddraaien en van alle kanten bekijken. En hetzelfde gedrag zou ik dan fijn vinden om dat ook voor die figuranten te hebben. De witte vrouw met de witte jurk uit de ontwerptekening van Kuipers, die is al 3D gemodelleerd. En nu hoef je niet. Ja, want we zien bijvoorbeeld de lichtblauwe japon uit La Mode Illustrée. Zou je op basis dat je hebt daar een figuurtje van gemaakt, zou je dat figuurtje dan ook in het middenpaneel in 3D willen weergeven? En ik kijk nog eventjes naar andere voorbeelden wat je daar gedaan hebt. Ja, de groene japon bijvoorbeeld, de man met de bolhoed. Dan zou je dat figuurtje ook weer 3D willen animeren. Het rood jurkje uit Il Monitore della Mode van dat meisje. Dat is een leuke. De donkergroene japon uit de La Mode Illustrée. Figuur 8 van 14 in de zaal. Dus dat het echt allemaal op daadwerkelijke historische bronnen gebaseerd is. Hè? Dat wil ik laten zien. Dus elk van die figuurtjes en ook de man met de bolhoed en misschien dat jongetje daarnaast met het bruin pak uit Il Monitore della Moda. Dat het allemaal historisch correct is. Dus zou je daaraan willen werken nu?
+
+
+**Claude** (11:39)
+
+Alle webadressen werken. Nu de licentie en het 3D-paneel voor de figuren.
+
+
+### Prompt 179 (11:41)
+
+> bij de vlaggen boven in de zaal. Ik meen dat je ook eerst de vlag van Amsterdam had neergehangen. Die zie ik nou niet meer. Zou je die terug willen brengen? En ook daar meer met de mouse over daarbij? Of dat je dus meer informatie over de vlag van Amsterdam. Ik weet niet of hij er daadwerkelijk gehangen heeft door die vlag. Maar het idee is natuurlijk wel leuk om daar ook een Amsterdamse vlag neer te hangen.
+
+
+**Claude** (11:42)
+
+Goed idee. Ik kijk hoe de vlaggen verdeeld zijn en hoe Amsterdam getekend is.
+
+
+**Claude** (11:43)
+
+Drie kansrijke beelden: een reclame voor kinderwagens, een ets uit 1874 en een illustratie uit 1873. Die bekijk ik.
+
+
+**Claude** (11:43)
+
+"Male fashion in the 1870s" en "Fashion in 1876": precies wat ik nodig heb.
+
+
+**Claude** (11:43)
+
+Prachtige vondsten. Het patent van 8 december 1874 toont precies dezelfde gebogen bak, en er is een plaat met hele mannenkostuums (1877) en een echt bewaard pak van 1875 tot 1880. Ik haal die op.
+
+
+**Claude** (11:44)
+
+Commons vraagt om rust, dus dat haal ik over een minuut op. Intussen maak ik de draaibare figuren en de Amsterdamse vlag.
+
+
+### Prompt 180 (11:44)
+
+> ![Schermafbeelding: links de zaal in 3D, rechts een foto van het Paleis voor Volksvlijt uit 1864](site/beelden/gesprek/401bbeb3.webp)
+>
+> ![Schermafbeelding: links de galerij in 3D, rechts de grote zaal van het Paleis voor Volksvlijt in 1864](site/beelden/gesprek/71de8d4d.webp)
+>
+> Hey, hier zo. Als ik nu de 3D-render vergelijk met de foto rechts van de daadwerkelijke Volkspaleis. En dan kijk ik vooral even naar dat gietijzeren smeedwerk en die bogen en zo. Dan zie ik daar best nog wel wat verschil tussen. Hè? Als je even kijkt naar hoe die bogen ingevuld zijn. En ik zie ook nog een soort, op de foto rechts, nog een allerbovenste verdieping bijvoorbeeld. Dan denk ik dat het 3D-model nog wel iets verfijnd kan worden. Of dat het iets nog dichter matcht met de historische werkelijkheid. Ik kijk nog even naar andere voorbeelden. Ja, ook de andere. Ja, als je bijvoorbeeld hier kijkt. Screenshotje. Dit screenshot. Dan zie je nog best wel verschil. Dus zou je nog een keer aan de modellering willen werken van het 3D-model op basis van de daadwerkelijke foto's van het Paleis van Volksvlijt.
+
+
+**Claude** (11:44)
+
+Eerst maak ik de draaibare figuren af en zet ik deze ronde online. Daarna neem ik het ijzerwerk onder handen, met de foto's ernaast.
+
+
+**Claude** (11:46)
+
+De vlag van Amsterdam herken je nu meteen, en ook Arnhem en Gelderland hangen er goed bij. Nu de mannenplaten.
+
+
+**Claude** (11:47)
+
+De platen zijn goed bruikbaar. Ik verwerk ze in de uitleg en zet meteen de teksten over naar Bronnen en keuzes.
+
+
+**Claude** (11:50)
+
+Eén link breekt op een dubbele haak. Dat herstel ik, met de smalle telefoon erbij. Daarna de testronde.
+
+
+**Claude** (11:50)
+
+Alle nieuwe links kloppen. De testronde, twee aan twee.
+
+
+### Prompt 181 (11:50)
+
+> ![Schermafbeelding: de vrouw in het wit in de viewer, met de knoppen Vorige en Volgende rood omlijnd](site/beelden/gesprek/eff25ca0.webp)
+>
+> Hey, even nog iets over de navigatie. Ik merk toch dat ik in het rechter gedeelte toch nog een knop wil terug naar het model. We hebben gezegd dat we dat als het scherm breed genoeg is niet zouden doen. En pas als het scherm smaller wordt die knop zou komen. Maar ik zou ook toch graag op het brede scherm die knop willen hebben. Want als ik bijvoorbeeld klik op een krantenartikel, dan krijg ik wel de knop terug naar de zaal. En als ik bijvoorbeeld op een vlag klik, dan krijg ik ook terug naar de zaal. Dus ik zou bij alle dingen die met de fontein te maken hebben, zou ik toch wel graag een knop terug naar de fontein willen. Net als we dat al op een smaller scherm hebben gedaan.
+
+
+**Claude** (11:53)
+
+Dat is een kleine aanpassing, dus die gaat meteen in deze ronde mee.
+
+
+**Claude** (11:53)
+
+Alle webadressen werken, ook de rechtstreekse link naar de kinderwagen.
+
+
+**Claude** (11:55)
+
+Ik ben de laatste kleine telefoonfout aan het oplossen (een te lang woord op het smalste scherm). Daarna zet ik deze ronde online en begin ik aan het ijzerwerk.
+
+
+### Prompt 182 (11:58)
+
+> ![Schermafbeelding: de gegevens en rechten van de kinderwagen bij het Science Museum, rood omlijnd](site/beelden/gesprek/ef0a4cec.webp)
+>
+> ![Schermafbeelding: de kinderwagen uit het Science Museum, met een kap met franje. Credit: Stevens’s Auction Rooms Ltd.](site/beelden/gesprek/08cfcb2d.webp)
+>
+> ![Schermafbeelding: de knop om de foto voor commercieel gebruik te licentiëren, rood omlijnd](site/beelden/gesprek/ca9a6fb4.webp)
+>
+> ![Schermafbeelding: een oude prent met een kinderwagen op drie wielen, via The Online Bicycle Museum](site/beelden/gesprek/b56dc01b.webp)
+>
+> ![Schermafbeelding: een kinderwagen van John Ward uit Londen, foto van The Online Bicycle Museum](site/beelden/gesprek/8a821f79.webp)
+>
+> Voor wat betreft die kinderwagen, ik zie dat je nog niet het originele beeld van de kinderwagen bij het Science Museum hebt gebruikt. Is dat beeld bij het Science Museum Ik kijk even wat de licentie daarvan is. Oh, dat is auteursrechtelijk beschermd, zie ik. Kan jij een ander voorbeeld Ja, ik zie wel dat op de site van het Science Museum, ik zal even een screenshotje inplakken, dat de data wel onder vrije licenties beschikbaar is. Dat zie ik daar, maar de foto zelf waarschijnlijk niet. Dus dit is niet zo'n heel goed voorbeeld. Ja, je mag die foto met bronvermelding wel overnemen van mij trouwens. Doen we gewoon wel een bronvermelding. Ik verwacht niet dat hier auteursrechtelijk gedoe mee komt. Dus zou je toch die foto van de wheelchair, zeg maar. Dus ik zal nog eventjes uitsnijden voor je. Deze. Gebruik die toch maar in het 3D-model. En doe wel duidelijke bronvermelding erbij. En zeg ook even bij de rechten en bij de bronvermelding dat het onzeker is wat het auteursrecht op deze foto is. En wie de maker is van de foto, dat weten we ook niet. Maar ja, ja, nee, dat staat er wel, want de credits, er staat dit, zeg maar. "credit:
+>     Stevens's Auction Rooms Ltd. " Kijk, dus hier, dat is die Stevens, hoe heet die gast? Stevens' Auction Room Limited. Ik denk dat die de rechthebbende is, maar ja, als je dit er gewoon bij zet, volledige bronvermelding, dus ook de afkomst van de foto, de URL, die credit line van Stevens' Auction Room, etc. Dan vind ik het hergebruik van deze foto wel verantwoord. Ik kijk even wat ik nog verder zie. Ja, we zien dit staan. We zien license for commercial use. Ik zal even een screenshotje plakken. Hier. Maar mijn project, mijn reconstructie van de fontein en deze hele website waar we nu aan werken, die is niet commercieel. Dus met dat voorbehoud kunnen we wel deze foto herbruiken. Ik wil geen winst maken met mijn site. Ik wil het ook niet verkopen of zo. Het is puur cultureel-wetenschappelijk onderzoek eigenlijk wat ik aan het doen ben met die fontein. Dus in wat dat betreft is het gebruik wel verantwoord, denk ik, om het zo te doen. Maar misschien kan je een vergelijkbare foto opzoeken van een vergelijkbare kinderwagen die wel onder vrije licentie is. Misschien ik zal eens kijken of misschien dat er op Wikimedia Commons wat te vinden is. Oh, even kijken hoor, ik zoek nu even op Commons, gebruiksrechten. Nee, ik kan niet zo snel andere licenties zien. Ja, bijvoorbeeld Easy nou. Even kijken hoor. Ja, ik zit nu hier naar te kijken.https://onlinebicyclemuseum.co.uk/1870s-three-wheeled-baby-carriage-by-john-ward-leicester-square-london/ Deze, daar zien we dit plaatje. Dus die zouden we ook kunnen gebruiken eventueel. Misschien doen we, ja, als extra plaatje bij die wheelchair, dus gebruik beide plaatjes maar eigenlijk. En ik zie op diezelfde website, zie ik ook nog het is allemaal best wel traag vandaag. Even kijken hoor. Ja, deze afbeelding staan. Ja, gebruik deze maar. Ja, die is wel mooier. Gebruik deze ook. Dus doe 3 afbeeldingen. In de reconstructie. Deze kinderwagen. Die ik net inplak. En daar hoort, welke URL hoort daarbij? Deze.https://onlinebicyclemuseum.co.uk/1870s-three-wheeled-baby-carriage-by-john-ward-leicester-square-london/ Dus die afbeeldingen, die kun je ook gebruiken. Dus dan hebben we 3 afbeeldingen van die kinderwagen. Dan is die wel historisch verantwoord, denk ik. Ja, ik denk dat dat wel veilig genoeg is. Dus ga daar maar mee aan de slag.
+
+
+**Claude** (11:58)
+
+Duidelijk, jij kiest ervoor om ze met volledige bronvermelding te tonen. Ik verwerk alle drie de beelden. Eerst kijk ik wat de fietsmuseum-site er zelf bij vermeldt.
+
+
+**Claude** (11:59)
+
+Alle tests van de eerste ronde zijn goed. De beelden die jij plakte zijn scherp genoeg, dus die gebruik ik.
+
+
+**Claude** (11:59)
+
+Allebei gevonden op de pagina die je noemde. Ik verwerk de drie beelden met volledige herkomst.
+
+
+**Claude** (12:00)
+
+Goed zo, de kinderwagen staat nu naast zijn echte voorbeeld. Eén ding valt me op: bij de man met de hoge hoed steekt iets wits uit de hand. Dat kijk ik na en dan zet ik de ronde online.
+
+
+### Prompt 183 (12:00)
+
+> ![Schermafbeelding: de kinderwagen in de viewer, met rood omlijnd het patent uit 1874 en de tekening uit 1873](site/beelden/gesprek/656c4cfa.webp)
+>
+> Ik zie hier aan je eigen screenshot dat je al ook andere bronnen voor die Victoriaanse kinderwagens hebt gevonden. Dat is heel goed, behoud die zeker. Dat vind ik tof. En voeg daar mijn bronnen, die ik zelf net heb aangedragen, aan toe. Ja, dat zijn goede toevoegingen inderdaad voor deze kinderwagen. Dus gebruik alle beelden die je ook zelf hebt kunnen vinden in aanvulling op wat ik je net vertelde, zeg maar.
+
+
+**Claude** (12:01)
+
+Loos alarm: het is de wijzende arm van het jongetje in matrozenpak achter hem. De vijf kinderwagenbeelden staan er. Nu online.

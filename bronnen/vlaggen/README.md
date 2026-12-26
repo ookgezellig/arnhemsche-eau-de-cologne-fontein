@@ -1,6 +1,6 @@
 # Wapens op de vlaggen in de zaal
 
-Van deze twee tekeningen zijn de omtrek van de adelaar en die van de leeuwen overgenomen. Wat erover te weten is, staat in [bevinding 17](../../BEVINDINGEN.md#17-de-zaal-achter-de-fontein).
+Van deze twee tekeningen zijn de omtrek van de adelaar en die van de leeuwen overgenomen. Wat erover te weten is, staat in [Bronnen en keuzes](../../BRONNEN.md#de-zaal-in-het-3d-model).
 
 | Bestand | Tekening | Rechten | Origineel |
 |---|---|---|---|

@@ -1,5 +1,5 @@
 // Het ijzerwerk van de zaal, naar foto's en tekeningen van het Paleis voor Volksvlijt (1864-1882): zuilen, galerij, opengewerkte bogen,
-// glazen tongewelf, waaierramen, de open doorgang en de vlaggen. Bronnen en keuzes staan in BEVINDINGEN.md, hoofdstuk 17.
+// glazen tongewelf, waaierramen, de open doorgang en de vlaggen. Bronnen en keuzes staan in BRONNEN.md, De zaal in het 3D-model.
 import { VLAGGEN } from './vlaggen.js';
 // Maten in meters, y omhoog. De muur rechts bij het gordijn staat op de foto van de fontein en komt uit zaal.js; daar blijft dit van af.
 export const DOORGANG = { z: 12.3, b: 2.1, h: 3.35 }; // midden, breedte en hoogte tot waar de boog begint; de top ligt een halve breedte hoger
@@ -127,27 +127,26 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
   }
 
   // ---------- vlaggen aan schuine stokken onder het gewelf
-  const doek = {}, stok = [], knop = [], kleur = (k, ...t) => (doek[k] ||= []).push(...t);
+  const vlaggen = [], doek = {}, stok = [], knop = [], kleur = (k, ...t) => (doek[k] ||= []).push(...t);
   function vlag(x, z, n, soort, i) { // n: richting de zaal in
     const zij = [-n[1], n[0]], y = PLAAT - .42, L = 2.35, hel = .52, A = [x + n[0] * .2, y, z + n[1] * .2], p = s => [A[0] + n[0] * L * Math.cos(hel) * s, A[1] + L * Math.sin(hel) * s, A[2] + n[1] * L * Math.cos(hel) * s];
     for (let k = 0; k < 6; k++) { const a = k / 3 * AS, b = (k + 1) / 3 * AS, q = (s, h, r) => { const o = p(s); return [o[0] + zij[0] * r * Math.cos(h) - n[0] * Math.sin(hel) * r * Math.sin(h), o[1] + Math.cos(hel) * r * Math.sin(h), o[2] + zij[1] * r * Math.cos(h) - n[1] * Math.sin(hel) * r * Math.sin(h)] }; stok.push(...vier(q(0, a, .024), q(0, b, .024), q(1.02, b, .016), q(1.02, a, .016))); for (const [s0, r0, s1, r1] of [[1.0, .02, 1.02, .05], [1.02, .05, 1.045, .02]]) knop.push(...vier(q(s0, a, r0), q(s0, b, r0), q(s1, b, r1), q(s1, a, r1))) }
     // c: over de breedte van het doek (langs de stok), v: omlaag. Het doek valt in plooien die naar onderen dieper worden en naar elkaar toe trekken.
     const lang = 2.15, D = (c, v) => { const s = .2 + .78 * c, o = p(s), w = v * v * .3 + v * .16, m = p(.59), f = 1 - w, golf = (.03 + .11 * v) * Math.sin(c * 15 + i * 1.7) + .05 * v * Math.sin(c * 6 + v * 3 + i); return [m[0] + (o[0] - m[0]) * f + zij[0] * golf, o[1] + (m[1] - o[1]) * w * .8 - lang * v - .1 * v * Math.sin(c * AS), m[2] + (o[2] - m[2]) * f + zij[1] * golf] };
-    const nc = 36, nv = 12, banen = { stad: ['zwart', 'wit', 'rood'], land: ['blauw', 'wit', 'rood'], arnhem: ['blauw'], gelderland: ['blauw', 'goud'] }[soort]; // rood zit bovenaan, dus aan de punt van de stok
-    for (let j = 0; j < nc; j++) for (let k = 0; k < nv; k++) kleur(banen[Math.floor(j / nc * banen.length)], ...vier(D(j / nc, k / nv), D((j + 1) / nc, k / nv), D((j + 1) / nc, (k + 1) / nv), D(j / nc, (k + 1) / nv)));
+    vlaggen.push({ soort: { stad: 'amsterdam', land: 'nederland' }[soort] || soort, punten: Array.from({ length: 5 }, (_, k) => Array.from({ length: 7 }, (_, j) => D(j / 6, k / 4))) }); // grof net om aan te wijzen
+    const nc = 36, nv = 12, banen = { stad: ['rood'], land: ['blauw', 'wit', 'rood'], arnhem: ['blauw'], gelderland: ['blauw', 'goud'] }[soort]; // rood zit bovenaan, dus aan de punt van de stok
+    for (let j = 0; j < nc; j++) for (let k = 0; k < nv; k++) kleur(soort === 'stad' ? (k >= nv / 3 && k < nv * 2 / 3 ? 'zwart' : 'rood') : banen[Math.floor(j / nc * banen.length)], ...vier(D(j / nc, k / nv), D((j + 1) / nc, k / nv), D((j + 1) / nc, (k + 1) / nv), D(j / nc, (k + 1) / nv)));
     const W = (c, v, h) => { const q = D(c, v), a = D(c + .01, v), b = D(c, v + .01), N = norm([(a[1] - q[1]) * (b[2] - q[2]) - (a[2] - q[2]) * (b[1] - q[1]), (a[2] - q[2]) * (b[0] - q[0]) - (a[0] - q[0]) * (b[2] - q[2]), (a[0] - q[0]) * (b[1] - q[1]) - (a[1] - q[1]) * (b[0] - q[0])]); return q.map((t, m) => t + N[m] * h) };
     // de adelaar van Arnhem en de leeuwen van Gelderland, aan beide kanten van het doek
     if (VLAGGEN[soort]) Object.entries(VLAGGEN[soort]).forEach(([k, l], laag) => { for (const e of [-1, 1]) for (let q = 0; q < l.length; q += 6) kleur(k, [0, 2, 4].map(m => W(l[q + m] / 1000, l[q + m + 1] / 1000, e * (.012 + .006 * laag)))) });
-    if (soort === 'stad') for (const e of [-.012, .012]) { // het stadswapen van Amsterdam in het midden: rood met een zwarte paal en drie witte kruisen
-      // de vlag hangt aan de stok, dus het wapen ligt een kwartslag: zijn hoogte loopt over de breedte van het doek
-      const veld = (k, x0, x1, y0, y1, h) => { const m = 10; for (let u = 0; u < m; u++) for (let t = 0; t < 4; t++) { const X = q => x0 + (x1 - x0) * q / 4, Y = q => y0 + (y1 - y0) * q / m; kleur(k, ...vier(W(Y(u), X(t), h), W(Y(u + 1), X(t), h), W(Y(u + 1), X(t + 1), h), W(Y(u), X(t + 1), h))) } };
-      veld('rood', .37, .63, .33, .67, e); veld('zwart', .45, .55, .33, .67, e * 1.7); for (const c of [.4, .5, .6]) for (const g of [-1, 1]) { const q = (a, b) => W(c + a, .5 + b, e * 2.4), d = .032, t = .009; kleur('wit', ...vier(q(-d, g * -d - t), q(-d, g * -d + t), q(d, g * d + t), q(d, g * d - t))) }
+    if (soort === 'stad') for (const e of [-1, 1]) for (const c of [.24, .5, .76]) for (const g of [-1, 1]) { // drie witte kruisen op de zwarte baan; de vlag hangt aan de stok, dus het wapen ligt een kwartslag
+      const d = .085, dv = .125, t = .03, m = 8, P = (q, r) => W(c + d * q - g * r * t * .7, .5 + g * dv * q + r * t, e * .014); for (let u = 0; u < m; u++) kleur('wit', ...vier(P(u / m * 2 - 1, -1), P((u + 1) / m * 2 - 1, -1), P((u + 1) / m * 2 - 1, 1), P(u / m * 2 - 1, 1)));
     }
   }
-  let nr = 0; const hang = (l, n, sla = () => false) => l.forEach(([x, z], i) => { if (!sla(x, z, i)) vlag(x, z, n, ['land', 'arnhem', 'land', 'gelderland', 'land', 'stad'][nr++ % 6], nr) });
+  let nr = 0; const hang = (l, n, sla = () => false) => l.forEach(([x, z], i) => { if (!sla(x, z, i)) vlag(x, z, n, ['land', 'arnhem', 'stad', 'land', 'gelderland'][nr++ % 5], nr) });
   hang(rijen.rechts, [-1, 0], (x, z, i) => i === rijen.rechts.length - 1); hang(rijen.links, [1, 0], (x, z, i) => !i || i === rijen.links.length - 1); hang(rijen.achter, [0, -1], (x, z, i) => !i || i === rijen.achter.length - 1);
   const KLEUR = { rood: '#a8322c', wit: '#e9e2d0', blauw: '#2f4a7c', zwart: '#26221f', goud: '#c99b35' }; for (const [k, t] of Object.entries(doek)) vlak(t, KLEUR[k], 3, .95, { vlag: true }); vlak(stok, '#6b4a2a', 3, .6); vlak(knop, '#c79a3c', 0, .35, { metaal: .85 });
 
   vlak(ijzer, '#dacfb8', 3, .55, { N: ijzerN }); vlak(los, '#d5c9b0', 3, .55); vlak(donker, '#b8a684', 3, .8); vlak(stuc, '#e6dcc8', 3, .9); vlak(glas, '#e8ecec', 4); vlak(roede, '#8d8672', 3, .6); vlak(hout, '#cbbb9b', 3, .8);
-  return { palen: [...gehad].length ? Object.values(rijen).flat() : [] };
+  return { palen: [...gehad].length ? Object.values(rijen).flat() : [], vlaggen, DEK, LIJN, KAP, PLAAT };
 }

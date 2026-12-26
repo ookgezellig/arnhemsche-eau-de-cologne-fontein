@@ -91,7 +91,7 @@ Van elk printstuk is er een werkblad met drie aanzichten, een doorsnede en maten
 Olaf las in de krant dat de kasten in het voetstuk als bergplaats dienden. Daarom kunnen de zes panelen aan de voorkant nu open: drie keer
 twee deurtjes, met daarachter een ondiep kastje met twee planken en drie rijen flesjes achter elkaar. De zuiltjes met leeuwen staan er vlak
 voor. Daarom gaan niet alle deurtjes even ver open: van 67 tot 90 graden. In het printmodel draaien ze op stukjes paperclip. Wat hiervan
-uit bronnen komt, staat in [bevinding 20](BEVINDINGEN.md#20-kastjes-met-deurtjes-in-het-voetstuk).
+uit bronnen komt, staat in [bevinding 19](BEVINDINGEN.md#19-kastjes-met-deurtjes-in-het-voetstuk).
 
 ## 7. Zelf aanpassen
 
@@ -143,7 +143,7 @@ bijgesteld. Voor de laatste kleine verschillen wordt alleen in dat ene beeld de 
 De zaal is niet meer leeg. Er staan bezoekers in de kleding van 1876, er klinken zachte gesprekjes en de fontein spuit. Eerst was dat geluid berekend
 geroezemoes; dat klonk als een grote massa. Nu praten er een paar groepjes, ook kinderen, over wat ze zien. Kom je dichtbij, dan maken de bezoekers plaats. Alleen de vrouw in het
 wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar aanklikken. Wat uit bronnen komt en wat is bedacht, staat in
-[bevinding 19](BEVINDINGEN.md#19-de-bezoekers-op-de-website).
+[Bronnen en keuzes](BRONNEN.md#de-figuren-in-het-3d-model).
 
 Olaf wilde het geluid ook verbinden met de artikelen. Bij elk bericht staat nu een knop *Lees voor*. Eerst waren dat alleen de eerste regels, met een
 mannen- of een vrouwenstem. Later koos hij voor alleen de mannenstem, iets sneller, en voor het hele artikel. Zo kunnen ook mensen die niet kunnen zien alles volgen.
@@ -170,7 +170,24 @@ van het paleis gemaakt. Zeker is dat niet.
 Er waren twee problemen. De zijzaal van foto 3 had pleisterwerk, terwijl Olaf de zuilen en het glas van de grote zaal wilde. Ze staan nu samen in één zaal, en dat is een keuze. Boven het gordijn is in de fotostand
 nog steeds precies te zien wat op de foto staat. Het tweede probleem was de ruimte: de zuilen stonden voor de krantenberichten. Ze zijn verschoven naar de plekken ertussen, en dat is voor elke zuil en elk bericht nagemeten.
 
-[Bevinding 17](BEVINDINGEN.md#17-de-zaal-achter-de-fontein) zet per onderdeel de bron naast wat er is ingevuld.
+[Bronnen en keuzes](BRONNEN.md#de-zaal-in-het-3d-model) zet per onderdeel de bron naast wat er is ingevuld.
+
+### Klikken op alles wat je ziet
+
+Olaf wilde bij elke figuur, elke vlag en elk stuk ijzerwerk kunnen zien waar het op berust. Dat dwong tot beter kijken. De eerste kleuren van de kleding waren vrij gekozen, en de kinderwagen was een algemeen model. Nu
+volgt elke figuur een eigen plaat, en is de kinderwagen gemaakt naar één wagentje uit omstreeks 1870 in het Science Museum. Klik je op een figuur, dan kun je die in het midden ronddraaien. Rechts staat het historische voorbeeld.
+
+De foto van dat wagentje heeft geen vrije licentie. Olaf koos ervoor hem toch te tonen, met volledige bronvermelding en een uitleg over de rechten. Daarnaast staan een vergelijkbaar wagentje van John Ward, een oude prent, een patent uit 1874 en een tekening uit 1873. Voor de mannen was er eerst alleen een plaat met hoeden. Later kwamen er een modeplaat uit 1877 en
+twee bewaarde kledingstukken bij.
+
+### Letters uit de negentiende eeuw
+
+De titels staan in Besley. Die letter gaat terug op de Clarendon, die in 1845 in Londen is gemaakt en in de tijd van de fontein veel werd gebruikt. De gewone tekst staat in Literata, die is gemaakt om lang van een scherm te lezen.
+Onderaan elke pagina kun je overstappen op Atkinson Hyperlegible Next, een letter zonder schreven van het Braille Institute voor mensen die minder goed zien.
+
+### Een adres voor alles
+
+Elk onderdeel, elk bericht en elke figuur heeft nu een eigen webadres. Zo kun je iemand precies laten zien wat jij ziet, en werkt de knop Terug van je browser zoals je verwacht.
 
 ### Zoeken
 

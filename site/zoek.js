@@ -20,7 +20,7 @@ export function zoekpagina(vak) {
   }
   function teken() {
     const l = treffers[groep], q = veld.value.trim(); tabs.forEach(t => { t.setAttribute('aria-pressed', t.dataset.groep === groep); t.querySelector('span').textContent = q.length > 1 ? ` (${treffers[t.dataset.groep].length})` : '' });
-    uit.innerHTML = l.slice(0, aantal).map(({ s, R }) => { const [h, woord] = knip(s, R), web = /^https/.test(s.u), u = s.g === 'site' && woord ? s.u + (s.u.includes('#') ? '' : '#') + ':~:text=' + encodeURIComponent(woord).replace(/-/g, '%2D') : s.u; return `<li><a href="${schoon(u).replace(/"/g, '&quot;')}"${web ? ' target="_blank" rel="noopener"' : ''}><small>${schoon(s.k)}</small><strong>${schoon(s.t)}</strong><span>${h}</span></a></li>` }).join('');
+    uit.innerHTML = l.slice(0, aantal).map(({ s, R }) => { const [h, woord] = knip(s, R), web = /^https/.test(s.u), u = s.g === 'site' && woord ? s.u + (s.u.includes('#') ? '' : '#') + ':~:text=' + encodeURIComponent(woord).replace(/-/g, '%2D') : s.u; return `<li><a href="${schoon(u).replace(/"/g, '&quot;')}"${web ? ' target="_blank" rel="noopener"' : ''}>${s.b ? `<img loading="lazy" src="${s.b}" width="176" height="220" alt="">` : ''}<small>${schoon(s.k)}</small><strong>${schoon(s.t)}</strong><span>${h}</span></a></li>` }).join('');
     meer.hidden = l.length <= aantal; const ander = treffers[groep === 'bron' ? 'site' : 'bron'].length;
     stand.textContent = q.length < 2 ? 'Typ minstens twee letters.' : l.length ? `${l.length} ${l.length === 1 ? 'resultaat' : 'resultaten'} voor “${q}”` : ander ? `Hier niets gevonden voor “${q}”. Op het andere tabblad ${ander === 1 ? 'staat 1 resultaat' : `staan ${ander} resultaten`}.` : `Niets gevonden voor “${q}”. Probeer een korter woord of een andere spelling.`;
   }

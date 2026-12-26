@@ -15,15 +15,21 @@ function bouw() {
    <div class="lezerbeeld"></div><div class="lezertekst"><h2 id="lezertitel" tabindex="-1"></h2><h3>Wat er staat</h3><p></p><h3>Onze duiding</h3><p></p><p class="herkomst"><a target="_blank" rel="noopener"></a><br><span></span></p></div>`;
   document.body.append(bak); toonPrent = prent(bak.querySelector('.lezerbeeld'));
   bak.querySelectorAll('[data-l]').forEach(k => k.onclick = () => toon(nr + +k.dataset.l)); bak.querySelector('.weg').onclick = () => bak.close();
-  bak.addEventListener('click', e => { if (e.target === bak) bak.close() }); bak.addEventListener('close', () => toonPrent(null));
+  bak.addEventListener('click', e => { if (e.target === bak) bak.close() }); bak.addEventListener('close', () => { toonPrent(null); if (!lijst.some(b => b.naam === inAdres())) return; if (history.state?.lezer) history.back(); else history.replaceState(null, '', location.pathname + location.search) });
+  addEventListener('popstate', () => { const n = inAdres(); if (bak.open) { if (lijst.some(b => b.naam === n)) toon(lijst.findIndex(b => b.naam === n)); else bak.close() } });
 }
 function toon(n) {
   nr = Math.max(0, Math.min(lijst.length - 1, n)); const b = lijst[nr], q = s => bak.querySelector(s), [staat, duiding] = bak.querySelectorAll('.lezertekst > p');
   q('.lezerkop span').textContent = `${nr + 1} van ${lijst.length}`; q('[data-l="-1"]').disabled = !nr; q('[data-l="1"]').disabled = nr === lijst.length - 1;
   q('h2').textContent = b.titel.replace('Artikel (pdf): ', ''); staat.textContent = b.staat; duiding.textContent = b.duiding; const a = q('.herkomst a'); a.href = b.url; a.textContent = b.knop || `Bekijk de bron: ${b.bij}`; q('.herkomst span').textContent = b.plek ? `Kijk op die pagina ${b.plek}.` : b.herkomst || '';
-  q('.lezertekst').scrollTop = 0; toonPrent(b); q('h2').focus({ preventScroll: true });
+  if (inAdres() !== b.naam) history.replaceState(history.state, '', '#' + b.naam); q('.lezertekst').scrollTop = 0; toonPrent(b); q('h2').focus({ preventScroll: true });
 }
-export function lees(n, uit = KRANTEN) { const i = uit.findIndex(b => b.naam === n); if (i < 0) return false; if (!bak) bouw(); lijst = uit; if (!bak.open) bak.showModal(); toon(i); return true }
+// Het geopende bericht staat achter het hekje in het adres. Zo kun je het delen, en de terugknop sluit het venster.
+const inAdres = () => decodeURIComponent(location.hash.slice(1));
+export function lees(n, uit = KRANTEN) { const i = uit.findIndex(b => b.naam === n); if (i < 0) return false; if (!bak) bouw(); lijst = uit; if (!bak.open) { if (inAdres() !== n) history.pushState({ lezer: true }, '', '#' + n); bak.showModal() } toon(i); return true }
+// het bericht uit het adres openen, ook na de vooruitknop
+export const uitAdres = () => { const n = inAdres(); return n.length > 5 && (lees(n) || lees(n, STUKKEN)) };
+addEventListener('popstate', () => { if (!bak?.open) uitAdres() });
 // alle links en knoppen op de pagina die naar een bericht of artikel wijzen
 export function koppel(kies = () => KRANTEN) {
   document.addEventListener('click', e => { const k = e.target.closest('[data-krant],[data-artikel]'); if (!k || e.ctrlKey || e.metaKey || e.shiftKey) return; if (k.dataset.krant ? lees(k.dataset.krant, kies()) : lees(k.dataset.artikel, STUKKEN)) e.preventDefault() });

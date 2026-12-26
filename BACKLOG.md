@@ -80,7 +80,7 @@ Bronnen waar nog een link of recht ontbreekt, staan in [BRONNEN-UITZOEKEN.md](BR
   resources.huygens.knaw.nl en geldersarchief.nl. Deze links werkten op 26 december 2026.
 - **Dode links:** museumarnhem.nl, zvab, marhisdata en spijkerkwartier. Molendatabase en camerama gaven geen antwoord. Zoek ze op in het Internet Archive.
 - **Verkeerde link:** pbdoetmee.nl uit noot 48 stuurt nu door naar een online casino. Niet meer naar verwijzen.
-- **De rechtszaken:** de uitspraken overtypen en laten nalezen door een jurist. Zie [bevinding 22](BEVINDINGEN.md#22-hoe-de-zaak-elbers-afliep).
+- **De rechtszaken:** de uitspraken overtypen en laten nalezen door een jurist. Zie [bevinding 21](BEVINDINGEN.md#21-hoe-de-zaak-elbers-afliep).
 
 ## 9. De fontein op andere manieren maken
 

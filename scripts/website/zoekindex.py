@@ -3,8 +3,9 @@
 Elk stuk: g = 'bron' (kranten en publicaties) of 'site', k = waar het staat, t = titel, u = adres, x = tekst.
 De tekst van de krantenberichten is die van de voorleesstem: dezelfde woorden, in de spelling van nu.
 """
-import html, json, pathlib, re, unicodedata
+import html, io, json, pathlib, re, unicodedata
 import fitz
+from PIL import Image
 W = pathlib.Path(__file__).resolve().parents[2]; TEKST = W / 'scripts/website/voorleesteksten'
 NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'maak.html': 'Zelf maken', 'kranten.html': 'Kranten', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'gesprek.html': 'Het gesprek'}
 
@@ -29,6 +30,14 @@ def pagina(f):
     klaar(); return uit
 dag = ['']
 
+DUIM = W / 'site/beelden/zoek'
+def duim(naam, beeld):
+    """Een klein plaatje bij een zoekresultaat: het bovenste stuk van het bericht of de bladzijde."""
+    f = DUIM / (naam + '.jpg')
+    if not f.exists():
+        DUIM.mkdir(parents=True, exist_ok=True); im = beeld().convert('RGB'); b, h = im.size; h2 = min(h, round(b * 1.25)); im.crop((0, 0, b, h2)).resize((176, max(1, round(176 * h2 / b))), Image.LANCZOS).save(f, quality=78, optimize=True)
+    return 'site/beelden/zoek/' + f.name
+
 def kranten(lijst):
     """Titel, tekst en samenvatting van elk bericht. lijst komt uit bouw.py."""
     T = {}
@@ -38,7 +47,7 @@ def kranten(lijst):
     for b in lijst:
         x = T.get(b['naam']); 
         if not x: print('geen volledige tekst voor de zoekfunctie:', b['naam'])
-        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst'])))
+        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst']), b=duim(b['naam'], lambda: Image.open(W / b['src']))))
     return uit
 
 def artikelen(delen):
@@ -46,7 +55,7 @@ def artikelen(delen):
     for nr, (f, url) in enumerate(zip(sorted((W / 'bronnen').glob('AHT*.pdf')), delen), 1):
         for i, p in enumerate(fitz.open(f), 1):
             x = schoon(re.sub(r'(\w)[-\u00ad]\s*\n\s*(?=[a-zà-ÿ])', r'\1', p.get_text()))
-            if len(x) > 80: uit.append(dict(g='bron', k='Artikel van Olaf Janssen', t=f'De Arnhemsche Eau de Colognefabriek, deel {nr}, blad {i} van de pdf', u=url.replace('/wiki/File:', '/wiki/Special:FilePath/') + f'#page={i}', x=x))
+            if len(x) > 80: uit.append(dict(g='bron', k='Artikel van Olaf Janssen', t=f'De Arnhemsche Eau de Colognefabriek, deel {nr}, blad {i} van de pdf', u=url.replace('/wiki/File:', '/wiki/Special:FilePath/') + f'#page={i}', x=x, b=duim(f'artikel-{nr}-{i:02}', lambda: Image.open(io.BytesIO(p.get_pixmap(dpi=60).tobytes('png'))))))
     return uit
 
 def maak(lijst, delen):

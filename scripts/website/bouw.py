@@ -111,7 +111,9 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 <meta property="og:description" content="{html.escape(omschrijving)}">
 <meta property="og:type" content="website">
 <link rel="icon" href="{ICOON}">
+<link rel="preload" href="site/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site/stijl.css">
+<script>try{{if(localStorage.getItem("letter")==="rustig")document.documentElement.classList.add("rustig")}}catch{{}}</script>
 </head>
 <body>
 <a class="spring-naar" href="#inhoud">Naar de inhoud</a>
@@ -124,8 +126,11 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
  <div><h2>Zelf verder zoeken</h2><ul><li><a href="{DEEL1}">Artikel van <span class="naam">Olaf Janssen</span>, deel 1</a></li><li><a href="{DEEL2}">Artikel van <span class="naam">Olaf Janssen</span>, deel 2</a></li><li><a href="{REPO}/blob/main/BRONNEN-UITZOEKEN.md">Bronnen die we nog zoeken</a></li><li><a href="{REPO}">Alle bestanden op GitHub</a></li></ul></div>
  <div class="slot"><p>Het onderzoek naar de fontein is van <span class="naam">Olaf Janssen</span>. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
  <p><strong>Rechten.</strong> Niet alles op deze site is vrij te gebruiken. Een deel is publiek domein en de artikelen van <span class="naam">Olaf Janssen</span> hebben de licentie CC BY-SA. Van enkele beelden zoeken we de rechten nog uit. <a href="bronnen.html#rechten">Bekijk eerst wat er per bron geldt</a></p>
- <p>Laatste update: <time datetime="{VANDAAG.isoformat()}">{VANDAAG.day} {MAANDNAAM[VANDAAG.month - 1]} {VANDAAG.year}</time></p></div>
+ <p>Laatste update: <time datetime="{VANDAAG.isoformat()}">{VANDAAG.day} {MAANDNAAM[VANDAAG.month - 1]} {VANDAAG.year}</time></p>
+ <p><button type="button" class="letterkeuze" aria-pressed="false">Letter zonder schreven</button></p></div>
 </div></footer>
+<script>{{/* oude links naar een hoofdstuk dat een ander nummer kreeg of is verhuisd */const o=decodeURIComponent(location.hash.slice(1)),m=/^\\d+-(.+)/.exec(o);if(m&&!document.getElementById(o)){{if(m[1]==="de-bezoekers-op-de-website")location.replace("bronnen.html#de-figuren-in-het-3d-model");else{{const d=[...document.querySelectorAll("[id]")].find(e=>e.id.replace(/^\\d+-/,"")===m[1]);if(d)location.replace("#"+d.id)}}}}else if(o==="hoe-zag-het-paleis-voor-volksvlijt-er-vanbinnen-uit"&&!document.getElementById(o))location.replace("bronnen.html#de-zaal-in-het-3d-model")}}</script>
+<script>{{const k=document.querySelector(".letterkeuze"),h=document.documentElement.classList,z=()=>k.setAttribute("aria-pressed",h.contains("rustig"));z();k.onclick=()=>{{const y=k.getBoundingClientRect().top;h.toggle("rustig");z();scrollBy({{top:k.getBoundingClientRect().top-y,behavior:"instant"}});try{{localStorage.setItem("letter",h.contains("rustig")?"rustig":"")}}catch{{}}}}}}</script>
 </body>
 </html>
 """, encoding='utf-8', newline='\n')

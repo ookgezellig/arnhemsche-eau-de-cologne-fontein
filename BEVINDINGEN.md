@@ -28,10 +28,10 @@ gelden steeds gezien vanaf het standpunt van de fotograaf.
 | 15 | De koppen aan het reservoir zijn leeuwen, en geen spuiters | Leeuwen: groot. Geen spuiters: redelijk |
 | 16 | Amsterdam 1875-1876, Philadelphia 1876, Arnhem februari 1878, Parijs 1878, Arnhem 1879 | Groot |
 | 17 | Boven het gordijn op foto 3 zitten sierlijsten en een gewelf met rozetten | Aanwezig: groot. Maten: geschat |
-| 20 | Het voetstuk had kasten voor de voorraad, misschien achter de zes panelen aan de voorkant | Kasten: zeker. Dat juist die panelen deurtjes waren: mogelijk |
-| 21 | Extra krantenberichten nuanceren het verhaal van Parijs, de wapens en de oprichting | Per punt verschillend |
-| 22 | De Hoge Raad deed in 1885 twee keer uitspraak in de zaak tussen Elbers en Van den Bergh | Groot: gepubliceerd in het Weekblad van het Recht. Lezing door een jurist is nog nodig |
-| 23 | Na 1897: brand, een eigen merk, een rondleiding, verkoop en sluiting in 1937 | Per punt verschillend |
+| 19 | Het voetstuk had kasten voor de voorraad, misschien achter de zes panelen aan de voorkant | Kasten: zeker. Dat juist die panelen deurtjes waren: mogelijk |
+| 20 | Extra krantenberichten nuanceren het verhaal van Parijs, de wapens en de oprichting | Per punt verschillend |
+| 21 | De Hoge Raad deed in 1885 twee keer uitspraak in de zaak tussen Elbers en Van den Bergh | Groot: gepubliceerd in het Weekblad van het Recht. Lezing door een jurist is nog nodig |
+| 22 | Na 1897: brand, een eigen merk, een rondleiding, verkoop en sluiting in 1937 | Per punt verschillend |
 
 **Wie zag wat?** Olaf Janssen vond foto 3, de stereofoto en de plattegrond. Hij merkte op dat:
 
@@ -570,7 +570,7 @@ omdat er nog auteursrecht op kan rusten: [De Tijd, 24 december 1958](https://res
 ## 17. De zaal achter de fontein
 
 Op foto 3 is boven het gordijn een deel van de zaal te zien. In de fotostand toont de website dat stuk zoals op de foto. De rest van de zaal volgt andere beelden van het
-Paleis voor Volksvlijt.
+Paleis voor Volksvlijt, zie [Bronnen en keuzes](BRONNEN.md#de-zaal-in-het-3d-model).
 
 | Te zien op foto 3 | Ingevuld op de website |
 |---|---|
@@ -607,45 +607,8 @@ gekarteld en verouderd is, en geen strak ruitpatroon.
 Er zijn ook verschillen. Hekking tekende rond de boog een brede band met ranken, en die is op foto 3 niet te zien. Zijn tekening is bovendien een schets met waterverf, dus maten kun je er niet uit halen.
 Een foto van een zijzaal met dezelfde lijsten als op foto 3 zou het kunnen bewijzen. Zo'n foto uit een ander gebouw, bijvoorbeeld in Arnhem, zou het weerleggen.
 
-### Hoe zag het Paleis voor Volksvlijt er vanbinnen uit?
-
-Het gebouw van architect Cornelis Outshoorn stond aan het Frederiksplein in Amsterdam. Het ging open op 16 augustus 1864 en brandde in april 1929 af. Het bestond vooral uit gietijzer en glas. De
-grote zaal was ongeveer 112 bij 31 meter en had [aan weerszijden vier bijzalen](https://www.amsterdamopdekaart.nl/1850-1940/Frederiksplein/Paleis_voor_Volksvlijt).
-
-Op Wikimedia Commons staan 124 beelden van het interieur. De beschrijvingen daarvan zijn doorgenomen, en ongeveer de helft van de beelden is bekeken. Deze zijn gebruikt:
-
-| Te zien | Bron | In de zaal op de website |
-|---|---|---|
-| Slanke zuilen, vier in een bundel, met bladeren bovenaan en een vierkante voet | Foto's van Wegner en Mottu, 1864: [1](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg), [2](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg), [3](https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg) | Rijen zuilen, anderhalve meter van de muur |
-| Een galerij met een opengewerkte balustrade en een ijzeren vakwerkligger eronder | Dezelfde drie foto's | Een galerij langs drie muren |
-| Opengewerkte ijzeren bogen tussen de zuilen | Dezelfde drie foto's | Bogen boven de galerij |
-| Een glazen dak op dunne ijzeren ribben, met zwaardere bogen vol ronde openingen ertussen | Foto 2 en 3, en [RP-F-F01712-B](https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg) | Een glazen tongewelf met dunne ribben en twee zware bogen |
-| Een groot waaiervormig raam in de eindmuur, met een krans van cirkels | Foto 2 en 3, en Hekking | Hetzelfde raam in beide eindmuren |
-| Gladde, lichte muren achter de zuilen | Foto 1 en 3 | Pleisterwerk. Daar hangen de krantenberichten |
-| Een houten vloer met lange planken | Foto 2 en 3 | Een plankenvloer |
-| Hoge doorgangen zonder zichtbare deur | Foto 1 en Hekking | Een open doorgang van 3,35 meter hoog, met de volgende zaal erachter |
-| Vlaggen aan schuine stokken, hoog langs het dak | Foto 2 en 3, en de [kleurenprent van de inwijding](https://commons.wikimedia.org/wiki/File:Emrik_en_Binger_(1830-1916),_Afb_010097004467.jpg) | Vlaggen op dezelfde plek |
-
-**Wat hier is gekozen of ingevuld:**
-
-- **De combinatie.** Foto 3 past het best bij een gepleisterde zijzaal. De zuilen, de galerij en het glazen dak komen uit de grote zaal. Een zaal waarin alles zo bij elkaar stond, is op geen enkele bron te zien.
-- **De maten.** De zaal op de website is veel kleiner dan de grote zaal. De zuilen staan waar ruimte is tussen de krantenberichten.
-- **De doorgang.** De boog erboven en de plek zijn gekozen. Hekking tekende een rechte bovenkant.
-- **De kleuren.** De foto's zijn eenkleurig, dus die zijn geschat.
-- **De vlaggen.** Bij de opening in 1864 hingen er vlaggen van meer landen. Hoe het er in 1876 bij hing, is niet bekend. De helft is hier Nederlands. De vlaggen van Amsterdam, Arnhem en
-  Gelderland zijn een toevoeging: geen beeld laat zien dat die er hingen. De Amsterdamse is rood, wit en zwart met het stadswapen in het midden. De [vlag met drie kruisen is pas sinds 1975 officieel](https://nl.wikipedia.org/wiki/Vlag_van_Amsterdam).
-
-| Vlag | Nu | Op de website |
-|---|---|---|
-| Arnhem | Wit en blauw met een gestileerde adelaar, [omstreeks 1970 vastgesteld](https://nl.wikipedia.org/wiki/Vlag_van_Arnhem) | Het stadswapen als vlag: een zilveren adelaar met twee koppen op blauw. Dat [wapen is sinds 1816 officieel](https://nl.wikipedia.org/wiki/Wapen_van_Arnhem) en de adelaar staat al op zegels uit 1281 |
-| Gelderland | Blauw, geel en zwart, [vastgesteld in 1953](https://nl.wikipedia.org/wiki/Vlag_van_Gelderland) | Het wapen als vlag: links een gouden leeuw op blauw, rechts een zwarte leeuw op goud. Die twee leeuwen [horen al eeuwen bij Gelre](https://nl.wikipedia.org/wiki/Wapen_van_Gelderland) |
-
-Of deze wapens in 1876 ook echt als vlag werden gebruikt, is niet gevonden. De adelaar en de leeuwen zijn overgetrokken van [moderne tekeningen](bronnen/vlaggen/README.md).
-
-Op de website stond eerder een gesloten zaal met een stenen plafond vol sterren en een deur met het woord Uitgang. Die waren verzonnen en zijn weg.
-
-**Geen reconstructie** zijn de ingelijste berichten aan de muur, de indeling ervan en de bordjes eronder. Die zijn voor de website bedacht. De
-bordjes zijn vrij ontworpen in de geest van 1876, met het lettertype Old Standard (licentie OFL).
+De rest van de zaal, met de zuilen, het glazen dak, de vlaggen en de figuren, is gemaakt voor de website. Waar dat op berust, staat in
+[Bronnen en keuzes](BRONNEN.md#de-zaal-in-het-3d-model).
 
 ## 18. Foto en model op elkaar gelegd
 
@@ -662,42 +625,7 @@ de lambrisering, het gewelf en de boog zitten nu op de hoogte die uit de foto vo
 **Het gordijn** op de website is van de foto afgeleid: de bovenrand, de plooien en de tekening van de stof. Achter de fontein en links van de foto is het
 met hetzelfde patroon aangevuld. De rode kleur is een keuze, want de foto is eenkleurig. Dat het gordijn licht beweegt, is bedacht.
 
-## 19. De bezoekers op de website
-
-De mensen in de zaal zijn bedacht. Er is geen foto of verslag dat laat zien wie er kwamen kijken. Hun kleding volgt bronnen uit 1875 en 1876.
-
-| Uit bronnen | Ingevuld |
-|---|---|
-| Vrouwen: nauw lijfje tot over de heup, rok van voren recht en achter vol en laag, opgenomen overrok, geplooide stroken, kleine sleep, hoedje met veer | Kleuren, precieze snit, gezichten |
-| Mannen: geklede jas of korter colbert, vest, hoge hoed of bolhoed, vaak een baard | Kleuren, houding |
-| Meisjes: korte jurk met sjerp en laarsjes. Jongens: kniebroek en matrozenkraag | De lengte van de rok per leeftijd |
-| Kinderwagen: drie wielen, vouwkap, duwstang | De kleur en de vorm van de bak |
-
-Gebruikt zijn modeplaten in het Rijksmuseum: [De Gracieuse 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-OB-103.070), [Il Monitore della Moda, 30 oktober 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-2009-2858),
-[Journal des Chapeliers, januari 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-2009-3652) en [La Mode Illustrée 1876](https://commons.wikimedia.org/w/index.php?search=RP-P-2009-3640). Verder een [japon in het Centraal Museum](https://www.centraalmuseum.nl/en/collection/4468-001-002-tweedelige-japon-bestaande-uit-lijfje-en-rok-anoniem), de
-[kinderwagen in het Science Museum](https://collection.sciencemuseumgroup.org.uk/objects/co25484/victorian-three-wheeled-double-childs-perambulator) en de overzichten van het [Fashion Institute of Technology](https://fashionhistory.fitnyc.edu/1876-2/) en [FamilySearch](https://www.familysearch.org/en/blog/1870s-fashion-how-men-women-children-dressed).
-Dit is mode voor mensen met geld. Over de kleding van Nederlandse arbeiders en streekdracht in deze zaal is geen bron gevonden.
-
-**De vrouw in het wit** is een andere: haar tekende Cuypers zelf, links op zijn ontwerp. Te zien op de tekening zijn de gekruiste armen, het opgeheven hoofd, de krullen, de doek aan
-het achterhoofd, de kraag, de strookjes op de mouwen, de strikken en de drie geplooide banden onder aan de rok. Haar gezicht, haar handen en de kleur van huid, haar en ogen zijn
-ingevuld. De jurk is wit gelaten, omdat Cuypers haar niet inkleurde. Op de website is ze fijner uitgewerkt dan in het printmodel.
-
-**De waterstralen** lopen van de tuiten van het model naar de kommen, zoals op de lijntekening. Kracht, dikte en kleur zijn gekozen; zie ook bevinding 13. Ze zijn dun gehouden, omdat een krant uit 1878 schreef over "een paar dunne straaltjes".
-
-**Het geluid** is bedacht. De bezoekers praten zachtjes in zinnetjes die voor de website zijn geschreven, met woorden en feiten uit de krantenberichten. Computerstemmen spreken
-ze uit in het Nederlands van nu. De kinderstemmen zijn bewerkte stemmen van volwassenen. Ook het water is berekend. Er is geen opname uit de zaal gebruikt.
-
-**De voorgelezen artikelen** zijn wel echt: de computerstem leest het hele artikel. De oude spelling is modern geschreven en afkortingen zijn voluit. Is een zin op de uitsnede
-niet compleet, dan is die overgeslagen. Van de twee artikelen in het Arnhems Historisch Tijdschrift worden de noten, de bijschriften en het stukje over de auteur niet gelezen. De teksten staan in
-[voorleesteksten](scripts/website/voorleesteksten).
-
-**De gele markering.** Wanneer elk woord klinkt, komt uit het stemmodel zelf. Waar het op de scan staat, is gevonden met tekstherkenning en daarna naast de voorgelezen tekst
-gelegd. Van de 6.086 woorden zijn er 5.754 zo herkend. De rest is ingevuld op de open plek tussen twee buurwoorden, en 60 woorden kregen geen plek. Dat zijn vooral jaartallen. Bij de twee
-lange artikelen loopt de markering niet over de scan, maar over de tekst onder de eerste afbeelding.
-
-**De zaal** om de bezoekers heen staat in [bevinding 17](#17-de-zaal-achter-de-fontein).
-
-## 20. Kastjes met deurtjes in het voetstuk
+## 19. Kastjes met deurtjes in het voetstuk
 
 De Arnhemsche Courant van 9 november 1875 schrijft dat een deel van het voetstuk het water opvangt, "terwijl de kasten daaromhenen tot
 bergplaatsen strekken". De Java-bode van 21 december 1875 neemt dat bijna letterlijk over. Er waren dus kasten in het voetstuk. **Zeker.**
@@ -708,7 +636,7 @@ bij dubbele deurtjes. **Mogelijk.** Scharnieren, knoppen of een slot zijn niet t
 **Ingevuld** zijn: dat juist deze panelen open konden, de draairichting, de diepte van circa 30 cm, de twee planken en welke flesjes er stonden.
 Links, midden en rechts staan dezelfde soorten als erboven. Dat koos Olaf. Het opvangvat staat rechtsachter en zit de kastjes niet in de weg.
 
-## 21. Wat de extra krantenberichten toevoegen
+## 20. Wat de extra krantenberichten toevoegen
 
 Voor de website zijn 43 berichten extra uitgeknipt, over de fontein en over de fabriek. Ze staan met link in de
 [tabel](bronnen/kranten/README.md) en op de krantenpagina van de website. Dit valt op naast de twee artikelen:
@@ -729,7 +657,7 @@ Voor de website zijn 43 berichten extra uitgeknipt, over de fontein en over de f
 - **Na 1879** is er geen bericht over de fontein gevonden. De fabriek deed in 1881 mee in Leeuwarden en in 1883 in Amsterdam, maar volgens Olaf wijst
   niets erop dat de fontein daar stond.
 
-## 22. Hoe de zaak Elbers afliep
+## 21. Hoe de zaak Elbers afliep
 
 Deel 2 van het artikel laat open hoe de rechtszaken tussen de boekhouder J.A. Elbers en Van den Bergh eindigden. Het Weekblad van het Recht
 drukte de uitspraken af. Er waren twee cassatiezaken, met een verschillende uitkomst.
@@ -753,7 +681,7 @@ De noten van deel 2 leverden nog meer details op:
 - **Leeuwarden, 1881.** De zilveren medaille was voor voorwerpen "ter opluistering", dus buiten de wedstrijd.
 - **Een loterijkantoor.** Aan het Willemsplein 10 opende op 25 oktober 1897 een loterijkantoor.
 
-## 23. De fabriek na 1897
+## 22. De fabriek na 1897
 
 Deel 2 stopt in 1897. Olaf Janssen onderzoekt de jaren daarna nog. Dit kwam al zoekend boven, vooral via de categorie op
 Wikimedia Commons en Delpher. Het is geen volledig overzicht.

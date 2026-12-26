@@ -7,6 +7,14 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Website**
 
+- Wijs een figuur, een vlag of een stuk ijzerwerk in de zaal aan en je leest wat het is. Klik erop voor uitleg en de oude foto of plaat. Figuren en de kinderwagen kun je ronddraaien.
+- De kinderwagen is gemaakt naar een wagentje van omstreeks 1870 in het Science Museum. De kleding volgt nu per figuur een eigen modeplaat of een bewaard kledingstuk.
+- Het wapen van Amsterdam hangt als vlag in de zaal, naast die van Arnhem en Gelderland.
+- Nieuwe letters in de stijl van de negentiende eeuw, met een knop voor een letter zonder schreven.
+- De knop Terug naar de fontein staat nu ook op brede schermen bij elk onderdeel.
+- Elk onderdeel, bericht en figuur heeft een eigen webadres. Dat staat vanzelf in de adresbalk.
+- Zoekresultaten bij kranten en publicaties hebben een klein plaatje.
+- De uitleg over de zaal, de figuren, het geluid en het voorlezen staat nu in Bronnen en keuzes. De bevindingen erna kregen een nieuw nummer; oude links blijven werken.
 - De zaal is opnieuw gemaakt naar foto's van het Paleis voor Volksvlijt: gietijzeren zuilen, een galerij, een glazen dak, vlaggen en een open doorgang. Het stenen plafond en de deur zijn weg. Op verzoek van Olaf hangen er ook vlaggen met de wapens van Arnhem, Gelderland en Amsterdam.
 - Nieuw: [zoeken](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/zoeken.html) in alle pagina's, alle krantenberichten en de twee artikelen.
 - Het bronmateriaal op de voorpagina heeft paginanummers en een schuif. De foto's en tekeningen staan in een nieuwe volgorde.

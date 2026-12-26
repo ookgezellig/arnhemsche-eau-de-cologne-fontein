@@ -21,11 +21,15 @@ export function carrousel(vak, keuze = []) {
     i = Math.min(ul.children.length - 1, Math.max(0, i)); const c = ul.children[i], ver = Math.abs(i - nu()) > 2; doel = i; clearTimeout(w); w = setTimeout(klaar, 900);
     ul.scrollTo({ left: c.offsetLeft - ul.offsetLeft - (ul.clientWidth - c.offsetWidth) / 2, behavior: direct || ver || rustig.matches ? 'instant' : 'smooth' }); toon(i);
   };
-  const klaar = () => { doel = null; toon() };
+  // welke rij en welk nummer staan in het adres, zodat je een bron kunt delen: ?rij=krantbladen&nr=12#bronnen
+  const adres = () => { const p = new URLSearchParams(location.search), i = nu(); p.delete('rij'); p.delete('nr'); if (ul !== eerste) p.set('rij', ul.id); if (i || ul !== eerste) p.set('nr', i + 1); const u = location.pathname + (p.size ? '?' + p : '') + (p.has('nr') ? '#bronnen' : location.hash); if (u !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', u) };
+  const eerste = ul; let zelf = false; const klaar = () => { doel = null; toon(); if (zelf) { zelf = false; adres() } };
+  for (const t of ['click', 'pointerdown', 'keydown', 'wheel', 'touchstart']) vak.addEventListener(t, () => { zelf = true }, { passive: true, capture: true });
   vak.querySelectorAll('[data-stap]').forEach(k => k.onclick = () => naar((doel ?? nu()) + +k.dataset.stap));
   vak.querySelectorAll('ul.rij').forEach(u => u.addEventListener('scroll', () => { if (u !== ul) return; clearTimeout(w); w = setTimeout(klaar, 120) }, { passive: true }));
   balk.oninput = () => { sleept = true; naar(balk.value - 1, true) }; balk.onchange = () => { sleept = false };
-  keuze.forEach(k => k.onclick = () => { const i = plek.get(document.getElementById(k.dataset.bron)) || 0; plek.set(ul, doel ?? nu()); ul.hidden = true; ul = document.getElementById(k.dataset.bron); ul.hidden = false; keuze.forEach(a => a.setAttribute('aria-pressed', a === k)); naar(i, true) });
+  keuze.forEach(k => k.onclick = () => { const i = plek.get(document.getElementById(k.dataset.bron)) || 0; plek.set(ul, doel ?? nu()); ul.hidden = true; ul = document.getElementById(k.dataset.bron); ul.hidden = false; zelf = true; keuze.forEach(a => a.setAttribute('aria-pressed', a === k)); naar(i, true) });
   smal.addEventListener('change', () => toon()); addEventListener('resize', () => { const i = plek.get(ul); if (i !== nu()) naar(i, true) });
   toon();
+  const p = new URLSearchParams(location.search), k = keuze.find(k => k.dataset.bron === p.get('rij')); if (k && k.dataset.bron !== ul.id) { ul.hidden = true; ul = document.getElementById(k.dataset.bron); ul.hidden = false; keuze.forEach(a => a.setAttribute('aria-pressed', a === k)) } if (+p.get('nr') > 0) naar(p.get('nr') - 1, true);
 }
