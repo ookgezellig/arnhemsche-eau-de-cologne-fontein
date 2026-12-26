@@ -1,6 +1,26 @@
 // Gemaakt door scripts/website/maak_berichten.py uit scripts/kranten/meer_berichten.json
 export const MEER = [
  {
+  "src": "site/beelden/kranten/1867-starke-reclamekaart.jpg",
+  "maat": [
+   1400,
+   902
+  ],
+  "soort": "fabriek",
+  "titel": "Reclamekaart van Starke & Co, omstreeks 1867",
+  "kaart": [
+   "omstreeks 1867",
+   "Reclamekaart van Starke & Co"
+  ],
+  "kort": "Starke stookte eerst likeur",
+  "tekst": "Reclame van stokerij De Dorstige Pleïaden in Amsterdam. Pieter Menso Starke, die later bij de fontein stond, was een van de eigenaars.",
+  "staat": "De kaart prijst in het Engels en het Frans jenever, curaçao en anisette aan. In het midden staat een blauw schild met sterren, met daaromheen een riem met de naam van de stokerij. Het adres is de Oude Teertuinen in Amsterdam.",
+  "duiding": "Over de fontein staat er niets op. De kaart laat wel zien wat Starke deed voordat hij naar Philadelphia ging. Wikimedia Commons dateert haar rond 1867 of 1868.",
+  "plek": "losse reclamekaart, geen krant",
+  "url": "https://commons.wikimedia.org/wiki/File:Reclame_van_Stoomlikeurstokerij_2e_Klasse_%E2%80%98De_Dorstige_Ple%C3%AFaden%E2%80%99_van_Starke_%26_Co,_Oude_Teertuinen,_Amsterdam,_1867-68.jpg",
+  "bij": "Wikimedia Commons"
+ },
+ {
   "src": "site/beelden/kranten/1873-12-10-arnhemsche-courant.jpg",
   "maat": [
    1400,
@@ -201,6 +221,26 @@ export const MEER = [
   "bij": "p. 5, Delpher"
  },
  {
+  "src": "site/beelden/kranten/1876-08-26-overveluwsch-weekblad.jpg",
+  "maat": [
+   1294,
+   510
+  ],
+  "soort": "fabriek",
+  "titel": "Overveluwsch weekblad, 26 augustus 1876",
+  "kaart": [
+   "26 augustus 1876",
+   "Overveluwsch weekblad"
+  ],
+  "kort": "Pas op voor misleiding",
+  "tekst": "De fabriek heet nu Koninklijke en heeft een vaste reiziger. Winkeliers krijgen de raad goed op zijn naam te letten.",
+  "staat": "De eau de cologne is te koop bij de weduwe Gersom in de Donkerstraat. Winkeliers worden dringend gevraagd te letten op de naam van de reiziger, de heer J. B. H. Bars. Dat is bedoeld om misleiding te voorkomen. Boven de tekst staat het koninklijk wapen.",
+  "duiding": "De waarschuwing doet vermoeden dat anderen zich als verkoper van de fabriek voordeden. Dat staat er niet met zoveel woorden.",
+  "plek": "op Wikimedia Commons, geplaatst door Olaf Janssen",
+  "url": "https://commons.wikimedia.org/wiki/File:Arnhemsche_Eau_de_Cologne-fabriek_Predicaat_Koninklijk.jpg",
+  "bij": "p. 4, Wikimedia Commons"
+ },
+ {
   "src": "site/beelden/kranten/1876-10-14-arnhemsche-courant.jpg",
   "maat": [
    1400,
@@ -381,6 +421,26 @@ export const MEER = [
   "bij": "p. 5, Delpher"
  },
  {
+  "src": "site/beelden/kranten/1878-09-20-makassaarsch-handelsblad.jpg",
+  "maat": [
+   1400,
+   490
+  ],
+  "soort": "fabriek",
+  "titel": "Makassaarsch handels-blad, 20 september 1878",
+  "kaart": [
+   "20 september 1878",
+   "Makassaarsch handels-blad"
+  ],
+  "kort": "Hofleverancier in de tropen",
+  "tekst": "Ook op Celebes, het huidige Sulawesi, was het Arnhemse water te koop. De fabriek pronkt met de keizer van Brazilië.",
+  "staat": "Links en rechts staat dat de fabriek hofleverancier is van de keizer van Brazilië. Boven staan het koninklijk wapen en de medaille van Philadelphia. Het water is volgens de tekst te koop bij de meeste tokohouders van Nederlands-Indië.",
+  "duiding": "Op Wikimedia Commons staat dezelfde advertentie met de datum 8 september 1878. Ze is die maanden vaker geplaatst.",
+  "plek": "bijna de hele breedte van de bladzijde, onder het midden van de bovenste helft",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB19:000588075:mpeg21:a00012",
+  "bij": "p. 3, Delpher"
+ },
+ {
   "src": "site/beelden/kranten/1879-02-14-locomotief.jpg",
   "maat": [
    982,
@@ -461,6 +521,26 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
+  "src": "site/beelden/kranten/1881-07-21-grondwet.jpg",
+  "maat": [
+   1400,
+   1347
+  ],
+  "soort": "fabriek",
+  "titel": "De grondwet, 21 juli 1881",
+  "kaart": [
+   "21 juli 1881",
+   "De grondwet"
+  ],
+  "kort": "Arnhem naast Keulen en Antwerpen",
+  "tekst": "Een winkel in Roosendaal verkoopt eau de cologne, eau d'Anvers en eau d'Arnhem. Arnhem staat dus in één rij met Keulen en Antwerpen.",
+  "staat": "Bovenaan staat groot dat het water goedkoop en fris is. Daaronder staan de drie soorten onder elkaar. J. van Poll-Suykerbuyk in Roosendaal verkoopt ze, samen met geurtjes en fijne zeep.",
+  "duiding": "De naam eau d'Arnhem was in 1875 al bedacht. Zes jaar later was hij blijkbaar bekend genoeg om zonder uitleg in een advertentie te staan.",
+  "plek": "in het midden van de bladzijde, op een derde van boven",
+  "url": "https://resolver.kb.nl/resolve?urn=MMGARO01:000168313:mpeg21:a0014",
+  "bij": "p. 4, Delpher"
+ },
+ {
   "src": "site/beelden/kranten/1881-12-06-nieuws-van-den-dag.jpg",
   "maat": [
    962,
@@ -501,6 +581,46 @@ export const MEER = [
   "bij": "p. 7, Delpher"
  },
  {
+  "src": "site/beelden/kranten/1887-adresboek.jpg",
+  "maat": [
+   1209,
+   475
+  ],
+  "soort": "fabriek",
+  "titel": "Nieuw Arnhemsch adresboek, 1887",
+  "kaart": [
+   "1887",
+   "Nieuw Arnhemsch adresboek"
+  ],
+  "kort": "Vet gedrukt terug",
+  "tekst": "Van den Bergh staat weer in het adresboek, als enige op dit stukje in vette letters.",
+  "staat": "Hij wordt fabrikant van eau de cologne genoemd. Zijn kantoor is aan de Utrechtsestraat, nummer 3. Boven en onder hem staan gewone regels, met een timmerman en een tapper.",
+  "duiding": "In de drie jaren hiervoor stond de fabriek niet in het adresboek. Volgens deel 2 wilde Van den Bergh zijn terugkomst hiermee benadrukken.",
+  "plek": "op Wikimedia Commons, geplaatst door Olaf Janssen. Het adresboek is van het Gelders Archief",
+  "url": "https://commons.wikimedia.org/wiki/File:Vermelding_van_N.L.J_van_den_Bergh_als_fabrikant_van_eau_de_cologne,_Nieuw_Arnhemsch_adresboek,_1887.jpg",
+  "bij": "p. 100, Wikimedia Commons"
+ },
+ {
+  "src": "site/beelden/kranten/1889-adresboek.jpg",
+  "maat": [
+   1268,
+   1064
+  ],
+  "soort": "fabriek",
+  "titel": "Nieuw Arnhemsch adresboek, 1889",
+  "kaart": [
+   "1889",
+   "Nieuw Arnhemsch adresboek"
+  ],
+  "kort": "Vijf medailles op oranje papier",
+  "tekst": "Een advertentie op oranje papier met alle prijzen. De fabriek zit nu aan de Tramstraat 13.",
+  "staat": "Een kistje met zes flacons van de beste soort kost 4,50 gulden. Met drie flacons is het 2,30 gulden. Er is ook goedkoper water om je mee te wassen, per halve wijnfles. De fabriek noemt vijf tentoonstellingen, van Philadelphia tot Amsterdam.",
+  "duiding": "De tekst lijkt te zeggen dat de fabriek vijf keer de eerste medaille kreeg. In Parijs was het maar een eervolle vermelding. De Tramstraat bestaat niet meer.",
+  "plek": "op Wikimedia Commons, geplaatst door Olaf Janssen. Het adresboek is van het Gelders Archief",
+  "url": "https://commons.wikimedia.org/wiki/File:Advertentie_van_de_Konininklijke_Arnhemsche_Eau_de_Cologne-fabriek_in_het_Nieuw_Arnhemsch_adresboek_van_1889.jpg",
+  "bij": "p. na 388, Wikimedia Commons"
+ },
+ {
   "src": "site/beelden/kranten/1897-12-30-arnhemsche-courant.jpg",
   "maat": [
    1362,
@@ -535,10 +655,170 @@ export const MEER = [
   "kort": "Brand in de fabriek",
   "tekst": "Een lekkend vat ontploft in een eau-de-colognefabriek in Arnhem. Twee panden branden uit.",
   "staat": "De brand was op een vrijdagavond rond zes uur in de Menthenstraat. De bewoner kwam met licht te dicht bij een lekkend vat. Het vat ontplofte en hij sprong uit het raam van de eerste verdieping. Hij raakte zwaar gewond. Ook het pand ernaast, van de heer Breyer, brandde helemaal uit.",
-  "duiding": "De krant noemt de naam van de fabriek niet. Het nieuws van den dag van 31 januari 1898 schrijft wel Arnhemsche Eau-de-Cologne-fabriek. Waarschijnlijk is dit de zaak van de weduwe Rutgers, die zelf Breijer heette, maar zeker is dat niet.",
+  "duiding": "De krant noemt de naam van de fabriek niet. Het nieuws van den dag van 31 januari 1898 schrijft wel Arnhemsche Eau-de-Cologne-fabriek. Het was de zaak van de weduwe Rutgers, die zelf Breijer heette. Dat blijkt uit haar eigen mededeling in Het nieuws van den dag van 2 februari 1898.",
   "plek": "linkerkolom, net boven het midden van de bladzijde",
   "url": "https://resolver.kb.nl/resolve?urn=MMRHCG04:234931022:mpeg21:a00020",
   "bij": "p. 2, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1898-02-02-nieuws-van-den-dag.jpg",
+  "maat": [
+   966,
+   796
+  ],
+  "soort": "fabriek",
+  "titel": "Het nieuws van den dag, 2 februari 1898",
+  "kaart": [
+   "2 februari 1898",
+   "Het nieuws van den dag"
+  ],
+  "kort": "Na de brand",
+  "tekst": "Vijf dagen na de brand meldt de weduwe Rutgers dat het werk even stilligt.",
+  "staat": "De firma Van den Bergh & Co. laat haar klanten weten dat er op 28 januari brand was. Daardoor kan ze op dit moment niet werken. Ze doet er alles aan om dat zo snel mogelijk op te lossen. Onder het bericht staat ook de naam van de weduwe F. Rutgers.",
+  "duiding": "Dit bewijst dat de brand in de Menthenstraat bij deze fabriek was. Andere kranten noemden toen geen naam van de eigenaar.",
+  "plek": "rechterkolom, op een vijfde van boven",
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010125830:mpeg21:a0011",
+  "bij": "p. 3, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1898-08-21-bredasche-courant.jpg",
+  "maat": [
+   1343,
+   2761
+  ],
+  "soort": "fabriek",
+  "titel": "Bredasche courant, 21 augustus 1898",
+  "kaart": [
+   "21 augustus 1898",
+   "Bredasche courant"
+  ],
+  "kort": "Een wakkere vrouw",
+  "tekst": "De fabriek doet mee aan de tentoonstelling van Vrouwenarbeid in Den Haag. De krant schrijft een loflied op de weduwe Rutgers.",
+  "staat": "Mevrouw Rutgers leidt de fabriek en beheert daarnaast ruim vijfhonderd woningen. Ze doet zelf de fabricage en de boekhouding, bijna alleen met vrouwelijk personeel. Na een brand hielp ze een nieuw gebouw te ontwerpen, en daar bloeit de zaak nu. De schrijver zet haar af tegen vrouwen die congressen bezoeken en rechten eisen.",
+  "duiding": "Na de fontein van 1876 is dit een nieuwe tentoonstelling voor de fabriek. Het verhaal gaat nu niet over een bouwwerk maar over de vrouw die de zaak leidt.",
+  "plek": "rechterkolom, vanaf het midden van de bladzijde",
+  "url": "https://resolver.kb.nl/resolve?urn=MMSAB05:259495143:mpeg21:a00029",
+  "bij": "p. 6, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1898-09-23-volksdagblad.jpg",
+  "maat": [
+   988,
+   1909
+  ],
+  "soort": "fabriek",
+  "titel": "Het volksdagblad, 23 september 1898",
+  "kaart": [
+   "23 september 1898",
+   "Het volksdagblad"
+  ],
+  "kort": "Vier vrouwen aan het hoofd",
+  "tekst": "Marie Jungius schrijft hoe zeldzaam een vrouw aan het hoofd van een fabriek is. Mevrouw Rutgers is een van de vier.",
+  "staat": "De organisatie van Vrouwenarbeid vond maar vier vrouwelijke fabriekshoofden. Mevrouw Rutgers is de enige eigenaar van de Arnhemse fabriek. Na de dood van haar man zette ze eerst zijn administratiekantoor voort, met het beheer van vijfhonderd woningen. In de fabriek werkt ze op een manier die ze zelf heeft bedacht.",
+  "duiding": "De krant zegt dat ze de fabriek twee jaar eerder overnam. Volgens de akte was dat op 1 november 1897, dus nog geen jaar eerder.",
+  "plek": "rechts, boven het midden van de bladzijde",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB19:002058145:mpeg21:a00010",
+  "bij": "p. 2, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1899-01-01-staatscourant.jpg",
+  "maat": [
+   1400,
+   1639
+  ],
+  "soort": "fabriek",
+  "titel": "Nederlandsche staatscourant, 1 januari 1899",
+  "kaart": [
+   "1 januari 1899",
+   "Nederlandsche staatscourant"
+  ],
+  "kort": "Een nieuw merk",
+  "tekst": "De weduwe Rutgers legt haar eigen merk vast. De letters W, F en R zijn door elkaar gevlochten.",
+  "staat": "Het merk is op 9 december 1898 ingeschreven, onder nummer 13328. Het geldt voor eau de cologne, haarwater, geurtjes, tandpasta, tandpoeder en tandwater. In de rand staat de naam van Den Bergh & Cie. in Arnhem.",
+  "duiding": "De letters staan voor weduwe F. Rutgers. De oude firmanaam blijft in de rand staan. Het oude merk van 1876 had twee wapens met de letters B.V.",
+  "plek": "bijlage over fabrieksmerken, pagina 25 rechtsonder en pagina 26 linksboven",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000173012:mpeg21:a0022",
+  "bij": "p. 25, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1899-07-10-arnhemsche-courant.jpg",
+  "maat": [
+   1330,
+   1337
+  ],
+  "soort": "fabriek",
+  "titel": "Arnhemsche Courant, 10 juli 1899",
+  "kaart": [
+   "10 juli 1899",
+   "Arnhemsche Courant"
+  ],
+  "kort": "Op bezoek in de fabriek",
+  "tekst": "Een verslaggever mag binnenkijken aan de Koningstraat 30. Na de brand van 1898 is alles nu brandvrij gebouwd.",
+  "staat": "De fabriek verkoopt haar water in de hal van een grote medische tentoonstelling in Musis Sacrum. De kelder met spiritus is brandvrij. De ruimtes waar gewerkt wordt, hebben stenen gewelven en ijzeren deuren. Al het werk gebeurt door vrouwen en het is er heel schoon.",
+  "duiding": "Musis Sacrum is ook de plek waar de fontein in 1879 stond. In dit verslag komt de fontein niet voor.",
+  "plek": "linkerhelft, onderaan de kolom, en verder bovenaan de volgende kolom",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000094173:mpeg21:a0038",
+  "bij": "p. 10, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1900-04-24-arnhemsche-courant.jpg",
+  "maat": [
+   1400,
+   563
+  ],
+  "soort": "fabriek",
+  "titel": "Arnhemsche Courant, 24 april 1900",
+  "kaart": [
+   "24 april 1900",
+   "Arnhemsche Courant"
+  ],
+  "kort": "Goedgekeurd door het laboratorium",
+  "tekst": "De weduwe Rutgers laat haar water onderzoeken door een laboratorium in Amsterdam. Met de uitslag maakt ze reclame.",
+  "staat": "Het laboratorium van Hamel Roos en Harmens controleert de producten steeds opnieuw. Het schrijft dat de grondstof van de fabriek zeer zuiver is. Andere makers gebruiken volgens het laboratorium soms onzuivere of zelfs giftige stoffen.",
+  "duiding": "De tekst over de zuiverheid komt uit het Maandblad tegen Vervalschingen. De fabriek plaatste deze advertentie dat voorjaar vele keren.",
+  "plek": "links van het midden, op een vijfde van boven",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000094596:mpeg21:a0013",
+  "bij": "p. 3, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1905-03-28-arnhemsche-courant.jpg",
+  "maat": [
+   1311,
+   1694
+  ],
+  "soort": "fabriek",
+  "titel": "Arnhemsche Courant, 28 maart 1905",
+  "kaart": [
+   "28 maart 1905",
+   "Arnhemsche Courant"
+  ],
+  "kort": "De fabriek te koop",
+  "tekst": "Mevrouw Rutgers stopt. Het huis, het pakhuis en de fabriek staan te koop.",
+  "staat": "Het pand aan de Koningstraat 30 is beneden helemaal brandvrij. Ernaast ligt een groot pakhuis. De fabriek is met voorraad en inventaris te koop, los of samen met het huis. De eigenares wil de koper tot 15 augustus inwerken.",
+  "duiding": "Waarom ze stopt, staat er niet. De openbare verkoop van de zaak ging later niet door, omdat er al een koper was.",
+  "plek": "linkerhelft, bovenaan de bladzijde",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000097017:mpeg21:a0037",
+  "bij": "p. 8, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1905-06-21-arnhemsche-courant.jpg",
+  "maat": [
+   1364,
+   1620
+  ],
+  "soort": "fabriek",
+  "titel": "Arnhemsche Courant, 21 juni 1905",
+  "kaart": [
+   "21 juni 1905",
+   "Arnhemsche Courant"
+  ],
+  "kort": "Oudshoorn wordt de nieuwe baas",
+  "tekst": "Nicolaas Cornelis Oudshoorn zet de fabriek voort. Hij houdt de namen van de weduwe Rutgers en van Van den Bergh.",
+  "staat": "De notaris legde het op 20 juni 1905 vast. Oudshoorn maakt voor eigen rekening eau de cologne, parfum, haarwater, tandwater en tandpasta. De naam van de fabriek blijft hetzelfde. Er staat duidelijk bij dat hij en mevrouw Rutgers geen compagnons zijn.",
+  "duiding": "Dit is de derde eigenaar na Van den Bergh en Verwaaijen samen. In 1908 komt Oudshoorn nog voor in de Staatscourant, met een merk voor borax.",
+  "plek": "rechterkolom, bovenaan de bladzijde",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000096148:mpeg21:a0018",
+  "bij": "p. 3, Delpher"
  },
  {
   "src": "site/beelden/kranten/1907-07-30-arnhemsche-courant.jpg",
@@ -559,5 +839,25 @@ export const MEER = [
   "plek": "linkerkolom, bovenaan de bladzijde",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000096977:mpeg21:a0009",
   "bij": "p. 3, Delpher"
+ },
+ {
+  "src": "site/beelden/kranten/1937-05-01-arnhemsche-courant.jpg",
+  "maat": [
+   924,
+   339
+  ],
+  "soort": "fabriek",
+  "titel": "Arnhemsche Courant, 1 mei 1937",
+  "kaart": [
+   "1 mei 1937",
+   "Arnhemsche Courant"
+  ],
+  "kort": "Het einde van de fabriek",
+  "tekst": "Twee regels in het handelsregister, en dan is het voorbij. Na ruim 63 jaar is de fabriek opgeheven.",
+  "staat": "Onder het kopje Opheffingen staat de eau de cologne- en parfumeriefabriek. Het adres is de Van Pallandtstraat 20 in Arnhem. De eigenaar was C. Verhoeven. De krant schrijft per ongeluk Van den Vergh.",
+  "duiding": "Volgens het handelsregister kwam C. J. H. Verhoeven in 1933 in beeld, aan de Velperweg. In 1934 verhuisde de zaak naar Oosterbeek en in 1936 terug naar Arnhem.",
+  "plek": "rechts van het midden, op een kwart van boven",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000110181:mpeg21:a0049",
+  "bij": "p. 5, Delpher"
  }
 ];

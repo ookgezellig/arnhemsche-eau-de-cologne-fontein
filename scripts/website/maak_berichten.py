@@ -1,7 +1,7 @@
 """Maakt de krantenberichten voor de muur in de 3D-zaal en schrijft site/berichten.js.
 Gebruik: python scripts/website/maak_berichten.py   (na scripts/kranten/knip_berichten.py)
 Tekst, bron en link per bericht staan hieronder; dezelfde lijst levert de tabel in bronnen/kranten/README.md."""
-import json
+import json, re
 from pathlib import Path
 from PIL import Image
 W = Path(__file__).resolve().parents[2]; BRON, UIT = W / 'bronnen/kranten', W / 'site/beelden/kranten'
@@ -89,7 +89,7 @@ def meer():
         im = Image.open(BRON / (b['bestand'] + '.jpg')).convert('RGB'); src = f"site/beelden/kranten/{b['bestand']}.jpg"
         if im.width > 1400: im = im.resize((1400, round(im.height * 1400 / im.width)), 3)
         im.save(W / src, quality=82, optimize=True, progressive=True)
-        L.append({'src': src, 'maat': im.size, 'soort': b['soort'], 'titel': f"{b['krant']}, {b['datum']}", 'kaart': [b['datum'], b['krant']], 'kort': b['kort'], 'tekst': b['samenvatting'], 'staat': b['staat'], 'duiding': b['duiding'], 'plek': b['plek'][0].lower() + b['plek'][1:].rstrip('.'), 'url': b['url'], 'bij': f"p. {b['pagina']}, Delpher"})
+        L.append({'src': src, 'maat': im.size, 'soort': b['soort'], 'titel': f"{b['krant']}, {b['datum']}", 'kaart': [b['datum'], b['krant']], 'kort': b['kort'], 'tekst': b['samenvatting'], 'staat': b['staat'], 'duiding': b['duiding'], 'plek': b['plek'][0].lower() + b['plek'][1:].rstrip('.'), 'url': b['url'], 'bij': (f"p. {b['pagina']}, " if b['pagina'] else '') + ('Delpher' if 'resolver.kb.nl' in b['url'] else 'Wikimedia Commons')})
     (W / 'site/meer-berichten.js').write_text('// Gemaakt door scripts/website/maak_berichten.py uit scripts/kranten/meer_berichten.json\nexport const MEER = ' + json.dumps(L, ensure_ascii=False, indent=1) + ';\n', 'utf-8'); print(len(L), 'berichten erbij')
 def tabel():
     """De controletabel: per bericht of het gelukt is, met link naar de krantenpagina en de uitsnede."""
@@ -108,7 +108,19 @@ Deze berichten staan op de krantenpagina en in het verhaal, maar hangen niet in 
 
 | Noot | Krant | Over | Uitsnede | Plek op de pagina | Wat erin staat |
 |---|---|---|---|---|---|
-''' + '\n'.join(f"| {b['noot'] or 'Geen'} | [{b['krant']}, {b['datum']}, p. {b['pagina']}]({b['url']}) | {b['soort']} | [{b['bestand']}.jpg]({b['bestand']}.jpg) | {b['plek']} | {b['samenvatting']} |" for b in MEER) + STAART, 'utf-8')
+''' + '\n'.join(f"| {b['noot'] or 'Geen'} | [{b['krant']}, {b['datum']}{', p. ' + str(b['pagina']) if b['pagina'] else ''}]({b['url']}) | {b['soort']} | [{b['bestand']}.jpg]({b['bestand']}.jpg) | {b['plek']} | {b['samenvatting']} |" for b in MEER) + NOTENKOP + '\n'.join(f"| {re.sub('[a-z]', '', n['noot'])} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}](https://resolver.kb.nl/resolve?urn={n['artikel']}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']} |" for n in NOTEN) + STAART, 'utf-8')
+MAANDEN = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
+NOTEN = json.loads((W / 'scripts/kranten/noten.json').read_text('utf-8'))
+NOTENKOP = """
+
+## Berichten uit de noten van deel 2
+
+Uitgeknipt om na te kijken voor Wikimedia Commons. Ze staan nog niet op de site. De plek op de pagina staat
+op het plaatje in [het controleoverzicht](../../commons/controle.html). De teksten zijn door de computer gelezen.
+
+| Noot | Krant | Uitsnede | Wat het is |
+|---|---|---|---|
+"""
 KOP = """# Krantenberichten over de fontein
 
 De originele berichten bij de noten 34 tot en met 39, 52 en 63 uit deel 1 van het artikel in het
@@ -131,6 +143,6 @@ STAART = """
 - Aan de scans zelf is verder niets veranderd. Alleen van lange artikelen is een deel uitgeknipt.
 - Het bericht in Het nieuws van den dag van 25 juli 1876 is ook overgenomen door andere kranten, waaronder de
   Arnhemsche Courant van 26 juli, het Venloosch weekblad en De Grondwet. Die zijn niet uitgeknipt.
-- Uitknippen: `python scripts/kranten/knip_berichten.py`. Website en deze tabel: `python scripts/website/maak_berichten.py`.
+- Uitknippen: `python scripts/kranten/knip_berichten.py`, en voor de noten van deel 2 `python scripts/kranten/knip_noten.py`. Website en deze tabel: `python scripts/website/maak_berichten.py`.
 """
 if __name__ == '__main__': main(); meer(); tabel()

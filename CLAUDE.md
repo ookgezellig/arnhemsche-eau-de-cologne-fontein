@@ -28,3 +28,24 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
   Kleuren komen van de presentatietekening.
 - Maak in alle documentatie onderscheid tussen wat een bron laat zien en wat is ingevuld.
 - Laat bronbestanden inhoudelijk ongewijzigd.
+- Alle krantenuitsneden staan in `bronnen/kranten/` en heten `jjjj-mm-dd-krant.jpg`, met een kort achtervoegsel
+  bij meer berichten uit dezelfde krant. De README daar wordt gemaakt door `scripts/website/maak_berichten.py`.
+- Zoek in Delpher, en geef bij elk bericht de link en de plek op de pagina.
+- De fontein was niet in Leeuwarden (1881) of Amsterdam (1883). De jaren na 1897 onderzoekt Olaf nog.
+
+## Website
+
+- De html-bestanden in de hoofdmap worden gemaakt met `python scripts/website/bouw.py`. Pas ze niet met de hand aan.
+  De teksten staan in `scripts/website/paginas/` en in de md-bestanden.
+- Bekijk wijzigingen op een groot scherm en op telefoonformaat voordat je ze online zet.
+- Voorgelezen berichten krijgen alleen de mannenstem.
+- Gebruik geen officieel LEGO-logo. Zeg bij elke bouwmanier eerlijk of die al is uitgeprobeerd.
+- Figuren en wapenschilden krijgen geen zwaarden, pijlen of andere wapens.
+
+## Wikimedia Commons
+
+- Upload niets voordat Olaf het in `commons/controle.html` heeft nagekeken en akkoord geeft.
+
+## Documentatie bijhouden
+
+- Nieuwe vondsten in `BEVINDINGEN.md`, ideeën voor later in `BACKLOG.md`, wijzigingen per dag in `CHANGELOG.md`.

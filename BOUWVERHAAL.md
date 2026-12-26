@@ -185,3 +185,16 @@ python scripts/steentjes/doos.py http://127.0.0.1:8138 beeldenmap
 ```
 
 De [onderdelenlijst](ontwerp/steentjes/onderdelenlijst.csv) is een CSV-bestand.
+
+## 11. De bouwplaat van karton
+
+Wie geen 3D-printer heeft, kan de fontein ook knippen en plakken. De [bouwplaat](bouwplaat) telt 7 vellen A4 met de delen en 2 vellen uitleg.
+Het resultaat is 25,5 cm hoog en 15,4 cm breed, op een schaal van ongeveer 1 op 22,5.
+
+- **Hoe het werkt:** een script rolt en vouwt elk onderdeel van het 3D-model uit tot een plat vel. De kleuren zijn van het model overgenomen.
+- **Wat is nagerekend:** de computer vouwt dezelfde vlakjes weer in elkaar. Zo ontstond ook het plaatje van de gebouwde fontein.
+- **Wat niet is nagerekend:** of het echt te bouwen is. Niemand heeft het nog geprobeerd.
+- **Weggelaten:** de zwaarden van twee ridders en de puntige stangetjes naast de panelen.
+- **Vereenvoudigd:** de vrouw, de ridders, de leeuwen en de wapens zijn plat. De ronde delen zijn kokers en kegels. Achter en rechts is ingevuld.
+
+Opnieuw maken: `python scripts/bouwplaat.py`.

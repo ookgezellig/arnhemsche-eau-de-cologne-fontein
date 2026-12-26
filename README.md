@@ -3,7 +3,7 @@
 Een reconstructie van de parfumfontein die P.J.H. Cuypers ontwierp voor de Arnhemsche Eau de Cologne
 Fabriek en die in 1876 op de wereldtentoonstelling in Philadelphia stond. Van de fontein zelf is na
 1879 niets meer bekend. Dit model is gemaakt naar foto's, een plattegrond, een prent, de ontwerptekening en
-krantenberichten, door Olaf Janssen samen met Claude, een AI-model, op 25 december 2026.
+krantenberichten, door Olaf Janssen samen met Claude, een AI-model, op 25 en 26 december 2026.
 
 **[Bekijk de fontein op de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/)**: lees waarom hij werd gemaakt, loop er in 3D omheen,
 blader door de oude kranten of bouw hem zelf.
@@ -14,6 +14,7 @@ blader door de oude kranten of bouw hem zelf.
 - **[Bouwverhaal](BOUWVERHAAL.md):** hoe het model ontstond, van de eerste foto tot de website
 - **[Printen en in elkaar zetten](PRINTEN.md):** printer, materiaal en bouwvolgorde
 - **[Bronnen en keuzes](BRONNEN.md):** wat zeker is, wat geschat is en wat is ingevuld
+- **[Wat er is veranderd](CHANGELOG.md):** de wijzigingen per dag
 - **[Alle vragen en antwoorden](PROMPTS.md)** uit het gesprek met Claude
 
 ## Het model
@@ -40,6 +41,13 @@ De ware maten zijn schattingen. Zie [bevinding 6](BEVINDINGEN.md#6-de-ware-groot
 
 Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 
+## Van karton of steentjes
+
+| Wat | Waar | Getest? |
+|---|---|---|
+| Bouwplaat, 7 vellen A4 en 2 vellen uitleg, 25,5 cm hoog | [bouwplaat](bouwplaat) | Nog niet nagebouwd |
+| Ontwerp van 2390 steentjes, 42,4 cm hoog | [ontwerp/steentjes](ontwerp/steentjes) | Nog niet gebouwd |
+
 ## Bekijken
 
 | Bestand | Waarvoor |
@@ -49,7 +57,7 @@ Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 
 ## Nog te doen
 
-Zie [BACKLOG.md](BACKLOG.md). De belangrijkste open punten zijn een proefprint, de licentie en het nagaan van de rechten op de bronbeelden.
+Zie [BACKLOG.md](BACKLOG.md). De belangrijkste open punten zijn een proefprint, de controle van de berichten voor Wikimedia Commons, de licentie en het nagaan van de rechten op de bronbeelden.
 
 ## Wat staat waar
 
@@ -60,11 +68,14 @@ BOUWVERHAAL.md    hoe het model ontstond
 PRINTEN.md        hoe je het print en in elkaar zet
 BRONNEN.md        bronnen, verschillen en keuzes
 PROMPTS.md        het gesprek
+CHANGELOG.md      wat er per dag is veranderd
 BACKLOG.md        wat nog open staat
 bronnen/          artikelen, foto's, tekeningen en krantenberichten, ongewijzigd
 3d-modellen/
   printen/        3MF met kleuren en STL, in printstand
   bekijken/       GLB van het geheel
+bouwplaat/        de fontein van karton, als pdf
+commons/          voorstel voor Wikimedia Commons, met een pagina om het te controleren
 beelden/
   bouwtekeningen/ aanzichten, doorsneden en werkbladen per deel
   onderzoek/      metingen op foto en tekening

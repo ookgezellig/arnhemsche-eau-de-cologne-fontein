@@ -359,3 +359,9 @@ body:has(.chat){background:#e9e6dc}
 @media (pointer:coarse){.toneel.lopen .volknop{bottom:calc(116px + 2.2rem)}}
 .vol{overflow:hidden}.vol .toneel{position:fixed;inset:0;z-index:40}.vol .toneel .vak{flex:1;height:auto;min-height:0}.vol .toneel canvas{touch-action:none}.vol .balk{max-height:42vh;overflow:auto;flex:none}
 @media (max-width:820px){.vol .podium .deel{flex:1;min-height:0}.vol .podium:has(>.deel:not([hidden]))+.balk{display:none}}
+
+/* bouwplaat: de vellen klein naast elkaar */
+.bladen-bouwplaat{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,10.5rem),1fr));gap:1.4rem}
+.bladen-bouwplaat a{display:block;text-decoration:none}
+.bladen-bouwplaat img{display:block;width:100%;height:auto;background:#fff;border:1px solid rgb(31 81 56/.35)}
+.bladen-bouwplaat span{display:block;margin-top:.45rem;font-size:1rem;line-height:1.35}

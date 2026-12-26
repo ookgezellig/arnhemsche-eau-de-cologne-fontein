@@ -5,7 +5,7 @@ bevindingen op die niet in de twee artikelen van Olaf Janssen (AHT 36-4 en 37-4)
 Dit bestand is bedoeld als bouwsteen voor een volgende publicatie. Per bevinding staat er
 wat er te zien is, hoe zeker het is en wat de bevinding zou kunnen weerleggen.
 
-Stand: 25 december 2026. De metingen zijn gedaan door Claude, een AI-model, op digitale
+Stand: 26 december 2026. De metingen zijn gedaan door Claude, een AI-model, op digitale
 opnamen. **Controleer ze op de originelen voordat je ze publiceert.** Links en rechts
 gelden steeds gezien vanaf het standpunt van de fotograaf.
 
@@ -29,7 +29,9 @@ gelden steeds gezien vanaf het standpunt van de fotograaf.
 | 16 | Amsterdam 1875-1876, Philadelphia 1876, Arnhem februari 1878, Parijs 1878, Arnhem 1879 | Groot |
 | 17 | Boven het gordijn op foto 3 zitten sierlijsten en een gewelf met rozetten | Aanwezig: groot. Maten: geschat |
 | 20 | Het voetstuk had kasten voor de voorraad, misschien achter de zes panelen aan de voorkant | Kasten: zeker. Dat juist die panelen deurtjes waren: mogelijk |
-| 21 | Achtentwintig extra krantenberichten nuanceren het verhaal van Parijs, de wapens en de oprichting | Per punt verschillend |
+| 21 | Extra krantenberichten nuanceren het verhaal van Parijs, de wapens en de oprichting | Per punt verschillend |
+| 22 | De Hoge Raad deed in 1885 twee keer uitspraak in de zaak tussen Elbers en Van den Bergh | Groot: gepubliceerd in het Weekblad van het Recht. Lezing door een jurist is nog nodig |
+| 23 | Na 1897: brand, een eigen merk, een rondleiding, verkoop en sluiting in 1937 | Per punt verschillend |
 
 **Wie zag wat?** Olaf Janssen vond foto 3, de stereofoto en de plattegrond. Hij merkte op dat:
 
@@ -658,7 +660,7 @@ Links, midden en rechts staan dezelfde soorten als erboven. Dat koos Olaf. Het o
 
 ## 21. Wat de extra krantenberichten toevoegen
 
-Voor de website zijn 28 berichten extra uitgeknipt, 8 over de fontein en 20 over de fabriek. Ze staan met link in de
+Voor de website zijn 43 berichten extra uitgeknipt, over de fontein en over de fabriek. Ze staan met link in de
 [tabel](bronnen/kranten/README.md) en op de krantenpagina van de website. Dit valt op naast de twee artikelen:
 
 - **De wapens.** [Het vaderland van 1 januari 1876](https://resolver.kb.nl/resolve?urn=MMKB23:001400001:mpeg21:a00012) noemt Nederland, *Arnhem* en Keulen. De berichten van eind
@@ -674,10 +676,47 @@ Voor de website zijn 28 berichten extra uitgeknipt, 8 over de fontein en 20 over
 - **De oprichting.** De vergunning uit december 1873 noemt alleen Van den Bergh. De akte met Verwaaijen is van 15 maart 1875 en werkt terug tot
   1 oktober 1873.
 - **De prijs in Parijs.** Een advertentie uit 1879 claimt de hoogste bekroning. Het was een eervolle vermelding.
-- **Brand.** Op 28 januari 1898 brandde een eau-de-colognefabriek in de Menthenstraat uit. Waarschijnlijk was dat de zaak van de weduwe Rutgers, maar
-  dat is niet bewezen.
 - **Na 1879** is er geen bericht over de fontein gevonden. De fabriek deed in 1881 mee in Leeuwarden en in 1883 in Amsterdam, maar volgens Olaf wijst
   niets erop dat de fontein daar stond.
+
+## 22. Hoe de zaak Elbers afliep
+
+Deel 2 van het artikel laat open hoe de rechtszaken tussen de boekhouder J.A. Elbers en Van den Bergh eindigden. Het Weekblad van het Recht
+drukte de uitspraken af. Er waren twee cassatiezaken, met een verschillende uitkomst.
+
+| Datum | Rechter | Uitkomst | Bron |
+|---|---|---|---|
+| 28 juni 1883 | Rechtbank Arnhem | Wijst een verweer van Van den Bergh af | Genoemd in de latere uitspraken |
+| 24 juni 1883, elders 27 juni | Gerechtshof Arnhem | Elbers moet binnen zes weken rekening en verantwoording afleggen | Weekblad 4964, 17 december 1883 |
+| 13 februari 1884 | Gerechtshof Arnhem | Eerste zaak: Elbers krijgt ongelijk | Weekblad, 25 september 1884 |
+| 21 mei 1884 | Gerechtshof Arnhem | Tweede zaak: Elbers krijgt ongelijk over zijn verantwoording | Weekblad, 25 september 1884 |
+| 20 maart 1885 | Hoge Raad | Eerste zaak: **Elbers wint**. Het arrest van het hof wordt vernietigd, het vonnis van de rechtbank geldt weer, en de tegenpartij betaalt de kosten | Weekblad 5149, 18 mei 1885 |
+| 8 mei 1885 | Hoge Raad | Tweede zaak: **Elbers verliest**. Zijn beroep wordt verworpen en hij betaalt de kosten | Weekblad 5166, 6 juli 1885 |
+
+- **Te zien:** de uitspraken zelf. De uitsneden staan in [bronnen/kranten](bronnen/kranten/README.md).
+- **Onzeker:** de samenvatting is van Claude, geen jurist. Wat de rechtbank daarna met de eerste zaak deed, is niet gezocht.
+- **Weerleggen kan met** het procesdossier of een vervolguitspraak van de rechtbank in Arnhem.
+
+De noten van deel 2 leverden nog meer details op:
+
+- **Een koninklijk cadeau.** In september 1878 kreeg prins Hendrik voor zijn huwelijk kristallen flacons, in een kistje van zwart ivoor met blauw fluweel.
+- **Leeuwarden, 1881.** De zilveren medaille was voor voorwerpen "ter opluistering", dus buiten de wedstrijd.
+- **Een loterijkantoor.** Aan het Willemsplein 10 opende op 25 oktober 1897 een loterijkantoor.
+
+## 23. De fabriek na 1897
+
+Deel 2 stopt in 1897. Olaf Janssen onderzoekt de jaren daarna nog. Dit kwam al zoekend boven, vooral via de categorie op
+Wikimedia Commons en Delpher. Het is geen volledig overzicht.
+
+- **Brand.** Op 28 januari 1898 brandde het pand in de Menthenstraat uit. Het was de zaak van de weduwe Rutgers. Zij meldt zelf in Het nieuws van den dag
+  van 2 februari 1898 dat het werk even stilligt.
+- **Vrouwenarbeid.** Later in 1898 wordt de fabriek genoemd bij de Nationale Tentoonstelling van Vrouwenarbeid in Den Haag.
+- **Eigen merk.** In december 1898 wordt een fabrieksmerk ingeschreven onder nummer 13328.
+- **Rondleiding en laboratorium.** In 1899 beschrijft de Arnhemsche Courant een bezoek aan de fabriek, in 1900 het laboratorium.
+- **Verkoop in 1905.** De [openbare verkoop ging niet door](https://resolver.kb.nl/resolve?urn=MMKB08:000096148:mpeg21:a0034), want de zaak was al onderhands verkocht. Daarna komt Oudshoorn in beeld.
+- **Einde.** In 1933 noemt een bericht Verhoeven, aan de Velperweg 83. Op 1 mei 1937 sloot de zaak.
+
+De berichten waarop dit rust staan op de [krantenpagina](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/kranten.html).
 
 ## Hoe dit tot stand kwam
 

@@ -1,5 +1,5 @@
 """Knipt de krantenberichten over de fontein uit de paginascans van Delpher.
-Gebruik: python scripts/kranten/knip_berichten.py [werkmap]
+Gebruik: python scripts/kranten/knip_berichten.py [werkmap [naam ...]]
 Haalt per bericht de paginascan op (6000 pixels breed) en knipt het bericht uit. Loopt een bericht
 over twee kolommen of pagina's, dan komen de delen onder elkaar. Verder wordt niets aan het beeld veranderd.
 Vakken zijn in de maten van de tekstherkenning (ALTO): x, boven, onder, breedte."""
@@ -56,18 +56,31 @@ BERICHTEN = {
  '1897-12-30-arnhemsche-courant': [('MMKB08:000093929:mpeg21:p006', (2835, 300, 1145, 880))],
  '1898-02-01-groninger-courant': [('MMRHCG04:234931022:mpeg21:p00002', (265, 2580, 3275, 825))],
  '1907-07-30-arnhemsche-courant': [('MMKB08:000096977:mpeg21:p003', (160, 950, 1442, 860))],
+ # de jaren na 1897 en twee advertenties uit de Commons-categorie, waarvan de krantenpagina is teruggevonden
+ '1878-09-20-makassaarsch-handelsblad': [('MMKB19:000588075:mpeg21:p00003', (230, 1515, 2275, 2170))],
+ '1881-07-21-grondwet': [('MMGARO01:000168313:mpeg21:p004', (1712, 2790, 3560, 800))],
+ '1898-02-02-nieuws-van-den-dag': [('ddd:010125830:mpeg21:p003', (3003, 1992, 2478, 590))],
+ '1898-08-21-bredasche-courant': [('MMSAB05:259495143:mpeg21:p00006', (2985, 3430, 5290, 905))],
+ '1898-09-23-volksdagblad': [('MMKB19:002058145:mpeg21:p00002', (3028, 1905, 3500, 825))],
+ '1899-01-01-staatscourant': [('MMKB08:000173012:mpeg21:p025', (1400, 3925, 4480, 1345)), ('MMKB08:000173012:mpeg21:p026', (535, 165, 1122, 1262))],
+ '1899-07-10-arnhemsche-courant': [('MMKB08:000094173:mpeg21:p010', (1105, 5320, 5520, 880)), ('MMKB08:000094173:mpeg21:p010', (1998, 395, 1080, 880))],
+ '1900-04-24-arnhemsche-courant': [('MMKB08:000094596:mpeg21:p003', (965, 1760, 2480, 1790))],
+ '1905-03-28-arnhemsche-courant': [('MMKB08:000097017:mpeg21:p008', (1105, 265, 1376, 860))],
+ '1905-06-21-arnhemsche-courant': [('MMKB08:000096148:mpeg21:p003', (2718, 195, 1252, 890))],
+ '1937-05-01-arnhemsche-courant': [('MMKB08:000110181:mpeg21:p005', (3385, 2190, 2484, 800))],
 }
 def haal(url, pad):
     if not pad.exists():
         with urllib.request.urlopen(url, timeout=60) as r: pad.write_bytes(r.read())
     return pad
-def main(werk):
+def main(werk, alleen=()):
+    keus = {n: d for n, d in BERICHTEN.items() if not alleen or n in alleen}
     werk.mkdir(parents=True, exist_ok=True); UIT.mkdir(exist_ok=True)
-    paginas = sorted({p for d in BERICHTEN.values() for p, _ in d})
+    paginas = sorted({p for d in keus.values() for p, _ in d})
     naam = lambda p: p.replace(':', '_')
     with ThreadPoolExecutor(3) as ex:
         list(ex.map(lambda p: (haal(KB % p, werk / (naam(p) + '.jpg')), haal(ALTO % p, werk / (naam(p) + '.alto'))), paginas))
-    for n, delen in BERICHTEN.items():
+    for n, delen in keus.items():
         S = []
         for p, (x, y0, y1, b) in delen:
             im = Image.open(werk / (naam(p) + '.jpg')).convert('RGB')
@@ -80,4 +93,4 @@ def main(werk):
         for d in S: blad.paste(d, (0, y)); y += d.height
         blad.save(UIT / (n + '.jpg'), quality=90); print(n, blad.size)
 if __name__ == '__main__':
-    main(Path(sys.argv[1] if len(sys.argv) > 1 else 'krantenwerk'))
+    main(Path(sys.argv[1] if len(sys.argv) > 1 else 'krantenwerk'), sys.argv[2:])

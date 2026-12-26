@@ -119,7 +119,7 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
  <div><h2>De fontein</h2><ul>{lijstje(menu, naam)}</ul></div>
  <div><h2>Over de reconstructie</h2><ul>{lijstje([(u, t) for u, t, _ in ACHTER], naam)}</ul></div>
  <div><h2>Zelf verder zoeken</h2><ul><li><a href="{DEEL1}">Artikel van Olaf Janssen, deel 1</a></li><li><a href="{DEEL2}">Artikel van Olaf Janssen, deel 2</a></li><li><a href="{REPO}">Alle bestanden op GitHub</a></li></ul></div>
- <p>Het onderzoek naar de fontein is van Olaf Janssen. Het 3D-model en deze site zijn in 2026 in gesprek met Claude gemaakt.</p>
+ <p>Het onderzoek naar de fontein is van Olaf Janssen. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
 </div></footer>
 </body>
 </html>
@@ -142,7 +142,7 @@ def kranten():
     l = lees('site/berichten.js', 'BERICHTEN') + lees('site/meer-berichten.js', 'MEER')
     for b in l:
         b['naam'] = re.search(r'([^/]+)\.jpg$', b['src'])[1]; d = b['kaart'][0].split(); MND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
-        b['dag'] = (int(d[2]), MND.index(d[1]) + 1, int(d[0])); b.setdefault('soort', 'fontein')
+        b['dag'] = (int(d[-1]), MND.index(d[1]) + 1, int(d[0])) if len(d) == 3 else (int(d[-1]), 0, 0); b.setdefault('soort', 'fontein')
     return sorted(l, key=lambda b: b['dag'])
 
 def knipsel(m):

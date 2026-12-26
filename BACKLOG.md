@@ -56,15 +56,48 @@ Idee van Olaf Janssen, 25 december 2026. Een digitaal ontwerp, niet bedoeld om u
 
 ## 7. Krantenberichten op Wikimedia Commons
 
-Voorbereid op 25 december 2026, nog niet geüpload. Eerst controleert Olaf Janssen alles met de hand.
+Voorbereid, nog niet geüpload. Eerst controleert Olaf Janssen alles met de hand.
 
-- **Controleren:** open [commons/controle.html](commons/controle.html) in de browser. Per bericht staan daar de
-  uitsnede, de link, de pagina, de plek op de pagina, de captions en de overgetypte tekst.
-- **Bestanden:** de zestien uitsneden staan in [commons/bestanden/](commons/bestanden), op de resolutie van de scan.
+- **Controleren:** open [commons/controle.html](commons/controle.html) in de browser. Er staan 94 berichten in: 16 over de fontein,
+  29 over de fabriek en 49 uit de noten van deel 2. Per bericht zie je de uitsnede, de link, de plek op de pagina,
+  de captions en de tekst. De tekst bij de noten is door de computer gelezen en bevat fouten.
+- **Al op Commons:** 14 berichten die op de site staan. Die zijn overgeslagen.
+- **Bestanden:** de uitsneden staan in [commons/bestanden/](commons/bestanden), op de resolutie van de scan.
   De gegevens staan in [commons/voorstel.json](commons/voorstel.json).
 - **Voorbeeld:** opgezet zoals de [aankondiging van 4 februari 1878](https://commons.wikimedia.org/wiki/File:Aankondiging_bezichtiging_reukwaterfontein_van_Cuypers_in_het_Nutsgebouw_in_Arnhem,_Arnhemsche_courant_04-02-1878.jpg).
 - **Categorie:** `Arnhemse Eau de Cologne fontein`, plus de categorie van de krant als die bestaat.
-- **Licentie:** voorstel is `PD-old-assumed-expired`, omdat de schrijvers onbekend zijn en de berichten ouder dan 120 jaar.
-  Het voorbeeld gebruikt `PD-old-70-1923`.
+- **Licentie:** voorstel is `PD-old-assumed-expired` voor de oudste berichten en `PD-anon-70-EU` vanaf 1907. Olaf beslist.
 - **Uploaden:** `python scripts/commons/upload.py commons-akkoord.json` is een proef. Met `--echt` wordt er geüpload,
   na inloggen door Olaf.
+
+## 8. Losse eindjes bij de noten van deel 2
+
+- **Nog geen uitsnede:** noot 9 (Middelburgsche Courant, 6 september 1878; de Zeeuwse krantenbank vraagt om een controle door een mens),
+  noot 23 (Haarlemsch Advertentieblad, 23 juli 1881), noot 52 (Leidsch Dagblad, 28 augustus 1897) en noot 47 (adresboek 1888, Gelders Archief).
+- **Schermafbeeldingen van de andere websites:** het verslag uit 1877 op archive.org, bie-paris.org, arendarends.nl, biernet.nl, gtb.ivdnt.org,
+  resources.huygens.knaw.nl en geldersarchief.nl. Deze links werkten op 26 december 2026.
+- **Dode links:** museumarnhem.nl, zvab, marhisdata en spijkerkwartier. Molendatabase en camerama gaven geen antwoord. Zoek ze op in het Internet Archive.
+- **Verkeerde link:** pbdoetmee.nl uit noot 48 stuurt nu door naar een online casino. Niet meer naar verwijzen.
+- **De rechtszaken:** de uitspraken overtypen en laten nalezen door een jurist. Zie [bevinding 22](BEVINDINGEN.md#22-hoe-de-zaak-elbers-afliep).
+
+## 9. De fontein op andere manieren maken
+
+Klaar zijn de 3D-print, het ontwerp van steentjes en de bouwplaat van karton. Geen ervan is al echt gebouwd.
+
+**In de maak:** een bouwpakket van dunne houten platen, voor een lasersnijder of freesmachine. De delen klikken in elkaar en je kunt ze beschilderen.
+
+Andere ideeën:
+
+| Idee | Wat je nodig hebt | Moeilijk? |
+|---|---|---|
+| Gestapelde lagen hout of karton, als een hoogtekaart | Lasersnijder of mesje, lijm | Makkelijk, wel veel lagen |
+| Kijkdoos van de zaal, met de fontein in laagjes | Printer, schoenendoos, schaar | Makkelijk, leuk met kinderen |
+| Patroon voor borduren of strijkkralen, vooraanzicht | Raster van het vooraanzicht in 13 kleuren | Makkelijk |
+| Zeep of gips uit een gietvorm, zeep met de geur van eau de cologne | 3D-geprinte mal, siliconen | Gemiddeld. Alleen met een vereenvoudigde vorm |
+| De fontein in Minecraft | Omzetten naar blokken, liefst groter dan ware grootte | Gemiddeld |
+
+## 10. Website
+
+- Voorlezen en volledig scherm uitproberen op een echte telefoon. Op een iPhone werkt volledig scherm anders.
+- De voet van de site mooier maken. Olaf komt daar op terug.
+- De fabriek na 1897: aanvullen als het onderzoek van Olaf klaar is.
