@@ -31,6 +31,7 @@ function maak(mensen) {
 }
 // aan: speelt het geluid; water: spuit de fontein; oor: [plek, kijkpunt] van de kijker; mensen: de bezoekers, met plek en hoe zichtbaar ze zijn
 export function geluid(aan, water, oor, mensen) {
+  mensen = mensen.filter(m => !m.y); // de mensen op de galerij hoor je niet
   if (!klaar) { if (!aan || !mensen.length) return; maak(mensen) } if (aan && ctx.state === 'suspended') ctx.resume();
   const t = ctx.currentTime, l = ctx.listener, [o, d] = oor, r = d.map((v, i) => v - o[i]), m = Math.hypot(...r) || 1;
   if (l.positionX) { ['X', 'Y', 'Z'].forEach((k, i) => { l['position' + k].setTargetAtTime(o[i], t, .12); l['forward' + k].setTargetAtTime(r[i] / m, t, .12); l['up' + k].value = i === 1 ? 1 : 0 }) } else { l.setPosition(...o); l.setOrientation(...r.map(v => v / m), 0, 1, 0) }

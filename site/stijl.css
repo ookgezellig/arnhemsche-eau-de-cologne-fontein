@@ -55,6 +55,7 @@ figcaption{font-size:1.05rem;margin-top:.6em;max-width:62ch}
 .keuze{display:flex;gap:2px}
 [hidden]{display:none!important}
 .uitleg{background:rgb(42 18 15/.82);color:#f4e6cf;padding:.55em .9em;font-size:1.05rem;line-height:1.3}
+.wijzerveld{position:absolute;inset:0;height:100%;overflow:hidden;pointer-events:none}
 .wijzer{position:absolute;outline:3px solid #ff1f8f;box-shadow:0 0 0 5px #fff;pointer-events:none}
 .toneel [hidden]{display:none!important}
 .deel.dicht{display:none}
@@ -217,6 +218,10 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 .prentrol{position:absolute;inset:0 14px 0 0;overflow:auto;overflow-y:scroll;overscroll-behavior:contain;touch-action:pan-x pan-y;cursor:grab;display:flex}
 .prentrol:active{cursor:grabbing}
 .drie .prent{left:var(--grens)}
+/* minder breed scherm: het model naast de foto, op een telefoon erboven, zodat je ze kunt vergelijken */
+.metgebouw:not(.drie) #zaal{width:50%}.metgebouw:not(.drie) .prent{left:50%;border-left:2px solid var(--goud)}.metgebouw:not(.drie) .volknop{display:none}
+.metgebouw:not(.drie) .prentknoppen{right:20px;flex-wrap:wrap;justify-content:flex-end}.metgebouw:not(.drie) .prentknoppen button{padding:.7em .55em;font-size:.95rem;white-space:nowrap}
+@media (max-width:820px){.metgebouw .vak{height:76svh}.metgebouw:not(.drie) #zaal{width:100%;height:56%}.metgebouw:not(.drie) .prent{left:0;top:56%;border-left:0;border-top:2px solid var(--goud)}}
 .prentrol:focus-visible{outline:3px solid #ff1f8f;outline-offset:-3px}
 .prent img{display:block;flex:none;border:16px solid transparent;border-bottom-width:76px;box-sizing:content-box;max-width:none;background-clip:padding-box;}
 .leesbalk{display:none;flex:none;padding:8px 12px 4px 64px;box-sizing:border-box;flex-wrap:wrap;align-content:flex-start;justify-content:flex-end;gap:4px 8px;background:#e0d6c3;border-bottom:1px solid var(--goud)}
@@ -410,3 +415,6 @@ body:has(.chat){background:#e9e6dc}
 @media (max-width:400px){h2{font-size:1.9rem;overflow-wrap:break-word}h3{font-size:1.4rem}.verhaal h3{font-size:1.3rem}}
 @media (max-width:370px){.bladeren .pijl{width:40px}.bronbalk .bladeren{gap:0}.nummers button{min-width:26px}.nummers span{width:14px}}
 .stuk figcaption,.knipsel a span{overflow-wrap:anywhere;hyphens:auto}
+/* een pijltje bij links die in een nieuw tabblad openen; schermlezers lezen de tekst achter de schuine streep voor */
+a[target="_blank"]:not(:has(img))::after{content:"\2060\2197\FE0E";font-size:.72em;vertical-align:.18em;margin-left:.12em}
+@supports (content:"a" / "b"){a[target="_blank"]:not(:has(img))::after{content:"\2060\2197\FE0E" / " (nieuw tabblad)"}}

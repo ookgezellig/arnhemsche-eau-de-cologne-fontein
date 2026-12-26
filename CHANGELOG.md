@@ -7,6 +7,12 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Website**
 
+- Links naar andere sites openen in een nieuw tabblad. Een pijltje laat zien welke dat zijn.
+- Het smeedwerk in de zaal is opnieuw getekend naar de foto's uit 1864: fijne krullen in de bogen en stijlen, driehoekjes onder de nok, bogen op de bovenste verdieping en een waaierraam met getelde ruiten en bladen.
+- Op de galerij staan bezoekers die naar de fontein kijken.
+- De muur rechts buigt nu glad naar binnen, zoals op de foto van de fontein.
+- Het gordijn hangt aan een draad en schuift met een knop open. Erachter gaat de zaal door.
+- Met Volgende en Vorige loop je langs dertien delen van het gebouw. Het model draait mee en een roze kader wijst het deel aan, met de oude foto ernaast.
 - Zoeken: bij een bericht uit de zoekresultaten heet de knop Sluiten nu Terug naar zoekresultaten.
 - Zoeken: ook op de gevonden pagina zijn de zoekwoorden nu roze. Geel is alleen voor het voorlezen.
 - De zaal volgt de foto's nog beter: een wenteltrap in de hoek, een houten wand met boogvensters onder de galerij en ramen met een dubbele boog. Klik erop voor de foto en voor wat is ingevuld.

@@ -327,7 +327,7 @@ export const ZAALUITLEG = {
   "titel": "De Nederlandse vlag",
   "kort": "Rood, wit en blauw. Klik voor uitleg.",
   "tekst": "De vlag van Nederland heeft drie even hoge banen: rood, wit en blauw. Op de foto’s uit 1864 hangen hoog in de grote zaal vlaggen met drie banen aan schuine stokken. Daar is deze rij op gebaseerd.",
-  "vul": "De foto’s zijn eenkleurig, dus de kleuren zijn daar niet te zien. Hoeveel vlaggen er in 1876 hingen, is niet bekend.",
+  "vul": "De foto’s zijn eenkleurig, dus de kleuren zijn daar niet te zien. Hoeveel vlaggen er in 1876 hingen, is niet bekend. De vlaggen achter het gordijn en boven de muur rechts zijn erbij bedacht.",
   "beelden": [
    {
     "src": "site/beelden/vlaggen/nederland.svg",
@@ -361,7 +361,7 @@ export const ZAALUITLEG = {
   "titel": "Het wapen van Arnhem",
   "kort": "Een zilveren adelaar met twee koppen, op blauw. Klik voor uitleg.",
   "tekst": "Arnhem heeft een blauw wapen met een zilveren adelaar met twee koppen. De snavels en klauwen zijn van goud. De adelaar staat al op stadszegels vanaf 1281. In 1815 vroeg burgemeester Gaymans het wapen officieel aan, en op 20 juli 1816 werd het bevestigd. Bij het volledige wapen horen ook een gouden kroon en twee leeuwen die het schild vasthouden.</p><p>De stadsvlag van nu is wit en blauw met een gestileerde adelaar. Die is pas van omstreeks 1970. Daarom hangt hier het oude wapen.",
-  "vul": "Of dit wapen in 1876 ook als vlag werd gebruikt, is niet gevonden. Geen beeld laat zien dat deze vlag er hing. Hij is op verzoek van Olaf toegevoegd.",
+  "vul": "Of dit wapen in 1876 ook als vlag werd gebruikt, is niet gevonden. Geen beeld laat zien dat deze vlag er hing. Hij is op verzoek van Olaf toegevoegd. De vlaggen achter het gordijn en boven de muur rechts zijn erbij bedacht.",
   "beelden": [
    {
     "src": "bronnen/vlaggen/wapen-arnhem.png",
@@ -385,7 +385,7 @@ export const ZAALUITLEG = {
   "titel": "Het wapen van Gelderland",
   "kort": "Een gouden en een zwarte leeuw. Klik voor uitleg.",
   "tekst": "Links staat de gouden leeuw van Gelre op blauw, rechts de zwarte leeuw van Gulik op goud. De hertogen van Gulik kregen in de veertiende eeuw ook Gelre in handen, en sindsdien horen de twee leeuwen bij elkaar.</p><p>De provincievlag van nu is blauw, geel en zwart. Die kleuren komen uit dit wapen, maar de vlag is pas van 1953. Daarom hangt hier het wapen zelf.",
-  "vul": "Of dit wapen in 1876 ook als vlag werd gebruikt, is niet gevonden. Geen beeld laat zien dat deze vlag er hing. Hij is op verzoek van Olaf toegevoegd.",
+  "vul": "Of dit wapen in 1876 ook als vlag werd gebruikt, is niet gevonden. Geen beeld laat zien dat deze vlag er hing. Hij is op verzoek van Olaf toegevoegd. De vlaggen achter het gordijn en boven de muur rechts zijn erbij bedacht.",
   "beelden": [
    {
     "src": "bronnen/vlaggen/wapen-gelderland.png",
@@ -409,7 +409,7 @@ export const ZAALUITLEG = {
   "titel": "Het wapen van Amsterdam",
   "kort": "Drie witte kruisen op een zwarte baan, op rood. Klik voor uitleg.",
   "tekst": "Het wapen van Amsterdam is rood, met een zwarte baan en daarop drie witte kruisen. Zulke schuine kruisen heten andreaskruisen, naar de apostel Andreas. Waar ze precies vandaan komen, is niet zeker. Hier hangt het wapen als vlag, net als bij Arnhem en Gelderland.</p><p>De stadsvlag van nu lijkt er veel op, maar is pas sinds 5 februari 1975 officieel. Daarvoor gebruikte de stad een vlag in rood, wit en zwart, zonder officiële status.",
-  "vul": "Of dit wapen in 1876 als vlag in het paleis hing, is niet gevonden. De vlag is op verzoek van Olaf toegevoegd, omdat het Paleis voor Volksvlijt in Amsterdam stond.",
+  "vul": "Of dit wapen in 1876 als vlag in het paleis hing, is niet gevonden. De vlag is op verzoek van Olaf toegevoegd, omdat het Paleis voor Volksvlijt in Amsterdam stond. De vlaggen achter het gordijn en boven de muur rechts zijn erbij bedacht.",
   "beelden": [
    {
     "src": "site/beelden/vlaggen/amsterdam.svg",
@@ -434,6 +434,11 @@ export const ZAALUITLEG = {
   "tekst": "Het Paleis voor Volksvlijt in Amsterdam was gebouwd van gietijzer en glas. De zuilen zijn bundels van dunne schachten op een vierkante voet, met bladeren bovenaan. Op de foto’s zie je hoe slank ze zijn.",
   "vul": "De plek van de zuilen is gekozen: ze staan tussen de krantenberichten in. De maten zijn geschat.",
   "beelden": [
+   {
+    "src": "site/beelden/paleis/zuilen-foto.jpg",
+    "bij": "De bundels zuilen op hun voetstuk. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg"
+   },
    {
     "src": "bronnen/paleis/wegner-mottu-osim-2262.jpg",
     "bij": "Foto van Wegner en Mottu, 1864",
@@ -466,8 +471,13 @@ export const ZAALUITLEG = {
   "titel": "De galerij met balustrade",
   "kort": "Een opengewerkt hek boven een ijzeren ligger. Klik voor de bron.",
   "tekst": "Rondom de zaal liep een galerij. De balustrade bestaat uit langwerpige lussen, met een voetstuk onder elke zuil. Onder de galerij zit een ijzeren ligger met groepjes kruisen en lange open vakken ertussen, en bij elke zuil een ronde rozet.",
-  "vul": "De maten zijn geschat, en de galerij is hier veel korter dan in het echt.",
+  "vul": "De maten zijn geschat, en de galerij is hier veel korter dan in het echt. Op twee foto’s leunt iemand op de balustrade. Daarom staan er hier ook mensen, maar wie en waar is bedacht. Rechts houdt de galerij op, omdat daar op de foto van de fontein een muur zonder galerij te zien is. Hoe zo’n eind eruitzag, is niet bekend. Het hekje dwars op de galerij is daarom bedacht.",
   "beelden": [
+   {
+    "src": "site/beelden/paleis/galerij-foto.jpg",
+    "bij": "De galerij met balustrade en ligger. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg"
+   },
    {
     "src": "bronnen/paleis/wegner-mottu-osim-2262.jpg",
     "bij": "Foto van Wegner en Mottu, 1864",
@@ -495,46 +505,12 @@ export const ZAALUITLEG = {
    }
   ]
  },
- "bogen": {
-  "soort": "paleis",
-  "titel": "De ijzeren bogen",
-  "kort": "Opengewerkte bogen tussen de zuilen. Klik voor de bron.",
-  "tekst": "Boven elke zuil zit een stijl met vierkante gaatjes. Daartussen staan ronde bogen. De hoeken naast de bogen zijn gevuld met smeedwerk van ranken en blaadjes. Ook van de zuil naar de muur loopt zo’n boog.",
-  "vul": "De ranken zijn nieuw getekend in dezelfde stijl. Ze volgen de foto niet blaadje voor blaadje.",
-  "beelden": [
-   {
-    "src": "bronnen/paleis/wegner-mottu-osim-2264.jpg",
-    "bij": "De grote zaal vanaf de galerij, foto van Wegner en Mottu, 1864",
-    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
-   },
-   {
-    "src": "bronnen/paleis/wegner-mottu-osim-2262.jpg",
-    "bij": "Foto van Wegner en Mottu, 1864",
-    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg"
-   },
-   {
-    "src": "bronnen/paleis/grote-zaal-rp-f-f01712-b.jpg",
-    "bij": "De grote zaal, foto in het Rijksmuseum",
-    "url": "https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg"
-   }
-  ],
-  "links": [
-   {
-    "naam": "Alle beelden van het interieur op Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
-   },
-   {
-    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
-    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
-   }
-  ]
- },
  "trap": {
   "soort": "paleis",
   "titel": "De wenteltrap naar de galerij",
   "kort": "Naar een foto en twee tekeningen uit de tijd van het paleis. Klik voor de bron.",
   "tekst": "In de hoek van de grote zaal ging een trap naar de galerij. Op de foto begint hij recht op de eindmuur af en buigt hij dan vloeiend naar rechts. Je ziet de treden, de gebogen leuning, een paal met een ronde knop en de lichte onderkant van het bovenste stuk. Daarachter zitten hoge boogramen.",
-  "vul": "Een deel van de bocht zit op de foto achter een zuil. Dat hij daar één doorlopende kwartcirkel maakt, is dus ingevuld. Hekking tekende een trap met een recht stuk en een hoek, en die gaat naar links. Hier is de foto gevolgd. Het aantal treden, de maten en de spijlen zijn geschat, en de trap is steiler dan in het echt, omdat de zaal hier kleiner is. Het trapgat en het hekje eromheen zie je op geen beeld: zonder dat gat stoot je je hoofd. De galerij is in het echt breder, dus daar bleef meer loopruimte over.",
+  "vul": "Een deel van de bocht zit op de foto achter een zuil. Dat hij daar één doorlopende kwartcirkel maakt, is dus ingevuld. Hekking tekende een trap met een recht stuk en een hoek, en die gaat naar links. Hier is de foto gevolgd. Het aantal treden, de maten en de spijlen zijn geschat, en de trap is steiler dan in het echt, omdat de zaal hier kleiner is. Het trapgat en het hekje eromheen zie je op geen beeld: zonder dat gat stoot je je hoofd. De galerij is in het echt breder, dus daar bleef meer loopruimte over. Achter het gordijn staat dezelfde trap nog eens, in spiegelbeeld. Die is erbij bedacht: geen bron laat daar een trap zien.",
   "beelden": [
    {
     "src": "site/beelden/paleis/trap-foto.jpg",
@@ -578,7 +554,7 @@ export const ZAALUITLEG = {
   "titel": "De houten wand met boogvensters",
   "kort": "Onder de galerij, naar een foto uit 1864. Klik voor de bron.",
   "tekst": "Onder de galerij was de eindmuur dicht gemaakt met donkere planken. Bovenin zat een rij boogvensters. Elk venster heeft een hoog licht in het midden en een smal licht aan elke kant. Om de boog loopt een rand van krullen en onderaan zit een blad.",
-  "vul": "De vensters zitten hier hoger, omdat er krantenberichten onder hangen. De krullen en het blad zijn vereenvoudigd. Het glas lijkt op de foto mat, maar dat is niet zeker. De kleur van het hout is geschat, want de foto heeft geen kleuren.",
+  "vul": "De vensters zitten hier hoger, omdat er krantenberichten onder hangen. De krullen en het blad zijn vereenvoudigd. Het glas lijkt op de foto mat, maar dat is niet zeker. De kleur van het hout is geschat, want de foto heeft geen kleuren. Achter het gordijn staat aan de overkant dezelfde wand. Hoe de zaal daar was, is op geen foto te zien, dus dat is bedacht.",
   "beelden": [
    {
     "src": "site/beelden/paleis/houtwand-foto.jpg",
@@ -607,7 +583,7 @@ export const ZAALUITLEG = {
   "titel": "De ramen met dubbele bogen",
   "kort": "Een kleine boog in een grote, naar een foto uit 1864. Klik voor de bron.",
   "tekst": "In de eindmuur boven de galerij staan hoge boogramen, met drie bij elkaar. In elk raam zit een tweede, smallere boog. Korte schuine roeden verbinden de twee bogen. Bij Hekking zie je hetzelfde patroon.",
-  "vul": "Het aantal ruiten en de maten zijn geschat. Het lijkt op glas in lood, maar of de roeden van lood, ijzer of hout waren, is op de foto niet te zien. Tussen de groepen staan op de foto dubbele halfzuilen. Hier zijn ze eenvoudiger.",
+  "vul": "Het aantal ruiten en de maten zijn geschat. Het lijkt op glas in lood, maar of de roeden van lood, ijzer of hout waren, is op de foto niet te zien. De ramen zitten nu lager, zoals op de foto, met een lijst met tandjes erboven. Tussen de groepen staan op de foto dubbele halfzuilen. Hier zijn ze eenvoudiger.",
   "beelden": [
    {
     "src": "site/beelden/paleis/ramen-foto.jpg",
@@ -636,13 +612,57 @@ export const ZAALUITLEG = {
    }
   ]
  },
+ "bogen": {
+  "soort": "paleis",
+  "titel": "De ijzeren bogen",
+  "kort": "Opengewerkte bogen tussen de zuilen. Klik voor de bron.",
+  "tekst": "Boven elke zuil zit een smalle stijl met een ketting van krullen, die in paren naast elkaar zitten. Daartussen staan ronde bogen. De hoeken naast de bogen zijn gevuld met smeedwerk van ranken en blaadjes. Ook van de zuil naar de muur loopt zo’n boog.",
+  "vul": "De ranken en de ketting zijn nieuw getekend naar de foto: twee grote krullen in de hoek en steeds kleinere naar de punten toe. Ze volgen de foto niet blaadje voor blaadje. Hoeveel krullen er in een stijl zitten, is geteld op één stijl.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/bogen-foto.jpg",
+    "bij": "De bogen tussen de zuilen en naar de muur. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   },
+   {
+    "src": "bronnen/paleis/wegner-mottu-osim-2264.jpg",
+    "bij": "De grote zaal vanaf de galerij, foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   },
+   {
+    "src": "bronnen/paleis/wegner-mottu-osim-2262.jpg",
+    "bij": "Foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg"
+   },
+   {
+    "src": "bronnen/paleis/grote-zaal-rp-f-f01712-b.jpg",
+    "bij": "De grote zaal, foto in het Rijksmuseum",
+    "url": "https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
  "bovenste": {
   "soort": "paleis",
   "titel": "De bovenste verdieping",
   "kort": "Een balustrade met boogramen, naar een foto uit 1864. Klik voor de bron.",
-  "tekst": "Boven de bogen zat in het midden van het paleis nog een verdieping. Op de foto zie je een tweede balustrade, met daarachter groepjes van drie hoge boogramen. Zo viel er ook van opzij licht naar binnen.",
-  "vul": "Op de foto hoort deze verdieping bij het midden van de grote zaal, onder de koepel. Hier loopt ze rondom, en ze is lager dan in het echt.",
+  "tekst": "Boven de bogen zat in het midden van het paleis nog een verdieping. Op de foto zie je een tweede balustrade, met daarachter groepjes van drie hoge boogramen. Daarvoor staan wijde ronde bogen met een rand van opengewerkte krullen. Zo viel er ook van opzij licht naar binnen.",
+  "vul": "Op de foto hoort deze verdieping bij het midden van de grote zaal, onder de koepel. Hier loopt ze rondom, en ze is lager dan in het echt. Het patroon in de rand van de bogen is nagetekend, niet nagemeten.",
   "beelden": [
+   {
+    "src": "site/beelden/paleis/bovenste-foto.jpg",
+    "bij": "De verdieping boven de bogen. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002262.jpg"
+   },
    {
     "src": "bronnen/paleis/wegner-mottu-osim-2262.jpg",
     "bij": "Bovenaan de foto: de extra verdieping. Wegner en Mottu, 1864",
@@ -669,9 +689,14 @@ export const ZAALUITLEG = {
   "soort": "paleis",
   "titel": "Het glazen dak",
   "kort": "Glas op dunne ijzeren ribben. Klik voor de bron.",
-  "tekst": "De grote zaal had een rond dak van glas op dunne ijzeren ribben. Om de zoveel meter zit een zwaardere boog met een rij ronde openingen. Het daglicht viel zo van boven op de tentoonstelling.",
-  "vul": "De zaal is hier veel kleiner dan de echte grote zaal, die ongeveer 112 bij 31 meter was. De fontein stond waarschijnlijk in een zijzaal. Die had pleisterwerk met een strook glas, zoals op de tekening van Hekking.",
+  "tekst": "De grote zaal had een rond dak van glas op dunne ijzeren ribben. Bovenin loopt het glas uit in een punt. Tussen die punt en de ronde rib zit een plat driehoekje vol krullen, met een rond sieraad in het midden. Om de zoveel meter zit een zwaardere boog met een rij ronde openingen. Het daglicht viel zo van boven op de tentoonstelling.",
+  "vul": "De krullen in de driehoekjes zijn nieuw getekend, want op de foto zijn ze klein en wat onscherp. De zaal is hier veel kleiner dan de echte grote zaal, die ongeveer 112 bij 31 meter was. De fontein stond waarschijnlijk in een zijzaal. Die had pleisterwerk met een strook glas, zoals op de tekening van Hekking.",
   "beelden": [
+   {
+    "src": "site/beelden/paleis/dak-foto.jpg",
+    "bij": "Het glas op de ijzeren ribben. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg"
+   },
    {
     "src": "bronnen/paleis/wegner-mottu-osim-2263.jpg",
     "bij": "De grote zaal, foto van Wegner en Mottu, 1864",
@@ -704,13 +729,52 @@ export const ZAALUITLEG = {
    }
   ]
  },
+ "gordelboog": {
+  "soort": "paleis",
+  "titel": "De zware boog met ringen",
+  "kort": "Een brede boog onder het glazen dak. Klik voor de bron.",
+  "tekst": "Tussen de lichte ribben van het dak zaten zware bogen. Op de foto zie je er een met een rand vol opengewerkte rondjes en ranken. Hekking tekende in een zijzaal ook zo’n boog, met een rij ronde velden.",
+  "vul": "De rand is nagetekend als een rij knopen van vier krullen met een open ovaal ertussen. Het fijne blad op de foto is vereenvoudigd. Hoeveel bogen er zijn en waar ze zitten, is gekozen.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/gordelboog-foto.jpg",
+    "bij": "De boog met ringen. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg"
+   },
+   {
+    "src": "bronnen/paleis/hekking-zijzaal-1864.jpg",
+    "bij": "Een zijzaal, tekening van Willem Hekking jr., 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-507.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
  "waaierraam": {
   "soort": "paleis",
   "titel": "Het waaierraam",
   "kort": "Een half rond raam met een krans van cirkels. Klik voor de bron.",
-  "tekst": "Aan het eind van de grote zaal zat een enorm half rond raam. De spijlen lopen als een waaier uit elkaar en langs de rand zit een krans van cirkels. Hekking tekende zo’n raam ook in een zijzaal.",
-  "vul": "Het aantal spijlen en cirkels is vereenvoudigd.",
+  "tekst": "Aan het eind van de grote zaal zat een enorm half rond raam. Langs de rand zit een krans van ronde ruiten. Daarbinnen liggen dertien vakken met een rond eind, als de bladen van een bloem, en dan nog een krans en een kleinere waaier. Om het raam loopt een brede rand met reliëf. Hekking tekende zo’n raam ook in een zijzaal.",
+  "vul": "De aantallen zijn geteld op de foto: ongeveer 26 ruiten in de buitenste krans, 13 bladen en 12 ruiten in de binnenste krans. Achter de vlaggen zijn ze niet allemaal te zien, dus één meer of minder kan. Het reliëf in de rand is op de foto niet scherp en is daarom een vrije tekening.",
   "beelden": [
+   {
+    "src": "site/beelden/paleis/waaierraam-foto.jpg",
+    "bij": "Het hele waaierraam. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002263.jpg"
+   },
+   {
+    "src": "site/beelden/paleis/waaierraam-schuin-foto.jpg",
+    "bij": "Het waaierraam van dichterbij. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   },
    {
     "src": "bronnen/paleis/wegner-mottu-osim-2264.jpg",
     "bij": "De grote zaal vanaf de galerij, foto van Wegner en Mottu, 1864",
@@ -746,6 +810,11 @@ export const ZAALUITLEG = {
   "vul": "De boog bovenaan, de plek en de zaal erachter zijn gekozen. Hekking tekende een rechte bovenkant.",
   "beelden": [
    {
+    "src": "site/beelden/paleis/doorgang-foto.jpg",
+    "bij": "Een hoge boogopening achter de kramen. Uitsnede uit een foto van Wegner en Mottu, 1869",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_B00000029360.jpg"
+   },
+   {
     "src": "bronnen/paleis/hekking-zijzaal-1864.jpg",
     "bij": "Een zijzaal, tekening van Willem Hekking jr., 1864",
     "url": "https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-507.jpg"
@@ -771,5 +840,49 @@ export const ZAALUITLEG = {
     "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
    }
   ]
+ },
+ "muurbogen": {
+  "soort": "paleis",
+  "titel": "De muur zonder galerij",
+  "kort": "Een gladde muur die naar binnen buigt, naar de foto van de fontein. Klik voor de bron.",
+  "tekst": "Op de foto van de fontein is rechts een muur zonder galerij te zien. Bovenaan loopt een band met vakken en een lijst. Daarboven buigt de gladde muur naar binnen, tot onder een kroonlijst. Naast het gordijn loopt een lichte rib met de bocht mee.",
+  "vul": "Op de foto begint de kroonlijst eerder. Hier is de bocht hoger gemaakt, zodat hij aansluit op de bovenste verdieping van de grote zaal. De kroonlijst is ook veel slanker dan op de foto. Van de ribben is er op de foto één te zien. De andere zijn herhaald. Kies je Plek van de fotograaf, dan zie je eerst de lijst zoals op de foto.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/muurlijst-foto.jpg",
+    "bij": "De muur en de sierlijst op de foto van de fontein, 1875 of 1876. Uitsnede. Koninklijke Verzamelingen",
+    "url": "https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125"
+   },
+   {
+    "src": "site/beelden/paleis/bogen-1869-foto.jpg",
+    "bij": "Bogen en halfzuilen tegen de muur. Uitsnede uit een foto van Wegner en Mottu, 1869",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_B00000029360.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
+ "gordijn": {
+  "soort": "paleis",
+  "titel": "Het gordijn",
+  "kort": "Naar de foto van de fontein. Klik voor de bron.",
+  "tekst": "Voor de foto hing er een groot doek achter de fontein. De plooien, de bovenrand en de tekening van de stof in het model zijn van de foto afgeleid. Met de knop Gordijn opzij schuif je het weg.",
+  "vul": "De foto is eenkleurig, dus het rood is gekozen. Links van de foto is het doek met hetzelfde patroon aangevuld, tot aan de galerij. Waar het aan hing, is op de foto niet te zien. De draad van muur tot muur, de ringen en het openschuiven zijn dus bedacht, net als de ruimte erachter.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/gordijn-foto.jpg",
+    "bij": "De fontein voor het gordijn, 1875 of 1876. Koninklijke Verzamelingen",
+    "url": "https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125"
+   }
+  ],
+  "links": []
  }
 };

@@ -97,9 +97,13 @@ DEEL1, DEEL2 = COMMONS + 'Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_T
 def lijstje(items, naam):
     return ''.join(f'<li><a href="{u}"{" aria-current=page" if u == naam else ""}>{t}</a></li>' for u, t in items)
 
+def nieuw_tabblad(h):
+    """Links naar een andere site openen in een nieuw tabblad, zodat het model open blijft staan. Het pijltje en de tekst voor schermlezers staan in stijl.css."""
+    return re.sub(r'<a\b(?![^>]*\btarget=)(?=[^>]*\bhref="https?://)', '<a target="_blank" rel="noopener"', h)
+
 def frame(naam, titel, inhoud, bron, omschrijving=''):
     thuis = naam == 'index.html'; menu = [(u.replace('index.html', '') if thuis else u, t) for u, t in MENU]
-    (W / naam).write_text(f"""<!DOCTYPE html>
+    (W / naam).write_text(nieuw_tabblad(f"""<!DOCTYPE html>
 <html lang="nl">
 <!-- Gemaakt met scripts/website/bouw.py uit {bron}. Pas dat bestand aan, niet dit. -->
 <head>
@@ -134,7 +138,7 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 <script>{{const k=document.querySelector(".letterkeuze"),h=document.documentElement.classList,z=()=>k.setAttribute("aria-pressed",h.contains("rustig"));z();k.onclick=()=>{{const y=k.getBoundingClientRect().top;h.toggle("rustig");z();scrollBy({{top:k.getBoundingClientRect().top-y,behavior:"instant"}});try{{localStorage.setItem("letter",h.contains("rustig")?"rustig":"")}}catch{{}}}}}}</script>
 </body>
 </html>
-""", encoding='utf-8', newline='\n')
+"""), encoding='utf-8', newline='\n')
 
 def achterbalk(naam):
     return '<nav class="achterbalk" aria-label="Over de reconstructie"><ul class="maat">' + ''.join(f'<li><a href="{u}"{" aria-current=page" if u == naam else ""}><strong>{t}</strong> <span>{v}</span></a></li>' for u, t, v in ACHTER) + '</ul></nav>'

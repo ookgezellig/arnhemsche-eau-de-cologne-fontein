@@ -623,7 +623,7 @@ de lambrisering, het gewelf en de boog zitten nu op de hoogte die uit de foto vo
   blijft dan nog 1,8 beeldpunt verschil over. De schuif toont dus de overeenkomst in vorm en detail, en is **geen bewijs** dat alle maten kloppen. Bij het rondlopen wordt niets bijgetrokken.
 
 **Het gordijn** op de website is van de foto afgeleid: de bovenrand, de plooien en de tekening van de stof. Achter de fontein en links van de foto is het
-met hetzelfde patroon aangevuld. De rode kleur is een keuze, want de foto is eenkleurig. Dat het gordijn licht beweegt, is bedacht.
+met hetzelfde patroon aangevuld. De rode kleur is een keuze, want de foto is eenkleurig. Dat het gordijn licht beweegt, is bedacht. Dat geldt ook voor de draad en de ringen waaraan het in het model hangt, en voor het openschuiven.
 
 ## 19. Kastjes met deurtjes in het voetstuk
 

@@ -4629,3 +4629,241 @@ De test klikte bij de houten wand per ongeluk op een krantenbericht, omdat de wa
 **Claude** (12:39)
 
 De onderkant is glad. Nu nakijken of je alle berichten nog kunt bereiken, of de fotostand gelijk blijft, en of het op de telefoon werkt.
+
+
+**Claude** (12:40)
+
+De fotostand is exact gelijk gebleven. Alleen voor de presentatietekening zou je nu ín de trap komen te staan. Die plek schuif ik iets naar de muur toe, en ik test het echt lopen.
+
+
+**Claude** (12:41)
+
+Lopen gaat goed. Nog één ding: klik je op de treden terwijl er een bericht achter hangt, dan opent nu het bericht. De treden moeten voorgaan.
+
+
+**Claude** (12:43)
+
+Op de telefoon klopt alles. Op het grote scherm raakte de test de spijlen. Ik laat de hele trap voorgaan; het bericht erachter lees je als je eromheen loopt.
+
+
+### Prompt 194 (12:44)
+
+> ![Schermafbeelding van de zaal in 3D: de plek waar de galerij ophoudt is rood omcirkeld](site/beelden/gesprek/8439b050.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: het eind van de galerij van onderaf, rood omcirkeld](site/beelden/gesprek/c75403a1.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: de muur met de galerij erboven, van onderaf gezien](site/beelden/gesprek/1b6861cd.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: de galerij en de bogen aan de overkant zijn rood omcirkeld](site/beelden/gesprek/0f4e0bf1.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: de zware sierlijst boven de muur is rood omcirkeld](site/beelden/gesprek/57f75acb.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: het gordijn steekt door de balustrade, rood omcirkeld](site/beelden/gesprek/5b1e0fea.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: de lange muur achter het gordijn is rood omcirkeld](site/beelden/gesprek/b2842fbc.webp)
+>
+> zie hier in het model, zie ik opeens dat die galerij, die bovenste galerij zeg maar, die stopt opeens. En er is geen hekje daar om bezoekers te stoppen. Dus als ze daar zouden lopen, dan zouden ze in één keer naar beneden kunnen vallen. Hè? Ik zie op de foto, de originele foto, zie ik geen aanwijzingen dat de galerij ook daadwerkelijk daar zou doorlopen. Dus dat wil ik ook niet in het model maken. Maar ik wil wel ter plekke daar even een hekje hebben, zeg maar. Zodat we dat bezoekers die daar zouden lopen niet naar beneden zouden vallen. Hè? En ik zie nog een detail trouwens. Hier. Een screenshotje maken. Het is een beetje het eind van die sierlijst, lijkt het. Ik zal een screenshotje. Daar, dat lijkt opeens die sierlijst van het plafond lijkt opeens daar heel erg raar te stoppen, zeg maar. Dus dat zou in de werkelijkheid ook anders afgewerkt zijn. Dus kan je daar een oplossing voor vinden? Ik zit even te kijken nog of er andere discontinuïteiten zijn, zeg maar. Oh ja, ik zit nu even in de zaal. Oh, wacht even, kijk, ik zie al wat. Kijk, ik ben nu achter het gordijn aan het kijken. Ik maak even een screenshot. Ik zit nu achter het gordijn dus. En daar krijg ik toch een heel ander gevoel bij dan bij het stuk voor het gordijn. Dus misschien kan je die bogen die we hier hebben, die al in het model zitten. Ik zal even een screenshotje maken. Dus dan bedoel ik deze bogen in het model, die ik nu inplak. Misschien kan je die ook in de ruimte achter het gordijn, achter de fontein aanbrengen op de muren. Dat is denk ik wel wat decoratiever dan hoe het nu gedaan is. Ja, die balustrade loopt helemaal door. Ja, en dit stuk. Even kijken, ik zal even een screenshotje maken. Dit gedeelte van het geheel. Dit screenshot wat ik nu inplak. Dat lijkt ook een beetje uit de toon te vallen ten opzichte van. Dat voelt heel plomp en groot aan, die sierlijst. Dus dat lijkt ook een beetje uit de toon te vallen met de rest van hoe we nu het model hebben. Ik kijk even of er historisch. Ja, er is weinig over te zeggen op de echte originele foto. Maar voor mijn gevoel is dat veel te plomp, dat stuk. Dus dat moet ook ranker en dat moet meer in lijn zijn met de rest van alle gietijzeren zuiltjes en zo die in de rest van het model zijn. En breng ook achter het gordijn, breng daar ook gewoon vlaggen aan, inderdaad. Dus zet daar ook voor de lol maar vlaggen neer. En ik zie nu nog een raar ding hier. Kijk, het gordijn en de balustrade. Even een shotje. Dat gordijn en die balustrade, dat stopt ook opeens daar. Dus dat gordijn loopt door die balustrade heen. Dus dat is ook een beetje eigenaardig, zeg maar. Dat zou in de werkelijkheid niet zo gedaan zijn. Terwijl als ik het gordijn weg heb, dan is het wel goed. Dus dat is dit perspectief. Kijk, hier loopt die balustrade wel door. Dus de interactie tussen dat gordijn en die balustrade, die is wat eigenaardig nog. Ja, en misschien kan je ook nog in de achterkamer, dus in de andere helft, zeg maar, van achter de fontein ook nog een wenteltrap aanbrengen in de hoek. Dat is ook een aanname natuurlijk, dat weet ik ook niet of dat zo gedaan wordt, maar voor decoratieve doeleinden lijkt me dat wel handig.
+
+
+### Prompt 195 (12:45)
+
+> Misschien nu toch wel handig om de knop gordijn opzij, die we eerder hadden, terug te brengen. Daarbij moet natuurlijk wel mooi geanimeerd worden dat het gordijn mooi opzij gaat. En hoe de plooiing van het gordijn nu is, dat is accuraat met de foto, de originele foto. Dat moet wel blijven natuurlijk. Maar het is wel handig om een knop te hebben gordijn opzij, waarbij dus de zaal achter het gordijn ook geëtaleerd of tevoorschijn komt, zeg maar. Dus dat is wel een goede toevoeging nu, denk ik.
+
+
+**Claude** (12:45)
+
+Eerst zet ik online wat nu klaar is: de wenteltrap, de roze zoekwoorden en de nieuwe knop. Daarna pak ik de galerij, het gordijn en de achterkant aan.
+
+
+**Claude** (12:47)
+
+Nu de galerij zelf. Ik lees eerst hoe het ijzerwerk en de achterkant zijn opgebouwd.
+
+
+**Claude** (12:49)
+
+Het plan: op de plek van de foto blijft de gestukte lijst staan, en in de zaal komt er een rank ijzeren boogwerk voor in de plaats. Ik bekijk nog hoe klikken, lopen en de knoppen hierop aansluiten.
+
+
+### Prompt 196 (12:49)
+
+> ![Schermafbeelding: de houten wand in het model naast de oude foto, met rode cirkels om de bogen en de knop Volgende](site/beelden/gesprek/b55311a6.webp)
+>
+> ![Schermafbeelding: de ramen op de oude foto zijn rood omcirkeld, met een pijl naar het model](site/beelden/gesprek/fa0edc9c.webp)
+>
+> Ja, wat we hier nu zien, ik zit nu in de viewer. Ik zit nu te kijken naar verschillende onderdelen van het interieur. En ik kijk nu naar de houten wand met de boogvensters en dat staat dan ook in het model zo. En als ik nu op de knop volgende klik, dan ga ik naar de ramen met de dubbele bogen. En ik wil dan graag dat het model ook daarheen inzoomt, zeg maar. Dus dat je door op volgende en vorige te klikken, je eigenlijk een soort rondleiding door het gebouw krijgt. Hè? Bijvoorbeeld als je dan naar het glazen dak kijkt, dat het model dan ook naar het glazen dak toewijst, zeg maar. Dat het daarop inzoomt. Het waaierraam bijvoorbeeld, dat dat ook in beeld komt in het model als ik daarop klik. En zo kan je misschien nog meer elementen uit het interieur die je kan matchen tegen daadwerkelijke foto's van het paleis. En die we dus in het model ook gebruikt hebben. Bijvoorbeeld de trap natuurlijk. De wenteltrap naar de galerij. Dat je ook daadwerkelijk dan in het model inzoomt op die trap, zeg maar. Zodat we echt kunnen zien dat het model naar voorbeeld van de werkelijkheid gemaakt is.
+
+
+**Claude** (12:49)
+
+Ook de rondleiding staat op de lijst. Ik begin met de bouw zelf: hekjes, ranke wand, en de zaal achter het gordijn.
+
+
+**Claude** (12:50)
+
+Ik heb alles in beeld. Nu het ijzerwerk: tweede trap en houten wanden achter, hekjes aan de open galerij-einden, een hangende bogenrij in plaats van de plompe lijst, en meer vlaggen.
+
+
+### Prompt 197 (12:52)
+
+> ![Schermafbeelding: de wenteltrap in het model met een roze kader, rood omcirkeld](site/beelden/gesprek/51a3848a.webp)
+>
+> daar dan ook bij wil natuurlijk, als we dat doen, is door dat roze kader eromheen. Hè. Dat doen we ook bij als we op de onderdelen van de fontein inzoomen. Dan, als we dan op volgende en vorige klikken, dan gaan we ook naar vorige en volgende elementen van die fontein. Dus dat wil ik ook voor het interieur. Dus er zijn eigenlijk drie dezelfde functionaliteiten voor de fontein. Ja, dan kunnen we alle elementen van de fontein volgende en vorige klikken. En dat wordt dan ook gehighlight op de fontein. Hetzelfde gedrag hebben we bij de krantenartikelen die aan de muur hangen. Ja, daar wordt ook automatisch op ingezoomd als ik op de volgende en de vorige knop klik. En tenslotte wil ik dat dus ook hebben voor de elementen van het interieur van het paleis. Dus dat we ook op volgende en vorige en dan meteen gaan inzoomen met een roze kader eromheen naar die elementen. Dus dat moet op dezelfde manier werken. En misschien is het ook aan handig als je in de code dan ook daar een soort generieke oplossing voor verzint.
+
+
+**Claude** (12:52)
+
+Een dubbele naam in de code; dat herstel ik. Het roze kader komt mee in de rondleiding.
+
+
+**Claude** (12:53)
+
+De bogenrij, de trap en de houten wanden achter het gordijn zien er goed uit. Eén naad in het gordijn rekt nog mee; die zet ik los.
+
+
+**Claude** (12:54)
+
+Dit werkt mooi: het gordijn schuift in plooien opzij en de zaal erachter past er nu bij. Nu de rondleiding. Ik kijk hoe het roze kader en het inzoomen bij de fontein en de artikelen zijn gemaakt.
+
+
+**Claude** (12:55)
+
+Het hekje sluit netjes aan en de foto's bevatten per onderdeel mooie details. Ik maak één gedeelde camerareis met roze kader, voor de artikelen en het interieur samen.
+
+
+**Claude** (12:55)
+
+De uitsneden zijn mooi. Ik schrijf nu de camerareis, de uitsneden en de nieuwe uitlegkaarten.
+
+
+### Prompt 198 (12:57)
+
+> ![Schermafbeelding van de zaal in 3D: de houten wand op de zijmuur achter het gordijn is rood omcirkeld](site/beelden/gesprek/02128948.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: de houten wand links van de fontein is rood omcirkeld](site/beelden/gesprek/01148117.webp)
+>
+> ![Schermafbeelding van de zaal in 3D: de houten wand rechts van de trap is rood omcirkeld](site/beelden/gesprek/2c176aaf.webp)
+>
+> Even te kijken naar hoe je de ruimte achter het gordijn hebt vormgegeven. Ik zou het mooier vinden om die houten panelen, zeg maar, die je nu op de muren links en rechts hebt gezet, om die daar niet te doen, maar daar dezelfde muurstructuur voor te gebruiken als voor het gordijn. Maar op de achterwand van de ruimte achter het gordijn, daar wil ik wel deze bogen hebben. Dus dat is eigenlijk, zeg maar, symmetrisch ten opzichte van hoe het voor het gordijn is. Hè. Daar hebben we ook op de wand links van de wenteltrap hebben we ook zo'n houten panelen met die bogen. En dat wil ik dan ook graag op de ruimte achter het gordijn. Even kijken of je dat inmiddels gemaakt hebt. Of ik het gordijn uit elkaar kan doen. Ja, dus voeg dat toe. Maak even een screenshotje. Ja, dus de panelen, zeg maar, hier zo. Dus rechts van die wenteltrap in de ruimte achter het gordijn. Dat is prima. Op de twee zijmuren wil ik gewoon dezelfde structuur hebben als in de ruimte voor het gordijn.
+
+
+**Claude** (13:00)
+
+Op een groot scherm werkt de rondleiding zoals bedoeld, met het roze kader. Op de telefoon zie je alleen de foto en niet het model. Daar moet het model boven de foto komen.
+
+
+**Claude** (13:02)
+
+Op de telefoon klopt het nu: model en foto onder elkaar. Op tussenmaat zet ik ze naast elkaar, want daar is te weinig hoogte. Daarna draai ik alle controles.
+
+
+### Prompt 199 (13:02)
+
+> ![Schermafbeelding van de balk met knoppen onder het 3D-model, allemaal even groot](site/beelden/gesprek/76d1e56d.webp)
+>
+> wil ook even nadenken over alle knoppen die bij de 3D-viewer horen. Nu zijn alle knoppen even groot. En daardoor lijken ze allemaal even belangrijk. Terwijl er echt wel een soort hiërarchie in deze knoppen zit. Hè? Bijvoorbeeld rondlopen, plek van de fotograaf en langs de muren. Dat is een groep, zeg maar, van de hoogste orde. En dat je dan het model dekken, transparant of skelet, dat is eigenlijk een soort tweede orde functionaliteit. En ook alle aanzichten van de fontein, dus voor, links, achter, rechts, boven. Dat is ook een groep, een eigen groep. Het explosiemodel, het uit elkaar en de kastjes open. Ik weet niet of dat helemaal op deze hiërarchie moet. De waterstralen, dat is ook een soort nice to have. Het geluid is een nice to have. Reset de beginstand. Dus denk eens even na over hoe je deze knoppen beter zou kunnen ordenen. Misschien verschillen in grootte of een soort tweede laag knoppen of zo doen. En ook het in- en uitzoomen, zeg maar. En ook het lopen, naar voren en naar achteren en het pennen, zeg maar het schuiven. En er moet ook nog de knop van open het gordijn bij. Dus het worden wel een hele hoop knoppen. Dus denk daar eens over na. En ik wil natuurlijk dat elke knop ook een toetsenbord equivalent heeft. Het hele model moet ook met het toetsenbord te bedienen zijn, zeg maar. Niet alleen met de muis of op een touchscreen met je vingertjes, maar ook toetsenbordmatig. Hè? Dat is dan voor toegankelijkheid. Nu je daar toch mee bezig bent, check ook eens even hoe toegankelijk deze app is. Kijk wat er beter kan. Kijk dan naar de WCAG 2.0 richtlijnen of andere toegankelijkheidsrichtlijnen. En maak daar ook documentatie van op de site. Dus leg dat dan ook uit en zet dat dan ook in de footer. Hè. Toegankelijkheid, dat is ook altijd een aparte pagina op een website. Dus welke inspanningen we gedaan hebben om deze website zo goed mogelijk toegankelijk te maken voor slechtziende mensen met motorische beperkingen. Bijvoorbeeld mensen die doof zijn of slechthorend zijn. Hè, die hebben niet zoveel aan geluid. Dat soort dingen. Hoe doe je met toetsenborden? Dus maak daar een assessment van. En als iets niet gelukt is volgens die WCAG 2 richtlijnen, leg dat dan ook uit waarom dat niet gelukt is. En voeg die pagina ook aan de footer toe. Dus twee taken eigenlijk. Bekijk de knoppen, alle knoppen in de viewer. En doe daar een voorstel voor. En bekijk de toegankelijkheid van de website. En geef daarover uitleg als het wel of niet gelukt is.
+
+
+**Claude** (13:03)
+
+Eerst zet ik de zaal online. Daarna volgen de knoppen en de toegankelijkheid.
+
+
+### Prompt 200 (13:04)
+
+> ![Schermafbeelding van de zaal in 3D: de smalle strook gordijn links is rood omcirkeld](site/beelden/gesprek/8ebfbb9e.webp)
+>
+> nu op de knop gedrukt om het gordijn te openen. Dat ziet er nice uit. Alleen het gordijnstukje helemaal links, laat dat maar helemaal weg. Dus zowel in ingevouwen als uitgevouwen toestand laat dat stukje gordijn maar weg. Dus dan zijn er maar 2 gordijndelen die open en dicht gaan. En ik moet dan wel in het model natuurlijk een soort draad hebben, gespannen tussen de 2 muren, waar dat gordijn langs heen kan schuiven. Want dat gordijn hangt natuurlijk niet in de lucht. Dus ik wil, als je dan door het model loopt, als ik rondloop in het model en ik kijk naar boven, dat ik daar wel een soort draad zie hangen waaraan dat gordijn dan opgehangen is. Hè? En dus dat ik ook in de animatie dat gordijn langs die draad zie schuiven. Dat is wel realistisch.
+
+
+**Claude** (13:06)
+
+Ik haal het linkerstuk weg en span de draad. Eerst bekijk ik hoe het gordijn nu is opgebouwd.
+
+
+**Claude** (13:07)
+
+De draad met ringen werkt: het doek schuift eraan mee en links is het stuk weg. Ik werk nog een haarlijntje in de naad weg, pas de uitleg aan en leg het fotobeeld naast de vorige versie.
+
+
+### Prompt 201 (13:10)
+
+> ![Schermafbeelding: de bovenste verdieping in het model naast de oude foto. De zwarte vierkantjes zijn rood omcirkeld](site/beelden/gesprek/2380afa6.webp)
+>
+> ![Schermafbeelding: het glazen dak naast de oude foto. Het smeedwerk op de foto is rood omcirkeld](site/beelden/gesprek/18173790.webp)
+>
+> ![Schermafbeelding: het waaierraam in het model naast de oude foto](site/beelden/gesprek/dc59245c.webp)
+>
+> ![Schermafbeelding: de muur zonder galerij naast de foto van de fontein. De bocht in de muur is rood omcirkeld](site/beelden/gesprek/aeb2da15.webp)
+>
+> ![Schermafbeelding: de ijzeren bogen in het model, rood omcirkeld, naast de oude foto](site/beelden/gesprek/1268dec3.webp)
+>
+> ![Schermafbeelding: de galerij naast de oude foto. Een man op de galerij is rood omcirkeld](site/beelden/gesprek/71c40381.webp)
+>
+> even te spelen met die, om door het interieur heen te klikken, zeg maar, met de knop. En in het screenshot zie je dus, je hebt in het model heb je een soort kolommen gemaakt met allemaal zwarte vierkantjes onder elkaar, zeg maar. Dat zie ik in de werkelijkheid op de foto niet terug. Hè? Dat zie je ook in het screenshot wat ik je nu gegeven heb. Dus daar is nog wat werk aan te verrichten. Ik kijk verder even. Ja, ik zie ook nog een discrepantie tussen hier. Bij het glazen dak. Kijk, dan zien we op de foto, en ik heb het even omcirkeld hier. Ik plak hem even screenshot in. Dan zie ik op de foto een soort smeedijzeren details. Die ik niet per se in het model terugzie. Ja, het waaierraam, dat ziet er goed uit. Deel 10 van 13. Dat lijkt wel realistisch. Ja, alhoewel. Daar kan ook nog wel wat aan verbeterd worden. Ik zal even een screenshotje doen. Dan zie ik toch op de foto nog wel anders dan op het 3D-model. Even kijken, de open doorgang. Nou, dat is goed genoeg. De bogen boven de muur. Ja, ik zie dat niet terug. Kijk, dit screenshot. De bogen boven de muur. Dan zie ik op de foto niet terug dat in het model ook zo gedaan wordt. Dus daar is ook nog werk voor nodig. Even kijken, het gordijn. Ja, dat ziet er goed uit. Nice, nice, nice. Ik kijk nog eventjes terug. Ik klik nog even door. Ja, bij de ijzeren bogen. Een screenshotje. Ja, dan zie ik met de rode kringel. Dan zie ik nog dat daar ook nog wel iets te grof is in het model. Daar mag wel wat verfijning terug. De ramen met de dubbele bogen. Ja, die lijken wat te hoog of zo. Op de foto lijken ze wat lager. De houten wand met de boogvensters. Ja, dat ziet er goed genoeg uit. De wenteltrap naar de galerij. Ja, is ook wel goed genoeg, zeg maar. En de galerij met de balustrade. Ja, zet er op wat je kan doen. Je kan ook wat figuurtjes neerzetten op de balustrade. Boven de fontein, zeg maar. Kijk, we zien hier. Ik heb even een screenshotje. Ga ik nu even inplakken. Hier zo. We zien ook poppetjes, figuurtjes die op de balustrade staan. Dus het zou ook wel leuk zijn om in dit model ook mensen neer te zetten op die galerij, op die bovenste galerij, die dan van bovenaf naar de fontein kijken. Dat zou ook wel nice zijn. Dan wordt het wel allemaal weer iets levendiger. Dus in algemene zin, kijk nog eens goed naar de foto's. En verwerk dan zoveel mogelijk details van die foto's in ons 3D-model.
+
+
+**Claude** (13:10)
+
+Ik bekijk de foto's nu van heel dichtbij, zodat het ijzerwerk klopt met wat er echt te zien is.
+
+
+### Prompt 202 (13:13)
+
+> ![Schermafbeelding: een figuur in een donkergroene japon, rood omcirkeld in het middenstuk van de kijker](site/beelden/gesprek/aaf3f83f.webp)
+>
+> Wat ook nog wel nice zou zijn om bij elk 3D-object, dus of het nou een onderdeel is van de fontein of de figuranten, de poppetjes in de animatie, om in het middenstuk even een linkje op te nemen naar de 3D-printbestanden, dus de STL-bestanden. Zodat we dat poppetje ook, dat je dat meteen eigenlijk zou kunnen laten printen, zeg maar. En dan ook in de kleuren die het poppetje heeft, dus in dit geval in het screenshot groen en wit en bruin haar. Want het is natuurlijk leuk als je dat meteen zou zeggen, ik vind het een leuk figuurtje. Dat wil ik wel printen of zo. Dus dat zou je kunnen toevoegen hier.
+
+
+**Claude** (13:13)
+
+Het kantwerk lijkt al sterk op de foto. Nu bouw ik het in, samen met de spitse nok, het nieuwe waaierraam, lagere ramen en bogen op de bovenste verdieping.
+
+
+**Claude** (13:15)
+
+Een groot verschil: het dak, het waaierraam en de bogen lijken nu echt op de foto. Op de foto steken de krullen af tegen donkere vlakken erachter. Die mis ik nog, dus die zet ik erbij.
+
+
+**Claude** (13:17)
+
+Het dak en de zware boog kloppen nu met de foto. Nu de mensen op de galerij.
+
+
+### Prompt 203 (13:18)
+
+> ![Schermafbeelding van het verhaal: de links bij de keizer en de keizerin van Brazilië zijn rood omcirkeld](site/beelden/gesprek/a30d7d4e.webp)
+>
+> als ik op die links klik hier, dan ga ik naar Wikipedia. Maar ik zou graag willen dat dat wel in een nieuw tabblad gebeurt. Nu gebeurt dat als ik erop klik. Dan verdwijnt de app zeg maar weer. Dus ik zou dat moet in een nieuw tabblad gebeuren.
+
+
+**Claude** (13:19)
+
+Ze kijken nu over de leuning naar de fontein. Dan de links naar buiten.
+
+
+### Prompt 204 (13:20)
+
+> ![Schermafbeelding van de zaal in 3D: de krantenberichten hangen zonder lijst aan de muur](site/beelden/gesprek/8582ed6b.webp)
+>
+> Er lijkt iets niet helemaal goed te gaan, want de kaders, de lijsten rond de krantenartikelen op de muur zijn opeens verdwenen. Zou je die terug kunnen brengen?
+
+
+**Claude** (13:22)
+
+De lijsten hangen er weer, en de muur rechts lijkt nu op die van de foto. Nu de uitleg bijwerken en alles testen.
+
+
+**Claude** (13:24)
+
+Nu de teksten, het pijltje en nog een snelheidsmeting.
+
+
+**Claude** (13:26)
+
+Even snel als de vorige versie, met veel meer detail. Nu de overige controles.
+
+
+**Claude** (13:30)
+
+Het fotobeeld is ongewijzigd, zoals bedoeld. Beschrijvingen toevoegen en online zetten.

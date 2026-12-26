@@ -205,14 +205,16 @@ In die categorie staan 124 beelden. Ze zijn allemaal in het klein bekeken, en de
 | Een galerij met een balustrade van langwerpige lussen. Eronder een ijzeren ligger met groepjes kruisen, open vakken en ronde rozetten | Dezelfde drie foto's | Een galerij langs drie muren, met hetzelfde soort hek en ligger |
 | Bovenste zuilen die bijna even lang zijn als de onderste | Foto 1 en 3 | Bovenste zuilen van ruim twee meter boven hun voetstuk. De onderste zijn vier meter |
 | Halfzuilen met bogen tegen de muur achter de galerij | Foto 1 | Bij elke zuil een dwarsboog naar de muur |
-| Ronde bogen met smeedwerk van ranken in de hoeken, en stijlen met een rij vierkante gaatjes | Dezelfde drie foto's | Bogen en stijlen boven de galerij, met ranken in dezelfde stijl |
+| Ronde bogen met smeedwerk van ranken in de hoeken, en smalle stijlen met een ketting van krullen in paren | Dezelfde drie foto's | Bogen en stijlen boven de galerij, met ranken in dezelfde stijl |
 | In de hoek een trap die eerst recht op de eindmuur af gaat en dan vloeiend naar rechts buigt. Met een paal met een ronde knop en een dichte, lichte onderkant | Foto 3. Een andere vorm bij Hekking: [prent](https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_010097011826.jpg) en [tekening](https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-503.jpg) | Een draaiende trap in de hoek linksachter, met 27 treden |
 | Onder de galerij een donkere plankenwand met boogvensters: een breed licht in het midden, een smal licht aan elke kant, krullen eromheen en een blad onderaan | Foto 3 | Zo'n wand langs de hele eindmuur, naast de trap |
 | Boogramen met een kleinere boog erin, in groepjes van drie en in de hoek twee | Foto 3, en Hekking | Dezelfde ramen boven de galerij, op de bovenste verdieping en bij de trap |
 | Een gladde lange muur boven de galerij, zonder ramen | Foto 3 | Ook hier zitten de ramen alleen in de eindmuren en op de bovenste verdieping |
-| Een bovenste verdieping met een tweede balustrade en boogramen in groepjes van drie | Foto 1 en 2 | Een lagere verdieping rondom, tussen de bogen en het dak |
-| Een glazen dak op dunne ijzeren ribben, met zwaardere bogen vol ronde openingen ertussen | Foto 2 en 3, en [RP-F-F01712-B](https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg) | Een glazen tongewelf met dunne ribben en twee zware bogen |
-| Een groot waaiervormig raam in de eindmuur, met een krans van cirkels | Foto 2 en 3, en Hekking | Hetzelfde raam in beide eindmuren |
+| Een bovenste verdieping met een tweede balustrade, boogramen in groepjes van drie en daarvoor wijde bogen met een opengewerkte rand | Foto 1 en 2 | Een lagere verdieping rondom, tussen de bogen en het dak |
+| Een glazen dak op dunne ijzeren ribben, met zwaardere bogen vol krullen en openingen ertussen. Onder de nok op elke rib een plat driehoekje met krullen | Foto 2 en 3, en [RP-F-F01712-B](https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg) | Een glazen tongewelf met een flauwe punt, dunne ribben met zo'n driehoekje en zware bogen |
+| Een groot waaiervormig raam in de eindmuur. Geteld: ongeveer 26 ronde ruiten in de buitenste krans, 13 bladen met een rond eind en 12 ruiten in de binnenste krans | Foto 2 en 3, en Hekking | Hetzelfde raam in beide eindmuren |
+| Mensen die op de galerij over de balustrade leunen | Foto 1 en 3 | Zeven bezoekers op de galerij |
+| Een muur zonder galerij: een band met vakken, een lijst, een gladde bocht naar binnen en een lichte rib | [De foto van de fontein](https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125) | De muur rechts van de fontein |
 | Gladde, lichte muren achter de zuilen | Foto 1 en 3 | Pleisterwerk. Daar hangen de krantenberichten |
 | Een houten vloer met lange planken | Foto 2 en 3 | Een plankenvloer |
 | Hoge doorgangen zonder zichtbare deur | Foto 1 en Hekking | Een open doorgang van 3,35 meter hoog, met de volgende zaal erachter |
@@ -223,6 +225,12 @@ In die categorie staan 124 beelden. Ze zijn allemaal in het klein bekeken, en de
 - **De combinatie.** Foto 3 past het best bij een gepleisterde zijzaal. De zuilen, de galerij en het glazen dak komen uit de grote zaal. Een zaal waarin alles zo bij elkaar stond, is op geen enkele bron te zien. De fontein stond wel in dit gebouw, maar geen bron zegt in welke zaal.
 - **De maten.** De zaal op de website is veel kleiner dan de grote zaal. De zuilen staan waar ruimte is tussen de krantenberichten.
 - **Het patroon van de ranken.** De ranken zijn nieuw getekend. Ze vullen de hoeken zoals op de foto, maar volgen die niet blaadje voor blaadje.
+  Dat geldt ook voor de krullen in de stijlen, de bogen van de bovenste verdieping, de zware bogen en de driehoekjes onder de nok. Het reliëf om het waaierraam is een vrije tekening.
+- **De muur rechts.** Op de foto van de fontein begint de kroonlijst eerder en is hij zwaarder. Hier is de bocht hoger en de lijst slanker, zodat de muur aansluit op de bovenste verdieping. Van de ribben is er op de foto één te zien.
+- **De galerij rechts.** Hoe een galerij daar zou ophouden, is niet bekend. Het hekje aan het eind is bedacht.
+- **Achter het gordijn.** Geen foto laat dat deel zien. De tweede houten wand, de tweede trap en de extra vlaggen zijn bedacht.
+- **Het ophangen van het gordijn.** Op de foto is niet te zien waar het doek aan hangt. De draad van muur tot muur, de ringen en het openschuiven zijn bedacht.
+- **De mensen op de galerij.** Wie er staan en waar, is bedacht. Ze dragen dezelfde kleding als de bezoekers beneden.
 - **De bovenste verdieping.** Die hoort op de foto's bij het midden van de grote zaal, onder de koepel. Hier loopt ze rondom en is ze lager.
 - **De trap.** Foto 3 toont een trap die vloeiend buigt, maar een deel van de bocht zit achter een zuil. De doorlopende kwartcirkel is dus ingevuld. Hekking tekende een trap met een recht stuk en een hoek,
   die naar links gaat in plaats van naar rechts. Dat kan een vereenvoudiging zijn, of een andere trap. Hier gaat de foto voor. Het aantal treden, de maten en de spijlen zijn geschat, en de trap is steiler dan in

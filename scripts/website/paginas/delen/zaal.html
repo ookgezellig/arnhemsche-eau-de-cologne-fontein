@@ -7,7 +7,7 @@
   <span class="streep"></span>
   <input type="range" min="0" max="100" value="52" aria-label="Verschuif de grens tussen foto en model. Helemaal links kun je het 3D-model draaien">
  </div></div>
- <div class="wijzer" id="wijzer" hidden></div>
+ <div class="wijzerveld"><div class="wijzer" id="wijzer" hidden></div></div>
  <div class="tip" id="tip" role="tooltip" hidden><strong></strong><span></span></div>
  <div class="stok" id="stok" aria-hidden="true"><i></i></div>
  <button type="button" class="volknop" id="vol" aria-label="Volledig scherm" title="Volledig scherm" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="uitw" d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><path class="inw" d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6"/></svg></button>
@@ -37,7 +37,7 @@
   <div class="keuze" id="kanten" role="group" aria-label="De fontein van een kant bekijken"><button type="button" data-kantvan="voor">Voor</button><button type="button" data-kantvan="links">Links</button><button type="button" data-kantvan="achter">Achter</button><button type="button" data-kantvan="rechts">Rechts</button><button type="button" data-kantvan="boven">Boven</button></div>
   <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button><button type="button" id="deuren" aria-pressed="false" title="Open of sluit de deurtjes in het voetstuk">Kastjes open</button>
   <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button><button type="button" id="begin">Beginstand</button></div>
-  <div class="keuze" role="group" aria-label="Leven in de zaal"><button type="button" id="water" aria-pressed="true" title="Zet de waterstralen aan of uit">Waterstralen</button><button type="button" id="geluid" aria-pressed="false" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen">Geluid</button></div>
+  <div class="keuze" role="group" aria-label="Leven in de zaal"><button type="button" id="gordijn" aria-pressed="false" title="Schuif het gordijn achter de fontein open of dicht">Gordijn opzij</button><button type="button" id="water" aria-pressed="true" title="Zet de waterstralen aan of uit">Waterstralen</button><button type="button" id="geluid" aria-pressed="false" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen">Geluid</button></div>
   <button type="button" id="nuvoor" class="nuvoor" hidden></button>
   <span class="uitleg" id="uitleg" aria-live="polite"></span>
  </div>
