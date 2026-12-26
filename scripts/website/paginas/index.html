@@ -102,11 +102,12 @@
  <div class="inl"><h2>Het bronmateriaal</h2><p>Blader door de foto’s, tekeningen en kranten waar het verhaal en het model op berusten. Klik op een beeld om het groot te zien. <a href="kranten.html">Bekijk alle kranten bij elkaar</a></p></div>
  <div class="carrousel">
   <div class="bronbalk">
+   <div class="bladeren"><button type="button" class="pijl" data-stap="-1" aria-label="Vorig beeld">←</button><div class="nummers" role="group" aria-label="Kies een nummer"></div><button type="button" class="pijl" data-stap="1" aria-label="Volgend beeld">→</button><span class="tel alleen-voor" aria-live="polite"></span></div>
    <div class="wissel" role="group" aria-label="Soort bron"><button type="button" data-bron="bladen" aria-pressed="true">Foto’s en tekeningen</button><button type="button" data-bron="krantbladen" aria-pressed="false">Krantenberichten</button></div>
-   <div class="bladeren"><button type="button" data-stap="-1" aria-label="Vorig beeld">←</button><span class="tel" aria-live="polite"></span><button type="button" data-stap="1" aria-label="Volgend beeld">→</button></div>
+   <label class="snel" hidden><span>Sleep om snel te bladeren</span><input type="range" min="1" max="60" value="1"><output></output></label>
   </div>
   {{deel:bronbeelden}}
-  <ul id="krantbladen" tabindex="0" aria-label="Krantenberichten, schuif opzij" hidden>
+  <ul class="rij" id="krantbladen" tabindex="0" aria-label="Krantenberichten, schuif opzij" hidden>
 {{krantbladen}}
   </ul>
  </div>

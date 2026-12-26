@@ -126,13 +126,17 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0}
 .blad img{max-height:100%;width:auto;object-fit:contain}
 .carrousel h3{font-size:2rem;margin-bottom:.4em}
 .herkomst{font-size:1.05rem;padding-top:.8em;border-top:1px solid rgb(238 243 234/.35)}
-.bladeren{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-top:1.4rem}
-.bronbalk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 2rem;margin-bottom:1.2rem}.bronbalk .wissel,.bronbalk .bladeren{margin:0}
-@media (max-width:760px){.bronbalk .bladeren{width:100%;justify-content:space-between}}
-.bladeren span{min-width:5rem;text-align:center}
-.bladeren button{width:52px;height:52px;border:0;background:var(--goud);color:var(--inkt);font:700 1.5rem/1 "Alegreya Sans",sans-serif;cursor:pointer}
-.bladeren button:hover{background:#f0d28c}
+.bladeren{display:flex;align-items:center;gap:.5rem}
+.bronbalk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.9rem 2rem;margin-bottom:1.4rem}.bronbalk .wissel{margin:0}
+.nummers{display:flex;align-items:center;gap:2px}.nummers span{width:32px;text-align:center}
+.bladeren button{min-width:44px;height:44px;padding:0 .3rem;border:0;background:transparent;color:inherit;font:700 1.1rem/1 "Alegreya Sans",sans-serif;font-variant-numeric:lining-nums tabular-nums;cursor:pointer}
+.bladeren button:hover{background:#ffffff22}.bladeren [aria-current]{background:#f6ecd9!important;color:var(--inkt)}
+.bladeren .pijl{width:52px;background:var(--goud);color:var(--inkt);font-size:1.5rem}.bladeren .pijl:hover{background:#f0d28c}
 .bladeren button:disabled{opacity:.35;cursor:default}
+.alleen-voor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.snel{flex:1 0 100%;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,24rem);align-items:center;gap:.3rem 1.2rem}.snel[hidden]{display:none}
+.snel input{width:100%;height:44px;margin:0;accent-color:var(--goud);cursor:pointer}.snel output{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:760px){.bronbalk .wissel{order:-1;width:100%;flex-wrap:nowrap}.bronbalk .wissel button{flex:1 1 auto;padding:.75em .5em}.bronbalk .bladeren{width:100%;justify-content:space-between;gap:2px}.bladeren .pijl{width:44px}.nummers{gap:0}.nummers span{width:18px}.nummers button{min-width:34px;padding:0}.snel{grid-template-columns:minmax(0,1fr)}}
 .flessen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem 1.8rem}
 .flessen h3{margin:.2em 0 .25em}
 .boven{align-items:start}
