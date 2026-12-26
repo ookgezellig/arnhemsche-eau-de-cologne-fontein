@@ -5,10 +5,10 @@ from exporteren import groepen,lees,KLEURNAAM
 UIT=os.path.join(HOOFD,'beelden','bouwtekeningen')
 SCHAAL=12.8   # circa: 270 mm voor de 3,46 m van de plattegrond uit 1876
 PLAAT=(-140,130,-146.6,123.4)
-def m2(x):return f'{nl(x)} mm\n{nl(x*SCHAAL/1000,2)} m'
+def m2(x):return f'{nl(x/10,1)} cm print\n{nl(x*SCHAAL/1000,2)} m echt'
 ZON=lambda n:n!='dame'
 def aanzicht():
-    M=scene(ZON);k=2.05;V=Vel(2300,2080,'Aanzichten met maten','Arnhemsche Eau de Cologne-fontein, schaal circa 1:12,8. Vet: maat van het model in mm. Dun: ware grootte in m, geschat.')
+    M=scene(ZON);k=2.05;V=Vel(2300,2250,'Aanzichten met maten','Elke maat staat er twee keer. Vet: hoe groot het is op de print, in cm. Dun: hoe groot het was bij de echte fontein, in m (geschat). De echte is circa 12,8 keer zo groot.')
     box=(-160,160,-6,452);vs=[ortho_view(0,box,k),ortho_view(-90,box,k),ortho_view(0,(-160,160,-160,160),k,top=True)];R=run(M,vs);kl=[m['kleur'] for m in M]
     B=[lijn(r,v,kleuren=kl,tint=.45) for r,v in zip(R,vs)];y0=190
     X=[250,1090];Z=lambda z:y0+(box[3]-z)*k
@@ -18,17 +18,23 @@ def aanzicht():
         V.ver(Z(z1),Z(z0),190,m2(z1-z0),x0=X[0]+20)
     V.ver(Z(444),Z(0),1050-20,m2(444),x0=c(100,0)+20)
     for z,t in((94,'toonbank'),(120,'leeuwtjes en reling'),(182,'rand kom'),(233,'leeuwenschaal'),(309,'rand reservoir'),(347,'plateau maagd'),(444,'top')):
-        x=1090+320*k+20;V.d.line((c(-PLAAT[2],1)+6,Z(z),x+8,Z(z)),fill=DIM);V.d.text((x+14,Z(z)),f'{z} mm  ·  {nl(z*SCHAAL/1000,2)} m   {t}',font=F(21),fill=DIM,anchor='lm')
-    V.hor(c(PLAAT[0],0),c(PLAAT[1],0),Z(0)+44,m2(270),Z(0));V.hor(c(-123,1),c(123,1),Z(0)+44,m2(246)+' (kast)',Z(0))
-    V.lab(X[0]+328,Z(0)+130,'Voorzijde');V.lab(X[1]+328,Z(0)+130,'Linkerzijde','gezien van links; de zuil staat rechtsachter')
-    yb=1330;V.put(B[2].resize((560,560),Image.LANCZOS),330,yb);q=560/320
+        x=1090+320*k+20;V.d.line((c(-PLAAT[2],1)+6,Z(z),x+8,Z(z)),fill=DIM);V.d.text((x+14,Z(z)),f'{t}: {nl(z/10,1)} cm print, {nl(z*SCHAAL/1000,2)} m echt',font=F(21),fill=DIM,anchor='lm')
+    V.hor(c(PLAAT[0],0),c(PLAAT[1],0),Z(0)+44,m2(270)+'\nhele voetplaat',Z(0));V.hor(c(-123,1),c(123,1),Z(0)+44,m2(246)+'\nalleen de kast',Z(0))
+    V.lab(X[0]+328,Z(0)+158,'Voorzijde');V.lab(X[1]+328,Z(0)+158,'Linkerzijde','gezien van links; de zuil staat rechtsachter')
+    yb=1375;V.put(B[2].resize((560,560),Image.LANCZOS),330,yb);q=560/320
     P=lambda x,y:(330+(x+160)*q,yb+(160-y)*q)
     for (x,y) in((-75,-75),(75,-75),(-75,75),(66,75)):
         a,b=P(x,y);V.d.line((a-12,b,a+12,b),fill=DIM,width=2);V.d.line((a,b-12,a,b+12),fill=DIM,width=2)
-    V.hor(P(-75,0)[0],P(75,0)[0],yb+585,'150 mm  ·  1,92 m',P(0,-75)[1]);V.ver(P(0,75)[1],P(0,-75)[1],290,m2(150),x0=P(-75,0)[0])
-    V.lab(610,yb+680,'Bovenaanzicht','voorkant onder')
-    T=['Drie kommen staan op de hoeken van een vierkant van 150 x 150 mm (1,92 m).','De middenzuil staat rechtsachter: 66 mm naar rechts en 75 mm naar achteren','vanaf het midden (0,84 en 0,96 m). De plattegrond van 1876 bevestigt de plek rechtsachter.','','Buitenmaat voetplaat: 270 x 270 mm (3,46 x 3,46 m); diagonaal 382 mm (4,89 m).','De plaat steekt links 17 mm en voor 24 mm voorbij de kast, rechts 7 mm.','Zuiltjes met leeuwen: vier voor en vier links. Reling: messing staaf van 2 mm.','','Ware maten zijn schattingen, naar de voet van circa 3,46 m op de plattegrond','van 1876. De hoogten zijn minder zeker dan de plaat.','De achterzijde en de rechterzijde van de kast zijn ingevuld.']
-    for i,l in enumerate(T):V.d.text((1010,yb+60+i*36),l,font=F(23),fill=INK)
+    V.hor(P(-75,0)[0],P(75,0)[0],yb+585,m2(150)+'\nvan midden kom tot midden kom',P(0,-75)[1]);V.hor(P(PLAAT[0],0)[0],P(PLAAT[1],0)[0],yb+700,m2(270)+'\nhele voetplaat',P(0,PLAAT[2])[1]);V.ver(P(0,75)[1],P(0,-75)[1],290,m2(150),x0=P(-75,0)[0])
+    V.lab(610,yb+815,'Bovenaanzicht','voorkant onder')
+    x0=1010;y=yb+40;K=(x0,x0+560,x0+760)  # de belangrijkste maten in een tabel: wat, print, echt
+    def rij(a,b,c,vet=0,y_=0):
+        for x,t in zip(K,(a,b,c)):V.d.text((x,y),t,font=F(23,vet),fill=INK)
+    rij('Belangrijkste maten','Print','Echte fontein',1);y+=38;V.d.line((x0,y,x0+960,y),fill=INK,width=2);y+=12
+    e=lambda *q:' x '.join(nl(v*SCHAAL/1000,2) for v in q)+' m'
+    for t,*q in(('Hele voetplaat',270,270),('Voetplaat, van hoek tot hoek',382),('Kast, zonder de rand van de voetplaat',246,246),('Hoogte, van vloer tot top',444),('Van midden kom tot midden kom',150),('Middenzuil: naar rechts vanaf het midden',66),('Middenzuil: naar achteren vanaf het midden',75)):rij(t,' x '.join(nl(v/10,1) for v in q)+' cm',e(*q));y+=38
+    y+=26
+    for l in('De voetplaat steekt op de print links 1,7 cm voorbij de kast, voor 2,4 cm en rechts 0,7 cm.','Zuiltjes met leeuwen: vier voor en vier links. Reling op de print: messing staaf van 0,2 cm.','','De maten van de echte fontein zijn schattingen, naar de voet van circa 3,46 m op de','plattegrond van 1876. Die bevestigt ook dat de middenzuil rechtsachter staat.','De hoogten zijn minder zeker dan de voetplaat.','De achterzijde en de rechterzijde van de kast zijn ingevuld.'):V.d.text((x0,y),l,font=F(23),fill=INK);y+=36
     V.im.save(UIT+'/01-aanzichten-met-maten.png')
 def doorsnede():
     M=scene(ZON);kl=[m['kleur'] for m in M];k=2.3
@@ -36,17 +42,17 @@ def doorsnede():
     for m in M:
         if any(q in m['key'] for q in('_band','_groen','_sier')):m['m'][1][3]+=.06;m['m'][0][3]+=.06
         if m['key'] in('kern','schacht'):m['m'][2][3]+=.05
-    V=Vel(2300,2130,'Doorsneden','Schaal circa 1:12,8. Gearceerd is massief of gesneden materiaal; de printer vult dat van binnen met een raster. Vet: mm model. Dun: ware grootte, geschat.')
+    V=Vel(2300,2130,'Doorsneden','Vet: maat van de print in cm. Dun: maat van de echte fontein in m, geschat (circa 12,8 keer zo groot). Gearceerd is gesneden materiaal; de printer vult dat met een raster.')
     vs=[ortho_view(0,(-155,155,-4,448),k,clip=75.3),ortho_view(0,(-155,155,-4,200),k,clip=-75.3),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-60),ortho_view(0,(-155,155,-155,155),1.72,top=True,clip=-200)]
     R=run(M,vs);B=[lijn(r,v,cut=True,kleuren=kl) for r,v in zip(R,vs)]
     Z=lambda z:180+(448-z)*k;X=lambda x:180+(x+155)*k
     V.put(B[0],180,180)
     for z0,z1 in((0,8),(8,94),(94,144),(144,209),(209,233),(233,284),(284,309),(309,347)):V.ver(Z(z1),Z(z0),X(155)+40,m2(z1-z0),x0=X(110)+10,rechts=True)
-    V.lab(X(0),Z(0)+50,'A-A: over de middenzuil en de kom linksachter','vlak op 75 mm achter het midden')
+    V.lab(X(0),Z(0)+50,'A-A: over de middenzuil en de kom linksachter','snede op 7,5 cm achter het midden van de print')
     V.hor(X(-75),X(66),Z(0)+130,m2(141),Z(0)+110)
-    x1=1200;V.put(B[1],x1,300);V.lab(x1+356,300+204*k+52,'B-B: over de twee voorste kommen','vlak op 75 mm voor het midden')
+    x1=1200;V.put(B[1],x1,300);V.lab(x1+356,300+204*k+52,'B-B: over de twee voorste kommen','snede op 7,5 cm voor het midden van de print')
     yb=1500
-    for i,(b,t,s) in enumerate(zip(B[2:],('C-C: plattegrond op 60 mm hoogte','D-D: plattegrond op 200 mm hoogte'),('kern in het midden; opvangvat rechtsachter (reconstructie)','de vier ridders om de schacht'))):V.put(b,300+i*980,yb);V.lab(300+i*980+266,yb+533+12,t,s)
+    for i,(b,t,s) in enumerate(zip(B[2:],('C-C: plattegrond op 6 cm hoogte van de print','D-D: plattegrond op 20 cm hoogte van de print'),('kern in het midden; opvangvat rechtsachter (reconstructie)','de vier ridders om de schacht'))):V.put(b,300+i*980,yb);V.lab(300+i*980+266,yb+533+12,t,s)
     V.im.save(UIT+'/02-doorsneden.png')
 def uiteen():
     """Alles uit elkaar, gezien van linksvoor: daar staan de acht zuiltjes en de drie stangen."""
@@ -109,9 +115,9 @@ def delen(alleen=''):
         y=200;x=zet(B[0],430,y,'Voorzijde');e=m_*k;T.hor(x+e,x+B[0].width-e,y+B[0].height+22,m1(sx),y+B[0].height-e);T.ver(y+e,y+B[0].height-e,max(x-6,150),m1(sz),x0=x+e)
         x=zet(B[1],1130,y,'Rechterzijde');T.hor(x+e,x+B[1].width-e,y+B[1].height+22,m1(sy),y+B[1].height-e)
         y=890;x=zet(B[2],430,y,'Bovenzijde');zet(B[3],1130,y,'Doorsnede door het midden');T.put(K,1420,480);T.lab(1720,1110,'Zoals het gemonteerd zit')
-        T.noot(['Vet: mm op modelschaal, circa 1:12,8. Dun: ware grootte in cm, geschat. Printbestand: 3d-modellen/printen/3mf/'+f'{g}_{len(ex)}x.3mf' if not g.startswith('stang') else 'Vet: mm op modelschaal, circa 1:12,8. Zaag op maat na passen; de staaf schuift door de leeuwtjes.'])
+        T.noot(['Vet: maat van de print in mm. Dun: maat bij de echte fontein in cm, geschat. Printbestand: 3d-modellen/printen/3mf/'+f'{g}_{len(ex)}x.3mf' if not g.startswith('stang') else 'Vet: maat van de print in mm. Dun: maat bij de echte fontein in cm, geschat. Zaag op maat na passen; de staaf schuift door de leeuwtjes.'])
         T.im.save(f'{UIT}/delen/{nr:02d}-{g}.png')
-def m1(x):return f'{nl(x,1)} mm\n{nl(x*SCHAAL/10)} cm'
+def m1(x):return f'{nl(x,1)} mm print\n{nl(x*SCHAAL/10)} cm echt'
 if __name__=='__main__':
     for a in sys.argv[1:] or('aanzicht','doorsnede','uiteen','delen'):   # bijvoorbeeld: delen:zuiltje,flessenring_glas
         f,_,x=a.partition(':');globals()[f](*([x] if x else []))

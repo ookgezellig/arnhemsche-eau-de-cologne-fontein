@@ -86,7 +86,8 @@ Daarna vroeg Olaf of het etiket het handelsmerk van de fabriek kon zijn. Dat is 
 
 ## 6. Bouwtekeningen
 
-Vet gedrukte maten gelden voor het model, dunne voor de echte fontein. Die laatste zijn schattingen.
+Elke maat staat er twee keer: vet hoe groot het is op de print, dun hoe groot het was bij de echte fontein. Zo is de voetplaat
+27 cm op de print en circa 3,46 m in het echt. De echte maten zijn schattingen.
 
 ![Aanzichten met maten](beelden/bouwtekeningen/01-aanzichten-met-maten.png)
 
@@ -202,7 +203,9 @@ wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar 
 [bevinding 19](BEVINDINGEN.md#19-de-bezoekers-op-de-website).
 
 Olaf wilde het geluid ook verbinden met de artikelen. Bij elk bericht staat nu een knop *Lees voor*. Eerst waren dat alleen de eerste regels, met een
-mannen- of een vrouwenstem. Later koos hij voor alleen de mannenstem, iets sneller, en voor het hele artikel. Zo kunnen ook mensen die niet kunnen zien alles volgen. Wie in de zaal het geluid aanzet, hoort bovendien
+mannen- of een vrouwenstem. Later koos hij voor alleen de mannenstem, iets sneller, en voor het hele artikel. Zo kunnen ook mensen die niet kunnen zien alles volgen.
+Daarna werd de stem nog sneller en kwam er een knop voor de snelheid bij, omdat wie veel met voorleessoftware werkt vaak heel snel luistert. Tijdens het voorlezen loopt
+een gele markering met de stem mee over de oude krant. Je springt vooruit of terug met de tijdbalk, of door een woord aan te klikken. Wie in de zaal het geluid aanzet, hoort bovendien
 iemand zacht een willekeurig artikel voorlezen.
 
 Later kwamen er een knop voor het bovenaanzicht en een uitgang bij. In de zaal zat nog geen deur. De witte flessen leken op moderne melkflessen; ze zien er nu uit als

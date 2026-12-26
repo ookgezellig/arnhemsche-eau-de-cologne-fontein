@@ -3279,3 +3279,112 @@ Dit staat nog niet online. Zodra het inspreken klaar is, test ik de voorleesknop
 **Claude** (00:12)
 
 Hersteld, en vooruitspringen in het geluid werkt live. Laatste keer opslaan en controleren.
+
+
+**Claude** (00:14)
+
+Alles staat live op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) en op GitHub. Zie je nog de oude versie, ververs dan na een minuut of tien.
+
+**De zes berichten**
+- Ze hangen nu verspreid over de hele muur, van naast de fontein tot aan de uitgang, met ruimte tussen de lijsten.
+- Het eerste bericht hangt daardoor vlak bij de fontein. In de zaal kijk je er schuin naar, en als je het opent staat de fontein er links deels voor. In het leesvenster zie je het gewoon helemaal.
+
+**De doos en de steentjesfontein**
+- Je zoomt in met het muiswiel, met + en − of met twee vingers op je telefoon.
+- Ik heb de afbeelding op de doos scherper gemaakt, zodat je ook van dichtbij de details ziet.
+
+**Voorlezen**
+- **Stem:** alleen de mannenstem is over, en die leest iets sneller. De knop Vrouw/Man is weg.
+- **Hele artikelen:** alle 20 artikelen worden helemaal voorgelezen, samen 75 minuten. Ook je twee artikelen uit het Arnhems Historisch Tijdschrift zitten erbij, van 24 en 28 minuten.
+- **Wat wordt overgeslagen:** in die twee artikelen de noten, de bijschriften en het stukje over de auteur. Bij de krantenberichten zijn dat zinnen die op de uitsnede niet compleet zijn.
+- **Pauzeren en verspringen:** je kunt pauzeren en met een balk vooruit of terug.
+- **Voor blinde bezoekers:** open je een artikel, dan sta je met het toetsenbord meteen op de voorleesknop. Een schermlezer krijgt daar de titel en de duur door.
+
+Ik kan de stem zelf niet beluisteren. Namen en oude woorden kunnen dus verkeerd klinken; hoor je er een, noem hem dan, dan pas ik de uitspraak aan. Ik heb ook niet getest met een echte schermlezer of een echte telefoon.
+
+
+### Prompt 139 (01:38)
+
+> Ja, hoi. De stem, de voorleesstem voor de artikelen mag wel wat sneller nog. Het is nog een beetje langzaam, zeg maar, een beetje ouderwets. Het mag wel sneller. Misschien kan er ook een knopje komen dat je de snelheid van het voorlezen kan aanpassen. Want ik weet dat mensen met beperkingen, die willen heel snel luisteren, zeg maar. Ja, en als je op de tijdsleider klikt, zeg maar, die nu boven het artikel staat, de slider, dan wil ik ook bijvoorbeeld dat je één keer naar voren kan springen in het voorlezen. Excuus. Het zou ook mooi zijn als het voorgelezen woord gehighlight wordt. Dus dat het over het artikel heen loopt bij het uitspreken. Bijvoorbeeld met een gele markering, een heel blokje erop onder het woord, of om de woorden heen. Zodat je mee kan lezen met de tekst.
+
+
+**Claude** (01:38)
+
+Drie dingen dus: sneller voorlezen met een snelheidsknop, verspringen als je op de tijdbalk klikt, en een gele markering die met de stem over het artikel meeloopt. Voor die markering moet ik per woord weten wanneer het klinkt en waar het op de scan staat. Ik kijk eerst wat de stem en de scans daarvoor te bieden hebben.
+
+
+**Claude** (01:41)
+
+De tijden per woord kloppen op een tiende seconde. Ik zie wel dat "Arnhemse Eau" en de voorletters verdacht lang duren, dus die klanken bekijk ik eerst.
+
+
+**Claude** (01:41)
+
+De klanken zelf kloppen, maar de stem rekt klanken en pauzes willekeurig op. Dat maakt hem mede zo langzaam. Ik zet die willekeur grotendeels uit en meet een paar tempo's.
+
+
+**Claude** (01:43)
+
+De tekstherkenning leest de oude kranten verrassend goed. Nu koppel ik die woorden aan de voorgelezen tekst en teken ik ter controle alle vakjes op de scans.
+
+
+### Prompt 140 (01:44)
+
+> *[afbeelding]*
+>
+> Ik wil even naar de afmeting moeten kijken, want je zegt dat 150 bij 150 mm. Dat is 15 centimeter. Dan staat er 1,92 meter. De buitenmaat van de voetplaat is 27 bij 27 centimeter. Dus die millimeters en die meters, dat klopt niet. Dus je moet ja, dus bekijk er even naar, want dat is heel raar. Het lijkt elkaar tegen te spreken.
+
+
+### Prompt 141 (01:44)
+
+> de hoogte en de breedte of zo. Misschien bedoel je de hoogte en de breedte of zo. Maar dat is niet heel onduidelijk. Dus kijk naar
+
+
+**Claude** (01:47)
+
+Die is goed. De werkbladen lopen nu, dus ik ga door met de speler.
+
+
+**Claude** (01:49)
+
+Bij de kranten en de advertentie kloppen de vakjes heel mooi. Voor het Delpher-artikel leer ik het script de twee kolommen, en ook cijfers ("10—12" is "tien tot twaalf") en afkortingen.
+
+
+**Claude** (01:50)
+
+Van 3.482 woorden missen er nu nog negen; daar blijft de markering even op het vorige woord staan. De nieuwe opnames zijn ruim 30% korter. Nog een blik op de lastige scans en dan de speler testen.
+
+
+**Claude** (01:50)
+
+Dat ziet er heel goed uit, ook met de twee kolommen. Nu de speler echt proberen: markering, klikken op de tijdbalk, snelheid, plus en min 10 seconden, en klikken op een woord.
+
+
+**Claude** (01:52)
+
+Intussen werk ik de documentatie bij.
+
+
+**Claude** (01:52)
+
+De code is af. De stem spreekt alle artikelen nu opnieuw in en de werkbladen worden overgetekend. Als dat klaar is, test ik alles en zet ik het online.
+
+
+**Claude** (02:02)
+
+De zaal en het telefoonformaat zijn goed. Voor Firefox gebruik ik de geïnstalleerde versie, zoals eerder.
+
+
+**Claude** (02:03)
+
+Let op: deze keer startte het voorlezen niet na de klik op de balk, terwijl dat eerder wel lukte. Dat zoek ik eerst uit.
+
+
+**Claude** (02:03)
+
+Acht van de acht keer goed. De eerdere misser kwam door mijn test: die klikte terwijl de pagina nog schoof. Het geel is nu ook echt geel. Nu Firefox, en dan online.
+
+
+**Claude** (02:04)
+
+Firefox werkt ook. Ik zet dit online; de laatste werkbladen volgen zodra ze getekend zijn.

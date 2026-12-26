@@ -153,6 +153,7 @@ footer a:hover{color:var(--goud)}
  .podium{flex-direction:column}
  .deel{width:auto;border-right:0;overflow-y:auto;padding:1.1rem 1.25rem 1.3rem}
  .prentrol{right:0}
+ .metstem .prentrol{margin-right:0}
  .prentknoppen{right:12px}
  .deel h2{font-size:1.6rem}
  .deelknoppen{position:static;margin:-1.1rem -1.25rem 0;padding:1.1rem 1.25rem .5rem}
@@ -202,16 +203,39 @@ footer a:hover{color:var(--goud)}
 .prentrol:active{cursor:grabbing}
 .drie .prent{left:var(--grens)}
 .prentrol:focus-visible{outline:3px solid #ff1f8f;outline-offset:-3px}
-.prent img{display:block;flex:none;margin:auto;border:16px solid transparent;border-bottom-width:76px;box-sizing:content-box;max-width:none;background-clip:padding-box;}
-.leesbalk{display:none;position:absolute;inset:0 0 auto;height:60px;padding:8px 12px 8px 64px;box-sizing:border-box;justify-content:flex-end;gap:10px;background:#e0d6c3;border-bottom:1px solid var(--goud)}
+.prent img{display:block;flex:none;border:16px solid transparent;border-bottom-width:76px;box-sizing:content-box;max-width:none;background-clip:padding-box;}
+.leesbalk{display:none;flex:none;padding:8px 12px 4px 64px;box-sizing:border-box;flex-wrap:wrap;align-content:flex-start;justify-content:flex-end;gap:4px 8px;background:#e0d6c3;border-bottom:1px solid var(--goud)}
 .metstem .leesbalk{display:flex}
-.metstem .prentrol{top:60px}
-.leesbalk button{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;box-shadow:0 0 0 1px var(--goud);padding:.6em .9em;min-height:44px;cursor:pointer;white-space:nowrap}
-.leesbalk .lees{background:#8c1f1f;color:#fff}
+.metstem.prent{display:flex;flex-direction:column;container-type:inline-size}
+.metstem.prent[hidden]{display:none}
+.metstem .prentrol{position:relative;inset:auto;margin-right:14px;flex:1;min-height:0}
+@container (max-width:480px){.tempo span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.leesbalk button,.tempo select{font:700 1.1rem/1 "Alegreya Sans",sans-serif;color:var(--inkt);background:#f6ecd9;border:0;box-shadow:0 0 0 1px var(--goud);padding:.6em .9em;min-height:44px;cursor:pointer;white-space:nowrap}
+.leesbalk .lees{background:#8c1f1f;color:#fff;min-width:7.2em}
 .leesbalk .lees:hover{background:#6d1616}
-.leesplek{flex:1;min-width:0;display:flex;align-items:center;gap:10px;order:-1}
-.leesplek[hidden]{display:none}
-.leesplek input{flex:1;min-width:40px;height:44px;margin:0;accent-color:#8c1f1f;cursor:pointer}
+.leesbalk .spring{padding:.6em .5em;min-width:44px;font-variant-numeric:tabular-nums}
+.leesbalk .spring:hover,.tempo select:hover{background:var(--goud)}
+.tempo{display:flex;align-items:center;gap:6px;font:500 1rem/1 "Alegreya Sans",sans-serif}
+.tempo select{padding:.4em .3em;border-radius:0}
+.tempo select option{background:#fff}
+.leesplek{flex:0 0 calc(100% + 52px);margin-left:-52px;min-width:0;display:flex;align-items:center;gap:10px}
+.leesplek input{flex:1;min-width:40px;height:44px;margin:0;appearance:none;background:none;cursor:pointer}
+.leesplek input::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#8c1f1f var(--deel,0%),#fff 0);box-shadow:0 0 0 1px #8a5a2b}
+.leesplek input::-moz-range-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#8c1f1f var(--deel,0%),#fff 0);box-shadow:0 0 0 1px #8a5a2b}
+.leesplek input::-webkit-slider-thumb{appearance:none;width:22px;height:22px;margin-top:-6px;border-radius:50%;background:#8c1f1f;border:2px solid #fff;box-shadow:0 0 0 1px #8c1f1f}
+.leesplek input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#8c1f1f;border:2px solid #fff;box-shadow:0 0 0 1px #8c1f1f}
+.leesbalk :focus-visible{outline:3px solid #ff1f8f;outline-offset:2px}
+.prentblad{position:relative;flex:none;margin:auto;width:fit-content}
+.merken{position:absolute;inset:16px 16px 76px;pointer-events:none}
+.merken i{position:absolute;border-radius:3px}
+.merken .licht{background:#4a4a4a;mix-blend-mode:color-dodge}
+.merken .geel{background:#ffe600;mix-blend-mode:multiply}
+.mettekst>.prentrol{display:block}
+.mettekst .prentblad img{border-bottom-width:16px}
+.leestekst{max-width:38em;margin:0 auto;padding:8px 24px 90px;font-size:1.2rem;line-height:1.6;user-select:text;cursor:auto;color:var(--inkt)}
+.leestekst p{margin:0 0 1em}
+.leestekst span{border-radius:3px}
+.leestekst .nu{background:#ffe21f;box-shadow:0 0 0 2px #ffe21f}
 .leestijd{font:500 1rem/1 "Alegreya Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 .nuvoor{background:rgb(42 18 15/.82)!important;color:#f4e6cf!important;font-weight:400!important}
 .prentknoppen{position:absolute;right:44px;bottom:12px;display:flex;gap:2px}

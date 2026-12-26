@@ -636,6 +636,10 @@ ze uit in het Nederlands van nu. De kinderstemmen zijn bewerkte stemmen van volw
 niet compleet, dan is die overgeslagen. Van de twee artikelen in het Arnhems Historisch Tijdschrift worden de noten, de bijschriften en het stukje over de auteur niet gelezen. De teksten staan in
 [voorleesteksten](scripts/website/voorleesteksten).
 
+**De gele markering.** Wanneer elk woord klinkt, komt uit het stemmodel zelf. Waar het op de scan staat, is gevonden met tekstherkenning en daarna naast de voorgelezen tekst
+gelegd. Van de bijna 3.500 woorden zijn er ruim 3.370 zo herkend. De rest is ingevuld op de open plek tussen twee buurwoorden, en negen woorden kregen geen plek. Bij de twee
+lange artikelen loopt de markering niet over de scan, maar over de tekst onder de eerste afbeelding.
+
 **Het plafond** buiten het beeld van foto 3 is ingevuld: cassettes met rozetten, een glaskap en een halfrond venster. De glaskap volgt foto's van de grote zaal van het Paleis voor Volksvlijt, zoals
 [RP-F-F01712-B](https://commons.wikimedia.org/w/index.php?search=RP-F-F01712-B) in het Rijksmuseum. Of de fontein in die zaal stond, is niet zeker.
 
