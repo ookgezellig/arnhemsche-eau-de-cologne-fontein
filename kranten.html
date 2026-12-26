@@ -45,6 +45,7 @@ uitAdres();
  <p><button type="button" class="letterkeuze" aria-pressed="false">Letter zonder schreven</button></p></div>
 </div></footer>
 <script>{/* oude links naar een hoofdstuk dat een ander nummer kreeg of is verhuisd */const o=decodeURIComponent(location.hash.slice(1)),m=/^\d+-(.+)/.exec(o);if(m&&!document.getElementById(o)){if(m[1]==="de-bezoekers-op-de-website")location.replace("bronnen.html#de-figuren-in-het-3d-model");else{const d=[...document.querySelectorAll("[id]")].find(e=>e.id.replace(/^\d+-/,"")===m[1]);if(d)location.replace("#"+d.id)}}else if(o==="hoe-zag-het-paleis-voor-volksvlijt-er-vanbinnen-uit"&&!document.getElementById(o))location.replace("bronnen.html#de-zaal-in-het-3d-model")}</script>
+<script>{const z=new URLSearchParams(location.search).get("zoek");if(z)import("./site/markeer.js").then(m=>m.markeer(z))}</script>
 <script>{const k=document.querySelector(".letterkeuze"),h=document.documentElement.classList,z=()=>k.setAttribute("aria-pressed",h.contains("rustig"));z();k.onclick=()=>{const y=k.getBoundingClientRect().top;h.toggle("rustig");z();scrollBy({top:k.getBoundingClientRect().top-y,behavior:"instant"});try{localStorage.setItem("letter",h.contains("rustig")?"rustig":"")}catch{}}}</script>
 </body>
 </html>

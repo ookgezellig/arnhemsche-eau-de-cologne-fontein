@@ -529,6 +529,113 @@ export const ZAALUITLEG = {
    }
   ]
  },
+ "trap": {
+  "soort": "paleis",
+  "titel": "De wenteltrap naar de galerij",
+  "kort": "Naar een foto en twee tekeningen uit de tijd van het paleis. Klik voor de bron.",
+  "tekst": "In de hoek van de grote zaal ging een trap naar de galerij. Op de foto begint hij recht op de eindmuur af en buigt hij dan vloeiend naar rechts. Je ziet de treden, de gebogen leuning, een paal met een ronde knop en de lichte onderkant van het bovenste stuk. Daarachter zitten hoge boogramen.",
+  "vul": "Een deel van de bocht zit op de foto achter een zuil. Dat hij daar één doorlopende kwartcirkel maakt, is dus ingevuld. Hekking tekende een trap met een recht stuk en een hoek, en die gaat naar links. Hier is de foto gevolgd. Het aantal treden, de maten en de spijlen zijn geschat, en de trap is steiler dan in het echt, omdat de zaal hier kleiner is. Het trapgat en het hekje eromheen zie je op geen beeld: zonder dat gat stoot je je hoofd. De galerij is in het echt breder, dus daar bleef meer loopruimte over.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/trap-foto.jpg",
+    "bij": "De trap achter de zuilen. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   },
+   {
+    "src": "site/beelden/paleis/trap-hekking.jpg",
+    "bij": "De trap bij Willem Hekking jr., 1864. Uitsnede",
+    "url": "https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_010097011826.jpg"
+   },
+   {
+    "src": "bronnen/paleis/hekking-onder-de-galerij-1864.jpg",
+    "bij": "‘Onder de galerij’, de hele prent van Hekking. Links achter staat de trap",
+    "url": "https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_010097011826.jpg"
+   },
+   {
+    "src": "bronnen/paleis/hekking-tekening-galerij.jpg",
+    "bij": "Hekkings tekening van dezelfde plek",
+    "url": "https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-503.jpg"
+   },
+   {
+    "src": "bronnen/paleis/wegner-mottu-osim-2264.jpg",
+    "bij": "De hele foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
+ "houtwand": {
+  "soort": "paleis",
+  "titel": "De houten wand met boogvensters",
+  "kort": "Onder de galerij, naar een foto uit 1864. Klik voor de bron.",
+  "tekst": "Onder de galerij was de eindmuur dicht gemaakt met donkere planken. Bovenin zat een rij boogvensters. Elk venster heeft een hoog licht in het midden en een smal licht aan elke kant. Om de boog loopt een rand van krullen en onderaan zit een blad.",
+  "vul": "De vensters zitten hier hoger, omdat er krantenberichten onder hangen. De krullen en het blad zijn vereenvoudigd. Het glas lijkt op de foto mat, maar dat is niet zeker. De kleur van het hout is geschat, want de foto heeft geen kleuren.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/houtwand-foto.jpg",
+    "bij": "De wand achter de stoelen. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   },
+   {
+    "src": "bronnen/paleis/wegner-mottu-osim-2264.jpg",
+    "bij": "De hele foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
+ "ramen": {
+  "soort": "paleis",
+  "titel": "De ramen met dubbele bogen",
+  "kort": "Een kleine boog in een grote, naar een foto uit 1864. Klik voor de bron.",
+  "tekst": "In de eindmuur boven de galerij staan hoge boogramen, met drie bij elkaar. In elk raam zit een tweede, smallere boog. Korte schuine roeden verbinden de twee bogen. Bij Hekking zie je hetzelfde patroon.",
+  "vul": "Het aantal ruiten en de maten zijn geschat. Het lijkt op glas in lood, maar of de roeden van lood, ijzer of hout waren, is op de foto niet te zien. Tussen de groepen staan op de foto dubbele halfzuilen. Hier zijn ze eenvoudiger.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/ramen-foto.jpg",
+    "bij": "De ramen boven de galerij. Uitsnede uit een foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   },
+   {
+    "src": "site/beelden/paleis/trap-hekking.jpg",
+    "bij": "Bij Hekking zitten zulke ramen ook achter de trap, 1864. Uitsnede",
+    "url": "https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_010097011826.jpg"
+   },
+   {
+    "src": "bronnen/paleis/wegner-mottu-osim-2264.jpg",
+    "bij": "De hele foto van Wegner en Mottu, 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00001002264.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
  "bovenste": {
   "soort": "paleis",
   "titel": "De bovenste verdieping",

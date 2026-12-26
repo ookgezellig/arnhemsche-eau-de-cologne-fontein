@@ -246,7 +246,7 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 .merken .licht{background:#4a4a4a;mix-blend-mode:color-dodge}
 .merken .geel{background:#ffe600;mix-blend-mode:multiply}
 .merken .roze{background:#ff8ccb;mix-blend-mode:multiply}
-.leestekst .vondst:not(.nu),.lezertekst mark{background:#ffb3dc;color:inherit}
+::target-text{background:#ffb3dc;color:inherit}mark.zoekwoord{padding:0 .06em}mark.zoekwoord,.leestekst .vondst:not(.nu),.lezertekst mark{background:#ffb3dc;color:inherit}
 .lezertekst .vondst{margin-top:.5rem;font-weight:600}
 .mettekst>.prentrol{display:block}
 .mettekst .prentblad img{border-bottom-width:16px}
@@ -367,7 +367,7 @@ body:has(.chat){background:#e9e6dc}
  .maken a{display:grid;grid-template-columns:8rem minmax(0,1fr);grid-template-rows:auto 1fr}.maken img{grid-row:1/3;padding:.5rem;height:100%}.maken strong{padding:.9rem 1rem .1rem}.maken span{padding:0 1rem 1rem}
  .beeldrij{flex-wrap:wrap}.beeldrij figure:has(img){flex:var(--v,1) 1 calc(9rem*var(--v,1))}
  .krantmuur ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1rem}.krantmuur img{height:11rem}
- .lezer{width:100vw;height:100dvh}.lezerkop{padding:.5rem}.lezerkop button{padding:.75em .6em;font-size:1rem}.lezerkop span{min-width:0;flex:1;font-size:1rem}.lezerkop .weg{margin-left:.3rem}.lezer[open]{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}.lezertekst{max-height:32dvh;padding:1rem 1.25rem}.lezertekst h2{font-size:1.5rem}
+ .lezer{width:100vw;height:100dvh}.lezerkop{padding:.5rem}.lezerkop button{padding:.75em .6em;font-size:1rem}.lezerkop span{min-width:0;flex:1;font-size:1rem}.lezerkop .weg{margin-left:.3rem}.uitzoek .lezerkop{flex-wrap:wrap;gap:.4rem 2px}.uitzoek .lezerkop .weg{order:-1;flex:1 0 100%;margin:0}.lezer[open]{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}.lezertekst{max-height:32dvh;padding:1rem 1.25rem}.lezertekst h2{font-size:1.5rem}
  .bericht{max-width:92%}
 }
 @media print{.sitekop,.sitevoet,.ankers{display:none}}

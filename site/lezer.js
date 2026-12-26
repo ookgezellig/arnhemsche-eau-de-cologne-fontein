@@ -26,7 +26,7 @@ function toon(n) {
 }
 // Het geopende bericht staat achter het hekje in het adres. Zo kun je het delen, en de terugknop sluit het venster.
 const inAdres = () => decodeURIComponent(location.hash.slice(1));
-export function lees(n, uit = KRANTEN, gezocht = null) { const i = uit.findIndex(b => b.naam === n); if (i < 0) return false; if (!bak) bouw(); lijst = uit; zoek = gezocht; if (!bak.open) { if (inAdres() !== n) history.pushState({ lezer: true }, '', '#' + n); bak.showModal() } toon(i); return true }
+export function lees(n, uit = KRANTEN, gezocht = null) { const i = uit.findIndex(b => b.naam === n); if (i < 0) return false; if (!bak) bouw(); lijst = uit; zoek = gezocht; bak.querySelector('.weg').textContent = zoek ? 'Terug naar zoekresultaten' : 'Sluiten'; bak.classList.toggle('uitzoek', !!zoek); if (!bak.open) { if (inAdres() !== n) history.pushState({ lezer: true }, '', '#' + n); bak.showModal() } toon(i); return true }
 // het bericht uit het adres openen, ook na de vooruitknop
 export const uitAdres = () => { const n = inAdres(); return n.length > 5 && (lees(n) || lees(n, STUKKEN)) };
 addEventListener('popstate', () => { if (!bak?.open && !(bak && inAdres() && lees(inAdres(), lijst, zoek))) uitAdres() });

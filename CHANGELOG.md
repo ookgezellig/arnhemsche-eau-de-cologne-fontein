@@ -7,6 +7,9 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Website**
 
+- Zoeken: bij een bericht uit de zoekresultaten heet de knop Sluiten nu Terug naar zoekresultaten.
+- Zoeken: ook op de gevonden pagina zijn de zoekwoorden nu roze. Geel is alleen voor het voorlezen.
+- De zaal volgt de foto's nog beter: een wenteltrap in de hoek, een houten wand met boogvensters onder de galerij en ramen met een dubbele boog. Klik erop voor de foto en voor wat is ingevuld.
 - In het verhaal staan links naar Wikipedia, bijvoorbeeld bij Pierre Cuypers, de keizer en keizerin van Brazilië, Blijham en Musis Sacrum.
 - Zoeken: een gevonden bericht opent nu op de zoekpagina zelf. Je bladert alleen door de resultaten, je zoekwoord is roze op de scan en Sluiten brengt je terug naar de resultaten. Ook de bladzijden uit de twee artikelen open je zo.
 - Het ijzerwerk in de zaal lijkt meer op de foto's uit 1864: ranken in de bogen, stijlen met gaatjes, langere bovenste zuilen, een ander hek en een extra verdieping met boogramen.

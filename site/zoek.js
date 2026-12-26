@@ -1,13 +1,8 @@
 // Zoeken in alle teksten van de site. De index is een los bestand, gemaakt door scripts/website/zoekindex.py; er gaat niets naar een server.
 // Elke letter blijft op zijn plek bij het gladmaken, zodat de gevonden plaats ook in de gewone tekst klopt.
 import { lees, KRANTEN } from './lezer.js';
-const glad = t => [...t.toLowerCase()].map(c => c.normalize('NFD')[0].replace(/[’‘`]/, "'")).join('');
-// Oude spelling: wie Arnhemsche of zoo intikt, vindt ook Arnhemse en zo
-const nieuw = w => w.replace(/sch(?=en?$|e?$)/, 's').replace(/([aeou])\1(?=[bcdfgklmnprstvz][aeiou])/g, '$1').replace(/oo$/, 'o');
-const schoon = t => { const e = document.createElement('i'); e.textContent = t; return e.innerHTML }, wacht = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const delen = q => (glad(q).match(/"[^"]+"|[^\s"]+/g) || []).map(d => d.replace(/"/g, '').trim()).filter(d => d.length > 1).map(d => new RegExp([...new Set([d, nieuw(d)])].map(wacht).join('|'), 'g'));
-// waar de zoekwoorden in een stuk tekst staan: [begin, eind], op volgorde en zonder overlap
-const vinder = q => { const R = delen(q); return t => { const g = glad(t), P = R.flatMap(r => [...g.matchAll(r)].map(m => [m.index, m.index + m[0].length])).sort((a, b) => a[0] - b[0]), uit = []; for (const [a, b] of P) { const v = uit.at(-1); if (v && a < v[1]) v[1] = Math.max(b, v[1]); else uit.push([a, b]) } return uit } };
+import { glad, delen, vinder } from './markeer.js';
+const schoon = t => { const e = document.createElement('i'); e.textContent = t; return e.innerHTML };
 const JAAR = { 1: 'december 2016', 2: 'december 2017' };
 // een gevonden bericht of bladzijde, zoals de lezer die wil hebben
 const stuk = s => KRANTEN.find(b => b.naam === s.n) || { naam: s.n, titel: s.t, src: `site/beelden/bladen/${s.n.slice(8)}.jpg`, woorden: `site/beelden/bladen/${s.n.slice(8)}.json`, staat: `Een bladzijde uit het artikel van Olaf Janssen in het Arnhems Historisch Tijdschrift, ${JAAR[s.n[8]]}.`, duiding: '', url: s.u, knop: 'Open deze bladzijde in de pdf' };
@@ -26,7 +21,7 @@ export function zoekpagina(vak) {
   }
   function teken() {
     const l = treffers[groep], q = veld.value.trim(); tabs.forEach(t => { t.setAttribute('aria-pressed', t.dataset.groep === groep); t.querySelector('span').textContent = q.length > 1 ? ` (${treffers[t.dataset.groep].length})` : '' });
-    uit.innerHTML = l.slice(0, aantal).map(({ s, R }) => { const [h, woord] = knip(s, R), web = !s.n && /^https/.test(s.u), u = s.n ? location.search + '#' + s.n : s.g === 'site' && woord ? s.u + (s.u.includes('#') ? '' : '#') + ':~:text=' + encodeURIComponent(woord).replace(/-/g, '%2D') : s.u; return `<li><a${s.n ? ` data-lees="${s.n}"` : ''} href="${schoon(u).replace(/"/g, '&quot;')}"${web ? ' target="_blank" rel="noopener"' : ''}>${s.b ? `<img loading="lazy" src="${s.b}" width="176" height="220" alt="">` : ''}<small>${schoon(s.k)}</small><strong>${schoon(s.t)}</strong><span>${h}</span></a></li>` }).join('');
+    uit.innerHTML = l.slice(0, aantal).map(({ s, R }) => { const [h, woord] = knip(s, R), web = !s.n && /^https/.test(s.u), u = s.n ? location.search + '#' + s.n : s.g === 'site' && woord ? s.u.replace(/#|$/, h => (s.u.includes('?') ? '&' : '?') + 'zoek=' + encodeURIComponent(q) + h) : s.u; return `<li><a${s.n ? ` data-lees="${s.n}"` : ''} href="${schoon(u).replace(/"/g, '&quot;')}"${web ? ' target="_blank" rel="noopener"' : ''}>${s.b ? `<img loading="lazy" src="${s.b}" width="176" height="220" alt="">` : ''}<small>${schoon(s.k)}</small><strong>${schoon(s.t)}</strong><span>${h}</span></a></li>` }).join('');
     meer.hidden = l.length <= aantal; const ander = treffers[groep === 'bron' ? 'site' : 'bron'].length;
     stand.textContent = q.length < 2 ? 'Typ minstens twee letters.' : l.length ? `${l.length} ${l.length === 1 ? 'resultaat' : 'resultaten'} voor “${q}”` : ander ? `Hier niets gevonden voor “${q}”. Op het andere tabblad ${ander === 1 ? 'staat 1 resultaat' : `staan ${ander} resultaten`}.` : `Niets gevonden voor “${q}”. Probeer een korter woord of een andere spelling.`;
   }

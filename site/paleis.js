@@ -4,6 +4,13 @@ import { VLAGGEN } from './vlaggen.js';
 // Maten in meters, y omhoog. De muur rechts bij het gordijn staat op de foto van de fontein en komt uit zaal.js; daar blijft dit van af.
 export const DOORGANG = { z: 12.3, b: 2.1, h: 3.35 }; // midden, breedte en hoogte tot waar de boog begint; de top ligt een halve breedte hoger
 export const BRON_TOT = 2.98; // tot deze z loopt rechts de gestukte kroonlijst van de foto; daar voorbij begint de galerij
+// De trap in de hoek linksachter begint recht op de eindmuur af en draait dan in één vloeiende bocht naar rechts, omhoog naar de galerij. Zo staat hij op de foto van Wegner en Mottu.
+// cx en cz: het midden van de bocht; r: de binnenkant; br: de breedte; aan en uit: het rechte begin en eind; xe: waar hij op de galerij uitkomt; zuil: de zuil ernaast; dak: tot waar de galerij boven de trap open is
+export const TRAP = (() => { const cx = -12.95, cz = 11.42, r = 1.66, br = .88, aan = .6, uit = .25, bocht = (r + br / 2) * Math.PI / 2; return { cx, cz, r, br, aan, uit, bocht, lang: aan + bocht + uit, x0: cx + r, x1: cx + r + br, z0: cz - aan, xe: cx - uit, zuil: -10.05, dak: -11.15, zb: 12.9 } })();
+// een punt op de trap: s in de looprichting, y omhoog, d van de binnenkant naar buiten
+const opTrap = (s, y, d) => { const q = TRAP; if (s <= q.aan) return [q.x0 + d, y, q.z0 + s]; const a = (s - q.aan) / q.bocht * AS / 2; return a < AS / 2 ? [q.cx + (q.r + d) * Math.cos(a), y, q.cz + (q.r + d) * Math.sin(a)] : [q.cx - (s - q.aan - q.bocht), y, q.cz + q.r + d] };
+// hoogte van de trap op een plek, of null als hij daar niet is
+export function trapHoogte(x, z) { const q = TRAP, dx = x - q.cx, dz = z - q.cz; let s, d; if (dz < 0) { s = q.aan + dz; d = dx - q.r } else if (dx < 0) { s = q.aan + q.bocht - dx; d = dz - q.r } else { s = q.aan + Math.atan2(dz, dx) / (AS / 2) * q.bocht; d = Math.hypot(dx, dz) - q.r } return s < 0 || s > q.lang || d < 0 || d > q.br ? null : DEK * s / q.lang }
 // hoogtes: vloer van de galerij, bovenkant van de bovenste zuilen, lijst boven de bogen, en de lijst waar het glazen gewelf op rust. Ertussen zit de bovenste verdieping met ramen.
 const DEK = 5.62, LIJN = 1.5, KAP = 8.9, AS = Math.PI; export const PLAAT = 10.9, NOKVOET = 13.55;
 
@@ -17,7 +24,7 @@ export function zuilen(K, bladen) {
   const gat = m => { const b = bladen.filter(b => b.muur === m).sort((a, c) => a.u - c.u); return b.slice(1).map((c, i) => (b[i].u + b[i].w + c.u) / 2) };
   const x0 = K.x0 + LIJN, x1 = K.x1 - LIJN, z0 = K.z0 + LIJN, z1 = K.z1 - LIJN;
   const bezet = (m, f) => bladen.filter(b => b.muur === m).map(b => [f(b.u), f(b.u + b.w)].sort((a, c) => a - c)), Z = u => K.z1 - u, X = u => K.x1 - u;
-  const rechts = vul([...gat(0), DOORGANG.z - DOORGANG.b / 2 - .35], bezet(0, u => u), BRON_TOT, z1, 1.7, 3), links = vul(gat(2).map(Z).reverse(), bezet(2, Z), z0, z1, 1.7, 2.9), achter = vul(gat(1).map(X).reverse(), bezet(1, X), x0, x1, 2.4, 3), voor = vul([], [], x0, x1, 2.4, 3);
+  const rechts = vul([...gat(0), DOORGANG.z - DOORGANG.b / 2 - .35], bezet(0, u => u), BRON_TOT, z1, 1.7, 3), links = vul(gat(2).map(Z).reverse(), bezet(2, Z), z0, z1, 1.7, 2.9), achter = vul([...gat(1).map(X).filter(x => x < TRAP.x0 - .4 || x > TRAP.zuil + .3), TRAP.zuil].sort((a, c) => a - c), bezet(1, X), x0, x1, 2.4, 3), voor = vul([], [], x0, x1, 2.4, 3);
   return { rechts: rechts.map(z => [x1, z]), links: links.map(z => [x0, z]), achter: achter.map(x => [x, z1]), voor: voor.map(x => [x, z0]) };
 }
 
@@ -76,14 +83,14 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
     const y1 = y0 + h; plat(T, a, b, y1, y1 + .055, -.06, .06); plat(T, a, b, y0 - .035, y0, -.045, .045); plat(T, a, b, y1 - .035, y1 - .015, -.03, .03);
     const m = Math.max(3, Math.round((b - a) / .17)), w = (b - a) / m, r = w * .36, lo = y0 + .05 + r, hi = y1 - .075 - r; for (let i = 0; i < m; i++) { const c = a + w * (i + .5); for (const g of [-1, 1]) staaf(T, [c + g * r, lo], [c + g * r, hi], .013, -.016, .016); for (let k = 0; k < 5; k++) for (const [y, o] of [[hi, 0], [lo, AS]]) { const p = o + k / 5 * AS, q = o + (k + 1) / 5 * AS; staaf(T, [c + r * Math.cos(p), y + r * Math.sin(p)], [c + r * Math.cos(q), y + r * Math.sin(q)], .013, -.016, .016) } kring(T, c + w / 2, (lo + hi) / 2, w * .15, .012, 6, .012); staaf(T, [c, y1 - .075], [c, y1 - .03], .012, -.012, .012); staaf(T, [c, y0], [c, y0 + .05], .012, -.012, .012) }
   }
-  function travee(T, len, { boven = true, onder = true } = {}) {
+  function travee(T, len, { boven = true, onder = true, open = null } = {}) {
     const a = .15, b = len - .15;
     if (onder) { // vakwerkligger onder de galerij, met een ronde schoor bij elke zuil
       plat(T, 0, len, 5.41, 5.47, -.06, .06); plat(T, 0, len, 5.1, 5.15, -.06, .06);
       // groepjes van twee of drie kruisen, met lange open vakken ertussen
       const groepen = len > 2.7 ? 2 : 1, br = .27, n = len > 1.9 ? groepen > 1 ? 2 : 3 : 2; for (let g = 0; g < groepen; g++) { const m = a + (b - a) * (g + .5) / groepen, s0 = m - n * br / 2; for (let i = 0; i < n; i++) { const p = s0 + i * br; staaf(T, [p, 5.15], [p + br, 5.41], .026, -.03, .03); staaf(T, [p, 5.41], [p + br, 5.15], .026, -.03, .03) } for (const [s, e] of [[s0, -1], [s0 + n * br, 1]]) { staaf(T, [s + e * .1, 5.15], [s, 5.28], .02, -.03, .03); staaf(T, [s + e * .1, 5.41], [s, 5.28], .02, -.03, .03) } }
       for (const [s, g] of [[a, 1], [b, -1]]) { staaf(T, [s + g * .02, 5.15], [s + g * .13, 5.28], .02, -.03, .03); staaf(T, [s + g * .02, 5.41], [s + g * .13, 5.28], .02, -.03, .03); const c = s + g * .17; kring(T, c, 4.94, .155, .03, 16, .03); for (let k = 0; k < 5; k++) { const h = k / 5 * 2 * AS; kring(T, c + .07 * Math.cos(h), 4.94 + .07 * Math.sin(h), .042, .014, 7, .015) } staaf(T, [s, 4.74], [s, 5.12], .022); for (let k = 0; k < 6; k++) { const q = h => [s + g * (.62 - .3 * Math.cos(h)), 4.8 + .3 * Math.sin(h)], h = k / 12 * AS; staaf(T, q(h), q(h + AS / 12), .02, -.035, .035) } }
-      plat(T, 0, len, 5.47, DEK - .06, -.12, LIJN, hout); plat(T, 0, len, 5.47, DEK, -.2, -.12); plat(T, 0, len, DEK - .04, DEK, -.24, .1); plat(T, 0, len, DEK - .045, DEK - .005, .1, LIJN, hout); // vloer van de galerij met lijst
+      for (const [p, q, e] of open ? [[0, open[0], LIJN], [open[0], open[1], open[2]], [open[1], len, LIJN]] : [[0, len, LIJN]]) if (q - p > .01) { kist(T, p, q, 5.47, DEK - .06, -.12, e, hout); plat(T, p, q, DEK - .045, DEK - .005, .1, e, hout) } plat(T, 0, len, 5.47, DEK, -.2, -.12); plat(T, 0, len, DEK - .04, DEK, -.24, .1); // vloer van de galerij met lijst
     }
     if (boven) {
       hekje(T, a + .05, b - .05, DEK + .1, .78);
@@ -108,7 +115,7 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
   const RIJ = { rechts: [(s, y, d) => [X1 - LIJN + d, y, s], 1], links: [(s, y, d) => [K.x0 + LIJN - d, y, s], 1], achter: [(s, y, d) => [s, y, K.z1 - LIJN + d], 0], voor: [(s, y, d) => [s, y, K.z0 + LIJN - d], 0] }, gehad = new Set();
   for (const [naam, [T, as]] of Object.entries(RIJ)) {
     const l = rijen[naam]; for (const [x, z] of l) { const k = x.toFixed(2) + z.toFixed(2); if (!gehad.has(k)) { gehad.add(k); zuil(x, z); zuil(x, z, DEK + .02) } }
-    for (let i = 1; i < l.length; i++) { const s0 = l[i - 1][as], s1 = l[i][as]; travee((s, y, d) => T(s0 + s, y, d), s1 - s0) }
+    for (let i = 1; i < l.length; i++) { const s0 = l[i - 1][as], s1 = l[i][as]; travee((s, y, d) => T(s0 + s, y, d), s1 - s0, naam === 'achter' && s1 > TRAP.xe + .1 && s0 < TRAP.x0 ? { open: [Math.max(0, TRAP.xe - s0), TRAP.dak - s0, LIJN - (K.z1 - TRAP.zb)] } : {}) }
     // de galerij loopt door tot in de hoeken; boven de galerij een vlak plafond
     const [s0, s1] = [l[0][as], l.at(-1)[as]], [a, b] = naam === 'rechts' ? [BRON_TOT, K.z1] : as ? [K.z0, K.z1] : [K.x0, K.x1];
     for (const [p, q] of [[a, s0], [s1, b]]) if (q - p > .05) plat(T, p, q, 5.47, DEK - .02, 0, LIJN, hout);
@@ -117,12 +124,42 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
     for (const [x, z] of l) { const s = as ? z : x, Q = (q, y, d) => T(s + d, y, q); boog(Q, .2, LIJN - .16, KAP + .36, PLAAT - .02, .04); // dwarsboog van de zuil naar de muur, op een halfzuil
       const m = T(s, 0, LIJN - .09), e = T(1, 0, 0).map((v, i) => v - T(0, 0, 0)[i]); for (const g of [-1, 1]) schacht(m[0] + e[0] * g * .1, m[2] + e[2] * g * .1, .042, DEK, KAP); kist(T, s - .19, s + .19, KAP, KAP + .06, LIJN - .2, LIJN); kist(T, s - .15, s + .15, KAP + .06, PLAAT, LIJN - .15, LIJN); kist(T, s - .18, s + .18, KAP + .3, KAP + .36, LIJN - .19, LIJN) }
     // hoge boogramen in de muur achter de galerij: daar komt het licht binnen
-    if (naam !== 'rechts') for (let i = 1; i < l.length; i++) { const m = (l[i - 1][as] + l[i][as]) / 2, w = Math.min(.62, (l[i][as] - l[i - 1][as]) / 2 - .5); for (const o of l[i][as] - l[i - 1][as] > 2.6 ? [-.72, .72] : [0]) raam((s, y, d) => T(m + o + s, y, LIJN - .02 - d), Math.min(w, .5), DEK + .5, 9.3) }
+    // in de eindmuur staan ze met drie bij elkaar en in de hoek met twee. De lange muren zijn op de foto glad.
+    if (!as) for (let i = 1; i < l.length; i++) { const m = (l[i - 1][as] + l[i][as]) / 2, w = Math.min(.5, (l[i][as] - l[i - 1][as]) / 2 - .5), b3 = l[i][as] - l[i - 1][as], n = b3 > 2.7 ? 2 : b3 > 1.9 ? 3 : 1, st = (b3 - .5) / n; for (let k = 0; k < n; k++) raam((s, y, d) => T(m + st * (k - (n - 1) / 2) + s, y, LIJN - .02 - d), n > 1 ? Math.min(.46, st / 2 - .07) : w, DEK + .5, 9.3, 5) }
   }
   { const T = RIJ.rechts[0], a = K.z0 + LIJN, n = Math.round((BRON_TOT - a) / 2.7), st = (BRON_TOT - a) / n; for (let i = 0; i < n; i++) { const Q = (s, y, d) => T(a + st * i + s, y, d); plat(Q, 0, st, 9.4, PLAAT, -.16, .1, stuc); for (const [y, h] of [[9.62, .03], [PLAAT - .2, .03]]) plat(Q, .3, st - .3, y - h, y + h, -.19, -.16); for (const s of [.3, st - .3]) plat(Q, s - .03, s + .03, 9.62, PLAAT - .2, -.19, -.16); plat(Q, 0, st, PLAAT, PLAAT + .14, -.12, .12); plat(Q, 0, st, PLAAT + .14, PLAAT + .2, -.2, .16); plat(Q, 0, st, PLAAT + .2, PLAAT + .27, -.24, .2); bovenste(Q, st) } }
   function raam(T, w, y0, y1, ruit = 4) { // boograam; w is de halve breedte, y1 de hoogte waar de boog begint
     const N = 12; glas.push(...vier(T(-w, y0, .01), T(w, y0, .01), T(w, y1, .01), T(-w, y1, .01))); for (let i = 0; i < N; i++) { const a = i / N * AS, b = (i + 1) / N * AS; glas.push([T(0, y1, .01), T(w * Math.cos(a), y1 + w * Math.sin(a), .01), T(w * Math.cos(b), y1 + w * Math.sin(b), .01)]); staaf(T, [(w + .03) * Math.cos(a), y1 + (w + .03) * Math.sin(a)], [(w + .03) * Math.cos(b), y1 + (w + .03) * Math.sin(b)], .035, 0, .06) }
-    for (const s of [-w - .03, w + .03]) staaf(T, [s, y0], [s, y1], .035, 0, .06); staaf(T, [-w - .1, y0 - .03], [w + .1, y0 - .03], .04, 0, .1); staaf(T, [0, y0], [0, y1 + w], .012, 0, .03, roede); for (let k = 1; k <= ruit; k++) { const y = y0 + (y1 - y0) * k / ruit; staaf(T, [-w, y], [w, y], .01, 0, .03, roede) }
+    for (const s of [-w - .03, w + .03]) staaf(T, [s, y0], [s, y1], .035, 0, .06); staaf(T, [-w - .1, y0 - .03], [w + .1, y0 - .03], .04, 0, .1); // binnen de grote boog zit een tweede, smallere boog, met twee schuine roeden ertussen
+    { const v = w * .52, B = (r, a) => [r * Math.cos(a), y1 + r * Math.sin(a)]; for (const s of [-v, v]) staaf(T, [s, y0], [s, y1], .012, 0, .03, roede); for (let i = 0; i < 10; i++) staaf(T, B(v, i / 10 * AS), B(v, (i + 1) / 10 * AS), .012, 0, .03, roede); for (const a of [.3 * AS, .7 * AS]) staaf(T, B(v, a), B(w, a), .012, 0, .03, roede) } for (let k = 1; k <= ruit; k++) { const y = y0 + (y1 - y0) * k / ruit; staaf(T, [-w, y], [w, y], .01, 0, .03, roede) }
+  }
+
+  // ---------- de eindmuur onder de galerij: een houten wand met boogvensters, en de trap
+  {
+    const onder = [], onderN = [], mat = [], planken = [], naad = [], tree = [], q = TRAP, T = (s, y, d) => [s, y, K.z1 - d], a = q.x1 - .02, b = X1, V = 3.72, W = 5.46; // V: onderkant van de vensters
+    planken.push(...vier(T(a, 0, .012), T(b, 0, .012), T(b, W, .012), T(a, W, .012)));
+    for (let s = a + .23; s < b; s += .235) naad.push(...vier(T(s - .006, .2, .015), T(s + .006, .2, .015), T(s + .006, V - .14, .015), T(s - .006, V - .14, .015)));
+    plat(T, a, b, 0, .2, .012, .018, planken); plat(T, a, b, V - .14, V - .06, .012, .05, planken); plat(T, a, b, W - .12, W, .012, .07, planken);
+    const venster = (m, u) => { // licht met een boog in het midden, een smal licht aan elke kant, krullen eromheen en een blad onderaan
+      const P = (s, y, d) => T(m + s * u, V + y * u, d), r = .19, h = .98, sm = .062, sx = .315, N = 12, licht = (c, w, y1) => { mat.push(...vier(P(c - w, 0, .03), P(c + w, 0, .03), P(c + w, y1, .03), P(c - w, y1, .03))); for (let i = 0; i < N; i++) { const e = i / N * AS, f = (i + 1) / N * AS; mat.push([P(c, y1, .03), P(c + w * Math.cos(e), y1 + w * Math.sin(e), .03), P(c + w * Math.cos(f), y1 + w * Math.sin(f), .03)]); staaf(P, [c + (w + .018) * Math.cos(e), y1 + (w + .018) * Math.sin(e)], [c + (w + .018) * Math.cos(f), y1 + (w + .018) * Math.sin(f)], .018, .014, .06, planken) } for (const s of [c - w - .018, c + w + .018]) staaf(P, [s, 0], [s, y1], .018, .014, .06, planken) };
+      licht(0, r, h); for (const g of [-1, 1]) licht(g * sx, sm, h - .13);
+      for (let i = 0; i < 7; i++) { const e = AS * (.02 + .96 * i / 6), c = [.33 * Math.cos(e), h + .03 + .33 * Math.sin(e)]; for (let k = 0; k < 9; k++) { const f = e + AS * .35 + k / 9 * AS * 1.45, g = f + AS * 1.45 / 9; staaf(P, [c[0] + .062 * Math.cos(f), c[1] + .062 * Math.sin(f)], [c[0] + .062 * Math.cos(g), c[1] + .062 * Math.sin(g)], .013, .014, .045) } kring(P, c[0] + .02 * Math.cos(e), c[1] + .02 * Math.sin(e), .02, .02, 6, .045) }
+      for (const [s, l, z] of [[0, .2, 0], [-.05, .13, -.75], [.05, .13, .75], [-.075, .1, -1.35], [.075, .1, 1.35]]) { const e = AS / 2 - z, c = Math.cos(e), f = Math.sin(e); naad.push([P(s * .3 - f * .035, .02 + l * .45 * f, .036), P(s * .3 + l * c, .02 + l * f, .036), P(s * .3 + f * .035, .02 + l * .45 * f, .036)], [P(s * .3 - f * .035, .02 + l * .45 * f, .036), P(s * .3 + f * .035, .02 + l * .45 * f, .036), P(0, 0, .036)]) }
+    };
+    const l = rijen.achter.map(p => p[0]).filter(x => x > q.x1); for (let i = 1; i <= l.length; i++) { const s0 = l[i - 1] + .22, s1 = i < l.length ? l[i] - .22 : b - .05, n = s1 - s0 > 2.6 ? 3 : s1 - s0 > 1.5 ? 2 : 1; for (let k = 0; k < n; k++) venster(s0 + (s1 - s0) * (k + .5) / n, 1.16); for (let k = 1; k < n; k++) plat(T, s0 + (s1 - s0) * k / n - .03, s0 + (s1 - s0) * k / n + .03, V - .06, W - .12, .012, .05, planken) }
+    for (const x of l) { kist(T, x - .17, x + .17, V - .06, W - .2, .012, .1); kist(T, x - .21, x + .21, W - .2, W, .012, .14) } // halve pijler
+    for (const x of [-12.75, -11.72]) raam((s, y, d) => T(x + s, y, .02 + d), .4, 3.6, 4.9, 3); // bij de trap geen hout maar twee boogramen, zoals bij Hekking
+
+    // treden, wangen en een gestukte onderkant, allemaal in de bocht mee
+    const P = opTrap, br = q.br, len = q.lang, n = 27, g = len / (n - 1), h = DEK / n, D = .32, v = 54, L = s => h + (DEK - h) * s / len, o = s => Math.max(0, L(s) - D);
+    for (let k = 0; k < n; k++) { const y = h * (k + 1), s = k * g; tree.push(...vier(P(s, y - h, .04), P(s, y - h, br - .04), P(s, y, br - .04), P(s, y, .04))); if (k < n - 1) kist(P, s - .025, s + g, y - .035, y, .04, br - .04, tree) }
+    for (let i = 0; i < v; i++) { const s = len * i / v, e = len * (i + 1) / v; for (const [d0, d1] of [[0, .045], [br - .045, br]]) { for (const d of [d0, d1]) los.push(...vier(P(s, o(s), d), P(e, o(e), d), P(e, L(e) + .05, d), P(s, L(s) + .05, d))); for (const f of [q => L(q) + .05, o]) los.push(...vier(P(s, f(s), d0), P(e, f(e), d0), P(e, f(e), d1), P(s, f(s), d1))) } onder.push(...vier(P(s, o(s) + .03, .03), P(e, o(e) + .03, .03), P(e, o(e) + .03, br - .03), P(s, o(s) + .03, br - .03)));
+      const nm = q => { const a = P(q - .02, o(q - .02), br / 2), b = P(q + .02, o(q + .02), br / 2), c = P(q, 0, 0), d = P(q, 0, br), u = b.map((v, i) => v - a[i]), w = d.map((v, i) => v - c[i]), m = norm([u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]]); return m[1] > 0 ? m.map(v => -v) : m }, n0 = nm(s), n1 = nm(e); onderN.push([n0, n1, n1], [n0, n1, n0]) }
+    const spijl = (P, d, s0, s1, y, stap = .125) => { const m = Math.max(2, Math.round((s1 - s0) / stap)), w = (s1 - s0) / m, Q = (s, h, e) => P(s, h, d + e); for (let i = 0; i <= m; i++) { const s = s0 + w * i; staaf(Q, [s, y(s) + .05], [s, y(s) + .92], .009, -.009, .009); if (i < m) { staaf(Q, [s, y(s) + .93], [s + w, y(s + w) + .93], .032, -.035, .035, tree); staaf(Q, [s, y(s) + .13], [s + w, y(s + w) + .13], .014, -.015, .015); if (stap > .1) kring(Q, s + w / 2, y(s + w / 2) + .74, .04, .012, 8, .008) } } };
+    const paal = (x, z, y, h = 1.12) => { blok(los, x - .055, x + .055, y, y + .2, z - .055, z + .055); draai(x, z, [[.05, y + .2], [.038, y + .28], [.034, y + h - .2], [.055, y + h - .17], [.055, y + h - .13], [.03, y + h - .11], [.058, y + h - .06], [.068, y + h], [.055, y + h + .05], [.0, y + h + .075]], 14) };
+    spijl(P, .022, .06, len - .04, L, .145); spijl(P, br - .022, .06, len - .04, L, .1); for (const x of [q.x0 + .022, q.x1 - .022]) paal(x, q.z0 + .02, 0, 1.2);
+    paal(q.xe + .03, q.zb + .02, DEK); paal(q.dak - .05, q.zb + .02, DEK); spijl((s, y, d) => [q.xe + s, y, q.zb + d], .02, .06, q.dak - q.xe - .1, () => DEK - .05); spijl((s, y, d) => [q.dak + d, y, q.zb + s], -.05, .06, K.z1 - q.zb - .05, () => DEK - .05); // hek om het trapgat
+    vlak(onder, '#e6dcc8', 3, .9, { N: onderN }); vlak(mat, '#d6d0be', 3, .7); vlak(planken, '#84705a', 3, .8); vlak(naad, '#55462f', 3, .9); vlak(tree, '#7a5a3c', 3, .6);
   }
 
   // ---------- glazen tongewelf met smalle ijzeren spanten

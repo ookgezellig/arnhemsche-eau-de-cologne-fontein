@@ -197,7 +197,7 @@ Wat op foto 3 van de fontein zelf te zien is, staat in [bevinding 17](BEVINDINGE
 Het gebouw van architect Cornelis Outshoorn stond aan het Frederiksplein in Amsterdam. Het ging open op 16 augustus 1864 en brandde in april 1929 af. Het bestond vooral uit gietijzer en glas. De
 grote zaal was ongeveer 112 bij 31 meter en had [aan weerszijden vier bijzalen](https://www.amsterdamopdekaart.nl/1850-1940/Frederiksplein/Paleis_voor_Volksvlijt).
 
-In die categorie staan 124 beelden. De beschrijvingen daarvan zijn doorgenomen, en ongeveer de helft van de beelden is bekeken. Deze zijn gebruikt:
+In die categorie staan 124 beelden. Ze zijn allemaal in het klein bekeken, en de bruikbare ook groot. Deze zijn gebruikt:
 
 | Te zien | Bron | In de zaal op de website |
 |---|---|---|
@@ -206,6 +206,10 @@ In die categorie staan 124 beelden. De beschrijvingen daarvan zijn doorgenomen, 
 | Bovenste zuilen die bijna even lang zijn als de onderste | Foto 1 en 3 | Bovenste zuilen van ruim twee meter boven hun voetstuk. De onderste zijn vier meter |
 | Halfzuilen met bogen tegen de muur achter de galerij | Foto 1 | Bij elke zuil een dwarsboog naar de muur |
 | Ronde bogen met smeedwerk van ranken in de hoeken, en stijlen met een rij vierkante gaatjes | Dezelfde drie foto's | Bogen en stijlen boven de galerij, met ranken in dezelfde stijl |
+| In de hoek een trap die eerst recht op de eindmuur af gaat en dan vloeiend naar rechts buigt. Met een paal met een ronde knop en een dichte, lichte onderkant | Foto 3. Een andere vorm bij Hekking: [prent](https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_010097011826.jpg) en [tekening](https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-503.jpg) | Een draaiende trap in de hoek linksachter, met 27 treden |
+| Onder de galerij een donkere plankenwand met boogvensters: een breed licht in het midden, een smal licht aan elke kant, krullen eromheen en een blad onderaan | Foto 3 | Zo'n wand langs de hele eindmuur, naast de trap |
+| Boogramen met een kleinere boog erin, in groepjes van drie en in de hoek twee | Foto 3, en Hekking | Dezelfde ramen boven de galerij, op de bovenste verdieping en bij de trap |
+| Een gladde lange muur boven de galerij, zonder ramen | Foto 3 | Ook hier zitten de ramen alleen in de eindmuren en op de bovenste verdieping |
 | Een bovenste verdieping met een tweede balustrade en boogramen in groepjes van drie | Foto 1 en 2 | Een lagere verdieping rondom, tussen de bogen en het dak |
 | Een glazen dak op dunne ijzeren ribben, met zwaardere bogen vol ronde openingen ertussen | Foto 2 en 3, en [RP-F-F01712-B](https://commons.wikimedia.org/wiki/File:Interieur_Paleis_voor_Volksvlijt_Het_paleis_voor_Volksvlijt_inwendig_(titel_op_object),_RP-F-F01712-B.jpg) | Een glazen tongewelf met dunne ribben en twee zware bogen |
 | Een groot waaiervormig raam in de eindmuur, met een krans van cirkels | Foto 2 en 3, en Hekking | Hetzelfde raam in beide eindmuren |
@@ -216,10 +220,15 @@ In die categorie staan 124 beelden. De beschrijvingen daarvan zijn doorgenomen, 
 
 **Wat hier is gekozen of ingevuld:**
 
-- **De combinatie.** Foto 3 past het best bij een gepleisterde zijzaal. De zuilen, de galerij en het glazen dak komen uit de grote zaal. Een zaal waarin alles zo bij elkaar stond, is op geen enkele bron te zien.
+- **De combinatie.** Foto 3 past het best bij een gepleisterde zijzaal. De zuilen, de galerij en het glazen dak komen uit de grote zaal. Een zaal waarin alles zo bij elkaar stond, is op geen enkele bron te zien. De fontein stond wel in dit gebouw, maar geen bron zegt in welke zaal.
 - **De maten.** De zaal op de website is veel kleiner dan de grote zaal. De zuilen staan waar ruimte is tussen de krantenberichten.
 - **Het patroon van de ranken.** De ranken zijn nieuw getekend. Ze vullen de hoeken zoals op de foto, maar volgen die niet blaadje voor blaadje.
 - **De bovenste verdieping.** Die hoort op de foto's bij het midden van de grote zaal, onder de koepel. Hier loopt ze rondom en is ze lager.
+- **De trap.** Foto 3 toont een trap die vloeiend buigt, maar een deel van de bocht zit achter een zuil. De doorlopende kwartcirkel is dus ingevuld. Hekking tekende een trap met een recht stuk en een hoek,
+  die naar links gaat in plaats van naar rechts. Dat kan een vereenvoudiging zijn, of een andere trap. Hier gaat de foto voor. Het aantal treden, de maten en de spijlen zijn geschat, en de trap is steiler dan in
+  het echt. Het trapgat en het hekje eromheen zijn bedacht: zonder gat stoot je er je hoofd.
+- **De houten wand.** De vensters zitten hoger dan op de foto, omdat er krantenberichten onder hangen. De krullen en het blad zijn vereenvoudigd. Of het glas mat was, is niet zeker.
+- **De boogramen.** Of de roeden van lood, ijzer of hout waren, is niet te zien. Bij de trap beginnen de ramen hier hoger dan op de foto, ook door de berichten.
 - **De doorgang.** De boog erboven en de plek zijn gekozen. Hekking tekende een rechte bovenkant.
 - **De kleuren.** De foto's zijn eenkleurig, dus die zijn geschat.
 - **De vlaggen.** Bij de opening in 1864 hingen er vlaggen van meer landen. Hoe het er in 1876 bij hing, is niet bekend. Twee van de vijf zijn hier Nederlands. De vlaggen van Amsterdam, Arnhem en

@@ -9,7 +9,7 @@ import { maakWater } from './water.js';
 import { maakBezoekers } from './bezoekers.js';
 import { ZAALUITLEG } from './zaaluitleg.js';
 import { dame } from './dame.js';
-import { bouwPaleis, DOORGANG, BRON_TOT, PLAAT as BOGENLIJST } from './paleis.js';
+import { bouwPaleis, DOORGANG, BRON_TOT, PLAAT as BOGENLIJST, TRAP, trapHoogte } from './paleis.js';
 const HOOG = 1.6, LAAG = .35, KAMER = { x0: -14.7, x1: 3.62, z0: -12.1, z1: 14, h: 8.7 }, DOEK = -2.02;
 
 // Stand van de fotograaf bij CUBA_ph103.1a.jpg, teruggerekend uit de foto. raam = uitsnede in fotopixels.
@@ -160,11 +160,12 @@ precision highp float; uniform vec4 lijn; out vec4 u; void main(){u=lijn;}`;
 // u loopt langs de muur van links naar rechts voor wie ervoor staat; muur: 0 rechts, 1 achter, 2 links.
 const LIJST = .1, bordhoog = k => 180 + 58 * (k?.length > 2 ? k.length - 2 : 0); // een bordje met meer regels wordt hoger
 function HANG(l, K) {
-  const breed = 1.32, tussen = .3, smal = 1.06, hoekzuil = 1.5, g = l.filter(b => b.galerij), vorm = b => b.maat[0] / b.maat[1], deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : vorm(b) < .4 ? 1.24 : 1;
+  const breed = 1.32, tussen = .18, smal = 1.04, hoekzuil = 1.5, g = l.filter(b => b.galerij), vorm = b => b.maat[0] / b.maat[1], deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : vorm(b) < .4 ? 1.24 : 1;
   const H = Math.min(2.9, (13.4 - .5 * (g.length - 1)) / g.reduce((t, b) => t + vorm(b) * deel(b), 0)); let v = -.75, muur = 0; // de rij begint naast de fontein; aan het eind van de rechtermuur blijft plaats over voor de doorgang
   return l.map((b, n) => {
     if (b.galerij && muur < 2) { muur = 2; v = Math.max(1.85, (K.z1 + 3.1 - g.reduce((t, b) => t + H * deel(b) * vorm(b), 0) - .5 * (g.length - 1)) / 2) }
-    const maat = () => vorm(b) > 3 ? muur ? 2.2 : 2.9 : muur ? smal : breed; if (!b.galerij && !muur && v + maat() > DOORGANG.z - DOORGANG.b / 2 - .6) { muur = 1; v = hoekzuil + .3 }
+    const maat = () => vorm(b) > 3 ? muur ? 1.9 : 2.9 : muur ? smal : breed; if (!b.galerij && !muur && v + maat() > DOORGANG.z - DOORGANG.b / 2 - .6) { muur = 1; v = hoekzuil + .3 }
+    if (!b.galerij && muur === 1 && v + maat() > K.x1 - TRAP.zuil - .15 && v < K.x1 - TRAP.x0) v = K.x1 - TRAP.x0 + .18; // hier staat de trap
     if (!b.galerij && muur === 1 && v + maat() > K.x1 - K.x0 - hoekzuil - .25) v = Math.max(v, K.x1 - K.x0 - hoekzuil + .28); // in de hoeken staat een zuil: daar hangt niets achter
     const h = b.galerij ? H * deel(b) : maat() / vorm(b), w = h * vorm(b), y = Math.max(b.galerij ? 2.7 : 2.3, 1.25 + h / 2);
     const u = v, m = muur, p = (a, q, d = .02) => m === 2 ? [K.x0 + d, q, K.z1 - u - a] : m ? [K.x1 - u - a, q, K.z1 - d] : [K.x1 - d, q, u + a]; v += w + (b.galerij ? .5 : m ? tussen : .62);
@@ -423,6 +424,7 @@ export async function start(doek, opties = {}) {
     const m = .32; if (x < K.x0 + m || x > K.x1 - m - .1 || z > K.z1 - m || z < K.z0 + m) return false;
     if (Math.abs(x) < 1.95 && Math.abs(z) < 1.95) return false;
     if (Math.hypot(x - s.dame[0], z - s.dame[1]) < .5) return false;
+    if (z > TRAP.z0 - m && x < TRAP.x1 + m) for (const [a, b] of [[0, 0], [m, 0], [-m, 0], [0, m], [0, -m]]) { const h = trapHoogte(x + a, z + b); if (h !== null && h < 2.1) return false } // de trap; onder het hoge deel kun je door
     for (const [a, b] of palen) if (Math.abs(x - a) < .4 && Math.abs(z - b) < .4) return false;
     return true;
   }
@@ -431,14 +433,15 @@ export async function start(doek, opties = {}) {
   let tocht = null;
   const recht = (a, b) => { const l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.ceil(l / .1); for (let i = 1; i <= n; i++) if (!vrij(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n)) return Infinity; return l };
   function weg(van, naar) { // kortste weg, zo nodig om de fontein en de vrouw heen
-    const hoeken = [[-1, -1], [-1, 1], [1, -1], [1, 1]], P = [van, ...hoeken.map(([x, z]) => [x * 2.4, z * 2.4]), ...hoeken.map(([x, z]) => [s.dame[0] + x * .7, s.dame[1] + z * .7]), naar].filter((p, i, l) => !i || i === l.length - 1 || vrij(...p));
+    const hoeken = [[-1, -1], [-1, 1], [1, -1], [1, 1]], P = [van, ...hoeken.map(([x, z]) => [x * 2.4, z * 2.4]), ...hoeken.map(([x, z]) => [s.dame[0] + x * .7, s.dame[1] + z * .7]), [TRAP.x0 - .9, TRAP.z0 - .7], [TRAP.x1 + .9, TRAP.z0 - .7], naar].filter((p, i, l) => !i || i === l.length - 1 || vrij(...p));
     const n = P.length, D = P.map((_, i) => i ? Infinity : 0), V = [], klaar = new Set();
     while (klaar.size < n) { let k = -1; for (let i = 0; i < n; i++) if (!klaar.has(i) && (k < 0 || D[i] < D[k])) k = i; if (D[k] === Infinity) return null; if (k === n - 1) break; klaar.add(k); for (let i = 0; i < n; i++) if (!klaar.has(i)) { const l = D[k] + recht(P[k], P[i]); if (l < D[i]) { D[i] = l; V[i] = k } } }
     const uit = []; for (let k = n - 1; k; k = V[k]) uit.unshift(P[k]); return uit;
   }
   const RECHTOP = [Math.PI / 2, Math.PI, -Math.PI / 2];
   function staVoor(b) { // de plek op de vloer recht voor een bericht, ver genoeg om het heel te zien
-    const v = doek.clientWidth / Math.max(1, doek.clientHeight), t = Math.tan(v < 1 ? Math.atan(Math.tan(.525) / Math.max(v, .55)) : .525), c = b.u + b.w / 2, m = b.muur, af = klem(Math.max((b.h + 1.1) / 2 / Math.tan(.5), (b.w + .5) / 2 / (t * v)), 2.7, 5.5);
+    const v = doek.clientWidth / Math.max(1, doek.clientHeight), t = Math.tan(v < 1 ? Math.atan(Math.tan(.525) / Math.max(v, .55)) : .525), c = b.u + b.w / 2, m = b.muur; let af = klem(Math.max((b.h + 1.1) / 2 / Math.tan(.5), (b.w + .5) / 2 / (t * v)), 2.7, 5.5);
+    if (m) while (af > 2.4 && !vrij(...(m === 1 ? [K.x1 - c, K.z1 - af] : [K.x0 + af, K.z1 - c]))) af -= .1; // staat de trap in de weg, ga dan dichter bij de muur staan
     if (m === 0 && !vrij(K.x1 - af, c)) { const n = [1.45, 2.4], dx = K.x1 - n[0], dz = c - n[1]; return { naar: n, blik: Math.atan2(dx, -dz), op: Math.atan2(b.y - .15 - HOOG, Math.hypot(dx, dz)) } } // naast de fontein: kijk er vanaf de hoek schuin naar
     return { naar: m === 0 ? [K.x1 - af, c] : m === 1 ? [K.x1 - c, K.z1 - af] : [K.x0 + af, K.z1 - c], blik: RECHTOP[m], op: Math.atan2(b.y - .15 - HOOG, af) };
   }
@@ -753,7 +756,10 @@ export async function start(doek, opties = {}) {
     // de rijen zuilen als vlakken: daarop zitten de galerij en de bogen
     for (const [as, plek, zin] of [[0, K.x0 + LIJN, -1], [0, K.x1 - LIJN, 1], [2, K.z0 + LIJN, -1], [2, K.z1 - LIJN, 1]]) { if (d[as] * zin <= 0) continue; const t = (plek - o[as]) / d[as], p = bij(t); if (t < 0 || p[0] < K.x0 + LIJN - .2 || p[0] > K.x1 - LIJN + .2 || p[2] < K.z0 + LIJN - .2 || p[2] > K.z1 - LIJN + .2 || (as === 0 && zin > 0 && p[2] < BRON_TOT)) continue; if (p[1] > DEK - .6 && p[1] < DEK + .98) raak('galerij', t); else if (p[1] > KAP - .1 && p[1] < PLAAT - .05) raak('bogen', t) }
     { const t = [0, 2].map(i => ((d[i] > 0 ? [K.x1, 0, K.z1] : [K.x0, 0, K.z0])[i] - o[i]) / (d[i] || 1e-9)), e = Math.min(...t), p = bij(e); if (p[1] > PLAAT && !(d[0] > 0 && p[2] < BRON_TOT && t[0] < t[1] && p[1] < PLAAT + .5)) raak(p[1] < NOKVOET + 1 ? 'bovenste' : t[1] < t[0] && p[1] < NOKVOET + 6 ? 'waaierraam' : 'dak', e); else if (d[0] > 0 && t[0] < t[1] && Math.abs(p[2] - DOORGANG.z) < DOORGANG.b / 2 && p[1] > 1.9 && p[1] < DOORGANG.h + DOORGANG.b / 2) raak('doorgang', e, [-1, 1].flatMap(g => [[K.x1, 0, DOORGANG.z + g * DOORGANG.b / 2], [K.x1, DOORGANG.h + DOORGANG.b / 2, DOORGANG.z + g * DOORGANG.b / 2]])) }
-    if (!best) return null; best.mens = best.id === mens;
+    if (d[2] > 0) { const t = (K.z1 - o[2]) / d[2], p = bij(t); if (p[0] > TRAP.x1 && p[0] < K.x1 && p[1] > 3.5 && p[1] < 5.46) raak('houtwand', t) } // de houten wand onder de galerij
+    for (const [as, plek] of [[0, K.x0], [2, K.z1], [2, K.z0]]) { const t = (plek - o[as]) / (d[as] || 1e-9), p = bij(t); if (t > 0 && p[1] > DEK + .3 && p[1] < 9.9 && p[0] > K.x0 - .1 && p[0] < K.x1 && p[2] > K.z0 - .1 && p[2] < K.z1 + .1) raak('ramen', t) }
+    for (let t = .3; t < 30 && (!best || t < best.t); t += .05) { const p = bij(t), h = trapHoogte(p[0], p[2]); if (h !== null && p[1] > Math.max(0, h - .3) && p[1] < h + 1.05) { const q = TRAP; raak('trap', t, [[q.x0, 0, q.z0], [q.x1, 0, q.z0], [q.x1, 3, 12.6], [-11.4, 4, 13.6], [q.xe, DEK + 1, K.z1], [q.xe, DEK, q.cz + q.r]]); break } }
+    if (!best) return null; best.mens = best.id === mens || best.id === 'trap'; // de trap staat voor het bericht erachter
     { const t = (DOEK - o[2]) / (d[2] || 1e-9), p = bij(t), D = gordijn.doos; if (doekDicht(o[2]) > .5 && t > 0 && t < best.t && p[0] > D[0][0] && p[0] < D[1][0] && p[1] < D[1][1]) return null } // achter het gordijn
     { const t = -(o[0] * d[0] + o[2] * d[2]) / hor, p = bij(t), af = Math.hypot(p[0], p[2]); if (t > 0 && t < best.t && p[1] < (af < .55 ? 5.1 : af < 1 ? 3.4 : af < 1.9 ? 1.7 : 0)) best.achter = true } // achter de fontein
     return best;
@@ -763,7 +769,7 @@ export async function start(doek, opties = {}) {
     if (s.wijze !== 'lopen') return; const f = bezoekers.flatMap(b => b.figuren.map(f => ({ ...f, muur: b.muur }))).find(f => f.wie === id); let p;
     if (f) { const mx = -5.5 - f.x, mz = 4 - f.z, l = Math.hypot(mx, mz) || 1; for (const [h, r] of [[0, 2.7], [.6, 2.7], [-.6, 2.7], [1.2, 2.5], [-1.2, 2.5], [2.2, 2.4], [-2.2, 2.4]]) { const c = Math.cos(h), q = Math.sin(h), x = f.x + (mx * c - mz * q) / l * r, z = f.z + (mx * q + mz * c) / l * r; if (vrij(x, z) && !(Math.abs(x) < 2.4 && Math.abs(z) < 2.4)) { s.x = x; s.z = z; break } } p = [f.x, /meisje|jongen|matroos|wagen/.test(id) ? .6 : .95, f.z] }
     else if (id.startsWith('vlag_')) { const l = vlaggen.filter(v => v.soort === id.slice(5)).map(v => { const q = v.punten.flat(); return [0, 1, 2].map(i => q.reduce((t, a) => t + a[i], 0) / q.length) }).filter(q => Math.hypot(q[0] - s.x, q[2] - s.z) > 3 && !(s.z > DOEK && q[2] < DOEK)); p = l.sort((a, b) => Math.hypot(a[0] - s.x, a[2] - s.z) - Math.hypot(b[0] - s.x, b[2] - s.z))[0] }
-    else { const zk = K.z1; p = { zuilen: (z => z && [z[0], 3, z[1]])(palen.filter(q => Math.hypot(q[0] - s.x, q[1] - s.z) > 2.5 && q[1] > 0).sort((a, b) => Math.hypot(a[0] - s.x, a[1] - s.z) - Math.hypot(b[0] - s.x, b[1] - s.z))[0]), galerij: [K.x0 + LIJN, DEK + .3, 5], bogen: [K.x0 + LIJN, KAP + .8, 5], bovenste: [K.x0 + LIJN, PLAAT + 1.4, 5], dak: [-5.5, 19, 8], waaierraam: [-5.5, NOKVOET + 2.4, zk], doorgang: [K.x1, 2.3, DOORGANG.z] }[id] }
+    else { const zk = K.z1; p = { zuilen: (z => z && [z[0], 3, z[1]])(palen.filter(q => Math.hypot(q[0] - s.x, q[1] - s.z) > 2.5 && q[1] > 0).sort((a, b) => Math.hypot(a[0] - s.x, a[1] - s.z) - Math.hypot(b[0] - s.x, b[1] - s.z))[0]), galerij: [K.x0 + LIJN, DEK + .3, 5], bogen: [K.x0 + LIJN, KAP + .8, 5], bovenste: [K.x0 + LIJN, PLAAT + 1.4, 5], dak: [-5.5, 19, 8], waaierraam: [-5.5, NOKVOET + 2.4, zk], doorgang: [K.x1, 2.3, DOORGANG.z], trap: [TRAP.x0, 2.8, 12.6], houtwand: [-6, 4.4, zk], ramen: [-6, DEK + 2, zk] }[id] }
     if (!p) return; const dx = p[0] - s.x, dz = p[2] - s.z; s.kijk = Math.atan2(dx, -dz); s.op = klem(Math.atan2(p[1] - s.y, Math.hypot(dx, dz)), -.9, 1.1); vuil = true;
   }
   function toonDing(id, kader) { // de zaal blijft staan zoals hij is; het beeld en de uitleg komen ernaast
