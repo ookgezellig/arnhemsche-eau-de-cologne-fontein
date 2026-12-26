@@ -17,16 +17,16 @@ Op deze beelden berust het model, maar een lezer kan ze nu niet zelf vinden.
 | Lijntekening met waterstralen | [CUBAd103 documentatie](bronnen/media/CUBAd103%20documentatie) | Inventarisnummer CUBA d103 | Instelling, link, tekenaar | |
 | Prent van Gebr. Binger | [P1080393.JPG](bronnen/media/P1080393.JPG) | Zelfde prent, gedrukt door Gebr. Binger in Amsterdam | Waar dit exemplaar ligt, link | |
 
-De code CUBA staat in de bestandsnamen. Waar die voor staat en welke instelling hem gebruikt, is in dit project nog niet vastgelegd.
+De code CUBA is die van het archief Bureau Cuypers bij Het Nieuwe Instituut. De [presentatietekening](https://zoeken.nieuweinstituut.nl/nl/archieven/file/110379801) heeft daar nummer CUBA t103.
 
 ## Wel bekend, maar de link ontbreekt nog
 
 | Bron | Wat we weten | Wat ontbreekt | Link |
 |---|---|---|---|
-| Foto uit Arnhem, 1879 | Gelders Archief, nummer 1583-15296, overgenomen uit deel 2 van het artikel | Link naar de beeldbank, **rechten**, scan op hoge resolutie | |
+| Foto uit Arnhem, 1879 | Gelders Archief, nummer 1583-15296 | Gevonden op 26 december 2026: link, scan op hoge resolutie en rechten (publiek domein volgens Wikimedia Commons) | Klaar |
 | Plattegrond van de Nederlandse afdeling, 1876 | Uit het officiële verslag over 1876, scan van Google Books | Link naar het boek, volledige titel, paginanummer | |
 | Katholieke Illustratie 1875/1876, nr. 41, p. 328 | Bevat de lijntekening | Link naar het nummer, scan | |
-| Plattegrond van Arnhem, vermoedelijk 1886 | Uit deel 2 van het artikel | Instelling, link, jaar | |
+| Plattegrond van Arnhem, vermoedelijk 1886 | Uit deel 2 van het artikel | Instelling en jaar controleren | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plattegrond_Arnhem_1886_met_Arnhemsche_Eau_de_Colognefabriek.jpg), overgenomen van een buurtsite |
 | Tekening van het wapen van Keulen | Moderne tekening, gebruikt voor de opbouw van het schild | Maker, link, **rechten** | |
 | Tekening van het grootzegel van de Verenigde Staten | Moderne tekening, gebruikt voor de opbouw van het schild | Maker, link, **rechten** | |
 

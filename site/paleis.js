@@ -12,6 +12,8 @@ export const TRAP = (() => { const cx = -12.95, cz = 11.42, r = 1.66, br = .88, 
 export const SPIEGEL = z => 1.9 - z; // 1.9: z van de voorste en de achterste muur bij elkaar
 // een punt op de trap: s in de looprichting, y omhoog, d van de binnenkant naar buiten
 const opTrap = (s, y, d) => { const q = TRAP; if (s <= q.aan) return [q.x0 + d, y, q.z0 + s]; const a = (s - q.aan) / q.bocht * AS / 2; return a < AS / 2 ? [q.cx + (q.r + d) * Math.cos(a), y, q.cz + (q.r + d) * Math.sin(a)] : [q.cx - (s - q.aan - q.bocht), y, q.cz + q.r + d] };
+// waar je op een tree staat, en de hoek waarmee je naar beneden kijkt
+export const trapTree = (k, d) => { const g = TRAP.lang / 26, [x, , z] = opTrap((k + .5) * g, 0, d), [a, , b] = opTrap((k - .5) * g, 0, d); return [x, DEK / 27 * (k + 1), z, Math.atan2(a - x, b - z)] };
 // hoogte van de trap op een plek, of null als hij daar niet is
 export function trapHoogte(x, z) { if (z < .95) z = SPIEGEL(z); const q = TRAP, dx = x - q.cx, dz = z - q.cz; let s, d; if (dz < 0) { s = q.aan + dz; d = dx - q.r } else if (dx < 0) { s = q.aan + q.bocht - dx; d = dz - q.r } else { s = q.aan + Math.atan2(dz, dx) / (AS / 2) * q.bocht; d = Math.hypot(dx, dz) - q.r } return s < 0 || s > q.lang || d < 0 || d > q.br ? null : DEK * s / q.lang }
 // hoogtes: vloer van de galerij, bovenkant van de bovenste zuilen, lijst boven de bogen, en de lijst waar het glazen gewelf op rust. Ertussen zit de bovenste verdieping met ramen.
@@ -146,6 +148,12 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
     if (!as) for (let i = 1; i < l.length; i++) { const m = (l[i - 1][as] + l[i][as]) / 2, w = Math.min(.5, (l[i][as] - l[i - 1][as]) / 2 - .5), b3 = l[i][as] - l[i - 1][as], n = b3 > 2.7 ? 2 : b3 > 1.9 ? 3 : 1, st = (b3 - .5) / n; for (let k = 0; k < n; k++) raam((s, y, d) => T(m + st * (k - (n - 1) / 2) + s, y, LIJN - .02 - d), n > 1 ? Math.min(.46, st / 2 - .07) : w, DEK + .5, 8.5, 4) }
     if (!as) { const y = KAP + .3, c = [K.x0, K.x1]; plat(T, ...c, y, y + .07, LIJN - .17, LIJN); plat(T, ...c, y + .07, y + .1, LIJN - .2, LIJN); plat(T, ...c, y - .13, y - .1, LIJN - .07, LIJN); for (let s = c[0] + .05; s < c[1]; s += .13) plat(T, s - .03, s + .03, y - .06, y, LIJN - .12, LIJN) } // de lijst met tandjes boven de ramen
   }
+  // een bolle rand van naast elkaar liggende bladeren: hoog h, van diepte d naar d + u, elk blad ongeveer w breed
+  function bladrand(T, len, y, h, d, u, w) {
+    const n = Math.round(len / w), b = len / n, R = 5, C = 6, P = (i, r, c) => { const t = r / R, q = c / C * 2 - 1, a = t * AS / 2, bol = .16 * h * (1 - q * q) - (Math.abs(q) < .01 ? .05 * h : 0), k = r === R ? .1 * h * q * q : 0, f = 1 - .12 * Math.abs(Math.sin(t * 9)) * Math.abs(q); return T(b * (i + .5 + q * .5 * f), y + h * Math.sin(a) + k - bol * Math.cos(a) * .6, -(d + u * (1 - Math.cos(a)) + bol * (.5 + .5 * Math.sin(a)))) };
+    for (let i = 0; i < n; i++) for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) los.push(...vier(P(i, r, c), P(i, r, c + 1), P(i, r + 1, c + 1), P(i, r + 1, c)));
+    plat(T, 0, len, y, y + h, -d, .1);
+  }
   { // rechts, waar geen galerij is. In het fotobeeld een gestukt veld boven de lijst van de foto; in de zaal een rij bogen die met open steunen aan de muur hangt. Dat laatste is bedacht, in de stijl van het ijzerwerk van het Paleis.
     const T = RIJ.rechts[0], a = K.z0 + LIJN, n = Math.round((BRON_TOT - a) / 2.7), st = (BRON_TOT - a) / n;
     for (let i = 0; i < n; i++) { const Q = (s, y, d) => T(a + st * i + s, y, d), v = KAP + .36;
@@ -153,12 +161,15 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
       plat(Q, 0, st, PLAAT, PLAAT + .14, -.12, .12); plat(Q, 0, st, PLAAT + .14, PLAAT + .2, -.2, .16); plat(Q, 0, st, PLAAT + .2, PLAAT + .27, -.24, .2); bovenste(Q, st);
       apart({ nietFoto: true }, () => {
         // de muur buigt boven de lijst naar binnen, glad gestukt, tot onder de kroonlijst. Eronder en op de naden een lichte rib op een kraagsteentje.
-        const y0 = 6.2, top = PLAAT - .3, M = 24, C = (h, e = 0) => [LIJN * Math.cos(h) - e * Math.cos(h), y0 + (top - y0) * Math.sin(h) - e * Math.sin(h)], P = (s, [d, y]) => Q(s, y, d);
+        const y0 = 6.2, top = PLAAT - .62, M = 24, C = (h, e = 0) => [LIJN * Math.cos(h) - e * Math.cos(h), y0 + (top - y0) * Math.sin(h) - e * Math.sin(h)], P = (s, [d, y]) => Q(s, y, d);
         for (let k = 0; k < M; k++) { const g = k / M * AS / 2, h = (k + 1) / M * AS / 2, nn = q => { const l = Math.hypot(Math.cos(q) / LIJN, Math.sin(q) / (top - y0)); return [-Math.cos(q) / LIJN / l, -Math.sin(q) / (top - y0) / l, 0] }, a = nn(g), b = nn(h); koof.push(...vier(P(0, C(g)), P(st, C(g)), P(st, C(h)), P(0, C(h)))); koofN.push([a, a, b], [a, b, b]);
           for (const m of i ? [0] : [.09, 0]) for (const [w, e] of [[.09, .05], [.05, .08]]) { const A = C(g, e), B = C(h, e); los.push(...vier(P(m - w, A), P(m + w, A), P(m + w, B), P(m - w, B))); for (const k of [-1, 1]) los.push(...vier(P(m + k * w, A), P(m + k * w, B), P(m + k * w, C(h)), P(m + k * w, C(g)))) } }
         for (const s of [i ? -1 : 0, i === n - 1 ? st : -1]) if (s >= 0) for (let k = 0; k < M; k++) stuc.push([P(s, [LIJN, top]), P(s, C(k / M * AS / 2)), P(s, C((k + 1) / M * AS / 2))]); // de zijkanten dicht
         for (const [w, y, d] of [[.13, .0, .12], [.1, -.07, .09], [.06, -.13, .05]]) plat(Q, -w, w, y0 + y, y0 + y + .07, LIJN - d, LIJN);
-        for (const [y, h, d] of [[-.02, .05, .14], [.03, .04, .09], [.08, .1, .04], [.18, .04, .12]]) plat(Q, 0, st, top + y, top + y + h, -d, .3); for (let s = .06; s < st; s += .12) plat(Q, s - .035, s + .035, top + .1, top + .17, -.09, -.04); // kroonlijst met tandjes
+        // de sierlijst van de foto, van onder naar boven: dunne richels, een parelrand, een dikke bladrand, gladde lijsten en een smal bladrandje
+        for (const [y, h, d] of [[-.03, .035, .035], [.015, .03, .06], [.055, .04, .09], [.095, .07, .07], [.345, .05, .33], [.395, .025, .36], [.42, .045, .345], [.555, .03, .45], [.585, .035, .48]]) plat(Q, 0, st, top + y, top + y + h, -d, .3);
+        for (let s = 0, m = Math.round(st / .07), w = st / m; s < m; s++) kist(Q, w * s + .012, w * (s + 1) - .012, top + .1, top + .15, -.105, -.07);
+        bladrand(Q, st, top + .165, .18, .09, .22, .115); bladrand(Q, st, top + .465, .09, .345, .09, .075);
         plat(Q, 0, st, PLAAT - .1, PLAAT, -.07, .07); for (let s = .06; s < st; s += .14) plat(Q, s - .035, s + .035, PLAAT + .06, PLAAT + .13, -.17, -.12);
       });
     }

@@ -58,7 +58,7 @@ De schaalbalk op de plattegrond, de metingen en de overige bevindingen kwamen ui
 | Foto 3 | `CUBAFotosFontein/Etalage_der_…_Philadelphia_in_1876.jpg` | Koninklijke Verzamelingen, FO-0000534. Dezelfde opname als foto 1, veel scherper (3534 × 5220 beeldpunten). Nu de belangrijkste bron voor de vorm |
 | Stereofoto | `StereofotoPhiladelphia1876/` | Kaart 2283, "Netherlands Court, Interior, M.B.", Centennial Photographic Co. Gemeten is op de versie met hoge resolutie |
 | Plattegrond | `PlattegrondPhiladelphia1876/Plattegrond-NLAfdeling.pdf` | "Plattegrond der Nederlandsche Afdeeling in de Mainbuilding", uit het officiële verslag over 1876. De fontein is nummer 120 |
-| Foto 1879 | uitsnede, Gelders Archief 1583-15296 | Bovenkant van achteren, Musis Sacrum in Arnhem |
+| Foto 1879 | `Arnhem1879/gelders-archief-1583-15296.jpg`, Gelders Archief 1583-15296, scan via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arnhemsche_Eau_de_Colognefontein_in_Arnhem_in_1879.jpg) (5918 × 3555 beeldpunten) | Bovenkant van achteren, Musis Sacrum in Arnhem |
 | Lijntekening | `CUBAd103 documentatie/`, `P1080393` | Gedrukte prent |
 | Presentatietekening | `CUBAt103 Presentatietekening/`, `ontwerpCuypersHiRes.jpg` | Gekleurd ontwerp van Cuypers |
 | Krantenberichten | [`bronnen/kranten/`](bronnen/kranten/README.md) | Vijftien originele berichten uit 1875 tot 1879, gevonden via de noten van artikel 1 en door extra zoeken in Delpher |
@@ -243,6 +243,19 @@ Op de presentatietekening heft ze haar rechterarm met de spons. Op foto 1 en 2 i
 linkerarm. De foto uit 1879 is van achteren genomen en laat de geheven arm aan de linkerkant
 van het beeld zien. Ook dat is haar linkerarm. Die foto is van een andere plek en een ander
 jaar en bevestigt het dus onafhankelijk.
+
+### Wat de scherpe scan van de foto uit 1879 laat zien
+
+Op 26 december 2026 is een scan van 5918 × 3555 beeldpunten gebruikt, zeven keer zo breed als het beeld uit het artikel.
+Dit is te zien:
+
+- De maagd draagt achter een lange mantel, die in rechte plooien van haar schouders tot aan haar voeten valt.
+- Haar haar is krullend en komt tot op de schouders.
+- Ze staat op een ronde plaat. Die rust op losse pootjes, en je kijkt eronderdoor. Drie pootjes zijn te zien.
+- Op de rand van het reservoir zitten ronde knoppen, met een ruime tussenafstand.
+
+Dit is de fontein in 1879. Of de plaat met pootjes er in 1876 ook zo uitzag, is nog niet met de foto uit 1876 vergeleken.
+Het model is hierop nog niet aangepast. Dat staat op de [backlog](BACKLOG.md).
 
 ## 6. De ware grootte
 

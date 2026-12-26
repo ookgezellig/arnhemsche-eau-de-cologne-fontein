@@ -4867,3 +4867,168 @@ Even snel als de vorige versie, met veel meer detail. Nu de overige controles.
 **Claude** (13:30)
 
 Het fotobeeld is ongewijzigd, zoals bedoeld. Beschrijvingen toevoegen en online zetten.
+
+
+**Claude** (13:32)
+
+Nu de knoppen: drie lagen, van groot naar klein, met een toets per knop. Ook komen er knoppen waarmee je zonder muis bij alle figuren en onderdelen komt.
+
+
+### Prompt 205 (13:34)
+
+> ![Schermafbeelding: de wenteltrap in de zaal, met een rode cirkel om de plek voor een kind](site/beelden/gesprek/8f9731a4.webp)
+>
+> op de trap nog een kinderfiguurtje dat de trap afkomt kunnen modelleren.
+
+
+**Claude** (13:34)
+
+Goed idee, dat kind zet ik er meteen bij. Eerst de toetsen: die werkten niet meer zodra een bericht open stond.
+
+
+### Prompt 206 (13:36)
+
+> Ik zie dat je de app nu RESTful hebt gemaakt, dus dat de toestanden van de app overeenkomen met URL's. Zou jij dat ook willen documenteren? Dus dat je allemaal links krijgt waar je op kan klikken. En dat je dan allerlei toestanden in het 3D-model kan triggeren. Misschien moet dat een aparte pagina worden of zo, of een onderdeel van een pagina. Die je dan, ja, ik weet niet of je die in de footer moet opnemen of zo. Ik zoek daar naar een geschikte plek voor. Dat er dus een overzicht komt met alle URL-calls en alle parameters die je kan invullen. Om zo naar verschillende onderdelen van het 3D-model te gaan.
+
+
+**Claude** (13:37)
+
+Het meisje staat er goed op. Dan de toegankelijkheid: eerst meten met een automatische controle op alle pagina's en in de belangrijkste standen van het model.
+
+
+**Claude** (13:40)
+
+Op een heel smal scherm (320 px) is het menu te breed. Verder missen drie plaatjeslinks een naam en vallen de paginakoppen buiten het hoofddeel van de pagina. Dat los ik op.
+
+
+### Prompt 207 (13:40)
+
+> ![Schermafbeelding: zoekresultaten voor het woord goedemorgen](site/beelden/gesprek/1502d211.webp)
+>
+> http://localhost:8138/gesprek.html Hier, dat gespreksverslag, dat is nu gewoon één hele lange pagina. Met alleen een knopje van toon alleen Olaf. Ik wil dat hier ook meer facetten bij komen. Want nu moet ik heel veel scrollen. Om helemaal naar de onderkant van de pagina te gaan. En dat is wat onhandig. Dus het ziet er wel goed uit, moet ik zeggen. Maar het is één lange pagina en ik wil wat meer handigheid hebben. Ik weet niet, als ik van de algemene zoekfunctie gebruik maak. Nee, ja, dat zit er wel in. In de algemene zoekfunctie zit inderdaad zoeken ook in dit gespreksverslag. Ik heb op goedemorgen gezocht, bijvoorbeeld. En dat werkt naar behoren. Ik heb even een screenshotje ingeplakt. Dus daar hoeft niet nog een aparte zoekfunctie voor deze specifieke pagina bij te komen, wou ik zeggen. Misschien kan je ook een facet aanbrengen van alleen gespreksdelen waar een screenshot of een bijlage bij zit. Misschien kan je ook een aparte gallery weergave maken van alle screenshotjes die ik heb ingeplakt. Dus dat je al die plaatjes dan ziet. En als je erop klikt ga je naar het relevante deel van het gesprek toe. Nu is het allemaal chronologisch geordend. Dus ik wil sowieso een knopje hebben voor de datum. Hè? Er staat nu 25 en 26. En misschien moet je ook een soort subfilter maken van uren of zo. Want ik ben hier gisteren om een uurtje of 9 uur 's ochtends aan begonnen. Om 9:49. Dus dat je per uur ook een facet kan aanbrengen. Ja, zoiets. Dus een galerij van alle media. Misschien ook toon alleen gespreksonderdelen waar een URL in zit of zo. Misschien kan je ook de URL's apart eruit halen. En ook als ik dan wil ik zowel op die URL kunnen klikken als ook naar het gespreksonderdeel waar die URL in voorkomt. Misschien zoiets. Een URL kan natuurlijk ook in meerdere gespreksonderdelen voorkomen. Daar moet je ook rekening mee houden. Ja, bouw dat dan eerst maar eens even. En dan kijken we wel hoe dat verder gaat. En die facetten zou je zeg maar links op de pagina moeten maken. Een soort verticale kolom met die facetten.
+
+
+### Prompt 208 (13:42)
+
+> ![Schermafbeelding: de muur zonder galerij naast de oude foto. De sierlijst is rood omcirkeld](site/beelden/gesprek/a7aed68f.webp)
+>
+> Ik zie nog wat. Ik heb een screenshotje ingeplakt. En als je nu naar de muur zonder galerij kijkt, dan zie je op de originele foto een soort, dat heb ik met de rode cirkel aangegeven, een soort sierlijst lopen, hè, boven het gordijn. En in het 3D-model zie ik die sierlijst niet terugkomen daar. Dus dat moet je dan in het model weer anders vormgeven.
+
+
+**Claude** (13:43)
+
+Ik leg de oude foto naast het model om de sierlijst boven het gordijn goed na te vormen. De knoppen, de toetsen en het meisje op de trap staan er al in. Aan de toegankelijkheid werk ik nog.
+
+
+**Claude** (13:47)
+
+De sierlijst staat er nu in, met dezelfde volgorde als op de foto. Dan de laatste toegankelijkheidspunten.
+
+
+### Prompt 209 (13:47)
+
+> ![Schermafbeelding: de knoppen onder het 3D-model. De knop Langs de muren is rood omcirkeld](site/beelden/gesprek/fd224df3.webp)
+>
+> ![Schermafbeelding: de knoppen onder het 3D-model. Het woord Weergave is rood omcirkeld](site/beelden/gesprek/508e589e.webp)
+>
+> Hey, hier zo. Die knop heet nu nog langs de muren. Dat is een weinig beschrijvende knop of naam. Misschien is het meer bekijk de advertenties of zo. Rondlopen is een goede naam. Plek van de fotograaf. Misschien kan je beter iets hebben van originele foto of zo. En langs de muren, dat moet ook wat anders worden. Van bekijk de advertenties of zo. Of loop langs de advertenties. Misschien is dat een goede knop. Er staat ook weergave hier. Daar. Weergave, dat gaat dan alleen over de weergave van de fontein. Hè? Dus dat moet misschien ook het woord fontein erbij of zo. En ook het voor, links, achter, rechts, boven, dat gaat ook alleen over de fontein. En dan 1 voor 1, onderdelen, dat zijn de onderdelen van de fontein. Figuren, vlaggen en gebouw, dat is allemaal goed. En extra, dat is... Ja, dat uit elkaar, dat gaat ook alleen over de fontein. Dus die zou ik dan verwachten op de tweede rij. En die kastjes open ook. Ja, nou, het zijn wel extraatjes trouwens. Maar misschien moet je alle functionaliteiten die met de fontein te maken hebben bij elkaar doen. En dan zijn er ook nog functionaliteiten die hebben met de advertenties te maken. Hè, langs de muren, de figuren, de vlaggen en het gebouw. En het gordijn opzij. En het geluid. Dat ook weer een eigen groep wordt of zo. Dus dat je duidelijk onderscheid maakt tussen de fontein, de figuren, de vlaggen, het gebouw en de advertenties. Dus eigenlijk 5 onderdelen. Zou je daar eens naar over willen nadenken? En dus met een voorstel komen?
+
+
+**Claude** (13:47)
+
+Ik bouw het voorstel meteen in, dan kun je het echt uitproberen. Elke groep krijgt de naam van waar hij over gaat.
+
+
+**Claude** (13:49)
+
+Zo is het een stuk duidelijker, ook op de telefoon. Ik lees de focuscontrole terug en schrijf de toegankelijkheidspagina.
+
+
+### Prompt 210 (13:52)
+
+> ![Schermafbeelding: de knoppen onder het 3D-model. De knop Geluid is rood omcirkeld](site/beelden/gesprek/c0c0ab29.webp)
+>
+> ![Schermafbeelding: een krantenbericht in het middenstuk van de kijker, rood omcirkeld](site/beelden/gesprek/fb72f18f.webp)
+>
+> Over die knop geluid. Ik merk dat het even duurt voordat, als ik op die knop duw, dat het even duurt voordat het geluid geladen wordt. Dus ik zou graag een soort skeleton hebben, of een soort dat de gebruiker een indicatie krijgt dat het geluid even moet laden. Dus of een spinnertje erbij, of een pulserend skeletonnetje. En ik zou ook een geluidsicoontje daarbij willen, zodat het ook op icoonniveau duidelijk is dat daar het geluid is. En ook andere elementen waarvan het even duurt voordat ze geladen worden. Ik zie bijvoorbeeld ook soms als ik krantenartikelen laad. Dus dat is dan deze view bijvoorbeeld. Ik doe even een screenshotje. Dus in het midden hier. Daar. Dat duurt ook soms even, merk ik. Dus dat zou ook wel handig zijn om daar even een skeleton, een spinnertje of een tackle. Iets van artikel wordt geladen. Dat daar weer te geven. Duidelijk even geduld hebben.
+
+
+**Claude** (13:55)
+
+Ik test nu of de laadmeldingen goed verschijnen op een trage verbinding. Het overzicht van webadressen en de toegankelijkheidspagina zijn gemaakt en krijgen nu ook hun controle.
+
+
+**Claude** (13:57)
+
+Elk van de ruim honderd adressen opent wat het belooft, en de laadmeldingen werken. Nu de gesprekspagina.
+
+
+### Prompt 211 (13:58)
+
+> ![Schermafbeelding: de knoppen onder het 3D-model. De knop Kastjes open is rood omcirkeld](site/beelden/gesprek/ac621a16.webp)
+>
+> Ik ben nu in dit scherm en ik heb geklikt op de knop kastje open. Alleen er gebeurt niks. Ik zou dan het zo willen dat de animatie naar die kastjes toe gaat en dat je de kastjes open ziet gaan. Zodat ik weet van dat er iets gebeurt. Kijk, die waterstralen, als ik op die knop waterstralen klik, dan zie ik het water beginnen te lopen. En als ik op de knop uit elkaar klik, dan zie ik dat ook. Dus ik ga nu even terug naar de beginstand. Dus als ik de kastjes niet zie in het 3D-model en ik klik op het kastje open, dan wil ik wel dat het 3D-model dan ook inzoomt op de kastjes die open gaan, zeg maar. Dat zou wel handig zijn, denk ik. En kijk zelf of er nog andere onhandigheidjes zitten, zeg maar. Bijvoorbeeld als iets niet in beeld is. Bijvoorbeeld ik zit naar een stuk van de galerij te kijken of zo. En ik klik op onderdelen, ja, dan zie ik het wel. Bijvoorbeeld ik sta met mijn rug naar de fontein toe nou. En ik klik nu op kastje open, dan zie ik ook niet. Dan wil ik dus dat ik naar de fontein toe draai. En ook als ik met mijn rug naar de fontein sta en de waterstralen staan niet in beeld en ik klik op de knop waterstralen, dan wil ik wel dat ik naar de fontein toe draai en die waterstralen zie gaan lopen. Ja, dat is gewoon, dan weet je van dat er iets gebeurt.
+
+
+### Prompt 212 (13:59)
+
+> Dat geldt voor de knop gordijn opzij. Bijvoorbeeld als ik met mijn rug naar het gordijn sta, of ik kijk naar de muur met de advertenties en ik zie het gordijn niet en ik klik op die knop gordijn opzij, dan wil ik wel dat ik dat zie gebeuren, zeg maar. Anders is het zo, dan denk je dat er niks gebeurt. Dus, en dat wil ik niet.
+
+
+**Claude** (13:59)
+
+Dat neem ik voor alle drie de knoppen tegelijk mee: eerst loop of draai je ernaartoe, en pas als je het ziet, gaat het bewegen.
+
+
+### Prompt 213 (14:01)
+
+> ![Schermafbeelding: het bronmateriaal op de homepage, waar de beelden onder elkaar staan](site/beelden/gesprek/14f4f5f9.webp)
+>
+> Even kijken naar het bronmateriaal. Ik zie nu alle afbeeldingen onder elkaar in plaats van in een carousel. Dus ik denk dat je daar even een stukje JavaScript moet fixen. En dat geldt ook voor de foto's en de tekeningen. Die zie ik nu ook allemaal onder elkaar in plaats van in een soort carousel.
+
+
+**Claude** (14:01)
+
+Gevonden: de nieuwe galerij op de gesprekspagina gebruikte dezelfde naam als de carrousel en overschreef zo zijn vorm. Ik geef haar een eigen naam.
+
+
+### Prompt 214 (14:02)
+
+> ![Schermafbeelding: de bronvermelding onder de foto van de fontein. Wikimedia Commons is rood omcirkeld](site/beelden/gesprek/ba4b6977.webp)
+>
+> Hier zeg je in de bronvermelding dat die foto van die fontein ook op Wikimedia Commons te vinden is. Dan is het wel nice om even een linkje op te nemen naar dat bestand op Wikimedia Commons. En doe dat dan ook voor alle andere beelden die in de app staan en die ook op Wikimedia Commons beschikbaar zijn. Dus doe altijd een link naar de collectiehouder, de instelling, het museum of het archief of de bibliotheek. En ook een link naar Wikimedia Commons als dat beschikbaar is. En als het inderdaad over precies hetzelfde bestand gaat.
+
+
+**Claude** (14:03)
+
+De carrousel staat nog steeds onder elkaar, dus er is nog een botsing. Even gericht zoeken.
+
+
+**Claude** (14:04)
+
+De carrousel schuift weer, op groot scherm en telefoon. Nu de links naar Wikimedia Commons: ik kijk hoe de beeldkijker zijn bronregel maakt en vergelijk de rest van de bestanden.
+
+
+**Claude** (14:05)
+
+Goede vondst: de presentatietekening en de lijntekening staan ook op Commons, precies hetzelfde bestand. En er is een veel scherpere scan van de foto uit 1879. Even alles aflopen.
+
+
+### Prompt 215 (14:08)
+
+> Hey, ga lekker verder. Gaat goed. Ik ga weg. Dus maak alle taken waar je aan werkt, maak die af. Controleer alles. Werk alle documentatie bij. Zowel de README als de cloud als de backlog en de changelog. En ook alle documentatie op de site. Werk die ook allemaal bij. Werk aan het printbestand met het lage model. Printbestand bij elk, dus een STL printbestand bij elk figuur en onderdeel. Alles live nakijken. En doe dan een commit en een push naar GitHub. En zorg dat er dan een verse versie klaar staat als je helemaal klaar bent. En dan gaan we waarschijnlijk vanavond weer verder. Maar we zijn lekker bezig.
+
+
+**Claude** (14:19)
+
+Ik ben bezig met de bronlinks: van elk beeld weet ik nu waar het vandaan komt. Nog even controleren of de links naar de instellingen echt bij het goede beeld uitkomen, daarna bouw ik ze in.
+
+
+**Claude** (14:20)
+
+De beeldbank zoekt op beeldnummer en vindt precies dat ene beeld. De andere nummers en Het Nieuwe Instituut controleer ik op dezelfde manier.
+
+
+**Claude** (14:25)
+
+De bronlinks werken. Ik zet nu eerst deze tussenstand online en begin daarna aan de printbestanden.

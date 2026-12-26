@@ -17,9 +17,10 @@
 <body>
 <a class="spring-naar" href="#inhoud">Naar de inhoud</a>
 <header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul><li><a href="index.html#verhaal">Verhaal</a></li><li><a href="index.html#zaal3d">3D-model</a></li><li><a href="kranten.html">Kranten</a></li><li><a href="details.html">Details</a></li><li><a href="maak.html" aria-current=page>Zelf maken</a></li><li class="zoekknop"><a href="zoeken.html" title="Zoeken"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span class="alleen-voor">Zoeken</span></a></li></ul></nav></div></header>
+<main id="inhoud">
 <div class="paginakop"><div class="maat"><h1>Maak de fontein zelf</h1><p>Alle bestanden kun je gratis downloaden. De makkelijkste manier staat bovenaan. Nog niemand heeft de fontein in het echt gebouwd. Jij kunt de eerste zijn.</p></div></div>
 <nav class="ankers" aria-label="Manieren"><ul class="maat"><li><a href="#bouwplaat">Bouwplaat</a></li><li><a href="#printen">3D-printen</a></li><li><a href="#hout">Hout<span class="lang">: lasersnijden en frezen</span></a></li><li><a href="#steentjes">Lego</a></li></ul></nav>
-<main id="inhoud">
+<div>
 <section id="bouwplaat"><div class="maat">
 <div class="twee">
  <div>
@@ -104,6 +105,7 @@
 </div>
 </section>
 
+</div>
 </main>
 <script type="module">
 import { doos, fontein } from './site/steentjes.js';
@@ -117,7 +119,7 @@ alle.forEach((a, n) => a.addEventListener('click', e => { if (e.ctrlKey || e.met
 <footer class="sitevoet"><div class="maat">
  <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
  <div><h2>De fontein</h2><ul><li><a href="index.html#verhaal">Verhaal</a></li><li><a href="index.html#zaal3d">3D-model</a></li><li><a href="kranten.html">Kranten</a></li><li><a href="details.html">Details</a></li><li><a href="maak.html" aria-current=page>Zelf maken</a></li></ul></div>
- <div><h2>Over de reconstructie</h2><ul><li><a href="bouwverhaal.html">Bouwverhaal</a></li><li><a href="bevindingen.html">Bevindingen</a></li><li><a href="bronnen.html">Bronnen en keuzes</a></li><li><a href="gesprek.html">Het gesprek</a></li></ul></div>
+ <div><h2>Over de reconstructie</h2><ul><li><a href="bouwverhaal.html">Bouwverhaal</a></li><li><a href="bevindingen.html">Bevindingen</a></li><li><a href="bronnen.html">Bronnen en keuzes</a></li><li><a href="gesprek.html">Het gesprek</a></li><li><a href="toegankelijk.html">Toegankelijkheid</a></li><li><a href="adressen.html">Webadressen van het 3D-model</a></li></ul></div>
  <div><h2>Zelf verder zoeken</h2><ul><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">Artikel van <span class="naam">Olaf Janssen</span>, deel 1</a></li><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">Artikel van <span class="naam">Olaf Janssen</span>, deel 2</a></li><li><a target="_blank" rel="noopener" href="https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein/blob/main/BRONNEN-UITZOEKEN.md">Bronnen die we nog zoeken</a></li><li><a target="_blank" rel="noopener" href="https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein">Alle bestanden op GitHub</a></li></ul></div>
  <div class="slot"><p>Het onderzoek naar de fontein is van <span class="naam">Olaf Janssen</span>. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
  <p><strong>Rechten.</strong> Niet alles op deze site is vrij te gebruiken. Een deel is publiek domein en de artikelen van <span class="naam">Olaf Janssen</span> hebben de licentie CC BY-SA. Van enkele beelden zoeken we de rechten nog uit. <a href="bronnen.html#rechten">Bekijk eerst wat er per bron geldt</a></p>

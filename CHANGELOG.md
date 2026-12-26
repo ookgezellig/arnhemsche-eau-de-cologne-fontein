@@ -7,6 +7,16 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Website**
 
+- Bij elk beeld staat een link naar de instelling die het bewaart. Staat precies hetzelfde bestand op Wikimedia Commons, dan staat die link ernaast.
+- De foto uit Arnhem van 1879 is vervangen door een veel scherpere scan van hetzelfde origineel (5918 × 3555 beeldpunten).
+- Kastjes open, Waterstralen en Gordijn opzij: heb je het niet in beeld, dan loop of draai je er eerst naartoe. Daarna pas gaat het bewegen.
+- De pagina Het gesprek heeft filters voor dag, uur, wie er spreekt en wat erbij zit. Er is een galerij van alle geplakte beelden en een lijst met alle links, met de berichten waarin ze staan.
+- De knoppen onder het 3D-model zijn ingedeeld in fontein, figuren, vlaggen en gebouw. Elke knop heeft een toets. Druk op ? voor de lijst.
+- Nieuwe pagina [Toegankelijkheid](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/toegankelijk.html): wat is nagekeken en wat nog niet.
+- Nieuwe pagina [Webadressen](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/adressen.html): alle adressen en parameters waarmee je het 3D-model in een bepaalde stand opent.
+- Een meisje loopt de wenteltrap af. Zij is bedacht.
+- Boven het gordijn loopt een sierlijst op de muur zonder galerij, naar de foto van de fontein.
+- Geluid heeft een pictogram en laat zien dat het laadt. Ook bij artikelen zie je dat er iets onderweg is.
 - Links naar andere sites openen in een nieuw tabblad. Een pijltje laat zien welke dat zijn.
 - Het smeedwerk in de zaal is opnieuw getekend naar de foto's uit 1864: fijne krullen in de bogen en stijlen, driehoekjes onder de nok, bogen op de bovenste verdieping en een waaierraam met getelde ruiten en bladen.
 - Op de galerij staan bezoekers die naar de fontein kijken.

@@ -8,10 +8,12 @@ koppel(); uitAdres(); platen('.los a'); carrousel(document.querySelector('.carro
 <script type="module">
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
+import { bronregel, bronlinks, plekregel } from './site/herkomst.js';
 import { panelen } from './site/panelen.js';
 import { ZAALUITLEG } from './site/zaaluitleg.js';
 import { BERICHTEN } from './site/berichten.js';
 import { prent } from './site/prent.js';
+import { alstekst } from './site/alstekst.js';
 import { ARTIKELEN } from './site/artikelen.js';
 import { VOORLEZEN } from './site/voorlezen.js';
 import { fotoschuif, MIDDEN } from './site/fotoschuif.js';
@@ -22,7 +24,7 @@ const WAND = [...BERICHTEN, ...[['ontwerp-cuypers', 'Ontwerp van P.J.H. Cuypers'
 document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(bladen, n) });
 const $ = i => document.getElementById(i), toneel = $('toneel');
 const vinger = matchMedia('(pointer:coarse)').matches, TEKST = {
-  lopen: vinger ? 'Loop met de knop rechts en sleep om rond te kijken. Tik op de vloer om erheen te lopen, of op een onderdeel of bericht voor uitleg.' : 'Klik eerst in de zaal. Loop met W A S D of de pijltjes, sleep om rond te kijken en scrol om vooruit te gaan. Met Q en E, of slepen met rechts, loop je om de fontein. Klik op een onderdeel of een bericht voor uitleg.',
+  lopen: vinger ? 'Loop met de knop rechts en sleep om rond te kijken. Tik op de vloer om erheen te lopen, of op een onderdeel of bericht voor uitleg.' : 'Klik in de zaal en loop met W A S D of de pijltjes. Sleep om rond te kijken. Klik op een figuur, een bericht of een onderdeel voor uitleg. Druk op ? voor alle toetsen.',
   draaien: 'Sleep om te draaien. Tik op een onderdeel voor uitleg.', foto: 'Links de oude foto, rechts het model. Schuif helemaal naar links en je kunt het 3D-model draaien.', rond: 'Sleep om de fontein te draaien. Schuif de knop naar rechts voor de oude foto.' };
 let wijze = 'lopen', meld = () => { };
 const druk = (k, a) => k.setAttribute('aria-pressed', a);
@@ -48,15 +50,15 @@ const gekozen = d => {
   document.title = d ? `${d.titel}. ${NAAM}` : NAAM; meld();
   if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
   $('deeltitel').textContent = d.titel; $('deelplek').textContent = d.plek; $('deelplek').hidden = !d.plek; $('deeltekst').innerHTML = w ? `${w.knop ? `<p><a class="pdfknop" href="${w.url}" target="_blank" rel="noopener">${w.knop}</a></p>` : ''}<p>${d.tekst}</p>` : d.tekst; $('deelbron').textContent = d.bron;
-  if (w) { const a = document.createElement('a'); a.href = w.url || 'bronnen.html'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = w.knop || (w.url ? `Bekijk de bron: ${w.bij}` : 'Naar de bronnen'); $('deelbron').append(a, document.createElement('br'), w.plek ? `Kijk op die pagina ${w.plek}.` : w.herkomst || '') }
+  if (w) { $('deeltekst').append(alstekst(naam(w))); let a = bronregel(w); if (w.knop || !a.childNodes.length) { a = document.createElement('a'); a.href = w.url || 'bronnen.html'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = w.knop || 'Naar de bronnen' } $('deelbron').append(a, document.createElement('br'), plekregel(w)) }
   const lijst = d.beelden.map(b => ({ src: b.groot, scherp: b.scherp, vak: b.vak, titel: `${d.titel}. ${b.bij}`, tekst: b.herkomst }));
   $('bronbeeld').replaceChildren(...d.beelden.map((b, n) => { const f = document.createElement('figure'), k = document.createElement('button'), i = new Image(), c = document.createElement('figcaption'); i.src = b.src; i.alt = `${d.titel}. ${b.bij}`; k.type = 'button'; k.title = 'Vergroot de bron'; k.append(i); k.onclick = () => vergroot(lijst, n); c.textContent = b.bij; f.append(k, c); return f }));
   if (g) { // de bronnen: links, en de beelden om groot te bekijken
     const link = (n, u) => { const p = document.createElement('p'), a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.textContent = n; p.append(a); return p };
-    $('deelbron').append(...g.links.flatMap(l => [link(l.naam, l.url).firstChild, document.createElement('br')]));
-    $('bronbeeld').replaceChildren(...g.beelden.map(b => { const f = document.createElement('figure'), k = document.createElement('button'), i = new Image(), c = document.createElement('figcaption'); i.src = b.src; i.alt = b.bij; k.type = 'button'; k.title = 'Toon dit beeld groot'; const nr = g.beelden.indexOf(b); k.append(i); k.onclick = () => g.soort === 'figuur' ? vergroot(vergrootbaar, nr) : groot(b); c.textContent = b.bij + (b.url ? '. ' : ''); if (b.url) c.append(link(b.link || 'Origineel op Wikimedia Commons', b.url).firstChild); f.append(k, c); return f }));
+    $('deelbron').append(...g.links.flatMap(l => { const i = bronlinks({ url: l.url }), a = link(l.naam, l.url).firstChild; return i.length > 1 ? [`${l.naam}: `, bronregel({ url: l.url }, ''), document.createElement('br')] : [a, document.createElement('br')] }));
+    $('bronbeeld').replaceChildren(...g.beelden.map(b => { const f = document.createElement('figure'), k = document.createElement('button'), i = new Image(), c = document.createElement('figcaption'); i.src = b.src; i.alt = b.bij; k.type = 'button'; k.title = 'Toon dit beeld groot'; const nr = g.beelden.indexOf(b); k.append(i); k.onclick = () => g.soort === 'figuur' ? vergroot(vergrootbaar, nr) : groot(b); c.textContent = b.bij + (b.url ? '. ' : ''); if (b.url) c.append(bronlinks(b).length > 1 ? bronregel(b, 'Bekijk het origineel: ') : link(b.link || 'Origineel op Wikimedia Commons', b.url).firstChild); f.append(k, c); return f }));
   }
-  $('deel').scrollTop = 0;
+  $('deel').scrollTop = 0; if (was) $('melding').textContent = d.titel; // schermlezers horen zo waar je bent bij het bladeren
   // aan het begin en het eind valt een knop weg, maar de andere blijven op hun plek
   document.querySelectorAll('[data-deel]').forEach(k => { const uit = !(k.dataset.deel < 0 ? d.vorige : d.volgende); if (uit && document.activeElement === k) $('deeltitel').focus({ preventScroll: true }); k.style.visibility = uit ? 'hidden' : '' });
   if (!was) requestAnimationFrame(() => { const k = document.querySelector('.metstem:not([hidden]) .lees'); (k?.offsetParent ? k : $('deeltitel')).focus({ preventScroll: true }) }); // bij een artikel meteen op de voorleesknop, voor wie met het toetsenbord of een schermlezer werkt
@@ -76,11 +78,11 @@ try {
     const t = $('tip'), zij = n === 'dame', g = ZAALUITLEG[n]; t.hidden = !(zij || g || n >= 0); if (t.hidden) return; t.firstElementChild.textContent = zij ? 'De vrouw van Cuypers’ tekening' : (g || WAND[n]).titel; t.lastElementChild.textContent = zij ? 'Klik op haar voor uitleg.' : g ? g.kort : WAND[n].tekst; const z = $('zaal'), b = t.offsetWidth, h = t.offsetHeight;
     t.style.left = `${Math.max(8, Math.min(x + 18, z.clientWidth - b - 8))}px`; t.style.top = `${y + 22 + h > z.clientHeight - 8 ? Math.max(8, y - h - 14) : y + 22}px`;
   } });
-  const START = { ...F.staat }, EIGEN = ['bericht', 'onderdeel', 'uitleg', 'beeld', 'uiteen', 'kastjes', 'gordijn', 'plek'], graad = v => Math.round(v * 180 / Math.PI);
+  const START = { ...F.staat }, EIGEN = ['bericht', 'onderdeel', 'uitleg', 'beeld', 'uiteen', 'kastjes', 'gordijn', 'water', 'plek'], graad = v => Math.round(v * 180 / Math.PI);
   const plekNu = () => { const s = F.sta, p = [s.x.toFixed(1), s.z.toFixed(1), (graad(s.kijk) % 360 + 360) % 360, graad(s.op)].map(Number).join(','); return p === [START.x.toFixed(1), START.z.toFixed(1), (graad(START.kijk) % 360 + 360) % 360, graad(START.op)].map(Number).join(',') ? '' : p };
   const stand = () => { // de stand van nu, als parameters
     const o = {}, s = F.staat, los = F.los; if (s.alleen) return null; if (F.blad >= 0) o.bericht = naam(WAND[F.blad]); else if (F.ding) o.uitleg = F.ding; else if (los) o.onderdeel = los;
-    if (wijze === 'foto') o.beeld = 'foto'; else if (F.zicht.stijl !== 'dekkend') o.beeld = F.zicht.stijl; else if (wijze === 'draaien') o.beeld = 'fontein'; if (F.zicht.doel) o.uiteen = 1; if (F.zicht.deuren) o.kastjes = 'open'; if (F.gordijnOpen) o.gordijn = 'open'; if (F.sta.wijze === 'lopen') { const p = plekNu(); if (p) o.plek = p } return o;
+    if (wijze === 'foto') o.beeld = 'foto'; else if (F.zicht.stijl !== 'dekkend') o.beeld = F.zicht.stijl; else if (wijze === 'draaien') o.beeld = 'fontein'; if (F.zicht.doel) o.uiteen = 1; if (F.zicht.deuren) o.kastjes = 'open'; if (F.gordijnOpen) o.gordijn = 'open'; if (!F.spuit) o.water = 'uit'; if (F.sta.wijze === 'lopen') { const p = plekNu(); if (p) o.plek = p } return o;
   };
   let gemeld = null, wacht = 0, toepas = false; const soort = o => ['bericht', 'uitleg', 'onderdeel'].filter(k => o[k]).join() + (o.beeld || '') + (o.uiteen || ''), lijn = o => EIGEN.filter(k => o[k]).map(k => `${k}=${encodeURIComponent(o[k]).replace(/%2C/g, ',')}`).join('&');
   const schrijf = () => { // een nieuw soort beeld wordt een stap terug in de geschiedenis; bladeren en lopen niet
@@ -91,7 +93,7 @@ try {
     const p = new URLSearchParams(location.search), o = Object.fromEntries(EIGEN.filter(k => p.get(k)).map(k => [k, p.get(k)])); if (gemeld && lijn(o) === lijn(gemeld)) return; toepas = true;
     try {
       if (F.los) F.kies(null); const kaal = ['transparant', 'skelet', 'fontein'].includes(o.beeld) || o.uiteen, w = kaal ? 'draaien' : o.beeld === 'foto' ? 'foto' : 'lopen'; if (w !== wijze || w !== 'lopen') kies(w);
-      if (kaal) { F.stijl(['transparant', 'skelet'].includes(o.beeld) ? o.beeld : 'dekkend'); F.uiteen(!!o.uiteen) } if (w !== 'foto' && !!F.zicht.deuren !== (o.kastjes === 'open')) F.deuren(o.kastjes === 'open'); if (F.gordijnOpen !== (o.gordijn === 'open')) F.gordijn(o.gordijn === 'open');
+      if (kaal) { F.stijl(['transparant', 'skelet'].includes(o.beeld) ? o.beeld : 'dekkend'); F.uiteen(!!o.uiteen) } if (w !== 'foto' && !!F.zicht.deuren !== (o.kastjes === 'open')) F.deuren(o.kastjes === 'open'); if (F.gordijnOpen !== (o.gordijn === 'open')) F.gordijn(o.gordijn === 'open'); if (F.spuit !== (o.water !== 'uit')) { F.water(o.water !== 'uit'); druk($('water'), F.spuit) }
       const l = (o.plek || '').split(',').map(Number); if (w === 'lopen') { if (l.length === 4 && l.every(Number.isFinite) && F.vrij(l[0], l[1])) F.stand({ x: l[0], z: l[1], kijk: l[2] * Math.PI / 180, op: Math.max(-.9, Math.min(1.1, l[3] * Math.PI / 180)) }); else if (gemeld) F.stand({ x: START.x, z: START.z, kijk: START.kijk, op: START.op }) }
       const n = o.bericht ? WAND.findIndex(b => naam(b) === o.bericht) : -1; if (n >= 0) F.kies('blad_' + n); else if (ZAALUITLEG[o.uitleg] && w === 'lopen') { for (let i = 0; i < 120 && ZAALUITLEG[o.uitleg].soort === 'figuur' && !F.bezoekers.some(b => b.figuren.some(f => f.wie === o.uitleg)); i++) await new Promise(r => setTimeout(r, 100)); F.toonDing(o.uitleg, o.plek ? [] : null) } else if (o.onderdeel && F.groepen.includes(o.onderdeel)) F.kies(o.onderdeel);
       zicht();
@@ -113,16 +115,30 @@ try {
   document.querySelectorAll('[data-kantvan]').forEach(k => k.onclick = () => { if (k.dataset.kantvan === 'boven') { if (wijze !== 'draaien') kies('draaien'); F.boven(); $('zaal').focus({ preventScroll: true }); return } if (wijze !== 'lopen') kies('lopen'); F.kant(k.dataset.kantvan); $('zaal').focus({ preventScroll: true }) });
   $('muren').onclick = () => { if (wijze === 'foto') kies('lopen'); F.kies('blad_0') };
   document.querySelectorAll('[data-houd]').forEach(k => { const uit = () => F.houd(k.dataset.houd, 0), aan = () => F.houd(k.dataset.houd, +k.dataset.kant); k.onpointerdown = e => { if (e.button) return; k.setPointerCapture(e.pointerId); aan() }; k.onpointerup = k.onpointercancel = k.onlostpointercapture = uit; k.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); aan() } }; k.onkeyup = k.onblur = uit; k.oncontextmenu = e => e.preventDefault() });
-  $('gordijn').onclick = () => { const open = !F.gordijnOpen; if (wijze !== 'lopen') kies('lopen'); F.gordijn(open) };
-  $('deuren').onclick = () => { if (wijze === 'foto') kies('lopen'); F.deuren(!F.zicht.deuren); zicht() };
+  // Gordijn, kastjes en water: eerst ernaartoe als je het niet in beeld hebt, dan pas bewegen. Zo zie je altijd dat er iets gebeurt.
+  const straks = {}, schakel = async (wat, knop, nu, doe) => { const v = !(wat in straks ? straks[wat] : nu); straks[wat] = v; if (wijze !== 'lopen' && !(wat === 'kastjes' && wijze === 'draaien')) kies('lopen'); const er = F.naarWat(wat); druk(knop, v); await er; if (straks[wat] !== v) return; delete straks[wat]; doe(v) };
+  $('gordijn').onclick = () => schakel('gordijn', $('gordijn'), F.gordijnOpen, v => F.gordijn(v));
+  $('deuren').onclick = () => { if (F.los && wijze === 'draaien') F.kies(null); schakel('kastjes', $('deuren'), F.zicht.deuren, v => { F.deuren(v); zicht() }) };
   $('uiteen').onclick = () => { const a = !F.zicht.doel; if (a) los(); F.uiteen(a); zicht() };
   document.querySelectorAll('[data-zoom]').forEach(k => k.onclick = () => F.zoom(+k.dataset.zoom));
-  $('deeldicht').onclick = () => F.kies(null); $('deel').onkeydown = e => { if (e.key === 'Escape') F.kies(null) };
+  $('deeldicht').onclick = () => F.kies(null); toneel.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && !$('deel').hidden && !e.target.closest('dialog') && e.target !== $('zaal')) { e.preventDefault(); F.kies(null) } });
   document.querySelectorAll('[data-deel]').forEach(k => k.onclick = () => F.stap(+k.dataset.deel));
   const st = $('stok'), kn = st.firstElementChild, zet = (x, y) => { const l = Math.max(1, Math.hypot(x, y)); x /= l; y /= l; kn.style.transform = `translate(${x * 34}px,${y * 34}px)`; F.stok(x, y) };
   const lees = e => { const r = st.getBoundingClientRect(); zet((e.clientX - r.left - r.width / 2) / 45, (e.clientY - r.top - r.height / 2) / 45) };
   st.onpointerdown = e => { st.setPointerCapture(e.pointerId); lees(e) }; st.onpointermove = e => { if (st.hasPointerCapture(e.pointerId)) lees(e) }; st.onpointerup = st.onpointercancel = () => zet(0, 0);
   $('begin').onclick = () => wijze === 'foto' ? F.wijze('rond') : F.begin();
+  // Een reeks een voor een langs: de onderdelen van de fontein, de figuren, de vlaggen of het gebouw. Zo kom je er ook zonder muis.
+  document.querySelectorAll('[data-reeks]').forEach(k => k.onclick = () => { const r = k.dataset.reeks; if (wijze === 'foto' || (r !== 'fontein' && wijze !== 'lopen')) kies('lopen'); if (r === 'fontein') { if (F.los) F.kies(null); F.stap(1) } else F.toonDing(Object.keys(ZAALUITLEG).find(i => ZAALUITLEG[i].soort === r)) });
+  $('meerknoppen').onclick = () => { const o = $('balk').classList.toggle('meer'); $('meerknoppen').setAttribute('aria-expanded', o); $('meerknoppen').textContent = o ? 'Minder knoppen' : 'Meer knoppen' };
+  $('toetsen').onclick = () => $('toetsenlijst').showModal();
+  // Elke knop heeft een toets (aria-keyshortcuts). Ze werken alleen als je in het model of bij de knoppen bent, zodat ze een schermlezer of spraakbesturing op de rest van de pagina niet storen.
+  const TOETS = new Map([...toneel.querySelectorAll('[aria-keyshortcuts]')].filter(k => !k.dataset.houd && !k.dataset.zoom).map(k => [k.getAttribute('aria-keyshortcuts').toLowerCase(), k])), LOOPT = ['w', 'a', 's', 'd', 'q', 'e', 'r', 'f', '+', '=', '-'];
+  toneel.addEventListener('keydown', e => {
+    if (e.key === 'Tab') toneel.classList.add('toetsenbord'); if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.repeat || e.key === 'Escape' || e.target.closest('dialog,input,select,textarea')) return; const t = e.key.toLowerCase(), k = TOETS.get(t);
+    if (!k) { if (LOOPT.includes(t) && e.target !== $('zaal') && $('deel').hidden) { $('zaal').focus({ preventScroll: true }); $('zaal').dispatchEvent(new KeyboardEvent('keydown', { key: e.key })); e.preventDefault() } return }
+    e.preventDefault(); toneel.classList.add('toetsenbord'); if (k.closest('[hidden]') || k.style.visibility === 'hidden') { $('melding').textContent = 'Dat kan in dit beeld niet.'; return } k.click(); const a = k.getAttribute('aria-pressed'), n = k.getAttribute('aria-label') || [...k.childNodes].find(n => n.nodeType === 3).textContent; if (!k.dataset.deel && !k.dataset.reeks) $('melding').textContent = a ? `${n}: ${a === 'true' ? 'aan' : 'uit'}` : n;
+  });
+  toneel.addEventListener('pointerdown', () => toneel.classList.remove('toetsenbord'), true); toneel.addEventListener('keyup', e => { if (e.key === 'Tab') toneel.classList.add('toetsenbord') });
   // Volledig scherm: de hele pagina gaat erin en alleen het toneel blijft over. Zo blijven de vergroting en de lezer werken. Waar de browser het niet kan (iPhone) vult het toneel het venster.
   const heel = document.documentElement, vol = v => { heel.classList.toggle('vol', v); const n = v ? 'Volledig scherm sluiten' : 'Volledig scherm'; $('vol').title = n; $('vol').setAttribute('aria-label', n); if (!v) window.scrollTo(0, 0) };
   $('vol').onclick = async () => { if (heel.classList.contains('vol')) { if (document.fullscreenElement) await document.exitFullscreen(); vol(false) } else { vol(true); try { await heel.requestFullscreen({ navigationUI: 'hide' }) } catch { } } $('zaal').focus({ preventScroll: true }) };
@@ -130,15 +146,17 @@ try {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && heel.classList.contains('vol') && !document.fullscreenElement && !document.querySelector('dialog[open]') && $('deel').hidden) vol(false) });
   // waterstralen en geluid; het geluid begint pas na een klik, want browsers en bezoekers willen geen geluid uit zichzelf
   let hoorbaar = false, klank = null; const klink = () => klank?.geluid(hoorbaar && F.inZicht() && !document.hidden, F.spuit, F.oor(), F.bezoekers);
-  $('water').onclick = () => { F.water(!F.spuit); druk($('water'), F.spuit); klink() };
+  $('water').onclick = () => schakel('water', $('water'), F.spuit, v => { F.water(v); druk($('water'), v); klink(); meld() });
   // Een bezoeker leest zacht een willekeurig artikel voor: bij elk bezoek een ander. De twee lange artikelen (een half uur) doen niet mee.
   const VOOR = WAND.map((w, i) => ({ ...w, i })).filter(w => w.stem && w.duur < 600); let vorig = null; try { vorig = localStorage.getItem('voorgelezen') } catch { }
   const stil = () => { klank?.zwijg(); $('nuvoor').hidden = true }, leesZaal = () => {
     if (F.blad >= 0) return; const l = VOOR.filter(w => w.stem !== vorig), w = l[Math.random() * l.length | 0]; vorig = w.stem; try { localStorage.setItem('voorgelezen', vorig) } catch { }
-    klank.leesInZaal(`site/geluid/lees-${w.stem}.mp3`, stil); $('nuvoor').textContent = `Je hoort: ${w.titel.replace('Artikel (pdf): ', '')}`; $('nuvoor').title = 'Bekijk dit artikel'; $('nuvoor').hidden = false; $('nuvoor').onclick = () => { stil(); F.kies('blad_' + w.i) };
+    const wat = w.titel.replace('Artikel (pdf): ', ''); $('nuvoor').textContent = `Wordt geladen: ${wat}`; $('nuvoor').setAttribute('aria-busy', true); klank.leesInZaal(`site/geluid/lees-${w.stem}.mp3`, stil).then(ja => { if (ja) { $('nuvoor').textContent = `Je hoort: ${wat}`; $('nuvoor').setAttribute('aria-busy', false) } }); $('nuvoor').title = 'Bekijk dit artikel'; $('nuvoor').hidden = false; $('nuvoor').onclick = () => { stil(); F.kies('blad_' + w.i) };
   };
   leeshulp = ja => { if (ja) stil(); klank?.dempen(ja) };
-  $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); klank ||= await import('./site/geluid.js'); klink(); if (hoorbaar) setTimeout(() => { if (hoorbaar && klank.geluidskaart()) leesZaal() }, 2500); else stil() };
+  // een draaiend wieltje op de knop tot de eerste stem er is
+  const geluidLaadt = ja => { $('geluid').setAttribute('aria-busy', ja) }, opGeluid = async () => { for (let i = 0; i < 100 && hoorbaar && !klank?.geluidskaart()?.stemmen.length; i++) await new Promise(r => setTimeout(r, 150)); geluidLaadt(false) };
+  $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); if (hoorbaar && !klank?.geluidskaart()?.stemmen.length) { geluidLaadt(true); await new Promise(r => setTimeout(r, 60)) } else geluidLaadt(false); try { klank ||= await import('./site/geluid.js') } catch { hoorbaar = false; druk($('geluid'), false); geluidLaadt(false); $('melding').textContent = 'Het geluid kon niet worden geladen.'; return } klink(); opGeluid(); if (hoorbaar) setTimeout(() => { if (hoorbaar && klank.geluidskaart()) leesZaal() }, 2500); else stil() };
   setInterval(() => { if (klank) klink() }, 200); document.addEventListener('visibilitychange', klink);
 } catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Lees hieronder het verhaal van de fontein.</p>' }
 </script>

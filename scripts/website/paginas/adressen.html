@@ -1,0 +1,50 @@
+<!-- titel: Webadressen van het 3D-model -->
+<!-- omschrijving: Elke stand van het 3D-model heeft een eigen webadres. Alle parameters op een rij, met links die je kunt aanklikken. -->
+<div class="paginakop"><div class="maat"><h1>Webadressen van het 3D-model</h1><p>Wat je in het 3D-model ziet, staat in het webadres. Zo kun je een bericht, een onderdeel of een plek in de zaal delen of als bladwijzer bewaren.</p></div></div>
+<main id="inhoud" class="maat adrespagina">
+<section><h2 id="maak">Maak een eigen adres</h2>
+<form class="adresmaker" id="adresmaker">
+ <label>Open <select data-heel><option value="">Niets</option>{{standkeuze}}</select></label>
+ <label>Beeld <select name="beeld"><option value="">Rondlopen in de zaal</option><option value="foto">Originele foto</option><option value="fontein">Alleen de fontein</option><option value="transparant">Transparant</option><option value="skelet">Skelet</option></select></label>
+ <label>Gordijn <select name="gordijn"><option value="">Dicht</option><option value="open">Open</option></select></label>
+ <label>Kastjes <select name="kastjes"><option value="">Dicht</option><option value="open">Open</option></select></label>
+ <label>Waterstralen <select name="water"><option value="">Aan</option><option value="uit">Uit</option></select></label>
+ <label>Fontein <select name="uiteen"><option value="">Heel</option><option value="1">Uit elkaar</option></select></label>
+</form>
+<p class="adresuit"><a id="adresuit" href="index.html">index.html</a></p></section>
+<section><h2 id="parameters">Alle parameters</h2>
+<p>Zet achter <code>index.html</code> een vraagteken en dan een of meer parameters, met <code>&amp;</code> ertussen. Bijvoorbeeld <a href="index.html?uitleg=trap&amp;gordijn=open"><code>index.html?uitleg=trap&amp;gordijn=open</code></a>.</p>
+<div class="rol" tabindex="0" role="group" aria-label="Tabel met parameters"><table><tr><th scope="col">Parameter</th><th scope="col">Waarde</th><th scope="col">Wat je krijgt</th></tr>
+<tr><td><code>bericht</code></td><td>naam van een bericht of artikel</td><td>Het bericht aan de muur, met uitleg. <a href="#kranten-en-advertenties">Alle namen</a></td></tr>
+<tr><td><code>onderdeel</code></td><td>naam van een onderdeel</td><td>Een deel van de fontein, van dichtbij. <a href="#onderdelen-van-de-fontein">Alle namen</a></td></tr>
+<tr><td><code>uitleg</code></td><td>naam van een figuur, vlag of deel van het gebouw</td><td>Het beeld met de bron. <a href="#figuren">Figuren</a>, <a href="#vlaggen">vlaggen</a> en <a href="#gebouw">gebouw</a></td></tr>
+<tr><td><code>beeld</code></td><td><a href="index.html?beeld=foto">foto</a>, <a href="index.html?beeld=fontein">fontein</a>, <a href="index.html?beeld=transparant">transparant</a> of <a href="index.html?beeld=skelet">skelet</a></td><td>De manier van kijken. Zonder deze parameter loop je rond in de zaal.</td></tr>
+<tr><td><code>uiteen</code></td><td><a href="index.html?uiteen=1">1</a></td><td>De fontein uit elkaar</td></tr>
+<tr><td><code>kastjes</code></td><td><a href="index.html?kastjes=open">open</a></td><td>De deurtjes in het voetstuk open</td></tr>
+<tr><td><code>gordijn</code></td><td><a href="index.html?gordijn=open">open</a></td><td>Het gordijn achter de fontein opzij</td></tr>
+<tr><td><code>water</code></td><td><a href="index.html?water=uit">uit</a></td><td>De waterstralen uit</td></tr>
+<tr><td><code>plek</code></td><td>vier getallen met komma’s ertussen</td><td>Waar je staat en waarheen je kijkt</td></tr></table></div>
+<p>Je kunt één ding tegelijk openen. Staan er meer in het adres, dan gaat <code>bericht</code> voor, daarna <code>uitleg</code> en dan <code>onderdeel</code>. Een naam die niet bestaat, wordt overgeslagen. Het geluid zit niet in het adres, want een browser laat geluid pas toe na een klik.</p></section>
+<section><h2 id="plek">Een plek in de zaal</h2>
+<p>De vier getallen van <code>plek</code> zijn: meters naar links of rechts van de fontein, meters voor of achter de fontein, de kijkrichting in graden en hoeveel graden je omhoog of omlaag kijkt. Loop naar een plek en kijk in de adresbalk, dan staat het er vanzelf.</p>
+<ul class="adressen">
+<li><a href="index.html?plek=-3,5,309,31">Omhoog naar de muur zonder galerij</a> <code>plek=-3,5,309,31</code></li>
+<li><a href="index.html?plek=-9.6,8.6,205,14">Bij de wenteltrap</a> <code>plek=-9.6,8.6,205,14</code></li>
+<li><a href="index.html?plek=0,6.5,0,50">Onder het glazen dak</a> <code>plek=0,6.5,0,50</code></li>
+</ul></section>
+{{standlijst}}
+<section><h2 id="andere-paginas">Andere pagina’s</h2>
+<ul class="adressen">
+<li><a href="kranten.html#1875-11-09-arnhemsche-courant">Een krantenbericht zonder het 3D-model</a> <code>kranten.html#1875-11-09-arnhemsche-courant</code></li>
+<li><a href="zoeken.html?q=zinkfabriek&amp;in=bron">Zoeken in kranten en publicaties</a> <code>zoeken.html?q=zinkfabriek&amp;in=bron</code></li>
+<li><a href="zoeken.html?q=zinkfabriek&amp;in=site">Zoeken op deze site</a> <code>zoeken.html?q=zinkfabriek&amp;in=site</code></li>
+<li><a href="index.html?rij=krantbladen&amp;nr=5#bronnen">Een blad in de bronnen op de homepage</a> <code>index.html?rij=krantbladen&amp;nr=5#bronnen</code></li>
+<li><a href="gesprek.html#p1">Een bericht in het gesprek</a> <code>gesprek.html#p1</code></li>
+<li><a href="gesprek.html?dag=2026-12-26&amp;uur=10&amp;wie=olaf&amp;met=beeld">Het gesprek, gefilterd</a> <code>gesprek.html?dag=2026-12-26&amp;uur=10&amp;wie=olaf&amp;met=beeld</code>. Bij <code>wie</code> kan ook <code>claude</code>, bij <code>met</code> ook <code>link</code></li>
+<li><a href="gesprek.html?toon=beelden">Alle beelden uit het gesprek</a> <code>gesprek.html?toon=beelden</code></li>
+<li><a href="gesprek.html?toon=links">Alle links uit het gesprek</a> <code>gesprek.html?toon=links</code></li>
+</ul></section>
+</main>
+<script>
+{ const f = document.getElementById('adresmaker'), a = document.getElementById('adresuit'), maak = () => { const d = [f.querySelector('[data-heel]').value, ...[...f.querySelectorAll('[name]')].filter(s => s.value).map(s => `${s.name}=${s.value}`)].filter(Boolean).join('&'); a.href = 'index.html' + (d && '?' + d); a.textContent = a.href }; f.onchange = maak; f.onsubmit = e => e.preventDefault(); maak() }
+</script>

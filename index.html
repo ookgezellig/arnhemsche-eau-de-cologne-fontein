@@ -17,6 +17,7 @@
 <body>
 <a class="spring-naar" href="#inhoud">Naar de inhoud</a>
 <header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul><li><a href="#verhaal">Verhaal</a></li><li><a href="#zaal3d">3D-model</a></li><li><a href="kranten.html">Kranten</a></li><li><a href="details.html">Details</a></li><li><a href="maak.html">Zelf maken</a></li><li class="zoekknop"><a href="zoeken.html" title="Zoeken"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span class="alleen-voor">Zoeken</span></a></li></ul></nav></div></header>
+<main id="inhoud">
 <div class="scherm" id="zaal3d">
 <div class="kop">
 <div class="maat">
@@ -27,7 +28,7 @@
 <div class="toneel" id="toneel">
  <div class="podium">
  <div class="vak">
- <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Sleep of gebruik de pijltjestoetsen om te bewegen."></canvas>
+ <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Druk op het vraagteken voor alle toetsen, of op 7 voor de onderdelen met uitleg." aria-describedby="uitleg"></canvas>
  <div class="fotolaag" id="fotolaag" hidden><div class="schuif" id="schuifboven">
   <img class="oud" src="site/beelden/foto-1876.jpg" width="1368" height="1790" alt="Oude foto van de fontein, precies over het 3D-model" draggable="false">
   <span class="streep"></span>
@@ -36,11 +37,11 @@
  <div class="wijzerveld"><div class="wijzer" id="wijzer" hidden></div></div>
  <div class="tip" id="tip" role="tooltip" hidden><strong></strong><span></span></div>
  <div class="stok" id="stok" aria-hidden="true"><i></i></div>
- <button type="button" class="volknop" id="vol" aria-label="Volledig scherm" title="Volledig scherm" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="uitw" d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><path class="inw" d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6"/></svg></button>
+ <button type="button" class="volknop" id="vol" aria-label="Volledig scherm" aria-keyshortcuts="X" title="Volledig scherm (toets X)" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="uitw" d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><path class="inw" d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6"/></svg></button>
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  </div>
  <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
-  <div class="deelknoppen"><button type="button" data-deel="-1">Vorige</button><button type="button" id="deeldicht">Terug naar de fontein</button><button type="button" data-deel="1">Volgende</button></div>
+  <div class="deelknoppen"><button type="button" data-deel="-1" aria-keyshortcuts="," title="Vorige (toets ,)">Vorige</button><button type="button" id="deeldicht" aria-keyshortcuts="Escape">Terug naar de fontein</button><button type="button" data-deel="1" aria-keyshortcuts="." title="Volgende (toets .)">Volgende</button></div>
   <h2 id="deeltitel" tabindex="-1"></h2>
   <p class="plek" id="deelplek"></p>
   <div class="bronbeeld" id="bronbeeld"></div>
@@ -49,28 +50,85 @@
  </aside>
  </div>
  <div class="balk" id="balk" hidden>
-  <div class="keuze" role="group" aria-label="Manier van kijken">
-   <button type="button" data-wijze="lopen" aria-pressed="true">Rondlopen</button>
-   <button type="button" data-wijze="foto" aria-pressed="false">Plek van de fotograaf</button>
-   <button type="button" id="muren">Langs de muren</button>
+  <div class="rij groot">
+   <div class="keuze" role="group" aria-label="Manier van kijken">
+    <button type="button" data-wijze="lopen" aria-pressed="true" aria-keyshortcuts="1" title="Rondlopen (toets 1)">Rondlopen<kbd aria-hidden="true">1</kbd></button>
+    <button type="button" data-wijze="foto" aria-pressed="false" aria-keyshortcuts="2" title="Originele foto (toets 2)">Originele foto<kbd aria-hidden="true">2</kbd></button>
+    <button type="button" id="muren" aria-keyshortcuts="3" title="Loop langs alle berichten, advertenties en artikelen aan de muren (toets 3)">Kranten en advertenties<kbd aria-hidden="true">3</kbd></button>
+   </div>
+   <button type="button" id="meerknoppen" class="meerknoppen" aria-expanded="false" aria-controls="lagen">Meer knoppen</button>
+   <div class="keuze" id="stuur" role="group" aria-label="Bewegen">
+    <button type="button" data-houd="rond" data-kant="-1" aria-label="Linksom om de fontein" aria-keyshortcuts="Q" title="Linksom om de fontein (toets Q)">↻<kbd aria-hidden="true">Q</kbd></button><button type="button" data-houd="rond" data-kant="1" aria-label="Rechtsom om de fontein" aria-keyshortcuts="E" title="Rechtsom om de fontein (toets E)">↺<kbd aria-hidden="true">E</kbd></button><button type="button" data-houd="hoogte" data-kant="1" aria-label="Omhoog" aria-keyshortcuts="R" title="Omhoog (toets R)">↑<kbd aria-hidden="true">R</kbd></button><button type="button" data-houd="hoogte" data-kant="-1" aria-label="Omlaag" aria-keyshortcuts="F" title="Omlaag (toets F)">↓<kbd aria-hidden="true">F</kbd></button>
+   </div>
+   <div class="keuze" id="zoom" role="group" aria-label="Zoomen">
+    <button type="button" data-zoom=".82" aria-label="Dichterbij" aria-keyshortcuts="+" title="Dichterbij (toets +)">+<kbd aria-hidden="true">+</kbd></button><button type="button" data-zoom="1.22" aria-label="Verder weg" aria-keyshortcuts="-" title="Verder weg (toets -)">−<kbd aria-hidden="true">-</kbd></button><button type="button" id="begin" aria-keyshortcuts="0" title="Beginstand (toets 0)">Beginstand<kbd aria-hidden="true">0</kbd></button>
+   </div>
+   <button type="button" id="toetsen" class="stilleknop" aria-haspopup="dialog" aria-keyshortcuts="?" title="Alle toetsen op een rij (toets ?)">Toetsen<kbd aria-hidden="true">?</kbd></button>
   </div>
-  <div class="keuze" role="group" aria-label="Weergave">
-   <button type="button" data-stijl="dekkend" aria-pressed="true">Dekkend</button>
-   <button type="button" data-stijl="transparant" aria-pressed="false">Transparant</button>
-   <button type="button" data-stijl="skelet" aria-pressed="false">Skelet</button>
+  <div class="lagen" id="lagen">
+  <div class="rij midden" role="group" aria-labelledby="kop-fontein"><span class="groepnaam" id="kop-fontein">Fontein</span>
+   <div class="keuze" role="group" aria-label="Weergave van de fontein"><button type="button" data-stijl="dekkend" aria-pressed="true" aria-keyshortcuts="4" title="Dekkend (toets 4)">Dekkend<kbd aria-hidden="true">4</kbd></button><button type="button" data-stijl="transparant" aria-pressed="false" aria-keyshortcuts="5" title="Transparant (toets 5)">Transparant<kbd aria-hidden="true">5</kbd></button><button type="button" data-stijl="skelet" aria-pressed="false" aria-keyshortcuts="6" title="Skelet (toets 6)">Skelet<kbd aria-hidden="true">6</kbd></button></div>
+   <div class="keuze" id="kanten" role="group" aria-label="Bekijk de fontein van">
+    <button type="button" data-kantvan="voor" aria-keyshortcuts="K" title="Voor (toets K)">Voor<kbd aria-hidden="true">K</kbd></button><button type="button" data-kantvan="links" aria-keyshortcuts="J" title="Links (toets J)">Links<kbd aria-hidden="true">J</kbd></button><button type="button" data-kantvan="achter" aria-keyshortcuts="I" title="Achter (toets I)">Achter<kbd aria-hidden="true">I</kbd></button><button type="button" data-kantvan="rechts" aria-keyshortcuts="L" title="Rechts (toets L)">Rechts<kbd aria-hidden="true">L</kbd></button><button type="button" data-kantvan="boven" aria-keyshortcuts="B" title="Boven (toets B)">Boven<kbd aria-hidden="true">B</kbd></button>
+   </div>
+   <div class="keuze los" role="group" aria-label="Meer van de fontein"><button type="button" data-reeks="fontein" aria-keyshortcuts="7" title="Loop langs alle onderdelen van de fontein (toets 7)">Onderdelen<kbd aria-hidden="true">7</kbd></button><button type="button" id="uiteen" aria-pressed="false" aria-keyshortcuts="U" title="Haal de fontein uit elkaar (toets U)">Uit elkaar<kbd aria-hidden="true">U</kbd></button><button type="button" id="deuren" aria-pressed="false" aria-keyshortcuts="O" title="Open of sluit de deurtjes in het voetstuk (toets O)">Kastjes open<kbd aria-hidden="true">O</kbd></button><button type="button" id="water" aria-pressed="true" aria-keyshortcuts="P" title="Zet de waterstralen aan of uit (toets P)">Waterstralen<kbd aria-hidden="true">P</kbd></button></div>
   </div>
-  <div class="keuze" id="stuur" role="group" aria-label="Bewegen"><button type="button" data-houd="rond" data-kant="-1" aria-label="Linksom om de fontein" title="Linksom om de fontein (Q)">↻</button><button type="button" data-houd="rond" data-kant="1" aria-label="Rechtsom om de fontein" title="Rechtsom om de fontein (E)">↺</button><button type="button" data-houd="hoogte" data-kant="1" aria-label="Omhoog" title="Omhoog (R)">↑</button><button type="button" data-houd="hoogte" data-kant="-1" aria-label="Omlaag" title="Omlaag (F)">↓</button></div>
-  <div class="keuze" id="kanten" role="group" aria-label="De fontein van een kant bekijken"><button type="button" data-kantvan="voor">Voor</button><button type="button" data-kantvan="links">Links</button><button type="button" data-kantvan="achter">Achter</button><button type="button" data-kantvan="rechts">Rechts</button><button type="button" data-kantvan="boven">Boven</button></div>
-  <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button><button type="button" id="deuren" aria-pressed="false" title="Open of sluit de deurtjes in het voetstuk">Kastjes open</button>
-  <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button><button type="button" id="begin">Beginstand</button></div>
-  <div class="keuze" role="group" aria-label="Leven in de zaal"><button type="button" id="gordijn" aria-pressed="false" title="Schuif het gordijn achter de fontein open of dicht">Gordijn opzij</button><button type="button" id="water" aria-pressed="true" title="Zet de waterstralen aan of uit">Waterstralen</button><button type="button" id="geluid" aria-pressed="false" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen">Geluid</button></div>
+  <div class="rij klein">
+   <div class="keuze" role="group" aria-labelledby="kop-figuren"><span id="kop-figuren">Figuren</span>
+    <button type="button" data-reeks="figuur" aria-keyshortcuts="8" title="Loop langs de figuren in de zaal (toets 8)" aria-label="Een voor een: figuren">Een voor een<kbd aria-hidden="true">8</kbd></button><button type="button" id="geluid" aria-pressed="false" aria-keyshortcuts="M" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen (toets M)"><svg class="icoon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L12.5 19V5L7.6 9.5z"/><path class="golf" d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4M18 6.2a8.2 8.2 0 0 1 0 11.6"/><path class="kruis" d="m16 9.5 5 5m0-5-5 5"/></svg>Geluid<kbd aria-hidden="true">M</kbd></button>
+   </div>
+   <div class="keuze" role="group" aria-labelledby="kop-vlaggen"><span id="kop-vlaggen">Vlaggen</span>
+    <button type="button" data-reeks="vlag" aria-keyshortcuts="V" title="Loop langs de vlaggen (toets V)" aria-label="Een voor een: vlaggen">Een voor een<kbd aria-hidden="true">V</kbd></button>
+   </div>
+   <div class="keuze" role="group" aria-labelledby="kop-gebouw"><span id="kop-gebouw">Gebouw</span>
+    <button type="button" data-reeks="paleis" aria-keyshortcuts="9" title="Loop langs de delen van het gebouw (toets 9)" aria-label="Een voor een: delen van het gebouw">Een voor een<kbd aria-hidden="true">9</kbd></button><button type="button" id="gordijn" aria-pressed="false" aria-keyshortcuts="G" title="Schuif het gordijn achter de fontein open of dicht (toets G)">Gordijn opzij<kbd aria-hidden="true">G</kbd></button>
+   </div>
+  </div>
+  </div>
   <button type="button" id="nuvoor" class="nuvoor" hidden></button>
   <span class="uitleg" id="uitleg" aria-live="polite"></span>
+  <span class="alleen-voor" id="melding" role="status"></span>
  </div>
+ <dialog class="toetsenlijst" id="toetsenlijst" aria-labelledby="toetsentitel">
+  <h2 id="toetsentitel">Het model met het toetsenbord</h2>
+  <p>De toetsen werken als je met Tab naar het 3D-model of een knop eronder bent gegaan, of in het model hebt geklikt.</p>
+  <div class="kolommen">
+  <section><h3>Lopen en kijken</h3><dl>
+   <div><dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>Lopen. Dat kan ook met de pijltjes</dd></div>
+   <div><dt><kbd>Shift</kbd></dt><dd>Sneller lopen</dd></div>
+   <div><dt><kbd>Page Up</kbd> <kbd>Page Down</kbd></dt><dd>Omhoog en omlaag kijken</dd></div>
+   <div><dt><kbd>Q</kbd> <kbd>E</kbd></dt><dd>Om de fontein heen</dd></div>
+   <div><dt><kbd>R</kbd> <kbd>F</kbd></dt><dd>Hoger en lager staan</dd></div>
+   <div><dt><kbd>+</kbd> <kbd>-</kbd></dt><dd>Dichterbij en verder weg</dd></div>
+   <div><dt><kbd>0</kbd></dt><dd>Terug naar het begin</dd></div>
+   <div><dt><kbd>X</kbd></dt><dd>Volledig scherm</dd></div>
+  </dl></section>
+  <section><h3>Uitleg openen</h3><dl>
+   <div><dt><kbd>3</kbd></dt><dd>Kranten en advertenties</dd></div>
+   <div><dt><kbd>7</kbd> of <kbd>Enter</kbd></dt><dd>Onderdelen van de fontein</dd></div>
+   <div><dt><kbd>8</kbd></dt><dd>Figuren in de zaal</dd></div>
+   <div><dt><kbd>9</kbd></dt><dd>Delen van het gebouw</dd></div>
+   <div><dt><kbd>V</kbd></dt><dd>Vlaggen</dd></div>
+   <div><dt><kbd>,</kbd> <kbd>.</kbd></dt><dd>Vorige en volgende</dd></div>
+   <div><dt><kbd>Esc</kbd></dt><dd>Sluiten</dd></div>
+   <div><dt>Pijltjes</dt><dd>Draaien, als er een onderdeel of figuur open is</dd></div>
+  </dl></section>
+  <section><h3>Weergave</h3><dl>
+   <div><dt><kbd>1</kbd> <kbd>2</kbd></dt><dd>Rondlopen, originele foto</dd></div>
+   <div><dt><kbd>4</kbd> <kbd>5</kbd> <kbd>6</kbd></dt><dd>Dekkend, transparant, skelet</dd></div>
+   <div><dt><kbd>I</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd></dt><dd>Achter, links, voor, rechts</dd></div>
+   <div><dt><kbd>B</kbd></dt><dd>Van boven</dd></div>
+   <div><dt><kbd>U</kbd> <kbd>O</kbd></dt><dd>Uit elkaar, kastjes open</dd></div>
+   <div><dt><kbd>G</kbd> <kbd>P</kbd> <kbd>M</kbd></dt><dd>Gordijn, waterstralen, geluid</dd></div>
+  </dl></section>
+  </div>
+  <form method="dialog"><button>Sluiten</button></form>
+  <p><a href="adressen.html">Een stand van het model delen met een link</a></p>
+ </dialog>
 </div>
 </div>
 
-<main id="inhoud">
+<div>
 <section id="verhaal" class="verhaallijn"><div class="maat">
  <div class="inl"><h2>Het verhaal van de fontein</h2><p>Waarom bouwt een kleine fabriek een parfumfontein zo hoog als twee kamers op elkaar? Olaf Janssen zocht het uit in oude kranten. Dit is het verhaal, met de berichten van toen. Klik op een bericht om het te lezen of te laten voorlezen.</p></div>
 
@@ -94,7 +152,7 @@
   <div><h3>Opvallen in Philadelphia</h3>
   <p>In 1876 bestonden de Verenigde Staten honderd jaar. Dat vierden ze met een <a target="_blank" rel="noopener" href="https://nl.wikipedia.org/wiki/Centennial_Exposition" title="Centennial Exposition op Wikipedia">wereldtentoonstelling in Philadelphia</a>. Tussen mei en november kwamen er zo’n tien miljoen bezoekers. Ze zagen er de arm van het <a target="_blank" rel="noopener" href="https://nl.wikipedia.org/wiki/Vrijheidsbeeld_(New_York)" title="Vrijheidsbeeld (New York) op Wikipedia">Vrijheidsbeeld</a>, de telefoon van <a target="_blank" rel="noopener" href="https://nl.wikipedia.org/wiki/Alexander_Graham_Bell" title="Alexander Graham Bell op Wikipedia">Alexander Graham Bell</a> en ketchup van <a target="_blank" rel="noopener" href="https://nl.wikipedia.org/wiki/H.J._Heinz_Company" title="H.J. Heinz Company op Wikipedia">Heinz</a>.</p>
   <p>Voor fabrikanten was het een wedstrijd, met jury’s en medailles. Van den Bergh en Verwaaijen wilden daar winnen van Keulen. Maar hoe laat je tussen duizenden kramen een flesje reukwater opvallen? Niet met een vitrine. Ze hadden iets nodig waar niemand aan voorbij kon lopen.</p></div>
-  <div><figure class="los"><a href="site/beelden/bronnen/philadelphia-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/philadelphia-1876.jpg" width="2000" height="1221" alt="Stereofoto van de Nederlandse afdeling, met linksachter de fontein"><span>Bekijk groot</span></a><figcaption>De Nederlandse afdeling in Philadelphia. Linksachter steekt de fontein overal bovenuit. <cite>Stereofoto, Free Library of Philadelphia</cite></figcaption></figure></div>
+  <div><figure class="los"><a href="site/beelden/bronnen/philadelphia-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/philadelphia-1876.jpg" width="2000" height="1221" alt="Stereofoto van de Nederlandse afdeling, met linksachter de fontein"><span>Bekijk groot</span></a><figcaption>De Nederlandse afdeling in Philadelphia. Linksachter steekt de fontein overal bovenuit. <cite>Stereofoto, <a target="_blank" rel="noopener" href="https://libwww.freelibrary.org/digital/item/c062283">Free Library of Philadelphia</a></cite></figcaption></figure></div>
  </article>
 
  <article class="stuk">
@@ -133,7 +191,7 @@
   <div><h3>Nog één keer in Arnhem</h3>
   <p>In 1879 hield Arnhem zelf een grote nationale tentoonstelling, in en om <a target="_blank" rel="noopener" href="https://nl.wikipedia.org/wiki/Musis_Sacrum" title="Musis Sacrum op Wikipedia">Musis Sacrum</a>. De fontein deed weer mee, met nieuwe wapenschilden: Nederland, Arnhem en Brazilië. Volgens een krant was het <a href="site/beelden/kranten/1879-08-21-soerabaijasch-handelsblad.jpg" data-krant="1879-08-21-soerabaijasch-handelsblad">echt dezelfde fontein</a> als in Philadelphia en Parijs.</p>
   <p>Daarna wordt het stil. Na 1879 komt de fontein niet meer voor in het nieuws. Misschien is hij afgebroken en is het zink omgesmolten, maar dat weten we niet.</p></div>
-  <div><figure class="los"><a href="site/beelden/bronnen/arnhem-1879.jpg"><img loading="lazy" src="site/beelden/bronnen/arnhem-1879.jpg" width="827" height="473" alt="Tentoonstellingszaal met in het midden de bovenkant van de fontein"><span>Bekijk groot</span></a><figcaption>De laatste foto. In het midden zie je de vergulde vrouw, van achteren. <cite>Gelders Archief, 1583-15296</cite></figcaption></figure><figure class="knipsel"><a href="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" data-krant="1879-08-25-rotterdamsch-nieuwsblad"><img loading="lazy" src="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" width="1180" height="1324" alt="Krantenbericht: Rotterdamsch Nieuwsblad, 25 augustus 1879"><span>Lees het hele bericht</span></a><figcaption>Het voetstuk is ‘verbazend plomp’, maar het geheel verrast. <cite>Rotterdamsch Nieuwsblad, 25 augustus 1879</cite></figcaption></figure></div>
+  <div><figure class="los"><a href="site/beelden/bronnen/arnhem-1879.jpg"><img loading="lazy" src="site/beelden/bronnen/arnhem-1879.jpg" width="2000" height="1201" alt="Tentoonstellingszaal met in het midden de bovenkant van de fontein"><span>Bekijk groot</span></a><figcaption>De laatste foto. In het midden zie je de vergulde vrouw, van achteren. <cite><a target="_blank" rel="noopener" href="https://www.geldersarchief.nl/bronnen/archieven?mivast=37&mizig=84&miadt=37&miaet=14&micode=1583&minr=36420825&miview=ldt">Gelders Archief, 1583-15296</a> en <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Arnhemsche_Eau_de_Colognefontein_in_Arnhem_in_1879.jpg">Wikimedia Commons</a></cite></figcaption></figure><figure class="knipsel"><a href="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" data-krant="1879-08-25-rotterdamsch-nieuwsblad"><img loading="lazy" src="site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg" width="1180" height="1324" alt="Krantenbericht: Rotterdamsch Nieuwsblad, 25 augustus 1879"><span>Lees het hele bericht</span></a><figcaption>Het voetstuk is ‘verbazend plomp’, maar het geheel verrast. <cite>Rotterdamsch Nieuwsblad, 25 augustus 1879</cite></figcaption></figure></div>
  </article>
 
  <article class="stuk">
@@ -178,31 +236,31 @@
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/ontwerp-cuypers.jpg"><img loading="lazy" src="site/beelden/bronnen/ontwerp-cuypers.jpg" width="989" height="1500" alt="Gekleurde ontwerptekening van de fontein met drie waterstralen"></a>
-   <div><h3>Presentatietekening van Cuypers</h3><p>Het ontwerp, en de bron voor alle kleuren. De vrouw linksonder geeft de schaal aan. Rechtsonder staat de handtekening van Cuypers.</p><p class="herkomst">P.J.H. Cuypers, inventarisnummer CUBA t103.</p></div>
+   <div><h3>Presentatietekening van Cuypers</h3><p>Het ontwerp, en de bron voor alle kleuren. De vrouw linksonder geeft de schaal aan. Rechtsonder staat de handtekening van Cuypers.</p><p class="herkomst">P.J.H. Cuypers. <a target="_blank" rel="noopener" href="https://zoeken.nieuweinstituut.nl/nl/archieven/file/110379801">Het Nieuwe Instituut, CUBA t103</a>, ook op <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Design_drawing_of_the_Arnhem_perfume_fountain_for_the_Centennial_Exposition_in_1876.jpg">Wikimedia Commons</a>. Publiek domein.</p></div>
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/lijntekening.jpg"><img loading="lazy" src="site/beelden/bronnen/lijntekening.jpg" width="1275" height="1500" alt="Lijntekening van de fontein met waterstralen"></a>
-   <div><h3>Lijntekening</h3><p>Een prent van de fontein met werkende waterstralen. Kleine details zijn door de tekenaar ingevuld, dus bij verschil telt de foto.</p><p class="herkomst">Inventarisnummer CUBA d103. Een ander blad met deze prent noemt drukkerij Gebr. Binger in Amsterdam. De prent stond ook in de Katholieke Illustratie 1875/1876, nr. 41, p. 328.</p></div>
+   <div><h3>Lijntekening</h3><p>Een prent van de fontein met werkende waterstralen. Kleine details zijn door de tekenaar ingevuld, dus bij verschil telt de foto.</p><p class="herkomst"><a target="_blank" rel="noopener" href="https://zoeken.nieuweinstituut.nl/nl/archieven/details/CUBA/path/2.1.4.3">Het Nieuwe Instituut, CUBA d103</a>. Een ander blad met deze prent noemt drukkerij Gebr. Binger in Amsterdam. De prent stond ook in de Katholieke Illustratie 1875/1876, nr. 41, p. 328.</p></div>
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/ontwerp-maagd.jpg"><img loading="lazy" src="site/beelden/bronnen/ontwerp-maagd.jpg" width="844" height="1500" alt="Getekende vergulde vrouw die een spons boven haar hoofd houdt"></a>
-   <div><h3>De maagd op de tekening</h3><p>Bij Cuypers houdt ze de spons in haar rechterhand. Op de foto is het haar linkerhand, en die volgt het model.</p><p class="herkomst">Detail van CUBA t103.</p></div>
+   <div><h3>De maagd op de tekening</h3><p>Bij Cuypers houdt ze de spons in haar rechterhand. Op de foto is het haar linkerhand, en die volgt het model.</p><p class="herkomst">Detail van <a target="_blank" rel="noopener" href="https://zoeken.nieuweinstituut.nl/nl/archieven/file/110379801">CUBA t103, Het Nieuwe Instituut</a>.</p></div>
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/ontwerp-kast.jpg"><img loading="lazy" src="site/beelden/bronnen/ontwerp-kast.jpg" width="2000" height="1125" alt="Detail van de tekening met gekleurde panelen en letters"></a>
-   <div><h3>De kast op de tekening</h3><p>Geel, rood en groen, met de naam van de fabriek langs de bovenrand.</p><p class="herkomst">Detail van CUBA t103.</p></div>
+   <div><h3>De kast op de tekening</h3><p>Geel, rood en groen, met de naam van de fabriek langs de bovenrand.</p><p class="herkomst">Detail van <a target="_blank" rel="noopener" href="https://zoeken.nieuweinstituut.nl/nl/archieven/file/110379801">CUBA t103, Het Nieuwe Instituut</a>.</p></div>
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/philadelphia-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/philadelphia-1876.jpg" width="2000" height="1221" alt="Nederlandse afdeling op de wereldtentoonstelling, met linksachter de fontein"></a>
-   <div><h3>De fontein in Philadelphia, 1876</h3><p>Een stereofoto: twee opnamen van net verschillende plekken. Links steekt de fontein boven de andere inzendingen uit. Langs het middenpad staan vier zuiltjes met leeuwen.</p><p class="herkomst">Centennial Photographic Co., nr. 2283, Netherlands Court, Interior, Main Building. Free Library of Philadelphia. Ook in <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">deel 1 van het artikel</a>, p. 230.</p></div>
+   <div><h3>De fontein in Philadelphia, 1876</h3><p>Een stereofoto: twee opnamen van net verschillende plekken. Links steekt de fontein boven de andere inzendingen uit. Langs het middenpad staan vier zuiltjes met leeuwen.</p><p class="herkomst">Centennial Photographic Co., nr. 2283, Netherlands Court, Interior, Main Building. <a target="_blank" rel="noopener" href="https://libwww.freelibrary.org/digital/item/c062283">Free Library of Philadelphia</a>. Ook in <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">deel 1 van het artikel</a>, p. 230.</p></div>
   </li>
   <li>
    <a class="blad" href="site/beelden/bronnen/plattegrond-1876.jpg"><img loading="lazy" src="site/beelden/bronnen/plattegrond-1876.jpg" width="1512" height="1320" alt="Plattegrond met de fontein als vierkant nummer 120, met drie kleine kringen en één grotere"></a>
    <div><h3>Plattegrond uit 1876</h3><p>Nummer 120 is de fontein. In drie hoeken staat een kom, in de vierde de zuil. Volgens de schaalbalk was het voetstuk ongeveer 3,5 meter breed.</p><p class="herkomst">Verslag aan de minister van Binnenlandse Zaken over de Nederlandse afdeling in Philadelphia, 1876. Scan van Google Books.</p></div>
   </li>
   <li>
-   <a class="blad" href="site/beelden/bronnen/arnhem-1879.jpg"><img loading="lazy" src="site/beelden/bronnen/arnhem-1879.jpg" width="827" height="473" alt="Tentoonstellingszaal met in het midden de bovenkant van de fontein"></a>
-   <div><h3>De fontein in Arnhem, 1879</h3><p>Drie jaar later steekt de bovenkant achter een vitrine uit, van achteren gezien. Zo weten we hoe de rug van de maagd eruitziet.</p><p class="herkomst">Gelders Archief, 1583-15296, overgenomen uit <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">deel 2 van het artikel</a>.</p></div>
+   <a class="blad" href="site/beelden/bronnen/arnhem-1879.jpg"><img loading="lazy" src="site/beelden/bronnen/arnhem-1879.jpg" width="2000" height="1201" alt="Tentoonstellingszaal met in het midden de bovenkant van de fontein"></a>
+   <div><h3>De fontein in Arnhem, 1879</h3><p>Drie jaar later steekt de bovenkant achter een vitrine uit, van achteren gezien. Zo weten we hoe de rug van de maagd eruitziet.</p><p class="herkomst"><a target="_blank" rel="noopener" href="https://www.geldersarchief.nl/bronnen/archieven?mivast=37&mizig=84&miadt=37&miaet=14&micode=1583&minr=36420825&miview=ldt">Gelders Archief, 1583-15296</a>, ook op <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Arnhemsche_Eau_de_Colognefontein_in_Arnhem_in_1879.jpg">Wikimedia Commons</a>. Publiek domein. Ook in <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">deel 2 van het artikel</a>.</p></div>
   </li>
   </ul>
   <ul class="rij" id="krantbladen" tabindex="0" aria-label="Krantenberichten, schuif opzij" hidden>
@@ -273,9 +331,9 @@
 <section id="artikelen"><div class="maat">
  <div class="inl"><h2>De artikelen van Olaf Janssen</h2><p>Olaf Janssen zocht in <a target="_blank" rel="noopener" href="https://nl.wikipedia.org/wiki/Delpher" title="Delpher op Wikipedia">Delpher</a>, de krantenbank van de <a target="_blank" rel="noopener" href="https://nl.wikipedia.org/wiki/Koninklijke_Bibliotheek_(Nederland)" title="Koninklijke Bibliotheek (Nederland) op Wikipedia">Koninklijke Bibliotheek</a>. Zo haalde hij de geschiedenis van de fabriek en de fontein weer boven water. Zijn onderzoek naar de jaren na 1897 loopt nog. Een vervolg op deel 2 is nog niet gepubliceerd.</p></div>
  <ul class="artikelen">
-  <li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf" data-artikel="2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant"><img loading="lazy" src="site/beelden/artikelen/2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant.jpg" alt=""></a><div><h3>Deel 1: 1873 tot 1876</h3><p>De oprichting, het succes in Nederland, de fontein van Cuypers en de reis naar Philadelphia.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant">Lees of beluister</button> <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">Pdf op Wikimedia Commons</a></p><p class="herkomst">Arnhems Historisch Tijdschrift, december 2016</p></div></li>
-  <li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf" data-artikel="2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant"><img loading="lazy" src="site/beelden/artikelen/2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant.jpg" alt=""></a><div><h3>Deel 2: 1877 tot 1897</h3><p>Parijs, Arnhem en Nederlands-Indië, de breuk tussen de eigenaren en de verkoop van de fabriek.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant">Lees of beluister</button> <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">Pdf op Wikimedia Commons</a></p><p class="herkomst">Arnhems Historisch Tijdschrift, december 2017</p></div></li>
-  <li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Artikel_Arnhemsche_Eau_de_Colognefontein_-_Krant_5_jaar_Delpher,_November_2018.jpg" data-artikel="2018-11-krant-5-jaar-delpher"><img loading="lazy" src="site/beelden/artikelen/2018-11-krant-5-jaar-delpher.jpg" alt=""></a><div><h3>Een welriekende fontein uit Arnhem</h3><p>Het hele verhaal in het kort, uit de krant bij vijf jaar Delpher.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2018-11-krant-5-jaar-delpher">Lees of beluister</button> <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Artikel_Arnhemsche_Eau_de_Colognefontein_-_Krant_5_jaar_Delpher,_November_2018.jpg">Wikimedia Commons</a></p><p class="herkomst">Krant 5 jaar Delpher, november 2018</p></div></li>
+  <li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf" data-artikel="2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant" tabindex="-1" aria-hidden="true"><img loading="lazy" src="site/beelden/artikelen/2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant.jpg" alt=""></a><div><h3>Deel 1: 1873 tot 1876</h3><p>De oprichting, het succes in Nederland, de fontein van Cuypers en de reis naar Philadelphia.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2016-12-arnhems-historisch-tijdschrift-deel-1-voorkant">Lees of beluister</button> <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">Pdf op Wikimedia Commons</a></p><p class="herkomst">Arnhems Historisch Tijdschrift, december 2016</p></div></li>
+  <li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf" data-artikel="2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant" tabindex="-1" aria-hidden="true"><img loading="lazy" src="site/beelden/artikelen/2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant.jpg" alt=""></a><div><h3>Deel 2: 1877 tot 1897</h3><p>Parijs, Arnhem en Nederlands-Indië, de breuk tussen de eigenaren en de verkoop van de fabriek.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2017-12-arnhems-historisch-tijdschrift-deel-2-voorkant">Lees of beluister</button> <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">Pdf op Wikimedia Commons</a></p><p class="herkomst">Arnhems Historisch Tijdschrift, december 2017</p></div></li>
+  <li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Artikel_Arnhemsche_Eau_de_Colognefontein_-_Krant_5_jaar_Delpher,_November_2018.jpg" data-artikel="2018-11-krant-5-jaar-delpher" tabindex="-1" aria-hidden="true"><img loading="lazy" src="site/beelden/artikelen/2018-11-krant-5-jaar-delpher.jpg" alt=""></a><div><h3>Een welriekende fontein uit Arnhem</h3><p>Het hele verhaal in het kort, uit de krant bij vijf jaar Delpher.</p><p class="knoppen"><button type="button" class="knop" data-artikel="2018-11-krant-5-jaar-delpher">Lees of beluister</button> <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Artikel_Arnhemsche_Eau_de_Colognefontein_-_Krant_5_jaar_Delpher,_November_2018.jpg">Wikimedia Commons</a></p><p class="herkomst">Krant 5 jaar Delpher, november 2018</p></div></li>
  </ul>
 </div></section>
 
@@ -288,6 +346,7 @@
   <li><a href="maak.html#steentjes"><img loading="lazy" src="site/beelden/steentjes/doos-voor.webp" width="1860" height="2130" alt=""><strong>Van Lego</strong><span>Een ontwerp in 2390 steentjes. De doos bestaat alleen op deze site.</span></a></li>
  </ul>
 </div></section>
+</div>
 </main>
 
 <!-- los van de zaal, zodat lezen en bladeren al werken terwijl de fontein nog laadt -->
@@ -300,10 +359,12 @@ koppel(); uitAdres(); platen('.los a'); carrousel(document.querySelector('.carro
 <script type="module">
 import { start } from './site/zaal.js';
 import { vergroot } from './site/lichtbak.js';
+import { bronregel, bronlinks, plekregel } from './site/herkomst.js';
 import { panelen } from './site/panelen.js';
 import { ZAALUITLEG } from './site/zaaluitleg.js';
 import { BERICHTEN } from './site/berichten.js';
 import { prent } from './site/prent.js';
+import { alstekst } from './site/alstekst.js';
 import { ARTIKELEN } from './site/artikelen.js';
 import { VOORLEZEN } from './site/voorlezen.js';
 import { fotoschuif, MIDDEN } from './site/fotoschuif.js';
@@ -314,7 +375,7 @@ const WAND = [...BERICHTEN, ...[['ontwerp-cuypers', 'Ontwerp van P.J.H. Cuypers'
 document.querySelectorAll('#bladen a.blad').forEach((a, n) => a.onclick = e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(bladen, n) });
 const $ = i => document.getElementById(i), toneel = $('toneel');
 const vinger = matchMedia('(pointer:coarse)').matches, TEKST = {
-  lopen: vinger ? 'Loop met de knop rechts en sleep om rond te kijken. Tik op de vloer om erheen te lopen, of op een onderdeel of bericht voor uitleg.' : 'Klik eerst in de zaal. Loop met W A S D of de pijltjes, sleep om rond te kijken en scrol om vooruit te gaan. Met Q en E, of slepen met rechts, loop je om de fontein. Klik op een onderdeel of een bericht voor uitleg.',
+  lopen: vinger ? 'Loop met de knop rechts en sleep om rond te kijken. Tik op de vloer om erheen te lopen, of op een onderdeel of bericht voor uitleg.' : 'Klik in de zaal en loop met W A S D of de pijltjes. Sleep om rond te kijken. Klik op een figuur, een bericht of een onderdeel voor uitleg. Druk op ? voor alle toetsen.',
   draaien: 'Sleep om te draaien. Tik op een onderdeel voor uitleg.', foto: 'Links de oude foto, rechts het model. Schuif helemaal naar links en je kunt het 3D-model draaien.', rond: 'Sleep om de fontein te draaien. Schuif de knop naar rechts voor de oude foto.' };
 let wijze = 'lopen', meld = () => { };
 const druk = (k, a) => k.setAttribute('aria-pressed', a);
@@ -340,15 +401,15 @@ const gekozen = d => {
   document.title = d ? `${d.titel}. ${NAAM}` : NAAM; meld();
   if (!d) { if (was) $('zaal').focus({ preventScroll: true }); return }
   $('deeltitel').textContent = d.titel; $('deelplek').textContent = d.plek; $('deelplek').hidden = !d.plek; $('deeltekst').innerHTML = w ? `${w.knop ? `<p><a class="pdfknop" href="${w.url}" target="_blank" rel="noopener">${w.knop}</a></p>` : ''}<p>${d.tekst}</p>` : d.tekst; $('deelbron').textContent = d.bron;
-  if (w) { const a = document.createElement('a'); a.href = w.url || 'bronnen.html'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = w.knop || (w.url ? `Bekijk de bron: ${w.bij}` : 'Naar de bronnen'); $('deelbron').append(a, document.createElement('br'), w.plek ? `Kijk op die pagina ${w.plek}.` : w.herkomst || '') }
+  if (w) { $('deeltekst').append(alstekst(naam(w))); let a = bronregel(w); if (w.knop || !a.childNodes.length) { a = document.createElement('a'); a.href = w.url || 'bronnen.html'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = w.knop || 'Naar de bronnen' } $('deelbron').append(a, document.createElement('br'), plekregel(w)) }
   const lijst = d.beelden.map(b => ({ src: b.groot, scherp: b.scherp, vak: b.vak, titel: `${d.titel}. ${b.bij}`, tekst: b.herkomst }));
   $('bronbeeld').replaceChildren(...d.beelden.map((b, n) => { const f = document.createElement('figure'), k = document.createElement('button'), i = new Image(), c = document.createElement('figcaption'); i.src = b.src; i.alt = `${d.titel}. ${b.bij}`; k.type = 'button'; k.title = 'Vergroot de bron'; k.append(i); k.onclick = () => vergroot(lijst, n); c.textContent = b.bij; f.append(k, c); return f }));
   if (g) { // de bronnen: links, en de beelden om groot te bekijken
     const link = (n, u) => { const p = document.createElement('p'), a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.textContent = n; p.append(a); return p };
-    $('deelbron').append(...g.links.flatMap(l => [link(l.naam, l.url).firstChild, document.createElement('br')]));
-    $('bronbeeld').replaceChildren(...g.beelden.map(b => { const f = document.createElement('figure'), k = document.createElement('button'), i = new Image(), c = document.createElement('figcaption'); i.src = b.src; i.alt = b.bij; k.type = 'button'; k.title = 'Toon dit beeld groot'; const nr = g.beelden.indexOf(b); k.append(i); k.onclick = () => g.soort === 'figuur' ? vergroot(vergrootbaar, nr) : groot(b); c.textContent = b.bij + (b.url ? '. ' : ''); if (b.url) c.append(link(b.link || 'Origineel op Wikimedia Commons', b.url).firstChild); f.append(k, c); return f }));
+    $('deelbron').append(...g.links.flatMap(l => { const i = bronlinks({ url: l.url }), a = link(l.naam, l.url).firstChild; return i.length > 1 ? [`${l.naam}: `, bronregel({ url: l.url }, ''), document.createElement('br')] : [a, document.createElement('br')] }));
+    $('bronbeeld').replaceChildren(...g.beelden.map(b => { const f = document.createElement('figure'), k = document.createElement('button'), i = new Image(), c = document.createElement('figcaption'); i.src = b.src; i.alt = b.bij; k.type = 'button'; k.title = 'Toon dit beeld groot'; const nr = g.beelden.indexOf(b); k.append(i); k.onclick = () => g.soort === 'figuur' ? vergroot(vergrootbaar, nr) : groot(b); c.textContent = b.bij + (b.url ? '. ' : ''); if (b.url) c.append(bronlinks(b).length > 1 ? bronregel(b, 'Bekijk het origineel: ') : link(b.link || 'Origineel op Wikimedia Commons', b.url).firstChild); f.append(k, c); return f }));
   }
-  $('deel').scrollTop = 0;
+  $('deel').scrollTop = 0; if (was) $('melding').textContent = d.titel; // schermlezers horen zo waar je bent bij het bladeren
   // aan het begin en het eind valt een knop weg, maar de andere blijven op hun plek
   document.querySelectorAll('[data-deel]').forEach(k => { const uit = !(k.dataset.deel < 0 ? d.vorige : d.volgende); if (uit && document.activeElement === k) $('deeltitel').focus({ preventScroll: true }); k.style.visibility = uit ? 'hidden' : '' });
   if (!was) requestAnimationFrame(() => { const k = document.querySelector('.metstem:not([hidden]) .lees'); (k?.offsetParent ? k : $('deeltitel')).focus({ preventScroll: true }) }); // bij een artikel meteen op de voorleesknop, voor wie met het toetsenbord of een schermlezer werkt
@@ -368,11 +429,11 @@ try {
     const t = $('tip'), zij = n === 'dame', g = ZAALUITLEG[n]; t.hidden = !(zij || g || n >= 0); if (t.hidden) return; t.firstElementChild.textContent = zij ? 'De vrouw van Cuypers’ tekening' : (g || WAND[n]).titel; t.lastElementChild.textContent = zij ? 'Klik op haar voor uitleg.' : g ? g.kort : WAND[n].tekst; const z = $('zaal'), b = t.offsetWidth, h = t.offsetHeight;
     t.style.left = `${Math.max(8, Math.min(x + 18, z.clientWidth - b - 8))}px`; t.style.top = `${y + 22 + h > z.clientHeight - 8 ? Math.max(8, y - h - 14) : y + 22}px`;
   } });
-  const START = { ...F.staat }, EIGEN = ['bericht', 'onderdeel', 'uitleg', 'beeld', 'uiteen', 'kastjes', 'gordijn', 'plek'], graad = v => Math.round(v * 180 / Math.PI);
+  const START = { ...F.staat }, EIGEN = ['bericht', 'onderdeel', 'uitleg', 'beeld', 'uiteen', 'kastjes', 'gordijn', 'water', 'plek'], graad = v => Math.round(v * 180 / Math.PI);
   const plekNu = () => { const s = F.sta, p = [s.x.toFixed(1), s.z.toFixed(1), (graad(s.kijk) % 360 + 360) % 360, graad(s.op)].map(Number).join(','); return p === [START.x.toFixed(1), START.z.toFixed(1), (graad(START.kijk) % 360 + 360) % 360, graad(START.op)].map(Number).join(',') ? '' : p };
   const stand = () => { // de stand van nu, als parameters
     const o = {}, s = F.staat, los = F.los; if (s.alleen) return null; if (F.blad >= 0) o.bericht = naam(WAND[F.blad]); else if (F.ding) o.uitleg = F.ding; else if (los) o.onderdeel = los;
-    if (wijze === 'foto') o.beeld = 'foto'; else if (F.zicht.stijl !== 'dekkend') o.beeld = F.zicht.stijl; else if (wijze === 'draaien') o.beeld = 'fontein'; if (F.zicht.doel) o.uiteen = 1; if (F.zicht.deuren) o.kastjes = 'open'; if (F.gordijnOpen) o.gordijn = 'open'; if (F.sta.wijze === 'lopen') { const p = plekNu(); if (p) o.plek = p } return o;
+    if (wijze === 'foto') o.beeld = 'foto'; else if (F.zicht.stijl !== 'dekkend') o.beeld = F.zicht.stijl; else if (wijze === 'draaien') o.beeld = 'fontein'; if (F.zicht.doel) o.uiteen = 1; if (F.zicht.deuren) o.kastjes = 'open'; if (F.gordijnOpen) o.gordijn = 'open'; if (!F.spuit) o.water = 'uit'; if (F.sta.wijze === 'lopen') { const p = plekNu(); if (p) o.plek = p } return o;
   };
   let gemeld = null, wacht = 0, toepas = false; const soort = o => ['bericht', 'uitleg', 'onderdeel'].filter(k => o[k]).join() + (o.beeld || '') + (o.uiteen || ''), lijn = o => EIGEN.filter(k => o[k]).map(k => `${k}=${encodeURIComponent(o[k]).replace(/%2C/g, ',')}`).join('&');
   const schrijf = () => { // een nieuw soort beeld wordt een stap terug in de geschiedenis; bladeren en lopen niet
@@ -383,7 +444,7 @@ try {
     const p = new URLSearchParams(location.search), o = Object.fromEntries(EIGEN.filter(k => p.get(k)).map(k => [k, p.get(k)])); if (gemeld && lijn(o) === lijn(gemeld)) return; toepas = true;
     try {
       if (F.los) F.kies(null); const kaal = ['transparant', 'skelet', 'fontein'].includes(o.beeld) || o.uiteen, w = kaal ? 'draaien' : o.beeld === 'foto' ? 'foto' : 'lopen'; if (w !== wijze || w !== 'lopen') kies(w);
-      if (kaal) { F.stijl(['transparant', 'skelet'].includes(o.beeld) ? o.beeld : 'dekkend'); F.uiteen(!!o.uiteen) } if (w !== 'foto' && !!F.zicht.deuren !== (o.kastjes === 'open')) F.deuren(o.kastjes === 'open'); if (F.gordijnOpen !== (o.gordijn === 'open')) F.gordijn(o.gordijn === 'open');
+      if (kaal) { F.stijl(['transparant', 'skelet'].includes(o.beeld) ? o.beeld : 'dekkend'); F.uiteen(!!o.uiteen) } if (w !== 'foto' && !!F.zicht.deuren !== (o.kastjes === 'open')) F.deuren(o.kastjes === 'open'); if (F.gordijnOpen !== (o.gordijn === 'open')) F.gordijn(o.gordijn === 'open'); if (F.spuit !== (o.water !== 'uit')) { F.water(o.water !== 'uit'); druk($('water'), F.spuit) }
       const l = (o.plek || '').split(',').map(Number); if (w === 'lopen') { if (l.length === 4 && l.every(Number.isFinite) && F.vrij(l[0], l[1])) F.stand({ x: l[0], z: l[1], kijk: l[2] * Math.PI / 180, op: Math.max(-.9, Math.min(1.1, l[3] * Math.PI / 180)) }); else if (gemeld) F.stand({ x: START.x, z: START.z, kijk: START.kijk, op: START.op }) }
       const n = o.bericht ? WAND.findIndex(b => naam(b) === o.bericht) : -1; if (n >= 0) F.kies('blad_' + n); else if (ZAALUITLEG[o.uitleg] && w === 'lopen') { for (let i = 0; i < 120 && ZAALUITLEG[o.uitleg].soort === 'figuur' && !F.bezoekers.some(b => b.figuren.some(f => f.wie === o.uitleg)); i++) await new Promise(r => setTimeout(r, 100)); F.toonDing(o.uitleg, o.plek ? [] : null) } else if (o.onderdeel && F.groepen.includes(o.onderdeel)) F.kies(o.onderdeel);
       zicht();
@@ -405,16 +466,30 @@ try {
   document.querySelectorAll('[data-kantvan]').forEach(k => k.onclick = () => { if (k.dataset.kantvan === 'boven') { if (wijze !== 'draaien') kies('draaien'); F.boven(); $('zaal').focus({ preventScroll: true }); return } if (wijze !== 'lopen') kies('lopen'); F.kant(k.dataset.kantvan); $('zaal').focus({ preventScroll: true }) });
   $('muren').onclick = () => { if (wijze === 'foto') kies('lopen'); F.kies('blad_0') };
   document.querySelectorAll('[data-houd]').forEach(k => { const uit = () => F.houd(k.dataset.houd, 0), aan = () => F.houd(k.dataset.houd, +k.dataset.kant); k.onpointerdown = e => { if (e.button) return; k.setPointerCapture(e.pointerId); aan() }; k.onpointerup = k.onpointercancel = k.onlostpointercapture = uit; k.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); aan() } }; k.onkeyup = k.onblur = uit; k.oncontextmenu = e => e.preventDefault() });
-  $('gordijn').onclick = () => { const open = !F.gordijnOpen; if (wijze !== 'lopen') kies('lopen'); F.gordijn(open) };
-  $('deuren').onclick = () => { if (wijze === 'foto') kies('lopen'); F.deuren(!F.zicht.deuren); zicht() };
+  // Gordijn, kastjes en water: eerst ernaartoe als je het niet in beeld hebt, dan pas bewegen. Zo zie je altijd dat er iets gebeurt.
+  const straks = {}, schakel = async (wat, knop, nu, doe) => { const v = !(wat in straks ? straks[wat] : nu); straks[wat] = v; if (wijze !== 'lopen' && !(wat === 'kastjes' && wijze === 'draaien')) kies('lopen'); const er = F.naarWat(wat); druk(knop, v); await er; if (straks[wat] !== v) return; delete straks[wat]; doe(v) };
+  $('gordijn').onclick = () => schakel('gordijn', $('gordijn'), F.gordijnOpen, v => F.gordijn(v));
+  $('deuren').onclick = () => { if (F.los && wijze === 'draaien') F.kies(null); schakel('kastjes', $('deuren'), F.zicht.deuren, v => { F.deuren(v); zicht() }) };
   $('uiteen').onclick = () => { const a = !F.zicht.doel; if (a) los(); F.uiteen(a); zicht() };
   document.querySelectorAll('[data-zoom]').forEach(k => k.onclick = () => F.zoom(+k.dataset.zoom));
-  $('deeldicht').onclick = () => F.kies(null); $('deel').onkeydown = e => { if (e.key === 'Escape') F.kies(null) };
+  $('deeldicht').onclick = () => F.kies(null); toneel.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && !$('deel').hidden && !e.target.closest('dialog') && e.target !== $('zaal')) { e.preventDefault(); F.kies(null) } });
   document.querySelectorAll('[data-deel]').forEach(k => k.onclick = () => F.stap(+k.dataset.deel));
   const st = $('stok'), kn = st.firstElementChild, zet = (x, y) => { const l = Math.max(1, Math.hypot(x, y)); x /= l; y /= l; kn.style.transform = `translate(${x * 34}px,${y * 34}px)`; F.stok(x, y) };
   const lees = e => { const r = st.getBoundingClientRect(); zet((e.clientX - r.left - r.width / 2) / 45, (e.clientY - r.top - r.height / 2) / 45) };
   st.onpointerdown = e => { st.setPointerCapture(e.pointerId); lees(e) }; st.onpointermove = e => { if (st.hasPointerCapture(e.pointerId)) lees(e) }; st.onpointerup = st.onpointercancel = () => zet(0, 0);
   $('begin').onclick = () => wijze === 'foto' ? F.wijze('rond') : F.begin();
+  // Een reeks een voor een langs: de onderdelen van de fontein, de figuren, de vlaggen of het gebouw. Zo kom je er ook zonder muis.
+  document.querySelectorAll('[data-reeks]').forEach(k => k.onclick = () => { const r = k.dataset.reeks; if (wijze === 'foto' || (r !== 'fontein' && wijze !== 'lopen')) kies('lopen'); if (r === 'fontein') { if (F.los) F.kies(null); F.stap(1) } else F.toonDing(Object.keys(ZAALUITLEG).find(i => ZAALUITLEG[i].soort === r)) });
+  $('meerknoppen').onclick = () => { const o = $('balk').classList.toggle('meer'); $('meerknoppen').setAttribute('aria-expanded', o); $('meerknoppen').textContent = o ? 'Minder knoppen' : 'Meer knoppen' };
+  $('toetsen').onclick = () => $('toetsenlijst').showModal();
+  // Elke knop heeft een toets (aria-keyshortcuts). Ze werken alleen als je in het model of bij de knoppen bent, zodat ze een schermlezer of spraakbesturing op de rest van de pagina niet storen.
+  const TOETS = new Map([...toneel.querySelectorAll('[aria-keyshortcuts]')].filter(k => !k.dataset.houd && !k.dataset.zoom).map(k => [k.getAttribute('aria-keyshortcuts').toLowerCase(), k])), LOOPT = ['w', 'a', 's', 'd', 'q', 'e', 'r', 'f', '+', '=', '-'];
+  toneel.addEventListener('keydown', e => {
+    if (e.key === 'Tab') toneel.classList.add('toetsenbord'); if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.repeat || e.key === 'Escape' || e.target.closest('dialog,input,select,textarea')) return; const t = e.key.toLowerCase(), k = TOETS.get(t);
+    if (!k) { if (LOOPT.includes(t) && e.target !== $('zaal') && $('deel').hidden) { $('zaal').focus({ preventScroll: true }); $('zaal').dispatchEvent(new KeyboardEvent('keydown', { key: e.key })); e.preventDefault() } return }
+    e.preventDefault(); toneel.classList.add('toetsenbord'); if (k.closest('[hidden]') || k.style.visibility === 'hidden') { $('melding').textContent = 'Dat kan in dit beeld niet.'; return } k.click(); const a = k.getAttribute('aria-pressed'), n = k.getAttribute('aria-label') || [...k.childNodes].find(n => n.nodeType === 3).textContent; if (!k.dataset.deel && !k.dataset.reeks) $('melding').textContent = a ? `${n}: ${a === 'true' ? 'aan' : 'uit'}` : n;
+  });
+  toneel.addEventListener('pointerdown', () => toneel.classList.remove('toetsenbord'), true); toneel.addEventListener('keyup', e => { if (e.key === 'Tab') toneel.classList.add('toetsenbord') });
   // Volledig scherm: de hele pagina gaat erin en alleen het toneel blijft over. Zo blijven de vergroting en de lezer werken. Waar de browser het niet kan (iPhone) vult het toneel het venster.
   const heel = document.documentElement, vol = v => { heel.classList.toggle('vol', v); const n = v ? 'Volledig scherm sluiten' : 'Volledig scherm'; $('vol').title = n; $('vol').setAttribute('aria-label', n); if (!v) window.scrollTo(0, 0) };
   $('vol').onclick = async () => { if (heel.classList.contains('vol')) { if (document.fullscreenElement) await document.exitFullscreen(); vol(false) } else { vol(true); try { await heel.requestFullscreen({ navigationUI: 'hide' }) } catch { } } $('zaal').focus({ preventScroll: true }) };
@@ -422,22 +497,24 @@ try {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.defaultPrevented && heel.classList.contains('vol') && !document.fullscreenElement && !document.querySelector('dialog[open]') && $('deel').hidden) vol(false) });
   // waterstralen en geluid; het geluid begint pas na een klik, want browsers en bezoekers willen geen geluid uit zichzelf
   let hoorbaar = false, klank = null; const klink = () => klank?.geluid(hoorbaar && F.inZicht() && !document.hidden, F.spuit, F.oor(), F.bezoekers);
-  $('water').onclick = () => { F.water(!F.spuit); druk($('water'), F.spuit); klink() };
+  $('water').onclick = () => schakel('water', $('water'), F.spuit, v => { F.water(v); druk($('water'), v); klink(); meld() });
   // Een bezoeker leest zacht een willekeurig artikel voor: bij elk bezoek een ander. De twee lange artikelen (een half uur) doen niet mee.
   const VOOR = WAND.map((w, i) => ({ ...w, i })).filter(w => w.stem && w.duur < 600); let vorig = null; try { vorig = localStorage.getItem('voorgelezen') } catch { }
   const stil = () => { klank?.zwijg(); $('nuvoor').hidden = true }, leesZaal = () => {
     if (F.blad >= 0) return; const l = VOOR.filter(w => w.stem !== vorig), w = l[Math.random() * l.length | 0]; vorig = w.stem; try { localStorage.setItem('voorgelezen', vorig) } catch { }
-    klank.leesInZaal(`site/geluid/lees-${w.stem}.mp3`, stil); $('nuvoor').textContent = `Je hoort: ${w.titel.replace('Artikel (pdf): ', '')}`; $('nuvoor').title = 'Bekijk dit artikel'; $('nuvoor').hidden = false; $('nuvoor').onclick = () => { stil(); F.kies('blad_' + w.i) };
+    const wat = w.titel.replace('Artikel (pdf): ', ''); $('nuvoor').textContent = `Wordt geladen: ${wat}`; $('nuvoor').setAttribute('aria-busy', true); klank.leesInZaal(`site/geluid/lees-${w.stem}.mp3`, stil).then(ja => { if (ja) { $('nuvoor').textContent = `Je hoort: ${wat}`; $('nuvoor').setAttribute('aria-busy', false) } }); $('nuvoor').title = 'Bekijk dit artikel'; $('nuvoor').hidden = false; $('nuvoor').onclick = () => { stil(); F.kies('blad_' + w.i) };
   };
   leeshulp = ja => { if (ja) stil(); klank?.dempen(ja) };
-  $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); klank ||= await import('./site/geluid.js'); klink(); if (hoorbaar) setTimeout(() => { if (hoorbaar && klank.geluidskaart()) leesZaal() }, 2500); else stil() };
+  // een draaiend wieltje op de knop tot de eerste stem er is
+  const geluidLaadt = ja => { $('geluid').setAttribute('aria-busy', ja) }, opGeluid = async () => { for (let i = 0; i < 100 && hoorbaar && !klank?.geluidskaart()?.stemmen.length; i++) await new Promise(r => setTimeout(r, 150)); geluidLaadt(false) };
+  $('geluid').onclick = async () => { hoorbaar = !hoorbaar; druk($('geluid'), hoorbaar); if (hoorbaar && !klank?.geluidskaart()?.stemmen.length) { geluidLaadt(true); await new Promise(r => setTimeout(r, 60)) } else geluidLaadt(false); try { klank ||= await import('./site/geluid.js') } catch { hoorbaar = false; druk($('geluid'), false); geluidLaadt(false); $('melding').textContent = 'Het geluid kon niet worden geladen.'; return } klink(); opGeluid(); if (hoorbaar) setTimeout(() => { if (hoorbaar && klank.geluidskaart()) leesZaal() }, 2500); else stil() };
   setInterval(() => { if (klank) klink() }, 200); document.addEventListener('visibilitychange', klink);
 } catch (e) { console.error(e); $('laad').innerHTML = '<p>Het 3D-model kan hier niet worden getoond. Lees hieronder het verhaal van de fontein.</p>' }
 </script>
 <footer class="sitevoet"><div class="maat">
  <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
  <div><h2>De fontein</h2><ul><li><a href="#verhaal">Verhaal</a></li><li><a href="#zaal3d">3D-model</a></li><li><a href="kranten.html">Kranten</a></li><li><a href="details.html">Details</a></li><li><a href="maak.html">Zelf maken</a></li></ul></div>
- <div><h2>Over de reconstructie</h2><ul><li><a href="bouwverhaal.html">Bouwverhaal</a></li><li><a href="bevindingen.html">Bevindingen</a></li><li><a href="bronnen.html">Bronnen en keuzes</a></li><li><a href="gesprek.html">Het gesprek</a></li></ul></div>
+ <div><h2>Over de reconstructie</h2><ul><li><a href="bouwverhaal.html">Bouwverhaal</a></li><li><a href="bevindingen.html">Bevindingen</a></li><li><a href="bronnen.html">Bronnen en keuzes</a></li><li><a href="gesprek.html">Het gesprek</a></li><li><a href="toegankelijk.html">Toegankelijkheid</a></li><li><a href="adressen.html">Webadressen van het 3D-model</a></li></ul></div>
  <div><h2>Zelf verder zoeken</h2><ul><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_1,_de_beginjaren_1873-1876_-_Arnhems_Historisch_Tijdschrift_Dec_2016_-_O.Janssen.pdf">Artikel van <span class="naam">Olaf Janssen</span>, deel 1</a></li><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._Deel_2,_de_periode_1877-1897_-_Arnhems_Historisch_Tijdschrift_Dec_2017_-_O.Janssen.pdf">Artikel van <span class="naam">Olaf Janssen</span>, deel 2</a></li><li><a target="_blank" rel="noopener" href="https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein/blob/main/BRONNEN-UITZOEKEN.md">Bronnen die we nog zoeken</a></li><li><a target="_blank" rel="noopener" href="https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein">Alle bestanden op GitHub</a></li></ul></div>
  <div class="slot"><p>Het onderzoek naar de fontein is van <span class="naam">Olaf Janssen</span>. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
  <p><strong>Rechten.</strong> Niet alles op deze site is vrij te gebruiken. Een deel is publiek domein en de artikelen van <span class="naam">Olaf Janssen</span> hebben de licentie CC BY-SA. Van enkele beelden zoeken we de rechten nog uit. <a href="bronnen.html#rechten">Bekijk eerst wat er per bron geldt</a></p>

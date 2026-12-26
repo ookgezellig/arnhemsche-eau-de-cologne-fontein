@@ -177,7 +177,7 @@ export const ZAALUITLEG = {
   "titel": "Een lichtblauw jurkje uit La Mode Illustrée",
   "kort": "Klik en bekijk het historische voorbeeld.",
   "tekst": "Een lichtblauw jurkje met een strik achterop, een licht hoedje en laarsjes, van een plaat met alleen kinderkleding.",
-  "vul": "De precieze snit is vereenvoudigd en het gezicht en de houding zijn bedacht.",
+  "vul": "De precieze snit is vereenvoudigd en het gezicht en de houding zijn bedacht. Op de trap loopt nog een meisje in hetzelfde jurkje naar beneden. Ook dat is bedacht.",
   "beelden": [
    {
     "src": "site/beelden/mode/mode-meisje-blauw.jpg",
@@ -845,8 +845,8 @@ export const ZAALUITLEG = {
   "soort": "paleis",
   "titel": "De muur zonder galerij",
   "kort": "Een gladde muur die naar binnen buigt, naar de foto van de fontein. Klik voor de bron.",
-  "tekst": "Op de foto van de fontein is rechts een muur zonder galerij te zien. Bovenaan loopt een band met vakken en een lijst. Daarboven buigt de gladde muur naar binnen, tot onder een kroonlijst. Naast het gordijn loopt een lichte rib met de bocht mee.",
-  "vul": "Op de foto begint de kroonlijst eerder. Hier is de bocht hoger gemaakt, zodat hij aansluit op de bovenste verdieping van de grote zaal. De kroonlijst is ook veel slanker dan op de foto. Van de ribben is er op de foto één te zien. De andere zijn herhaald. Kies je Plek van de fotograaf, dan zie je eerst de lijst zoals op de foto.",
+  "tekst": "Op de foto van de fontein is rechts een muur zonder galerij te zien. Bovenaan loopt een band met vakken en een lijst. Daarboven buigt de gladde muur naar binnen, tot onder een sierlijst. Die heeft dunne richels, een fijn getand randje, een dikke rand van bladeren, gladde lijsten en nog een smal bladrandje. Naast het gordijn loopt een lichte rib met de bocht mee.",
+  "vul": "Op de foto begint de kroonlijst eerder. Hier is de bocht hoger gemaakt, zodat hij aansluit op de bovenste verdieping van de grote zaal. De sierlijst volgt de foto van onder naar boven, maar is kleiner. De vorm van de bladeren is vereenvoudigd, want op de foto zijn ze niet scherp. Boven de lijst zie je op de foto nog een plafond met vakken. Dat staat hier niet, want daar begint de bovenste verdieping. Van de ribben is er op de foto één te zien. De andere zijn herhaald. Kies je Originele foto, dan zie je eerst de lijst zoals op de foto.",
   "beelden": [
    {
     "src": "site/beelden/paleis/muurlijst-foto.jpg",

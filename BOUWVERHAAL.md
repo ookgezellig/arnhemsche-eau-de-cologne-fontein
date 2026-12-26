@@ -191,6 +191,15 @@ Onderaan elke pagina kun je overstappen op Atkinson Hyperlegible Next, een lette
 ### Een adres voor alles
 
 Elk onderdeel, elk bericht en elke figuur heeft nu een eigen webadres. Zo kun je iemand precies laten zien wat jij ziet, en werkt de knop Terug van je browser zoals je verwacht.
+Alle adressen staan bij elkaar op de pagina [Webadressen](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/adressen.html).
+
+### Zien wat er gebeurt
+
+Olaf klikte op Kastjes open en zag niets, want hij stond met zijn rug naar de kastjes. Nu rekent de zaal eerst uit of het deel in beeld is. Zo niet, dan loop je ernaartoe en gaan daarna pas de deurtjes open. Dat geldt ook voor het water en het gordijn.
+
+### Voor iedereen te gebruiken
+
+Elke knop onder het 3D-model heeft een toets, en alles is met het toetsenbord te bereiken. De pagina's zijn met een automatische controle nagekeken. Wat dat wel en niet zegt, staat op de pagina [Toegankelijkheid](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/toegankelijk.html).
 
 ### Zoeken
 

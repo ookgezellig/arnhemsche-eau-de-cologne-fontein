@@ -51,10 +51,7 @@ if __name__ == '__main__':
     bewaar(lees(M / 'CUBAt103 Presentatietekening/20180223_120254.jpg'), 'bronnen/ontwerp-kast.jpg')
     bewaar(lees(M / 'StereofotoPhiladelphia1876/stereofoto-netherlands-court-2283-hoge-resolutie.jpg'), 'bronnen/philadelphia-1876.jpg')
     bewaar(lees(M.parent / 'aangeleverd/advertentie-het-nieuws-van-den-dag-1876-01-05.webp'), 'bronnen/advertentie-1876.jpg')
-    # Deze foto staat als negatief in de pdf van het tweede artikel.
-    pdf = fitz.open(next((W / 'bronnen').glob('AHT 37-4*.pdf')))
-    r = pdf.extract_image(pdf[3].get_images()[0][0])
-    bewaar(ImageOps.invert(Image.open(io.BytesIO(r['image'])).convert('L')), 'bronnen/arnhem-1879.jpg')
+    bewaar(Image.open(M / 'Arnhem1879/gelders-archief-1583-15296.jpg').convert('L'), 'bronnen/arnhem-1879.jpg')
     # Plattegrond: het stuk met de fontein (120), het middenpad en het bureau.
     blad = fitz.open(M / 'PlattegrondPhiladelphia1876/Plattegrond-NLAfdeling.pdf')[0]
     r = blad.get_pixmap(matrix=fitz.Matrix(3, 3), clip=fitz.Rect(105, 1390, 609, 1870 - 40))

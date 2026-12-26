@@ -42,7 +42,7 @@ export function geluid(aan, water, oor, mensen) {
 export async function leesInZaal(url, gereed) {
   zwijg(); const deze = lezer = {}; try {
     const r = await fetch(url), b = await ctx.decodeAudioData(await r.arrayBuffer()); if (lezer !== deze) return;
-    const s = deze.s = ctx.createBufferSource(); s.buffer = b; s.connect(voorin); s.onended = () => { if (lezer === deze) { lezer = null; gereed?.() } }; s.start(ctx.currentTime + .1);
+    const s = deze.s = ctx.createBufferSource(); s.buffer = b; s.connect(voorin); s.onended = () => { if (lezer === deze) { lezer = null; gereed?.() } }; s.start(ctx.currentTime + .1); return true;
   } catch (e) { if (lezer === deze) { lezer = null; gereed?.() } console.warn('voorlezen', e.message) }
 }
 export function zwijg() { const l = lezer; lezer = null; try { l?.s?.stop() } catch { } }

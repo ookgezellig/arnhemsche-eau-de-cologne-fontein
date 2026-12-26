@@ -1,0 +1,13 @@
+// De hele tekst van een bericht of artikel, uitklapbaar onder de scan. Voor schermlezers, en voor wie de oude letter niet kan lezen.
+let index;
+const haal = () => index ||= fetch(new URL('zoekindex.json', import.meta.url)).then(r => { if (!r.ok) throw r.status; return r.json() }).catch(e => { index = null; throw e });
+export function alstekst(naam) {
+  const deel = naam.match(/deel-([12])/)?.[1]; if (!deel && !/^1[89]\d\d-/.test(naam)) return ''; // alleen de oude berichten en de twee tijdschriftartikelen zijn uitgeschreven
+  const d = document.createElement('details'), s = document.createElement('summary'), t = document.createElement('div'); d.className = 'alstekst'; s.textContent = 'Lees de hele tekst'; t.setAttribute('aria-live', 'polite'); d.append(s, t);
+  const p = (x, k) => { const e = document.createElement('p'); e.textContent = x; if (k) e.className = k; return e };
+  d.addEventListener('toggle', async () => {
+    if (!d.open || t.childElementCount) return; t.textContent = 'De tekst wordt geladen.';
+    try { const l = (await haal()).filter(q => q.g === 'bron' && (deel ? q.n?.startsWith(`artikel-${deel}-`) : q.n === naam)); t.replaceChildren(...l.flatMap(q => q.x.split(/\n+/).map(x => p(x))), p('Uitgeschreven om voor te lezen: in de spelling van nu, met getallen als woorden.', 'plek')) }
+    catch { t.replaceChildren(p('De tekst kon niet worden geladen. Klap dit blok dicht en weer open om het opnieuw te proberen.')) }
+  }); return d;
+}

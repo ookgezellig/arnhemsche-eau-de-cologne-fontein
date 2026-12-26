@@ -7,7 +7,7 @@ import html, io, json, pathlib, re, unicodedata
 import fitz
 from PIL import Image
 W = pathlib.Path(__file__).resolve().parents[2]; TEKST = W / 'scripts/website/voorleesteksten'
-NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'maak.html': 'Zelf maken', 'kranten.html': 'Kranten', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'gesprek.html': 'Het gesprek'}
+NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'maak.html': 'Zelf maken', 'kranten.html': 'Kranten', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'toegankelijk.html': 'Toegankelijkheid', 'adressen.html': 'Webadressen', 'gesprek.html': 'Het gesprek'}
 
 def schoon(t):
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'</?(?:a|b|i|em|strong|span|time|code|cite)\b[^>]*>', '', t))))).strip()

@@ -102,7 +102,15 @@ Andere ideeën:
 | Zeep of gips uit een gietvorm, zeep met de geur van eau de cologne | 3D-geprinte mal, siliconen | Gemiddeld. Alleen met een vereenvoudigde vorm |
 | De fontein in Minecraft | Omzetten naar blokken, liefst groter dan ware grootte | Gemiddeld |
 
-## 10. Website
+## 10. Het model naast de scherpe foto uit 1879
+
+- De maagd staat in 1879 op een ronde plaat met losse pootjes. Vergelijk dat met foto 3 en pas het model aan als het in 1876 ook zo was.
+- Vergelijk ook de mantel en het haar van achteren.
+
+## 11. Website
+
+- De indeling van de knoppen onder het 3D-model is een voorstel. Olaf kijkt of die zo bevalt.
+- De plattegrond uit Google Books en het pak uit Los Angeles hebben nog geen werkende link naar de instelling.
 
 - Voorlezen en volledig scherm uitproberen op een echte telefoon. Op een iPhone werkt volledig scherm anders.
 - De voet van de site mooier maken. Olaf komt daar op terug.

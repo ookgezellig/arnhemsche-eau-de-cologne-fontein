@@ -1,5 +1,7 @@
 // Een krantenbericht of artikel lezen, vergroten en laten voorlezen, los van de 3D-zaal. Dezelfde speler als in de zaal.
+import { bronregel, plekregel } from './herkomst.js';
 import { prent } from './prent.js';
+import { alstekst } from './alstekst.js';
 import { BERICHTEN } from './berichten.js';
 import { MEER } from './meer-berichten.js';
 import { ARTIKELEN } from './artikelen.js';
@@ -12,7 +14,7 @@ let bak, toonPrent, lijst = KRANTEN, nr = 0, zoek = null; // zoek: { q, vind } a
 function bouw() {
   bak = document.createElement('dialog'); bak.className = 'lezer'; bak.setAttribute('aria-labelledby', 'lezertitel');
   bak.innerHTML = `<div class="lezerkop"><button type="button" data-l="-1">Vorige</button><span aria-live="polite"></span><button type="button" data-l="1">Volgende</button><button type="button" class="weg">Sluiten</button></div>
-   <div class="lezerbeeld"></div><div class="lezertekst"><h2 id="lezertitel" tabindex="-1"></h2><p class="vondst" role="status" hidden></p><h3>Wat er staat</h3><p></p><h3>Onze duiding</h3><p></p><p class="herkomst"><a target="_blank" rel="noopener"></a><br><span></span></p></div>`;
+   <div class="lezerbeeld"></div><div class="lezertekst"><h2 id="lezertitel" tabindex="-1"></h2><p class="vondst" role="status" hidden></p><h3>Wat er staat</h3><p></p><h3>Onze duiding</h3><p></p><div class="volledig"></div><p class="herkomst"><a target="_blank" rel="noopener"></a><b></b><br><span></span></p></div>`;
   document.body.append(bak); toonPrent = prent(bak.querySelector('.lezerbeeld'));
   bak.querySelectorAll('[data-l]').forEach(k => k.onclick = () => toon(nr + +k.dataset.l)); bak.querySelector('.weg').onclick = () => bak.close();
   bak.addEventListener('click', e => { if (e.target === bak) bak.close() }); bak.addEventListener('close', () => { toonPrent(null); if (!lijst.some(b => b.naam === inAdres())) return; if (history.state?.lezer) history.back(); else history.replaceState(null, '', location.pathname + location.search) });
@@ -21,7 +23,7 @@ function bouw() {
 function toon(n) {
   nr = Math.max(0, Math.min(lijst.length - 1, n)); const b = lijst[nr], q = s => bak.querySelector(s), [staat, duiding] = bak.querySelectorAll('.lezertekst > p:not(.vondst)'), v = q('.vondst'), tekst = (e, t) => { e.replaceChildren(); let p = 0; for (const [a, b] of zoek?.vind(t) || []) { const m = document.createElement('mark'); m.textContent = t.slice(a, b); e.append(t.slice(p, a), m); p = b } e.append(t.slice(p)) };
   q('.lezerkop span').textContent = `${nr + 1} van ${lijst.length}`; q('[data-l="-1"]').disabled = !nr; q('[data-l="1"]').disabled = nr === lijst.length - 1;
-  tekst(q('h2'), b.titel.replace('Artikel (pdf): ', '')); tekst(staat, b.staat); tekst(duiding, b.duiding); bak.querySelectorAll('.lezertekst h3').forEach(h => h.hidden = !b.duiding); v.hidden = true; const a = q('.herkomst a'); a.href = b.url; a.textContent = b.knop || `Bekijk de bron: ${b.bij}`; q('.herkomst span').textContent = b.plek ? `Kijk op die pagina ${b.plek}.` : b.herkomst || '';
+  tekst(q('h2'), b.titel.replace('Artikel (pdf): ', '')); tekst(staat, b.staat); tekst(duiding, b.duiding); q('.volledig').replaceChildren(alstekst(b.naam)); bak.querySelectorAll('.lezertekst h3').forEach(h => h.hidden = !b.duiding); v.hidden = true; const a = q('.herkomst a'); a.hidden = !b.knop; if (b.knop) { a.href = b.url; a.textContent = b.knop } q('.herkomst b').replaceChildren(b.knop ? '' : bronregel(b)); q('.herkomst>span').textContent = plekregel(b);
   if (inAdres() !== b.naam) history.replaceState(history.state, '', '#' + b.naam); q('.lezertekst').scrollTop = 0; toonPrent(zoek ? { ...b, vind: zoek.vind, gevonden: (n, geplaatst) => { if (lijst[nr] !== b) return; v.hidden = false; v.textContent = !n ? `“${zoek.q.replaceAll('"', "")}” staat niet in de tekst zelf, wel in de titel of de uitleg.` : `“${zoek.q.replaceAll('"', "")}”: ${n} keer gevonden.${geplaatst === n ? ' Je ziet het in roze.' : geplaatst ? ' Je ziet het in roze. Niet elke plek is op de scan aangewezen.' : ' De plek op de scan is niet aangewezen.'}` } } : b); q('h2').focus({ preventScroll: true });
 }
 // Het geopende bericht staat achter het hekje in het adres. Zo kun je het delen, en de terugknop sluit het venster.

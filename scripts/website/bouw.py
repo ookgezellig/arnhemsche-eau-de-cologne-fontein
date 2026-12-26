@@ -6,7 +6,7 @@ Pas dus die bestanden aan en niet de html in de hoofdmap.
 Eigen kleine omzetter, zodat er niets geïnstalleerd hoeft te worden (alleen Pillow, voor de beeldmaten).
 Kent koppen, alinea's, lijsten, tabellen, citaten, codeblokken, beelden, links, vet, cursief en code.
 """
-import datetime, html, json, pathlib, re
+import ast, datetime, html, json, pathlib, re, urllib.parse
 from PIL import Image
 import zoekindex
 W = pathlib.Path(__file__).resolve().parents[2]
@@ -51,7 +51,7 @@ def omzetten(t):
         if s.startswith('```'):
             j = i + 1
             while j < len(r) and not r[j].startswith('```'): j += 1
-            uit.append('<pre class="rol"><code>' + html.escape('\n'.join(r[i+1:j])) + '</code></pre>'); i = j + 1; continue
+            uit.append('<pre class="rol" tabindex="0" role="group" aria-label="Code"><code>' + html.escape('\n'.join(r[i+1:j])) + '</code></pre>'); i = j + 1; continue
         if m := re.match(r'^(#{1,4})\s+(.*)', s):
             n, k = len(m[1]), zin(m[2]); uit.append(f'<h{n} id="{slug(k)}">{k}</h{n}>')
             if n == 2: koppen.append((slug(k), k))
@@ -64,8 +64,8 @@ def omzetten(t):
             cel = lambda q: [zin(c.strip()) for c in q.strip().strip('|').split('|')]
             k = cel(s); i += 2; b = []
             while i < len(r) and r[i].startswith('|'): b.append(cel(r[i])); i += 1
-            h = '<tr>' + ''.join(f'<th scope="col">{c}</th>' for c in k) + '</tr>' if any(k) else ''
-            uit.append('<div class="rol"><table>' + h + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in q) + '</tr>' for q in b) + '</table></div><br>'); continue
+            h = '<tr>' + ''.join(f'<th scope="col">{c}</th>' if c.strip() else '<td></td>' for c in k) + '</tr>' if any(k) else ''
+            uit.append('<div class="rol" tabindex="0" role="group" aria-label="Tabel"><table>' + h + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in q) + '</tr>' for q in b) + '</table></div><br>'); continue
         if punt.match(s):
             l = []
             while i < len(r) and r[i].strip():
@@ -89,6 +89,7 @@ def omzetten(t):
 MENU = [('index.html#verhaal', 'Verhaal'), ('index.html#zaal3d', '3D-model'), ('kranten.html', 'Kranten'), ('details.html', 'Details'), ('maak.html', 'Zelf maken')]
 ACHTER = [('bouwverhaal.html', 'Bouwverhaal', 'Hoe is het 3D-model gemaakt?'), ('bevindingen.html', 'Bevindingen', 'Wat weten we nu over de echte fontein?'),
           ('bronnen.html', 'Bronnen en keuzes', 'Waar berust het model op, en wat is ingevuld?'), ('gesprek.html', 'Het gesprek', 'Wat zeiden Olaf en Claude tegen elkaar?')]
+OVER = [('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
 ICOON = "site/beelden/logo.svg"
 VANDAAG = datetime.date.today(); MAANDNAAM = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 COMMONS = 'https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._'
@@ -101,7 +102,12 @@ def nieuw_tabblad(h):
     """Links naar een andere site openen in een nieuw tabblad, zodat het model open blijft staan. Het pijltje en de tekst voor schermlezers staan in stijl.css."""
     return re.sub(r'<a\b(?![^>]*\btarget=)(?=[^>]*\bhref="https?://)', '<a target="_blank" rel="noopener"', h)
 
+def in_hoofddeel(h):
+    """Zet de kop met de titel (en op de homepage het 3D-model) ook in <main>, zodat een schermlezer met een sprong bij de titel is."""
+    return re.sub(r'(<div class="(?:paginakop|scherm)"[^>]*>.*?)<main id="inhoud"([^>]*)>(.*?)</main>', r'<main id="inhoud">\n\1<div\2>\3</div>\n</main>', h.replace('<main class="chat" id="inhoud">', '<main id="inhoud" class="chat">'), count=1, flags=re.S)
+
 def frame(naam, titel, inhoud, bron, omschrijving=''):
+    inhoud = in_hoofddeel(inhoud)
     thuis = naam == 'index.html'; menu = [(u.replace('index.html', '') if thuis else u, t) for u, t in MENU]
     (W / naam).write_text(nieuw_tabblad(f"""<!DOCTYPE html>
 <html lang="nl">
@@ -126,7 +132,7 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 <footer class="sitevoet"><div class="maat">
  <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
  <div><h2>De fontein</h2><ul>{lijstje(menu, naam)}</ul></div>
- <div><h2>Over de reconstructie</h2><ul>{lijstje([(u, t) for u, t, _ in ACHTER], naam)}</ul></div>
+ <div><h2>Over de reconstructie</h2><ul>{lijstje([(u, t) for u, t, _ in ACHTER] + OVER, naam)}</ul></div>
  <div><h2>Zelf verder zoeken</h2><ul><li><a href="{DEEL1}">Artikel van <span class="naam">Olaf Janssen</span>, deel 1</a></li><li><a href="{DEEL2}">Artikel van <span class="naam">Olaf Janssen</span>, deel 2</a></li><li><a href="{REPO}/blob/main/BRONNEN-UITZOEKEN.md">Bronnen die we nog zoeken</a></li><li><a href="{REPO}">Alle bestanden op GitHub</a></li></ul></div>
  <div class="slot"><p>Het onderzoek naar de fontein is van <span class="naam">Olaf Janssen</span>. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
  <p><strong>Rechten.</strong> Niet alles op deze site is vrij te gebruiken. Een deel is publiek domein en de artikelen van <span class="naam">Olaf Janssen</span> hebben de licentie CC BY-SA. Van enkele beelden zoeken we de rechten nog uit. <a href="bronnen.html#rechten">Bekijk eerst wat er per bron geldt</a></p>
@@ -175,19 +181,38 @@ def krantmuur(_):
         uit.append(f'<li data-soort="{b["soort"]}"{' class="laag"' if b["maat"][0] > 1.35 * b["maat"][1] else ""}><a href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt=""><strong>{html.escape(b["titel"], quote=False)}</strong><span>{html.escape(b["tekst"], quote=False)}</span></a></li>')
     return ''.join(uit) + '</ul></section>'
 
+# Alle standen van het 3D-model die in het webadres passen, met een link per stand
+def standen():
+    zaal = json.loads(re.search(r'ZAALUITLEG = (\{.*\});?\s*$', (W / 'site/zaaluitleg.js').read_text(encoding='utf-8'), re.S)[1])
+    wand = [b for f, k in (('site/berichten.js', 'BERICHTEN'), ('site/artikelen.js', 'ARTIKELEN')) for b in json.loads(re.search(k + r' = (\[.*\]);?\s*$', (W / f).read_text(encoding='utf-8'), re.S)[1])]
+    stuk = lambda b: re.search(r'([^/]+)\.\w+$', b['src'])[1]
+    return [('Kranten en advertenties', 'bericht', [(stuk(b), b['titel'].replace('Artikel (pdf): ', '')) for b in wand] + [('ontwerp-cuypers', 'Presentatietekening van Cuypers'), ('lijntekening', 'Lijntekening'), ('foto-koninklijke-verzamelingen', 'Foto, 1875 of 1876')]),
+            ('Onderdelen van de fontein', 'onderdeel', json.loads((W / 'scripts/website/onderdelen.json').read_text(encoding='utf-8')))] + [(n, 'uitleg', [(i, z['titel']) for i, z in zaal.items() if z['soort'] == s]) for n, s in (('Figuren', 'figuur'), ('Vlaggen', 'vlag'), ('Gebouw', 'paleis'))]
+
+def standlijst(_):
+    return ''.join(f'<section><h2 id="{slug(n)}">{n}</h2><ul class="adressen">' + ''.join(f'<li><a href="index.html?{p}={i}">{html.escape(t, quote=False)}</a> <code>{p}={i}</code></li>' for i, t in l) + '</ul></section>\n' for n, p, l in standen())
+
+def standkeuze(_):
+    return ''.join(f'<optgroup label="{n}">' + ''.join(f'<option value="{p}={i}">{html.escape(t, quote=False)}</option>' for i, t in l) + '</optgroup>' for n, p, l in standen())
+
+def zaalpraat(_):
+    g = ast.literal_eval(re.search(r'^GESPREK = (\[.*?^\])', (W / 'scripts/website/maak_gesprekken.py').read_text(encoding='utf-8'), re.S | re.M)[1])
+    return '<ol class="zaalpraat">' + ''.join('<li><p>' + '<br>'.join(f'<strong>{x[0].capitalize()}:</strong> {x[1]}' for x in l if isinstance(x, tuple)) + '</p></li>' for l in g) + '</ol>'
+
 KRANT = []
 def pagina(f):
     t = f.read_text(encoding='utf-8'); titel = re.search(r'<!-- titel: (.*?) -->', t)[1]; om = re.search(r'<!-- omschrijving: (.*?) -->', t)[1]
     t = re.sub(r'<!-- (titel|omschrijving): .*? -->\n?', '', t)
     t = re.sub(r'\{\{deel:([\w-]+)\}\}', lambda m: (f.parent / 'delen' / (m[1] + '.html')).read_text(encoding='utf-8').rstrip(), t)
     t = re.sub(r'\{\{knipsel:(.*?)\}\}', knipsel, t); t = re.sub(r'\{\{krantbladen\}\}', krantbladen, t); t = re.sub(r'\{\{krantmuur\}\}', krantmuur, t)
+    for k, w in (('standlijst', standlijst), ('standkeuze', standkeuze), ('zaalpraat', zaalpraat)): t = re.sub(r'\{\{' + k + r'\}\}', w, t)
     # onderdelen die nog in de maak zijn verschijnen pas als hun bestand er is
     t = re.sub(r'<!--als (\S+)-->(.*?)<!--/als-->', lambda m: m[2] if (W / m[1]).exists() else '', t, flags=re.S)
     t = t.replace('{{aantal}}', str(len(KRANT))).replace('{{deel1}}', DEEL1).replace('{{deel2}}', DEEL2).replace('{{repo}}', REPO)
     for s in set(re.findall(r'(?:src|href)="((?!https?:|#|data:|mailto:)[^"#?]+)', t)):
         if not (W / s).exists() and s not in KLAAR: print(f.name, 'verwijst naar iets dat er niet is:', s)
     frame(f.name, titel, t.strip(), 'scripts/website/paginas/' + f.name, om); print(f.name)
-KLAAR = {'zoeken.html', 'index.html', 'kranten.html', 'details.html', 'maak.html', *PAGINAS.values()}
+KLAAR = {'toegankelijk.html', 'adressen.html', 'zoeken.html', 'index.html', 'kranten.html', 'details.html', 'maak.html', *PAGINAS.values()}
 
 # Het gesprek, uit PROMPTS.md, als berichten onder elkaar
 def klikbaar(t):
@@ -213,38 +238,47 @@ def buiten_links(h):
     return ''.join(uit)
 
 def gesprek():
-    r = (W / 'PROMPTS.md').read_text(encoding='utf-8').replace('\r', ''); uit, n, dagen = [], 0, []
+    r = (W / 'PROMPTS.md').read_text(encoding='utf-8').replace('\r', ''); uit, n, dagen, galerij, links, antw, dag, dat = [], 0, [], [], {}, 0, '', ''
     kop = re.compile(r'^(?:## (\d\d-\d\d-\d{4})|### Prompt (\d+) \((\d\d:\d\d)\)|\*\*(Claude|Keuzes van Olaf)\*\* \((\d\d:\d\d)\))$', re.M); k = list(kop.finditer(r))
     MND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
     for i, m in enumerate(k):
         t = r[m.end():k[i + 1].start() if i + 1 < len(k) else len(r)].strip(); beelden = ''
         if m[1]:
-            d, md, j = map(int, m[1].split('-')); dag = f'{d} {MND[md - 1]} {j}'; dagen.append((m[1], dag)); uit.append(f'<h2 id="d{m[1]}">{dag}</h2>'); continue
+            d, md, j = map(int, m[1].split('-')); dag = f'{d} {MND[md - 1]} {j}'; dat = f'{j}-{md:02}-{d:02}'; dagen.append((dat, dag)); uit.append(f'<h2 id="d{m[1]}" data-dag="{dat}">{dag}</h2>'); continue
         if m[2]:
-            n += 1; t = '\n'.join(q[1:].strip() if q.startswith('>') else q for q in t.split('\n'))
+            n += 1; antw = 0; t = '\n'.join(q[1:].strip() if q.startswith('>') else q for q in t.split('\n'))
             blok = [a.strip() for a in re.split(r'\n\s*\n', t) if a.strip()]; foto = [re.fullmatch(r'!\[(.*?)\]\((\S+?)\)', a) for a in blok]
             for f in filter(None, foto):
                 with Image.open(W / f[2]) as im: b_, h_ = im.size
+                galerij.append(f'<li data-dag="{dat}" data-uur="{int(m[3][:2])}"><a href="#p{m[2]}"><img loading="lazy" src="{f[2]}" width="{b_}" height="{h_}" alt=""><span>{html.escape(re.sub("^Schermafbeelding: ", "", f[1])).capitalize()}</span><time>{dag}, {m[3]}</time></a></li>')
                 beelden += f'<a href="{f[2]}" data-titel="Meegestuurd door Olaf"><img loading="lazy" src="{f[2]}" width="{b_}" height="{h_}" alt="{html.escape(f[1])}"></a>'
             h = ''.join(f'<p class="plaatje">{html.escape(a.strip("*[]").replace("afbeelding", "Afbeelding", 1))}</p>' if a.startswith('*[afbeelding') else f'<p>{klikbaar(html.escape(a, quote=False))}</p>' for a, f in zip(blok, foto) if not f)
-            wie, tijd, soort, id_ = 'Olaf', m[3], 'olaf', f' id="p{m[2]}"'
+            wie, tijd, soort, id_ = 'Olaf', m[3], 'olaf', f'p{m[2]}'
         else:
-            h, _ = omzetten(t); h = buiten_links(h); h = re.sub(r'<h[1-4][^>]*>(.*?)</h[1-4]>', r'<p><strong>\1</strong></p>', h); wie, tijd, soort, id_ = m[4], m[5], 'claude' if m[4] == 'Claude' else 'olaf keus', ''
+            h, _ = omzetten(t); h = buiten_links(h); h = re.sub(r'<h[1-4][^>]*>(.*?)</h[1-4]>', r'<p><strong>\1</strong></p>', h); wie, tijd, soort, id_ = m[4], m[5], 'claude' if m[4] == 'Claude' else 'olaf keus', f'p{n}-{(antw := antw + 1)}'
+        webs = dict.fromkeys(html.unescape(u) for u in re.findall(r'<a [^>]*href="(https?://[^"]+)"', h))
+        for u in webs: links.setdefault(u.rstrip('/'), [u, []])[1].append((id_, wie, dag, tijd, dat))
         lang = len(re.sub(r'<.*?>', '', h)) > 900
-        uit.append(f'<article class="bericht {soort}{" lang" if lang else ""}"{id_}><h3>{wie} <time>{tijd}</time></h3>{f'<section class="beelden">{beelden}</section>' if beelden else ""}<div>{h}</div></article>')
+        uit.append(f'<article class="bericht {soort}{" lang" if lang else ""}" id="{id_}" data-dag="{dat}" data-uur="{int(tijd[:2])}"{" data-link" if webs else ""}><h3>{wie} <time>{tijd}</time></h3>{f'<section class="beelden">{beelden}</section>' if beelden else ""}<div>{h}</div></article>')
     tel = sum('class="bericht claude' in u for u in uit)
     kopje = f'<div class="paginakop"><div class="maat"><h1>Het gesprek</h1><p>Zo is deze reconstructie gemaakt: Olaf sprak in wat hij wilde, Claude antwoordde en bouwde. Alles staat er letterlijk, {n} berichten van Olaf en {tel} van Claude. Spraakherkenning maakt fouten: “Kuipers” is bijvoorbeeld Cuypers.</p></div></div>'
-    sprong = '<p class="dagen">Spring naar ' + ' '.join(f'<a href="#d{a}">{d}</a>' for a, d in dagen) + '</p>'
-    js = """<script>
-for (const b of document.querySelectorAll('.bericht.lang')) { const k = document.createElement('button'); b.classList.add('dicht'); k.type = 'button'; k.textContent = 'Lees verder'; k.setAttribute('aria-expanded', false); k.onclick = () => { const d = b.classList.toggle('dicht'); k.textContent = d ? 'Lees verder' : 'Inklappen'; k.setAttribute('aria-expanded', !d); if (d) b.scrollIntoView({ block: 'nearest' }) }; b.append(k) }
-{ const d = location.hash.match(/^#(p\\d+)/), a = d && document.getElementById(d[1]); if (a) for (const b of [a, a.nextElementSibling]) b?.classList.contains('dicht') && b.querySelector('button')?.click() } // vanuit de zoekresultaten: meteen helemaal open
-document.querySelector('#alleen').onchange = e => document.querySelector('.chat').classList.toggle('alleen', e.target.checked);
-</script>
-<script type="module">
-import { platen } from './site/platen.js';
-platen('.beelden a');
-</script>"""
-    frame('gesprek.html', 'Het gesprek', f'{achterbalk("gesprek.html")}\n{kopje}\n<main class="chat" id="inhoud"><div class="chatbalk">{sprong}<label><input type="checkbox" id="alleen"> Toon alleen Olaf</label></div>\n' + '\n'.join(uit) + f'\n</main>\n{js}', 'PROMPTS.md', 'Het hele gesprek tussen Olaf Janssen en Claude waarin de fontein is nagebouwd')
+    # alle webadressen uit het gesprek, per site, met elke plek waar ze voorkomen
+    sites = {}
+    for u, plekken in links.values(): sites.setdefault(re.sub(r'^www\.', '', urllib.parse.urlsplit(u).netloc), []).append((u, plekken))
+    def adres(u):
+        s = urllib.parse.urlsplit(u); q = urllib.parse.unquote(s.path.strip('/') + ('?' + s.query if s.query else '') + ('#' + s.fragment if s.fragment else '')).replace('_', ' '); return html.escape(q if len(q) < 110 else q[:107] + '…') or 'Homepage'
+    bij = lambda l: ''.join(f'<li data-dag="{d}" data-uur="{int(t[:2])}"><a href="#{i}">{w}, {g.rsplit(" ", 1)[0]}, {t}</a></li>' for i, w, g, t, d in l)
+    linklijst = ''.join(f'<section><h2>{html.escape(s)} <span>({len(l)})</span></h2><ul>' + ''.join(f'<li><a href="{html.escape(u)}">{adres(u)}</a><ul class="plekken" aria-label="Plekken in het gesprek">{bij(p)}</ul></li>' for u, p in sorted(l, key=lambda x: -len(x[1]))) + '</ul></section>' for s, l in sorted(sites.items(), key=lambda x: -sum(len(p) for _, p in x[1])))
+    zij = """<aside class="facetten" id="facetten" aria-label="Filter het gesprek">
+<button type="button" class="facetknop" aria-expanded="false" aria-controls="facetvak">Filters</button>
+<div id="facetvak"><div role="group" aria-labelledby="f-toon"><h2 id="f-toon">Toon</h2><button type="button" data-f="toon" data-w="">Gesprek</button><button type="button" data-f="toon" data-w="beelden">Galerij</button><button type="button" data-f="toon" data-w="links">Alle links</button></div>
+<div role="group" aria-labelledby="f-dag"><h2 id="f-dag">Dag</h2>%s<div class="uren" id="uren" role="group" aria-label="Uur"></div></div>
+<div role="group" aria-labelledby="f-wie" class="alleengesprek"><h2 id="f-wie">Wie</h2><button type="button" data-f="wie" data-w="olaf">Olaf</button><button type="button" data-f="wie" data-w="claude">Claude</button></div>
+<div role="group" aria-labelledby="f-met" class="alleengesprek"><h2 id="f-met">Met bijlage</h2><button type="button" data-f="met" data-w="beeld">Met een beeld</button><button type="button" data-f="met" data-w="link">Met een link</button></div>
+<p class="facetstand" role="status"></p><button type="button" class="wis" hidden>Wis alle filters</button>
+<p class="spring"><a href="#facetten">Naar boven</a> <a href="#einde">Naar het laatste bericht</a></p></div></aside>""" % ''.join(f'<button type="button" data-f="dag" data-w="{a}">{d.rsplit(" ", 1)[0]}</button>' for a, d in dagen)
+    js = '<script type="module">import "./site/gesprek.js";</script>'
+    frame('gesprek.html', 'Het gesprek', f'{achterbalk("gesprek.html")}\n{kopje}\n<main id="inhoud" class="gesprekvak">\n{zij}\n<div class="chat">\n' + '\n'.join(uit) + f'\n<p id="einde" class="geen" hidden>Geen berichten met deze filters.</p></div>\n<ul class="beeldgalerij" hidden>{"".join(galerij)}</ul>\n<div class="linklijst" hidden>{linklijst}</div>\n</main>\n{js}', 'PROMPTS.md', 'Het hele gesprek tussen Olaf Janssen en Claude waarin de fontein is nagebouwd')
     print('gesprek.html', n, 'berichten van Olaf,', tel, 'van Claude')
 
 if __name__ == '__main__':

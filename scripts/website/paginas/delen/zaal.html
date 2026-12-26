@@ -1,7 +1,7 @@
 <div class="toneel" id="toneel">
  <div class="podium">
  <div class="vak">
- <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Sleep of gebruik de pijltjestoetsen om te bewegen."></canvas>
+ <canvas id="zaal" tabindex="0" role="application" aria-label="3D-model van de fontein in een zaal. Druk op het vraagteken voor alle toetsen, of op 7 voor de onderdelen met uitleg." aria-describedby="uitleg"></canvas>
  <div class="fotolaag" id="fotolaag" hidden><div class="schuif" id="schuifboven">
   <img class="oud" src="site/beelden/foto-1876.jpg" width="1368" height="1790" alt="Oude foto van de fontein, precies over het 3D-model" draggable="false">
   <span class="streep"></span>
@@ -10,11 +10,11 @@
  <div class="wijzerveld"><div class="wijzer" id="wijzer" hidden></div></div>
  <div class="tip" id="tip" role="tooltip" hidden><strong></strong><span></span></div>
  <div class="stok" id="stok" aria-hidden="true"><i></i></div>
- <button type="button" class="volknop" id="vol" aria-label="Volledig scherm" title="Volledig scherm" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="uitw" d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><path class="inw" d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6"/></svg></button>
+ <button type="button" class="volknop" id="vol" aria-label="Volledig scherm" aria-keyshortcuts="X" title="Volledig scherm (toets X)" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="uitw" d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><path class="inw" d="M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6"/></svg></button>
  <div class="laad" id="laad"><p id="laadtekst">De fontein wordt opgebouwd</p><progress id="voortgang" max="1" value="0" aria-label="Laden"></progress></div>
  </div>
  <aside class="deel" id="deel" aria-labelledby="deeltitel" hidden>
-  <div class="deelknoppen"><button type="button" data-deel="-1">Vorige</button><button type="button" id="deeldicht">Terug naar de fontein</button><button type="button" data-deel="1">Volgende</button></div>
+  <div class="deelknoppen"><button type="button" data-deel="-1" aria-keyshortcuts="," title="Vorige (toets ,)">Vorige</button><button type="button" id="deeldicht" aria-keyshortcuts="Escape">Terug naar de fontein</button><button type="button" data-deel="1" aria-keyshortcuts="." title="Volgende (toets .)">Volgende</button></div>
   <h2 id="deeltitel" tabindex="-1"></h2>
   <p class="plek" id="deelplek"></p>
   <div class="bronbeeld" id="bronbeeld"></div>
@@ -23,22 +23,79 @@
  </aside>
  </div>
  <div class="balk" id="balk" hidden>
-  <div class="keuze" role="group" aria-label="Manier van kijken">
-   <button type="button" data-wijze="lopen" aria-pressed="true">Rondlopen</button>
-   <button type="button" data-wijze="foto" aria-pressed="false">Plek van de fotograaf</button>
-   <button type="button" id="muren">Langs de muren</button>
+  <div class="rij groot">
+   <div class="keuze" role="group" aria-label="Manier van kijken">
+    <button type="button" data-wijze="lopen" aria-pressed="true" aria-keyshortcuts="1" title="Rondlopen (toets 1)">Rondlopen<kbd aria-hidden="true">1</kbd></button>
+    <button type="button" data-wijze="foto" aria-pressed="false" aria-keyshortcuts="2" title="Originele foto (toets 2)">Originele foto<kbd aria-hidden="true">2</kbd></button>
+    <button type="button" id="muren" aria-keyshortcuts="3" title="Loop langs alle berichten, advertenties en artikelen aan de muren (toets 3)">Kranten en advertenties<kbd aria-hidden="true">3</kbd></button>
+   </div>
+   <button type="button" id="meerknoppen" class="meerknoppen" aria-expanded="false" aria-controls="lagen">Meer knoppen</button>
+   <div class="keuze" id="stuur" role="group" aria-label="Bewegen">
+    <button type="button" data-houd="rond" data-kant="-1" aria-label="Linksom om de fontein" aria-keyshortcuts="Q" title="Linksom om de fontein (toets Q)">↻<kbd aria-hidden="true">Q</kbd></button><button type="button" data-houd="rond" data-kant="1" aria-label="Rechtsom om de fontein" aria-keyshortcuts="E" title="Rechtsom om de fontein (toets E)">↺<kbd aria-hidden="true">E</kbd></button><button type="button" data-houd="hoogte" data-kant="1" aria-label="Omhoog" aria-keyshortcuts="R" title="Omhoog (toets R)">↑<kbd aria-hidden="true">R</kbd></button><button type="button" data-houd="hoogte" data-kant="-1" aria-label="Omlaag" aria-keyshortcuts="F" title="Omlaag (toets F)">↓<kbd aria-hidden="true">F</kbd></button>
+   </div>
+   <div class="keuze" id="zoom" role="group" aria-label="Zoomen">
+    <button type="button" data-zoom=".82" aria-label="Dichterbij" aria-keyshortcuts="+" title="Dichterbij (toets +)">+<kbd aria-hidden="true">+</kbd></button><button type="button" data-zoom="1.22" aria-label="Verder weg" aria-keyshortcuts="-" title="Verder weg (toets -)">−<kbd aria-hidden="true">-</kbd></button><button type="button" id="begin" aria-keyshortcuts="0" title="Beginstand (toets 0)">Beginstand<kbd aria-hidden="true">0</kbd></button>
+   </div>
+   <button type="button" id="toetsen" class="stilleknop" aria-haspopup="dialog" aria-keyshortcuts="?" title="Alle toetsen op een rij (toets ?)">Toetsen<kbd aria-hidden="true">?</kbd></button>
   </div>
-  <div class="keuze" role="group" aria-label="Weergave">
-   <button type="button" data-stijl="dekkend" aria-pressed="true">Dekkend</button>
-   <button type="button" data-stijl="transparant" aria-pressed="false">Transparant</button>
-   <button type="button" data-stijl="skelet" aria-pressed="false">Skelet</button>
+  <div class="lagen" id="lagen">
+  <div class="rij midden" role="group" aria-labelledby="kop-fontein"><span class="groepnaam" id="kop-fontein">Fontein</span>
+   <div class="keuze" role="group" aria-label="Weergave van de fontein"><button type="button" data-stijl="dekkend" aria-pressed="true" aria-keyshortcuts="4" title="Dekkend (toets 4)">Dekkend<kbd aria-hidden="true">4</kbd></button><button type="button" data-stijl="transparant" aria-pressed="false" aria-keyshortcuts="5" title="Transparant (toets 5)">Transparant<kbd aria-hidden="true">5</kbd></button><button type="button" data-stijl="skelet" aria-pressed="false" aria-keyshortcuts="6" title="Skelet (toets 6)">Skelet<kbd aria-hidden="true">6</kbd></button></div>
+   <div class="keuze" id="kanten" role="group" aria-label="Bekijk de fontein van">
+    <button type="button" data-kantvan="voor" aria-keyshortcuts="K" title="Voor (toets K)">Voor<kbd aria-hidden="true">K</kbd></button><button type="button" data-kantvan="links" aria-keyshortcuts="J" title="Links (toets J)">Links<kbd aria-hidden="true">J</kbd></button><button type="button" data-kantvan="achter" aria-keyshortcuts="I" title="Achter (toets I)">Achter<kbd aria-hidden="true">I</kbd></button><button type="button" data-kantvan="rechts" aria-keyshortcuts="L" title="Rechts (toets L)">Rechts<kbd aria-hidden="true">L</kbd></button><button type="button" data-kantvan="boven" aria-keyshortcuts="B" title="Boven (toets B)">Boven<kbd aria-hidden="true">B</kbd></button>
+   </div>
+   <div class="keuze los" role="group" aria-label="Meer van de fontein"><button type="button" data-reeks="fontein" aria-keyshortcuts="7" title="Loop langs alle onderdelen van de fontein (toets 7)">Onderdelen<kbd aria-hidden="true">7</kbd></button><button type="button" id="uiteen" aria-pressed="false" aria-keyshortcuts="U" title="Haal de fontein uit elkaar (toets U)">Uit elkaar<kbd aria-hidden="true">U</kbd></button><button type="button" id="deuren" aria-pressed="false" aria-keyshortcuts="O" title="Open of sluit de deurtjes in het voetstuk (toets O)">Kastjes open<kbd aria-hidden="true">O</kbd></button><button type="button" id="water" aria-pressed="true" aria-keyshortcuts="P" title="Zet de waterstralen aan of uit (toets P)">Waterstralen<kbd aria-hidden="true">P</kbd></button></div>
   </div>
-  <div class="keuze" id="stuur" role="group" aria-label="Bewegen"><button type="button" data-houd="rond" data-kant="-1" aria-label="Linksom om de fontein" title="Linksom om de fontein (Q)">↻</button><button type="button" data-houd="rond" data-kant="1" aria-label="Rechtsom om de fontein" title="Rechtsom om de fontein (E)">↺</button><button type="button" data-houd="hoogte" data-kant="1" aria-label="Omhoog" title="Omhoog (R)">↑</button><button type="button" data-houd="hoogte" data-kant="-1" aria-label="Omlaag" title="Omlaag (F)">↓</button></div>
-  <div class="keuze" id="kanten" role="group" aria-label="De fontein van een kant bekijken"><button type="button" data-kantvan="voor">Voor</button><button type="button" data-kantvan="links">Links</button><button type="button" data-kantvan="achter">Achter</button><button type="button" data-kantvan="rechts">Rechts</button><button type="button" data-kantvan="boven">Boven</button></div>
-  <button type="button" id="uiteen" aria-pressed="false">Uit elkaar</button><button type="button" id="deuren" aria-pressed="false" title="Open of sluit de deurtjes in het voetstuk">Kastjes open</button>
-  <div class="keuze" id="zoom" role="group" aria-label="Zoomen"><button type="button" data-zoom=".82" aria-label="Dichterbij">+</button><button type="button" data-zoom="1.22" aria-label="Verder weg">−</button><button type="button" id="begin">Beginstand</button></div>
-  <div class="keuze" role="group" aria-label="Leven in de zaal"><button type="button" id="gordijn" aria-pressed="false" title="Schuif het gordijn achter de fontein open of dicht">Gordijn opzij</button><button type="button" id="water" aria-pressed="true" title="Zet de waterstralen aan of uit">Waterstralen</button><button type="button" id="geluid" aria-pressed="false" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen">Geluid</button></div>
+  <div class="rij klein">
+   <div class="keuze" role="group" aria-labelledby="kop-figuren"><span id="kop-figuren">Figuren</span>
+    <button type="button" data-reeks="figuur" aria-keyshortcuts="8" title="Loop langs de figuren in de zaal (toets 8)" aria-label="Een voor een: figuren">Een voor een<kbd aria-hidden="true">8</kbd></button><button type="button" id="geluid" aria-pressed="false" aria-keyshortcuts="M" title="Zachte gesprekjes, het water van de fontein en een artikel dat wordt voorgelezen (toets M)"><svg class="icoon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L12.5 19V5L7.6 9.5z"/><path class="golf" d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4M18 6.2a8.2 8.2 0 0 1 0 11.6"/><path class="kruis" d="m16 9.5 5 5m0-5-5 5"/></svg>Geluid<kbd aria-hidden="true">M</kbd></button>
+   </div>
+   <div class="keuze" role="group" aria-labelledby="kop-vlaggen"><span id="kop-vlaggen">Vlaggen</span>
+    <button type="button" data-reeks="vlag" aria-keyshortcuts="V" title="Loop langs de vlaggen (toets V)" aria-label="Een voor een: vlaggen">Een voor een<kbd aria-hidden="true">V</kbd></button>
+   </div>
+   <div class="keuze" role="group" aria-labelledby="kop-gebouw"><span id="kop-gebouw">Gebouw</span>
+    <button type="button" data-reeks="paleis" aria-keyshortcuts="9" title="Loop langs de delen van het gebouw (toets 9)" aria-label="Een voor een: delen van het gebouw">Een voor een<kbd aria-hidden="true">9</kbd></button><button type="button" id="gordijn" aria-pressed="false" aria-keyshortcuts="G" title="Schuif het gordijn achter de fontein open of dicht (toets G)">Gordijn opzij<kbd aria-hidden="true">G</kbd></button>
+   </div>
+  </div>
+  </div>
   <button type="button" id="nuvoor" class="nuvoor" hidden></button>
   <span class="uitleg" id="uitleg" aria-live="polite"></span>
+  <span class="alleen-voor" id="melding" role="status"></span>
  </div>
+ <dialog class="toetsenlijst" id="toetsenlijst" aria-labelledby="toetsentitel">
+  <h2 id="toetsentitel">Het model met het toetsenbord</h2>
+  <p>De toetsen werken als je met Tab naar het 3D-model of een knop eronder bent gegaan, of in het model hebt geklikt.</p>
+  <div class="kolommen">
+  <section><h3>Lopen en kijken</h3><dl>
+   <div><dt><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>Lopen. Dat kan ook met de pijltjes</dd></div>
+   <div><dt><kbd>Shift</kbd></dt><dd>Sneller lopen</dd></div>
+   <div><dt><kbd>Page Up</kbd> <kbd>Page Down</kbd></dt><dd>Omhoog en omlaag kijken</dd></div>
+   <div><dt><kbd>Q</kbd> <kbd>E</kbd></dt><dd>Om de fontein heen</dd></div>
+   <div><dt><kbd>R</kbd> <kbd>F</kbd></dt><dd>Hoger en lager staan</dd></div>
+   <div><dt><kbd>+</kbd> <kbd>-</kbd></dt><dd>Dichterbij en verder weg</dd></div>
+   <div><dt><kbd>0</kbd></dt><dd>Terug naar het begin</dd></div>
+   <div><dt><kbd>X</kbd></dt><dd>Volledig scherm</dd></div>
+  </dl></section>
+  <section><h3>Uitleg openen</h3><dl>
+   <div><dt><kbd>3</kbd></dt><dd>Kranten en advertenties</dd></div>
+   <div><dt><kbd>7</kbd> of <kbd>Enter</kbd></dt><dd>Onderdelen van de fontein</dd></div>
+   <div><dt><kbd>8</kbd></dt><dd>Figuren in de zaal</dd></div>
+   <div><dt><kbd>9</kbd></dt><dd>Delen van het gebouw</dd></div>
+   <div><dt><kbd>V</kbd></dt><dd>Vlaggen</dd></div>
+   <div><dt><kbd>,</kbd> <kbd>.</kbd></dt><dd>Vorige en volgende</dd></div>
+   <div><dt><kbd>Esc</kbd></dt><dd>Sluiten</dd></div>
+   <div><dt>Pijltjes</dt><dd>Draaien, als er een onderdeel of figuur open is</dd></div>
+  </dl></section>
+  <section><h3>Weergave</h3><dl>
+   <div><dt><kbd>1</kbd> <kbd>2</kbd></dt><dd>Rondlopen, originele foto</dd></div>
+   <div><dt><kbd>4</kbd> <kbd>5</kbd> <kbd>6</kbd></dt><dd>Dekkend, transparant, skelet</dd></div>
+   <div><dt><kbd>I</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd></dt><dd>Achter, links, voor, rechts</dd></div>
+   <div><dt><kbd>B</kbd></dt><dd>Van boven</dd></div>
+   <div><dt><kbd>U</kbd> <kbd>O</kbd></dt><dd>Uit elkaar, kastjes open</dd></div>
+   <div><dt><kbd>G</kbd> <kbd>P</kbd> <kbd>M</kbd></dt><dd>Gordijn, waterstralen, geluid</dd></div>
+  </dl></section>
+  </div>
+  <form method="dialog"><button>Sluiten</button></form>
+  <p><a href="adressen.html">Een stand van het model delen met een link</a></p>
+ </dialog>
 </div>

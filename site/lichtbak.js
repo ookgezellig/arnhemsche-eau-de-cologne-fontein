@@ -3,6 +3,7 @@
 // lijst: [{ src, scherp, titel, tekst, vak }]; vak is de plek van het onderdeel als [x, y, breed, hoog], elk van 0 tot 1.
 // url en bij: link naar de oorspronkelijke pagina en de naam daarvan.
 // scherp is een grotere versie van hetzelfde beeld, die pas wordt geladen als de vergroting opengaat.
+import { bronregel, plekregel } from './herkomst.js';
 let bak, vlak, plaat, img, hok, lijst = [], nr = 0;
 let nb = 1, nh = 1, B = 1, x = 0, y = 0, scherpte = 1; // vorm van het beeld; getoonde breedte en plek; breedte van de scherpste versie
 const klem = (v, a, b) => Math.min(b, Math.max(a, v)), q = s => bak.querySelector(s);
@@ -12,7 +13,7 @@ function maak() {
   bak = document.createElement('dialog'); bak.className = 'lichtbak'; bak.setAttribute('aria-label', 'Vergroting van de bron');
   bak.innerHTML = `<div class="lb-boven"><span class="lb-tel" aria-live="polite"></span><div class="lb-zoom"><button type="button" class="lb-wissel"></button><button type="button" data-z="1.5" aria-label="Inzoomen">+</button><button type="button" data-z=".667" aria-label="Uitzoomen">−</button></div><button type="button" class="lb-dicht">Sluiten</button></div>
    <div class="lb-beeld"><div class="lb-lijst"><img alt="" draggable="false"><i></i></div></div>
-   <div class="lb-onder"><button type="button" data-lb="-1" aria-label="Vorig beeld">←</button><p><strong></strong><span></span> <a target="_blank" rel="noopener" hidden></a><em></em></p><button type="button" data-lb="1" aria-label="Volgend beeld">→</button></div>`;
+   <div class="lb-onder"><button type="button" data-lb="-1" aria-label="Vorig beeld">←</button><p><strong></strong><span></span> <b></b><em></em></p><button type="button" data-lb="1" aria-label="Volgend beeld">→</button></div>`;
   document.body.append(bak); vlak = q('.lb-beeld'); plaat = q('.lb-lijst'); img = q('img'); hok = q('.lb-lijst i');
   q('.lb-dicht').onclick = () => bak.close();
   bak.querySelectorAll('[data-lb]').forEach(k => k.onclick = () => toon(nr + +k.dataset.lb));
@@ -52,7 +53,7 @@ function naarDetail(glij) {
 }
 async function toon(n) {
   nr = (n + lijst.length) % lijst.length; const b = lijst[nr], ik = nr; plaat.style.visibility = 'hidden'; img.alt = b.titel;
-  q('strong').textContent = b.titel; q('.lb-onder span').textContent = b.tekst; const a = q('.lb-onder a'); a.hidden = !b.url; if (b.url) { a.href = b.url; a.textContent = `Bekijk de bron: ${b.bij}` } q('.lb-onder em').textContent = b.plek ? `Kijk op die pagina ${b.plek}.` : b.herkomst || ''; q('.lb-tel').textContent = lijst.length > 1 ? `${nr + 1} van ${lijst.length}` : ''; bak.querySelectorAll('[data-lb]').forEach(k => k.hidden = lijst.length < 2);
+  q('strong').textContent = b.titel; q('.lb-onder span').textContent = b.tekst; q('.lb-onder b').replaceChildren(bronregel(b)); q('.lb-onder em').textContent = plekregel(b); q('.lb-tel').textContent = lijst.length > 1 ? `${nr + 1} van ${lijst.length}` : ''; bak.querySelectorAll('[data-lb]').forEach(k => k.hidden = lijst.length < 2);
   hok.hidden = !b.vak; if (b.vak) ['left', 'top', 'width', 'height'].forEach((s, i) => hok.style[s] = b.vak[i] * 100 + '%');
   const laad = async s => { const i = new Image(); i.src = s; await i.decode(); return i }, geldt = () => bak.open && lijst[nr] === b && nr === ik;
   try {
