@@ -6431,3 +6431,45 @@ Het verhaal leest goed. De balk boven de pagina valt nu op twee regels en "3D-mo
 **Claude** (03:23)
 
 Alles klopt, ook op de telefoon. Nu het gesprek bijwerken en alles online zetten.
+
+
+**Claude** (03:24)
+
+Er zijn nu twee bouwverhalen en de footer is opnieuw ingedeeld. Alles is verstuurd. GitHub bouwt de site nog, dus de nieuwste pagina's heb ik online nog niet nagekeken. Op mijn eigen versie klopt alles, ook op telefoonformaat.
+
+**Twee bouwverhalen**
+- **[Hoe de site is gemaakt](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/bouwverhaal-site.html)** is nieuw. Het vertelt hoe ik artikelen zocht in Delpher en uit je presentaties haalde, ze uitknipte, akten opzocht, handschrift overschreef en alles liet voorlezen.
+- **Achter de schermen:** jouw plaatje met de gekleurde vakken staat erin. Je ziet ook een krantenpagina met het uitgeknipte bericht gemarkeerd, en een voorbeeld waar ik te vroeg had geknipt. Er staat eerlijk bij wat er misging en wat nog niet is nagekeken.
+- **[Hoe het 3D-model is gemaakt](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/bouwverhaal.html)** gaat nu alleen over de fontein. Het nieuwe verhaal heeft er een kort hoofdstuk over, met een link.
+
+**Footer**
+Je had gelijk: Zelf maken hoort niet bij het verhaal. Er zijn nu vijf groepen:
+- **Het verhaal:** de drie hoofdstukken en de tijdlijn
+- **Uitgelicht:** Starke, de brieven aan de koning en de rechtszaken
+- **De fontein in 3D:** ook Zelf maken
+- **Het onderzoek**
+- **Over deze site**
+
+**Eerder vandaag afgerond, en dit staat al goed online**
+- **[Tijdlijn](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/tijdlijn.html):** alle 255 documenten staan bij elkaar. Hij begint met de geboorteakten van Starke, Van den Bergh en Verwaaijen, met uitleg wie ze zijn. Verwaaijen is geboren op 24 september 1846 in Arnhem.
+- **Voorlezen:** achttien akten en brieven worden nu voorgelezen, en ook achttien krantenartikelen, waaronder dat over het examen uit 1863.
+- **Zoeken:** je vindt nu ook de akten en brieven, in de oude en de nieuwe spelling.
+- **Google:** de schermafbeeldingen zijn weg.
+
+**Nog niet klaar**
+- 142 krantenartikelen hebben nog geen stem. Hun tekst zit nog vol leesfouten en moet eerst worden nagekeken. Dat staat in de backlog.
+- Mijn overgeschreven handschrift is nog niet door een kenner bekeken.
+
+Je idee voor een register van personen, plaatsen en gebeurtenissen, een soort kleine Wikipedia, staat in de [backlog](BACKLOG.md). Daar heb ik verder niets aan gedaan.
+
+
+### Prompt 271 (03:24)
+
+> ![De geboorteakte van Starke met de overgeschreven tekst ernaast. Olaf heeft de toelichting onder de tekst rood omcirkeld.](site/beelden/gesprek/8df8a4c0.webp)
+>
+> Dat laten voorlezen van die actes, dat gaat echt zeer goed. Even bij de... wat ik aangegeven heb, die tekst, misschien moet je dat even in schuin gedrukt schrift doen of zo. Dat geen onderdeel is van de transcriptie. Doe dat maar even dan. En doe dat ook voor alle andere stukken die je gevonden hebt.
+
+
+**Claude** (03:25)
+
+Dit leest een stuk duidelijker, en de namen tussen haken zijn nu ook schuin. Ik doe hetzelfde op de pagina met de brieven en zet het online.

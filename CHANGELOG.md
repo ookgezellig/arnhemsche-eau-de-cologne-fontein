@@ -13,6 +13,7 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 **Eén tijdlijn met alle documenten**
 
+- Bij de hele tekst van een document staat onze eigen toelichting nu schuin en los van de tekst. Wat tussen rechte haken staat ook.
 - Kranten, akten, brieven, foto's en plattegronden staan nu samen op de tijdlijn, op volgorde. De krantenpagina en de pagina Archiefstukken zijn daarin opgegaan. Oude links komen goed uit.
 - Bovenaan staat wie de drie hoofdrolspelers zijn: Starke, Van den Bergh en Verwaaijen, elk met hun geboorteakte. De akten van Van den Bergh en Verwaaijen zijn nieuw.
 - Het Paleis voor Volksvlijt, de fontein in Philadelphia, de tekeningen en de andere foto's staan er ook bij.
