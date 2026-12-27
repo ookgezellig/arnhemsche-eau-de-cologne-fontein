@@ -6131,3 +6131,23 @@ Raak: de geboorteakte is geregistreerd bij het Stadsarchief Rotterdam. Ik vergel
 **Claude** (02:36)
 
 Bewezen. De ouders op beide akten zijn dezelfde. Ik zet het bewijs op de site en in de bevindingen.
+
+
+### Prompt 257 (02:37)
+
+> geboorteakte van Van den Berg vindt, als je geboorteakte van Van den Berg vindt, je zegt bij de Stadsarchief Rotterdam, kan je dan ook die geboorteakte ook aan de site toevoegen, zodat we kan zien wanneer die geboren is en dus hoe oud die is.
+
+
+**Claude** (02:37)
+
+De scan is te downloaden. Even kijken of dit wel de goede bladzijde is, want het bestand heet nummer 001 en de akte staat op blad 149.
+
+
+**Claude** (02:38)
+
+Zoals ik dacht: dit is alleen de eerste bladzijde van het register. Ik zoek blad 149 op in de viewer van het archief.
+
+
+**Claude** (02:38)
+
+De site vraagt hier om te bewijzen dat je een mens bent. Dat vinkje mag ik niet voor je zetten. Ik zet het venster voor je klaar en werk intussen het gesprek bij.
