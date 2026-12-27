@@ -6385,3 +6385,49 @@ Mooi: de stem loopt mee over het handschrift, oude links komen goed uit en zoeke
 **Claude** (03:16)
 
 Op de telefoon klopt het ook. Nu de omschrijvingen bij de beelden, een laatste controle en dan online.
+
+
+**Claude** (03:17)
+
+Alles klopt en er staan geen persoonlijke gegevens in. Ik zet het online.
+
+
+**Claude** (03:18)
+
+De wijzigingen zijn verstuurd. GitHub bouwt de site nu, en zodra dat klaar is controleer ik de pagina's online.
+
+
+### Prompt 270 (03:18)
+
+> ![Een controlebeeld van Claude: drie geboorteakten met om elk woord een geel, blauw of roze vak.](site/beelden/gesprek/27c5ca62.webp)
+>
+> ![Het blok Meer achtergrond op de homepage. Olaf heeft Het bouwverhaal rood omcirkeld.](site/beelden/gesprek/07855470.webp)
+>
+> ![De voet van de site. Olaf heeft Zelf maken, onder Het verhaal, rood omcirkeld.](site/beelden/gesprek/23c89018.webp)
+>
+> voor het kunnen laten voorlezen en uitschrijven van die actes dit soort screenshots gemaakt hebt. Ik vind het wel heel interessant, omdat ook in het hele bouwverhaal van deze website op te nemen. Want dit geeft echt een kijkje achter de schermen hoe je nou hoe je geschreven tekst omzet in digitale dingen, zeg maar. Dat betekent ook dat de huidige pagina over het bouwverhaal deze die lijkt alleen over het bouwen van de fontein, over het model te gaan, over het 3D-model. Maar misschien moeten we dan twee soorten bouwverhalen. Eén over de functionaliteit in de website. Dus alles wat AI eigenlijk doet. En één bouwverhaal specifiek over het 3D-model. Dus dat is wel een onderscheid, zeg maar. Verder in de footer wat ik nu zie. Ik weet niet of je hier al mee klaar bent. Maar ik zou zeggen hier dan... Oh, wacht even. Kijk hier. Moet je zelf even kijken wat je daarvan vindt. Ik zou niet zeggen dat zelf maken bij het verhaal hoort. In de footer. En ik weet ook niet of brieven aan de koning en Pieter Mens Starke nou in de footer moeten. Bij het verhaal, zeg maar. Dat moet je misschien iets anders inrichten. Dus ja, kijk naar, zeg maar, het bouwverhaal van hoe je de site hebt opgebouwd en dat je archiefstukken zelf hebt opgezocht, gedownload, getranscribeerd, dat je krantenartikelen helemaal zelfstandig uit Delver hebt gevonden en uitgesneden, dat je ook Delver artikelen uit mijn presentaties hebt weten te halen. Allemaal dat soort dingen, dus alles wat je gedaan hebt, dat wil ik eigenlijk een apart verhaal hebben en dan daarbinnen nog het verhaal hoe we dan het hele 3D-model gemaakt hebben. Dus daar wil ik een duidelijker onderscheid in hebben. Dus ja, kan je dit... kan je hiermee aan de slag gaan nadat je met de volgende taak klaar bent?
+
+
+**Claude** (03:18)
+
+Leuk idee, ik ga er nu mee aan de slag. Er komen twee bouwverhalen: hoe de website en het onderzoek zijn gemaakt, en hoe het 3D-model is gemaakt. Ook deel ik de footer opnieuw in.
+
+
+**Claude** (03:21)
+
+De vorige versie is gebouwd. Nu schrijf ik het nieuwe verhaal en splits ik het oude.
+
+
+**Claude** (03:22)
+
+De vorige versie staat goed online. Nu de documentatie, bouwen en bekijken.
+
+
+**Claude** (03:22)
+
+Het verhaal leest goed. De balk boven de pagina valt nu op twee regels en "3D-model" breekt af. Dat herstel ik, en dan bekijk ik de footer.
+
+
+**Claude** (03:23)
+
+Alles klopt, ook op de telefoon. Nu het gesprek bijwerken en alles online zetten.

@@ -11,7 +11,7 @@ from PIL import Image
 import zoekindex
 W = pathlib.Path(__file__).resolve().parents[2]
 REPO = 'https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein'
-PAGINAS = {'BOUWVERHAAL.md': 'bouwverhaal.html', 'BEVINDINGEN.md': 'bevindingen.html', 'BRONNEN.md': 'bronnen.html', 'PRINTEN.md': 'printen.html', 'PROMPTS.md': 'gesprek.html'}
+PAGINAS = {'BOUWVERHAAL-SITE.md': 'bouwverhaal-site.html', 'BOUWVERHAAL.md': 'bouwverhaal.html', 'BEVINDINGEN.md': 'bevindingen.html', 'BRONNEN.md': 'bronnen.html', 'PRINTEN.md': 'printen.html', 'PROMPTS.md': 'gesprek.html'}
 
 def slug(k):
     return re.sub(r'[^\w\- ]', '', re.sub(r'<.*?>', '', html.unescape(k)).lower()).strip().replace(' ', '-')
@@ -53,7 +53,7 @@ def omzetten(t):
             while j < len(r) and not r[j].startswith('```'): j += 1
             uit.append('<pre class="rol" tabindex="0" role="group" aria-label="Code"><code>' + html.escape('\n'.join(r[i+1:j])) + '</code></pre>'); i = j + 1; continue
         if m := re.match(r'^(#{1,4})\s+(.*)', s):
-            n, k = len(m[1]), zin(m[2]); uit.append(f'<h{n} id="{slug(k)}">{k}</h{n}>')
+            n, k = len(m[1]), zin(m[2]); uit.append(f'<h{n} id="{slug(k)}">' + k.replace('3D-model', '<span class="heel">3D-model</span>') + f'</h{n}>')
             if n == 2: koppen.append((slug(k), k))
             i += 1; continue
         if m := re.fullmatch(r'\s*!\[([^\]]*)\]\(([^)]+)\)\s*', s):
@@ -89,9 +89,13 @@ def omzetten(t):
 MENU = [('index.html#verhaal', 'Verhaal'), ('index.html#zaal3d', '3D-model'), ('tijdlijn.html', 'Tijdlijn'), ('maak.html', 'Zelf maken'), ('index.html#achtergrond', '<span class="breed">Achtergrond</span><span class="smal">Meer</span>')]
 HOOFDSTUKKEN = [('voor.html', 'Voor de fontein', '1872 tot 1875'), ('index.html#verhaal', 'De fontein', '1875 tot 1879'), ('na.html', 'Na de fontein', '1880 tot 1937')]
 ONDER = {'index.html': 1, 'starke.html': 1, 'brieven.html': 1, 'voor.html': 0, 'na.html': 2, 'rechtszaken.html': 2} # bij welk hoofdstuk een pagina hoort
-ACHTER = [('bouwverhaal.html', 'Bouwverhaal', 'Hoe is het 3D-model gemaakt?'), ('bevindingen.html', 'Bevindingen', 'Wat weten we nu over de echte fontein?'),
+ACHTER = [('bouwverhaal-site.html', 'Bouwverhaal site', 'Hoe zijn het onderzoek en de site gemaakt?'), ('bouwverhaal.html', 'Bouwverhaal 3D-model', 'Hoe is de fontein nagebouwd?'), ('bevindingen.html', 'Bevindingen', 'Wat weten we nu over de echte fontein?'),
           ('bronnen.html', 'Bronnen en keuzes', 'Waar berust het model op, en wat is ingevuld?'), ('gesprek.html', 'Het gesprek', 'Wat zeiden Olaf en Claude tegen elkaar?')]
-OVER = [('details.html', 'Details en maten'), ('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
+VOET = [('Het verhaal', [(u, t) for u, t, _ in HOOFDSTUKKEN] + [('tijdlijn.html', 'Tijdlijn')]),
+        ('Uitgelicht', [('starke.html', 'Pieter Menso Starke'), ('brieven.html', 'De brieven aan de koning'), ('rechtszaken.html', 'De rechtszaken')]),
+        ('De fontein in 3D', [('index.html#zaal3d', '3D-model'), ('maak.html', 'Zelf maken'), ('details.html', 'Details en maten'), ('adressen.html', 'Webadressen')]),
+        ('Het onderzoek', [('bevindingen.html', 'Bevindingen'), ('bronnen.html', 'Bronnen en keuzes'), ('DEEL1', 'Artikel van <span class="naam">Olaf Janssen</span>, deel 1'), ('DEEL2', 'Artikel van <span class="naam">Olaf Janssen</span>, deel 2'), (REPO + '/blob/main/BRONNEN-UITZOEKEN.md', 'Bronnen die we nog zoeken')]),
+        ('Over deze site', [('bouwverhaal-site.html', 'Hoe de site is gemaakt'), ('bouwverhaal.html', 'Hoe het 3D-model is gemaakt'), ('gesprek.html', 'Het gesprek met Claude'), ('toegankelijk.html', 'Toegankelijkheid'), (REPO, 'Alle bestanden op GitHub')])]
 ICOON = "site/beelden/logo.svg"
 VANDAAG = datetime.date.today(); MAANDNAAM = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 COMMONS = 'https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._'
@@ -143,9 +147,7 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 {inhoud}
 <footer class="sitevoet" id="voet" tabindex="-1"><div class="maat">
  <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
- <div><h2>Het verhaal</h2><ul>{lijstje([(u, t) for u, t, _ in HOOFDSTUKKEN] + [('brieven.html', 'De brieven aan de koning'), ('starke.html', 'Pieter Menso Starke'), ('rechtszaken.html', 'De rechtszaken')] + MENU[1:4], naam)}</ul></div>
- <div><h2>Over de reconstructie</h2><ul>{lijstje([(u, t) for u, t, _ in ACHTER] + OVER, naam)}</ul></div>
- <div><h2>Zelf verder zoeken</h2><ul><li><a href="{DEEL1}">Artikel van <span class="naam">Olaf Janssen</span>, deel 1</a></li><li><a href="{DEEL2}">Artikel van <span class="naam">Olaf Janssen</span>, deel 2</a></li><li><a href="{REPO}/blob/main/BRONNEN-UITZOEKEN.md">Bronnen die we nog zoeken</a></li><li><a href="{REPO}">Alle bestanden op GitHub</a></li></ul></div>
+ <nav class="voetlinks" aria-label="Alle pagina's">{''.join(f'<div><h2>{k}</h2><ul>{lijstje([({"DEEL1": DEEL1, "DEEL2": DEEL2}.get(u, u), t) for u, t in l], naam)}</ul></div>' for k, l in VOET)}</nav>
  <div class="slot"><p>Het onderzoek naar de fontein is van <span class="naam">Olaf Janssen</span>. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
  <p><strong>Rechten.</strong> Niet alles op deze site is vrij te gebruiken. Een deel is publiek domein en de artikelen van <span class="naam">Olaf Janssen</span> hebben de licentie CC BY-SA. Van enkele beelden zoeken we de rechten nog uit. <a href="bronnen.html#rechten">Bekijk eerst wat er per bron geldt</a></p>
  <p>Laatste update: <time datetime="{VANDAAG.isoformat()}">{VANDAAG.day} {MAANDNAAM[VANDAAG.month - 1]} {VANDAAG.year}</time></p>

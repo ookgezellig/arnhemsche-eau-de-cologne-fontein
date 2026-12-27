@@ -11,7 +11,7 @@ import fitz
 from PIL import Image
 from maak_handschrift import oud as handschrift
 W = pathlib.Path(__file__).resolve().parents[2]; TEKST = W / 'scripts/website/voorleesteksten'
-NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'voor.html': 'Voor de fontein', 'na.html': 'Na de fontein', 'maak.html': 'Zelf maken', 'tijdlijn.html': 'Tijdlijn', 'brieven.html': 'De brieven aan de koning', 'starke.html': 'Pieter Menso Starke', 'rechtszaken.html': 'De rechtszaken', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'toegankelijk.html': 'Toegankelijkheid', 'adressen.html': 'Webadressen', 'gesprek.html': 'Het gesprek'}
+NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'voor.html': 'Voor de fontein', 'na.html': 'Na de fontein', 'maak.html': 'Zelf maken', 'tijdlijn.html': 'Tijdlijn', 'brieven.html': 'De brieven aan de koning', 'starke.html': 'Pieter Menso Starke', 'rechtszaken.html': 'De rechtszaken', 'bouwverhaal-site.html': 'Hoe de site is gemaakt', 'bouwverhaal.html': 'Hoe het 3D-model is gemaakt', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'toegankelijk.html': 'Toegankelijkheid', 'adressen.html': 'Webadressen', 'gesprek.html': 'Het gesprek'}
 
 def schoon(t):
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'</?(?:a|b|i|em|strong|span|time|code|cite)\b[^>]*>', '', t))))).strip()

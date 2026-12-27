@@ -1,14 +1,15 @@
-# Het bouwverhaal
+# Hoe het 3D-model is gemaakt
 
 Hoe een verdwenen parfumfontein uit 1876 op één dag weer vorm kreeg, met de omwegen erbij.
 
 Op 25 december 2026 vroeg Olaf Janssen aan Claude, een AI-model, om de Arnhemsche Eau de
 Cologne-fontein in 3D te reconstrueren. Van de fontein is na 1879 niets meer bekend. Wat rest zijn
 foto's, een prent, een plattegrond, een ontwerptekening en krantenberichten. Olaf leverde de bronnen, keek mee
-en corrigeerde. Claude mat, modelleerde en tekende, in **Claude 3D Builds**. Het hele gesprek staat
-in [PROMPTS.md](PROMPTS.md).
+en corrigeerde. Claude mat, modelleerde en tekende, in **Claude 3D Builds**. Het hele gesprek lees je
+[op de site](PROMPTS.md).
 
-Dit verhaal gaat over het maken. Wat het opleverde aan kennis over de echte fontein staat in de [bevindingen](BEVINDINGEN.md).
+Dit verhaal gaat over het maken van het model. Hoe de website eromheen ontstond, met de kranten, de akten en het voorlezen, lees je in
+[hoe deze site is gemaakt](BOUWVERHAAL-SITE.md). Wat het opleverde aan kennis over de echte fontein staat in de [bevindingen](BEVINDINGEN.md).
 Welke bron waarvoor is gebruikt en wat is ingevuld, staat bij [bronnen en keuzes](BRONNEN.md). Zelf bouwen? Lees dan
 [printen en in elkaar zetten](PRINTEN.md).
 
@@ -119,7 +120,7 @@ In het model loopt het water van de schotel via de kern naar de drie koppen, val
 kraan in de kast. De buizen en het vat zijn verzonnen, want geen bron beschrijft ze. **Het printmodel is niet bedoeld om met vloeistof te vullen.**
 De berekening staat in [bevinding 14](BEVINDINGEN.md#14-hoe-het-water-liep).
 
-## 9. De website
+## 9. Het model op de website
 
 Op [de website](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) kun je om de fontein heen lopen, hem uit elkaar trekken, en hem
 massief, doorschijnend of als skelet bekijken. Tik op een onderdeel en je ziet het los, met het stukje van de bron waar het vandaan
@@ -144,12 +145,6 @@ De zaal is niet meer leeg. Er staan bezoekers in de kleding van 1876, er klinken
 geroezemoes; dat klonk als een grote massa. Nu praten er een paar groepjes, ook kinderen, over wat ze zien. Kom je dichtbij, dan maken de bezoekers plaats. Alleen de vrouw in het
 wit blijft staan. Haar tekende Cuypers zelf naast zijn ontwerp, en je kunt haar aanklikken. Wat uit bronnen komt en wat is bedacht, staat in
 [Bronnen en keuzes](BRONNEN.md#de-figuren-in-het-3d-model).
-
-Olaf wilde het geluid ook verbinden met de artikelen. Bij elk bericht staat nu een knop *Lees voor*. Eerst waren dat alleen de eerste regels, met een
-mannen- of een vrouwenstem. Later koos hij voor alleen de mannenstem, iets sneller, en voor het hele artikel. Zo kunnen ook mensen die niet kunnen zien alles volgen.
-Daarna werd de stem nog sneller en kwam er een knop voor de snelheid bij, omdat wie veel met voorleessoftware werkt vaak heel snel luistert. Tijdens het voorlezen loopt
-een gele markering met de stem mee over de oude krant. Je springt vooruit of terug met de tijdbalk, of door een woord aan te klikken. Wie in de zaal het geluid aanzet, hoort bovendien
-iemand zacht een willekeurig artikel voorlezen.
 
 Later kwamen er een knop voor het bovenaanzicht en een uitgang bij. In de zaal zat nog geen deur. De witte flessen leken op moderne melkflessen; ze zien er nu uit als
 steengoed, en ook de verf en het metaal zijn minder glad. Waarom, staat in [bevinding 2](BEVINDINGEN.md#2-zes-soorten-flessen).
@@ -183,16 +178,6 @@ volgt elke figuur een eigen plaat, en is de kinderwagen gemaakt naar één wagen
 De foto van dat wagentje heeft geen vrije licentie. Olaf koos ervoor hem toch te tonen, met volledige bronvermelding en een uitleg over de rechten. Daarnaast staan een vergelijkbaar wagentje van John Ward, een oude prent, een patent uit 1874 en een tekening uit 1873. Voor de mannen was er eerst alleen een plaat met hoeden. Later kwamen er een modeplaat uit 1877 en
 twee bewaarde kledingstukken bij.
 
-### Letters uit de negentiende eeuw
-
-De titels staan in Besley. Die letter gaat terug op de Clarendon, die in 1845 in Londen is gemaakt en in de tijd van de fontein veel werd gebruikt. De gewone tekst staat in Literata, die is gemaakt om lang van een scherm te lezen.
-Onderaan elke pagina kun je overstappen op Atkinson Hyperlegible Next, een letter zonder schreven van het Braille Institute voor mensen die minder goed zien.
-
-### Een adres voor alles
-
-Elk onderdeel, elk bericht en elke figuur heeft nu een eigen webadres. Zo kun je iemand precies laten zien wat jij ziet, en werkt de knop Terug van je browser zoals je verwacht.
-Alle adressen staan bij elkaar op de pagina [Webadressen](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/adressen.html).
-
 ### Zien wat er gebeurt
 
 Olaf klikte op Kastjes open en zag niets, want hij stond met zijn rug naar de kastjes. Nu rekent de zaal eerst uit of het deel in beeld is. Zo niet, dan loop je ernaartoe en gaan daarna pas de deurtjes open. Dat geldt ook voor het water en het gordijn.
@@ -202,20 +187,6 @@ Olaf klikte op Kastjes open en zag niets, want hij stond met zijn rug naar de ka
 Olaf wilde de figuren uit de zaal kunnen printen, in kleur. Op het scherm bestaan ze uit losse schilletjes die door elkaar steken. Daar kan een printer niets mee.
 Een script vult elk figuur daarom op met blokjes van 0,32 mm. De buitenkant daarvan wordt weer een gladde vorm, overal 0,28 mm dikker dan op het scherm.
 Daarna wordt de vorm per kleur verdeeld. Zo zijn er 14 figuren van één stuk. Ze zijn nog niet geprint.
-
-### Voor iedereen te gebruiken
-
-Elke knop onder het 3D-model heeft een toets, en alles is met het toetsenbord te bereiken. De pagina's zijn met een automatische controle nagekeken. Wat dat wel en niet zegt, staat op de pagina [Toegankelijkheid](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/toegankelijk.html).
-
-### Zoeken
-
-Met 60 berichten, twee artikelen en negen pagina's werd het lastig iets terug te vinden. De zoekpagina doorzoekt alle tekst en verdeelt de resultaten over twee tabbladen: kranten en publicaties, en de site zelf. De index wordt
-gemaakt als de site wordt gebouwd. Zoeken gebeurt in je eigen browser, dus wat je intikt gaat nergens heen.
-
-Lang draaide de website alleen om het 3D-model. Olaf miste het belangrijkste: waarom is die fontein gemaakt? Wie de site opent, weet niets van een parfumfabriek
-in Arnhem of van het Paleis voor Volksvlijt. De voorpagina vertelt daarom nu eerst het verhaal, geschreven naar zijn twee artikelen en met de oude krantenberichten
-ernaast. De kranten, de onderdelen met hun maten en het zelf maken kregen elk een eigen pagina. Alles over de reconstructie zelf staat op de achtergrond, en is via
-de vaste voet van elke pagina te vinden. Dit gesprek lees je als [chat](PROMPTS.md).
 
 ## 10. De fontein van steentjes
 

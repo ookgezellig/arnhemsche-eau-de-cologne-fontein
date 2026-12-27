@@ -5,6 +5,12 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 ## 27 december 2026
 
+**Twee bouwverhalen**
+
+- Nieuw: hoe deze site is gemaakt. Over kranten zoeken in Delpher, uitknippen, akten opzoeken, handschrift lezen en laten voorlezen, en wat er misging. Met beelden van achter de schermen.
+- Het andere bouwverhaal gaat nu alleen over het 3D-model.
+- De voet is opnieuw ingedeeld: het verhaal, uitgelicht, de fontein in 3D, het onderzoek en over deze site.
+
 **Eén tijdlijn met alle documenten**
 
 - Kranten, akten, brieven, foto's en plattegronden staan nu samen op de tijdlijn, op volgorde. De krantenpagina en de pagina Archiefstukken zijn daarin opgegaan. Oude links komen goed uit.

@@ -301,13 +301,13 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 .sitekop li a{white-space:nowrap;display:flex;align-items:center;min-height:44px;padding:0 .8rem;font-size:1.15rem}
 .sitekop li a:hover,.sitekop .merk:hover{color:#fff}.sitekop [aria-current]{color:var(--goud);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
 .sitevoet{background:var(--gordijn);color:#f4e6cf;padding:3rem 0 2.5rem;font-size:1.1rem}
-.sitevoet .maat{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:2rem 2.5rem}.voetmerk a{display:block;text-decoration:none;color:var(--goud)}.voetmerk img{height:7.5rem;width:auto}.voetmerk strong{display:block;font:600 1.45rem/1.15 var(--titel);margin-top:.8rem;max-width:12em}.naam{word-spacing:.16em}
+.sitevoet .maat{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:2rem 3rem}.voetlinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(14.5rem,1fr));gap:2rem 2.5rem}.voetmerk a{display:block;text-decoration:none;color:var(--goud)}.voetmerk img{height:7.5rem;width:auto}.voetmerk strong{display:block;font:600 1.45rem/1.15 var(--titel);margin-top:.8rem;max-width:12em}.naam{word-spacing:.16em}
 .sitevoet h2{font-size:1.5rem;color:var(--goud);margin-bottom:.5rem}.sitevoet ul{list-style:none;margin:0;padding:0}.sitevoet li a{display:inline-block;padding:.3em 0}
 .sitevoet a:hover{color:var(--goud)}.sitevoet .slot{grid-column:1/-1;border-top:1px solid rgb(244 230 207/.25);padding-top:1.2rem}.sitevoet p{margin:0 0 .7rem;max-width:78ch}.sitevoet p:last-child{margin:0}
 .paginakop{background:var(--gordijn);color:#f4e6cf;padding:2.4rem 0 2.2rem}
 .paginakop .maat{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:1rem 3rem;align-items:end}.paginakop h1{font-size:clamp(2.5rem,5vw,4.2rem)}.paginakop p{margin:0}.paginakop a:hover{color:var(--goud)}
 .achterbalk ul,.ankers ul{margin-top:0;margin-bottom:0}
-.achterbalk{background:var(--vlak)}.achterbalk ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0}
+.achterbalk{background:var(--vlak)}.achterbalk ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;padding:0}
 .achterbalk a{display:block;height:100%;padding:.9rem 1rem .9rem 0;text-decoration:none;line-height:1.25;font-size:1.05rem;border-bottom:4px solid transparent}.achterbalk strong{display:block;font-size:1.2rem}.achterbalk [aria-current]{border-color:var(--rood)}
 .ankers{position:sticky;top:var(--kop);z-index:10;background:var(--vlak);border-bottom:1px solid rgb(42 26 22/.15)}.ankers ul{display:flex;overflow-x:auto;scrollbar-width:none;list-style:none;padding:0;gap:.3rem 1.6rem}.ankers a{display:flex;align-items:center;min-height:48px;text-decoration:none;white-space:nowrap}.ankers a:hover{text-decoration:underline}
 :has(>.ankers) :is(section,h2)[id]{scroll-margin-top:3rem}
@@ -503,3 +503,4 @@ figcaption cite a{display:inline-block;padding:.2rem 0}
 .tijdlijn{padding-top:0}.hoofdrollen{background:#f6ecd9;padding:2.2rem 0 2rem;margin-bottom:2.2rem}.hoofdrollen h2{margin-bottom:.5rem}.hoofdrollen ul{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 2.4rem}.hoofdrollen h3{margin:0 0 .4rem}.hoofdrollen li p{margin:0 0 .6rem}
 .krantmuur small{display:block;font-size:1rem;color:#6a5750;margin-bottom:.15rem}.vormkeus{margin:-.6rem 0 1.4rem}.vormkeus select{font:inherit;min-height:44px;padding:.3em .6em;margin-left:.5em;max-width:100%;border:2px solid var(--inkt);background:#fff;color:var(--inkt);border-radius:0}
 @media (max-width:760px){.hoofdrollen ul{grid-template-columns:1fr}.vormkeus select{display:block;margin:.3rem 0 0;width:100%}}
+.heel{white-space:nowrap}

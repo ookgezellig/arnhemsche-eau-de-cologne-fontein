@@ -87,4 +87,6 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 
 ## Documentatie bijhouden
 
+- Er zijn twee bouwverhalen. `BOUWVERHAAL-SITE.md` gaat over het onderzoek en de website: zoeken, uitknippen, overschrijven, voorlezen. `BOUWVERHAAL.md` gaat alleen over het 3D-model en het zelf maken.
+  Komt er een nieuwe werkwijze bij of ging er iets mis, zet dat dan in het goede verhaal, liefst met een beeld van achter de schermen (`maak_bouwverhaalbeelden.py`).
 - Nieuwe vondsten in `BEVINDINGEN.md`, ideeën voor later in `BACKLOG.md`, wijzigingen per dag in `CHANGELOG.md`.

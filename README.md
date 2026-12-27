@@ -11,7 +11,8 @@ blader door de oude kranten of bouw hem zelf.
 ![Foto uit circa 1876 en het model vanaf hetzelfde standpunt](beelden/renders/foto-en-model.jpg)
 
 - **[Bevindingen](BEVINDINGEN.md):** wat het namaken aan nieuws over de fontein opleverde
-- **[Bouwverhaal](BOUWVERHAAL.md):** hoe het model ontstond, van de eerste foto tot de website
+- **[Hoe deze site is gemaakt](BOUWVERHAAL-SITE.md):** kranten zoeken, uitknippen, handschrift lezen en laten voorlezen
+- **[Hoe het 3D-model is gemaakt](BOUWVERHAAL.md):** van de eerste foto tot de zaal en de printbestanden
 - **[Printen en in elkaar zetten](PRINTEN.md):** printer, materiaal en bouwvolgorde
 - **[Bronnen en keuzes](BRONNEN.md):** wat zeker is, wat geschat is en wat is ingevuld
 - **[Wat er is veranderd](CHANGELOG.md):** de wijzigingen per dag
@@ -72,7 +73,8 @@ Zie [BACKLOG.md](BACKLOG.md). De belangrijkste open punten zijn een proefprint, 
 ```
 README.md         dit overzicht
 BEVINDINGEN.md    nieuwe bevindingen over de fontein, met zekerheid
-BOUWVERHAAL.md    hoe het model ontstond
+BOUWVERHAAL-SITE.md  hoe het onderzoek en de site ontstonden
+BOUWVERHAAL.md    hoe het 3D-model ontstond
 PRINTEN.md        hoe je het print en in elkaar zet
 BRONNEN.md        bronnen, verschillen en keuzes
 HOSTING.md        waar de site en de bronnen kunnen staan als het te groot wordt
