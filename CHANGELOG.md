@@ -12,6 +12,7 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 - Het 3D-model en het verhaal staan nu voorop. Hoe het model is gemaakt en de maten staan onder Achtergrond.
 - Bij 21 krantenberichten die de fabriek niet noemen, staat nu waarom ze er toch bij horen. Op de krantenpagina hebben ze het label Achtergrond.
 - De uitsnede van het Weekblad van het Recht van 25 september 1884 was niet compleet. De tweede uitspraak staat er nu ook op.
+- De leeftijd van Van den Bergh is onderbouwd met zijn geboorteakte uit Rotterdam.
 
 **Zelf maken**
 

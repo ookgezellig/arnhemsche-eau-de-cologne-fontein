@@ -668,6 +668,9 @@ Sindsdien staan de lange brieven er helemaal op. Dit valt op naast de twee artik
 - **Eén en dezelfde fontein.** Gerard Keller schrijft in het Soerabaijasch handelsblad van 21 augustus 1879 dat de fontein in Arnhem dezelfde is als in
   Philadelphia en Parijs.
 - **De prent.** De grote advertentie met de lijntekening stond al op 14 oktober 1876 in de Arnhemsche Courant.
+- **De leeftijd van Van den Bergh.** Hij is geboren op 25 juni 1845 in Rotterdam ([geboorteakte 1845.1586, Stadsarchief Rotterdam](https://hdl.handle.net/21.12133/8AB2923511124BB79C222F03243C32E9)). In januari 1872 was hij dus 26, zoals deel 1 van het artikel al
+  zegt. Op zijn [huwelijksakte van 28 mei 1874](https://permalink.geldersarchief.nl/B7553B76227F4A8AB6E4EBB42B074266) is hij 28, en staan dezelfde ouders: Willem Samuel van den Bergh en Ida Willemina Roodenburg. In de overlijdensadvertentie van 1907 is hij 62.
+  Eén stamboom noemt 25 juli 1845. Dat klopt niet met de akte. Gelezen zijn de gegevens die de archieven van de akten hebben ingevoerd, niet de scans zelf.
 - **De oprichting.** De vergunning uit december 1873 noemt alleen Van den Bergh. De akte met Verwaaijen is van 15 maart 1875 en werkt terug tot
   1 oktober 1873.
 - **De prijs in Parijs.** Een advertentie uit 1879 claimt de hoogste bekroning. Het was een eervolle vermelding.

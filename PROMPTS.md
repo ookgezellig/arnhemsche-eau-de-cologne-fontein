@@ -6062,3 +6062,72 @@ De tabbladen werken. Op de telefoon schuift het vergrootglas naar een tweede reg
 **Claude** (02:31)
 
 Het label leest nu als gewone tekst op een eigen regel. Dan zet ik je beelden met een omschrijving in het gesprek.
+
+
+**Claude** (02:32)
+
+Alles klopt nu, op groot scherm en op de telefoon. Ik zet het online.
+
+
+**Claude** (02:32)
+
+De drie hoofdstukken, de rechtszaken en de uitleg bij de losse berichten zijn klaar. Ik zet ze nu online en laat het weten zodra ik de site heb gecontroleerd.
+
+**Drie tabbladen boven het verhaal**
+- **Voor de fontein (1872 tot 1875):** de oliefabriek, de start van de eau de cologne en de eerste verkoop. Je had de straten goed: de fabriek begon aan de Bergstraat en kapper Neervoort verkocht het water in de Roggestraat.
+- **De fontein (1875 tot 1879):** Amsterdam, Philadelphia, Parijs en Arnhem. Dit blijft het hoofdverhaal op de homepage.
+- **Na de fontein (1880 tot 1937):** onder meer de rechtszaken, mevrouw Rutgers-Breijer, de brand, Oudshoorn en Verhoeven. Er staat bij dat jij over de jaren na 1897 nog veel meer onderzoek hebt liggen. Deel 3 van je PowerPoints heb ik niet bekeken.
+
+Het verhaal en de 3D-werelden staan nu voorop. Philadelphia heeft daar al een plek, met de opmerking dat die wereld nog gebouwd moet worden. Hoe het model is gemaakt en de maten staan onder Achtergrond.
+
+**De rechtszaken**
+- Elbers en Van den Bergh voerden twee zaken door elkaar. Bij de Hoge Raad wonnen ze er allebei één.
+- In november 1883 moest Van den Bergh eerst nog ruim 2.846 gulden aan Elbers betalen. Een half jaar later draaide het gerechtshof dat terug.
+- Zijn faillissement kwam niet door Elbers, maar door een stoomververij waarvan hij mede-eigenaar was.
+- Hoe het na 1885 afliep, heb ik niet gevonden. De samenvatting is van mij, er heeft nog geen jurist naar gekeken.
+
+**De krantenberichten**
+- Bij 21 berichten die de fabriek niet noemen, staat nu waarom ze er toch bij horen. Dat geldt ook voor jouw voorbeeld over Leeuwarden.
+- De "gekke knop" was mijn label bij die berichten. Er staat nu in gewone grijze letters: "Achtergrond, noemt de fabriek niet".
+- In de uitsnede van 25 september 1884 ontbrak de tweede uitspraak. Die staat er nu bij.
+
+In je schermafdruk was het vlak boven het verhaal zwart, op de plek van het 3D-model. Bij mij gebeurt dat niet. Zie je het nog eens, laat me dan weten wat je net daarvoor deed.
+
+
+**Claude** (02:34)
+
+Alles staat online. Ik heb de homepage, de nieuwe pagina's, de krantenpagina en het gesprek op de live site gecontroleerd en ze openen allemaal.
+
+- [De fontein, met de drie tabbladen](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/index.html#verhaal)
+- [Voor de fontein](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/voor.html)
+- [Na de fontein](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/na.html)
+- [De rechtszaken](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/rechtszaken.html)
+
+Zie je nog de oude versie, ververs de pagina dan met Ctrl+F5.
+
+
+### Prompt 256 (02:35)
+
+> ![De tekst Eerst olie op de pagina Voor de fontein. Olaf heeft de woorden nog maar 26 rood omcirkeld.](site/beelden/gesprek/c470c621.webp)
+>
+> Hey, hier zeg je dat hij 26 was. Hoe weet jij dat? Heb ik dat zelf ergens een keer in een presentatie gezegd? Of via zijn geboorteakte of zo? Zijn geboortedatum? Hoe kan je dat bewijzen?
+
+
+**Claude** (02:36)
+
+Dat getal komt uit deel 1 van je eigen artikel. Ik zoek op waar het daar op rust.
+
+
+**Claude** (02:36)
+
+De leeftijd is te onderbouwen. Ik kijk nog of de geboorteakte zelf online te vinden is, want de twee stambomen op jouw dia noemen een andere maand.
+
+
+**Claude** (02:36)
+
+Raak: de geboorteakte is geregistreerd bij het Stadsarchief Rotterdam. Ik vergelijk de ouders met die op zijn huwelijksakte, om zeker te weten dat het dezelfde man is.
+
+
+**Claude** (02:36)
+
+Bewezen. De ouders op beide akten zijn dezelfde. Ik zet het bewijs op de site en in de bevindingen.
