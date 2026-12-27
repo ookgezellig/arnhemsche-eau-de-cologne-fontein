@@ -1038,52 +1038,6 @@ export const CORPUS = [
   "machinaal": true
  },
  {
-  "src": "site/beelden/kranten/1924-06-07-arnhemsche-courant.webp",
-  "klein": "site/beelden/kranten/klein/1924-06-07-arnhemsche-courant.webp",
-  "maat": [
-   870,
-   1395
-  ],
-  "soort": "fabriek achtergrond",
-  "titel": "Arnhemsche Courant, 7 juni 1924",
-  "kaart": [
-   "7 juni 1924",
-   "Arnhemsche Courant"
-  ],
-  "kop": "Foto van het Nutsgebouw in de Weerdjesstraat",
-  "tekst": "Een foto van het Nutsgebouw in de Weerdjesstraat in Arnhem. Volgens het bijschrift zat de Remonstrantse Kerk er van 1878 tot 1903.",
-  "staat": "Een foto van het Nutsgebouw in de Weerdjesstraat in Arnhem. Volgens het bijschrift zat de Remonstrantse Kerk er van 1878 tot 1903.",
-  "duiding": "",
-  "verband": "De fontein stond in februari 1878 in dit gebouw, voordat ze naar Parijs ging. Dat staat niet bij de foto, maar wel in de Arnhemsche Courant van 4 februari 1878.",
-  "plek": "links, onderaan",
-  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000105143:mpeg21:a0091",
-  "bij": "p. 13, Delpher",
-  "machinaal": true
- },
- {
-  "src": "site/beelden/kranten/1929-01-04-arnhemsche-courant.webp",
-  "klein": "site/beelden/kranten/klein/1929-01-04-arnhemsche-courant.webp",
-  "maat": [
-   880,
-   1460
-  ],
-  "soort": "fabriek achtergrond",
-  "titel": "Arnhemsche Courant, 4 januari 1929",
-  "kaart": [
-   "4 januari 1929",
-   "Arnhemsche Courant"
-  ],
-  "kop": "Foto van notaris S.T.J. Roes",
-  "tekst": "Notaris S.T.J. Roes krijgt op eigen verzoek ontslag.",
-  "staat": "Notaris S.T.J. Roes krijgt op eigen verzoek ontslag.",
-  "duiding": "",
-  "verband": "Roes was in 1884 en 1885 de curator van Van den Bergh, toen die failliet was. Daarover gaat dit bericht niet.",
-  "plek": "rechts, bovenaan",
-  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000107023:mpeg21:a0040",
-  "bij": "p. 5, Delpher",
-  "machinaal": true
- },
- {
   "src": "site/beelden/kranten/1863-07-08-nieuw-amsterdamsch-handels-en-effectenblad.webp",
   "klein": "site/beelden/kranten/klein/1863-07-08-nieuw-amsterdamsch-handels-en-effectenblad.webp",
   "maat": [

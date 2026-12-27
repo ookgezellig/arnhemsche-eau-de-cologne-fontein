@@ -6473,3 +6473,29 @@ Je idee voor een register van personen, plaatsen en gebeurtenissen, een soort kl
 **Claude** (03:25)
 
 Dit leest een stuk duidelijker, en de namen tussen haken zijn nu ook schuin. Ik doe hetzelfde op de pagina met de brieven en zet het online.
+
+
+**Claude** (03:28)
+
+De toelichting staat nu schuin en los van de overgeschreven tekst, met een streepje ervoor. Dat geldt voor alle documenten: akten, brieven, krantenberichten en advertenties.
+
+Wat tussen rechte haken staat, zoals *[handtekeningen van M.P. Starke, …]*, heb ik ook schuin gezet. Dat is uitleg en staat niet zo in de akte. Op de [pagina met de brieven aan de koning](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/brieven.html) is het net zo.
+
+Ik heb het bekeken bij de akte van Starke en het krantenbericht over het examen, en daar klopt het. De wijziging is verstuurd. GitHub bouwt de site nog, dus online zie je het over een paar minuten.
+
+
+**Claude** (03:28)
+
+Alles staat nu online en ik heb het daar nagekeken: de schuine toelichting bij de documenten, de brieven aan de koning, de twee bouwverhalen en de nieuwe footer. Zie je nog de oude versie, ververs de pagina dan met Ctrl+F5.
+
+
+### Prompt 272 (03:29)
+
+> ![De tijdlijn met een krantenfoto van het Nutsgebouw uit 1924 en een portret van notaris Roes uit 1929. Olaf wil ze weg hebben.](site/beelden/gesprek/e4839e3e.webp)
+>
+> Deze twee foto's, of scans, die mogen wel weg. Die hoeven we niet in de site te hebben.
+
+
+**Claude** (03:30)
+
+Ik haal ze van de site, maar bewaar de originele scans in de repo als bron bij je noten 4 en 42. In de gegevens zet ik dat ze niet op de site horen, zodat ze later niet vanzelf terugkomen.

@@ -44,7 +44,7 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - Zet uitsneden nooit in een aparte map, ook niet bij een nieuwe zoekactie. Controleer eerst of het artikel er al is: zelfde krant en dag, dan de inhoud vergelijken.
 - Berichten uit de presentaties staan in `scripts/kranten/presentaties.json` en worden geknipt met `knip_presentaties.py`. Daarna draai je `scripts/website/maak_corpus.py <werkmap>`,
   `scripts/commons/maak_voorstel.py <werkmap>` en `maak_berichten.py`.
-- Elk artikel in `bronnen/kranten/` staat verkleind als WebP in `site/beelden/kranten/`. Alleen een heel lange strook blijft JPG. De grote scan komt niet op een pagina.
+- Elk artikel in `bronnen/kranten/` staat verkleind als WebP in `site/beelden/kranten/`. Alleen een heel lange strook blijft JPG. Wil Olaf een bericht niet op de site, zet dan `"niet_op_site": true` in `noten.json` of `presentaties.json`. Dat is zo bij 1924-06-07 en 1929-01-04. De scan in `bronnen/kranten/` blijft. De grote scan komt niet op een pagina.
 - Akten, brieven en foto's staan in `bronnen/archief/`, met de gegevens in `scripts/website/archief.json`. Alles staat samen met de kranten op de tijdlijn (`tijdlijn.html`), op de dag waarop het in het verhaal gebeurde.
   Het zijn allemaal documenten die de geschiedenis van de fabriek vertellen. Maak geen aparte pagina per herkomst.
 - Een akte of brief overschrijven: maak `scripts/website/handschrift/<naam>.txt`, regel voor regel met de plek op de scan. Draai `maak_handschrift.py <map>` en bekijk de vakken, dan `maak_voorlezen.py` en `bouw.py`.

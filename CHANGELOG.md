@@ -5,6 +5,10 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 ## 27 december 2026
 
+**Tijdlijn**
+
+- De foto van het Nutsgebouw uit 1924 en het portret van notaris Roes uit 1929 staan niet meer op de site.
+
 **Twee bouwverhalen**
 
 - Nieuw: hoe deze site is gemaakt. Over kranten zoeken in Delpher, uitknippen, akten opzoeken, handschrift lezen en laten voorlezen, en wat er misging. Met beelden van achter de schermen.

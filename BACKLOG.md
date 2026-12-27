@@ -21,7 +21,7 @@ Een soort kleine Wikipedia bij de site: alle personen, bedrijven, gebouwen, plaa
 
 ## Meer artikelen laten voorlezen
 
-142 krantenartikelen hebben nog geen stem. Hun tekst is door de computer van de scan gelezen en heeft nog fouten. Die moet eerst per artikel worden nagekeken. Samen is het ongeveer 4 tot 5 uur geluid, zo'n 70 MB. Kijk dus ook naar de grootte van de site.
+138 krantenartikelen hebben nog geen stem. Hun tekst is door de computer van de scan gelezen en heeft nog fouten. Die moet eerst per artikel worden nagekeken. Samen is het ongeveer 4 tot 5 uur geluid, zo'n 70 MB. Kijk dus ook naar de grootte van de site.
 
 ## 1. Geanimeerde fontein
 

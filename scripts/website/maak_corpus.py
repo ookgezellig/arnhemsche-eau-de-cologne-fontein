@@ -36,7 +36,7 @@ def een(b, werk):
     return v, f, [tekst, machinaal]
 def main(werk):
     KLEIN.mkdir(parents=True, exist_ok=True)
-    with ThreadPoolExecutor(6) as ex: R = list(ex.map(lambda b: een(b, werk), K.NOTEN + P.PRES))
+    with ThreadPoolExecutor(6) as ex: R = list(ex.map(lambda b: een(b, werk), [b for b in K.NOTEN + P.PRES if not b.get('niet_op_site')]))
     (W / 'site/corpus.js').write_text('// Gemaakt door scripts/website/maak_corpus.py uit scripts/kranten/noten.json en presentaties.json\nexport const CORPUS = ' + json.dumps([v for v, _, _ in R], ensure_ascii=False, indent=1) + ';\n', 'utf-8', newline='\n')
     (W / 'scripts/website/corpustekst.json').write_text(json.dumps({f: t for _, f, t in R}, ensure_ascii=False, indent=1) + '\n', 'utf-8', newline='\n')
     from collections import Counter; print(len(R), Counter(s for v, _, _ in R for s in v['soort'].split()), sum(p.stat().st_size for p in KLEIN.iterdir()) // 1024, 'kB klein'); print([f for _, f, t in R if len(t[0]) < 40])

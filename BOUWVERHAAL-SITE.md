@@ -30,7 +30,7 @@ Claude deed dat eerst via het zoekformulier, net als ieder ander. De krantenberi
 - **De presentaties.** In drie PowerPoints stonden plaatjes en links van artikelen. Claude haalde de links eruit en knipte 107 berichten opnieuw uit de originele scan.
 - **Verder zoeken.** Met namen als Verwaaijen en Starke kwamen er zeventien berichten bij die niet in de artikelen en de presentaties staan. Ze staan op [een eigen lijst](BEVINDINGEN.md#24-zelf-gevonden-berichten).
 
-Zo groeide de verzameling van 17 naar 218 berichten.
+Zo groeide de verzameling van 17 naar 216 berichten.
 
 In de presentaties stonden ook 205 links naar andere sites. Claude opende ze allemaal: 107 deden het niet meer goed. Drie adressen waren zelfs overgenomen door een goksite.
 Voor een deel is een nieuw adres of een kopie gevonden. Dat staat in het [overzicht van dode links](DODE-LINKS.md).
@@ -99,7 +99,7 @@ Nu leest één mannenstem hele artikelen voor, samen meer dan drie uur.
 - **De stem** is van de computer. Het is het gratis programma Piper, met een Nederlandse stem die is gemaakt van voorgelezen boeken.
 - **Snelheid:** wie veel met voorleessoftware werkt, luistert vaak snel. Daarom is er een knop voor de snelheid.
 - **Springen:** met de tijdbalk, of door een woord op de scan aan te klikken.
-- **Nog niet alles:** 142 artikelen hebben nog geen stem. Hun tekst is door de computer gelezen en zit nog vol fouten. Die moet eerst iemand nakijken.
+- **Nog niet alles:** 138 artikelen hebben nog geen stem. Hun tekst is door de computer gelezen en zit nog vol fouten. Die moet eerst iemand nakijken.
 
 ## 7. Van losse lijsten naar één tijdlijn
 
