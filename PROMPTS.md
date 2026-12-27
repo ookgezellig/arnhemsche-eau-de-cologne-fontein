@@ -6151,3 +6151,237 @@ Zoals ik dacht: dit is alleen de eerste bladzijde van het register. Ik zoek blad
 **Claude** (02:38)
 
 De site vraagt hier om te bewijzen dat je een mens bent. Dat vinkje mag ik niet voor je zetten. Ik zet het venster voor je klaar en werk intussen het gesprek bij.
+
+
+**Claude** (02:39)
+
+De laatste versie is gebouwd, maar mijn controle vindt de nieuwe zin niet. Dat zoek ik uit.
+
+
+**Claude** (02:39)
+
+De scan van de geboorteakte staat nog niet op de site. Het Stadsarchief Rotterdam vraagt eerst om te bevestigen dat je een mens bent, en dat vinkje mag ik niet voor je zetten.
+
+De scan die ik wel kon downloaden, is de eerste bladzijde van het register. De akte zelf staat op de achterkant van blad 149. Ik heb de akte dus nog niet met eigen ogen gelezen.
+
+**Wat er nu al op de site staat**
+Bij [Voor de fontein](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/voor.html) staat nu: "Hij is nog maar 26, want hij is geboren op 25 juni 1845 in Rotterdam." De datum linkt naar de akte bij het archief.
+
+**Hoe we dat weten**
+- **Jouw werk:** in deel 1 van je artikel noem je hem een "26-jarige jongeman". Op dia 102 van je eerste presentatie staan twee geboortedata uit stambomen: 25 juni en 25 juli 1845.
+- **[Geboorteakte](https://hdl.handle.net/21.12133/8AB2923511124BB79C222F03243C32E9):** het archief heeft 25 juni 1845 ingevoerd, bij akte 1845.1586. Juli klopt dus niet.
+- **[Huwelijksakte van 28 mei 1874](https://permalink.geldersarchief.nl/B7553B76227F4A8AB6E4EBB42B074266):** hij is dan 28 en heeft dezelfde ouders als op de geboorteakte. Het is dus dezelfde man.
+- **Overlijdensadvertentie van juli 1907:** hij is dan 62. Ook dat klopt.
+
+**Wat jij kunt doen**
+De pagina van het archief staat open in het browservenster hiernaast. Zet daar het vinkje bij "Verify you are human" en zeg het me als de akte in beeld is. Dan zoek ik de goede bladzijde op, controleer ik de datum en zet ik de akte bij de archiefstukken en naast de tekst over zijn leeftijd.
+
+
+### Prompt 258 (02:42)
+
+> ![Een foutmelding op de site van het Stadsarchief Rotterdam: Error 503, Backend fetch failed.](site/beelden/gesprek/bd63c238.webp)
+>
+> De akte is nu in beeld, ga maar verder
+
+
+**Claude** (02:42)
+
+Op je schermafdruk staat een foutmelding van de server van het archief, niet de akte. Je bent wel voorbij het vinkje, dus ik laad de pagina opnieuw.
+
+
+### Prompt 259 (02:43)
+
+> ![De map met archiefstukken. Olaf heeft de zes brieven uit 1876 rood omcirkeld.](site/beelden/gesprek/5d87c1a9.webp)
+>
+> ergens in de bronnen, in het archief, die brieven van me voordat ze het koninklijke wapen kregen. Deze hier. In 1876. Dat is natuurlijk ook wel tof om in het verhaal te vermelden, hè? En dan ook die originele brieven erbij. En als je dan ook die brieven kunt lezen en transcriberen, dat zou dat helemaal fantastisch zijn.
+
+
+**Claude** (02:44)
+
+Het archief in Rotterdam heeft nu storing. Dat probeer ik straks nog eens. Intussen lees ik de zes brieven die je omcirkelde.
+
+
+**Claude** (02:44)
+
+De eerste drie bladen zijn goed te lezen. Nu de andere drie brieven.
+
+
+**Claude** (02:45)
+
+Alles is te lezen. De burgemeester was F.M.C. Pels Rijcken, dat past bij de handtekening. Ik maak een eigen pagina met elke brief naast de overgeschreven tekst, en een stuk in het verhaal.
+
+
+**Claude** (02:46)
+
+Nu de bevindingen en een nieuwe poging bij het archief in Rotterdam.
+
+
+### Prompt 260 (02:48)
+
+> ![De pagina Archiefstukken met zes akten over Starke uit 1868 tot en met 1879.](site/beelden/gesprek/dee09524.webp)
+>
+> ![De notariële verklaring van 6 oktober 1879 over het overlijden van Starke, groot in beeld op de site.](site/beelden/gesprek/46157ac8.webp)
+>
+> Ik zie ook allerlei notariële akten in de site. Hè? Kan jij die lezen? Kan jij ze transcriberen? En dan ook wil ik in de viewer die we dan hebben. Bij de krantenartikelen hebben we al zo'n functionaliteit dat je het krantenartikel kan laten transcriberen en voorlezen. Het zou helemaal tof zijn als dat ook met deze actes zou kunnen. Dus dan krijg je, kijk, dat ziet er op dit moment zo uit. Dus als je net als bij de krantenartikelen ook zo'n omgeving zou kunnen maken, die actes zou kunnen transcriberen. Oh ja, dus zou dat kunnen? Kijk, kan je eens onderzoek naar doen? Als het niet lukt, is het niet erg hoor, maar kijk maar eventjes.
+
+
+**Claude** (02:48)
+
+De leesomgeving van de kranten kan ik hergebruiken. Eerst de geboorteakte: ik spring in de scans naar blad 149.
+
+
+### Prompt 261 (02:48)
+
+> ![De geboorteakte van Nicolaas van den Bergh in de catalogus van het Stadsarchief Rotterdam. Geboren op 25 juni 1845.](site/beelden/gesprek/3b182a13.webp)
+>
+> Ik zie nu in de browser hiernaast zie ik inderdaad de geboorteakte van Van den Berg. Ik zie nou dit. Dus het ziet er goed uit. En dan moet je zelf even de juiste akte op proberen op te zoeken. Door even te bladeren door die scans heen. Dan zit hij wel tussen.
+
+
+**Claude** (02:48)
+
+Op scan 3 staan akten 998 tot en met 1001, dus vier per scan. Akte 1586 moet dan op scan 150 staan.
+
+
+**Claude** (02:49)
+
+Gevonden: linksboven staat akte 1586, "Nicolaas Leendert Johannes", met vader Willem Samuel van den Bergh. Nu de scan in volle grootte ophalen, zoals je vroeg.
+
+
+**Claude** (02:49)
+
+Nu de downloadlink van deze ene scan, en ik kijk hoeveel ruimte er nog is voor het geluid. De site zit vlak onder de grens.
+
+
+**Claude** (02:50)
+
+De downloadknop zit in een apart venster van de site. Ik klik erop en test intussen of ik zonder kwaliteitsverlies ruimte kan winnen.
+
+
+**Claude** (02:50)
+
+Het venster is van dezelfde site, dus ik kan de link van de downloadknop zelf uitlezen.
+
+
+**Claude** (02:50)
+
+De echte scan is binnen, op volle grootte. Ik knip akte 1586 uit en bekijk meteen ook de akten van Starke.
+
+
+**Claude** (02:51)
+
+Op de akte zelf staat het nu ook: geboren op de vijfentwintigste, 's avonds om elf uur, en aangegeven op 27 juni 1845. Nu de rest van de akten, in goede uitsneden.
+
+
+### Prompt 262 (02:52)
+
+> ![De pagina Archiefstukken, met het Nutsgebouw, een plattegrond uit 1879 en een stoomschip.](site/beelden/gesprek/75482c4c.webp)
+>
+> Hey, deze pagina met archiefstukken hè, die we zien, dat is een beetje raar, want bovenaan staat waar de fontein stond en hoe ze reisde. Nou, dan zou ook het Paleis van Volksvlijt, Philadelphia tussen moeten staan. De chronologie is ook een beetje raar. De chronologie is ook een beetje raar. Want ik moet even iets doen. Wacht even hoor. Ik heb net, ik moest iets downloaden geloof ik en dat heb ik net weggeklikt. Dus misschien moet je dat nog een keer aanbieden. Of opslaan. Maar over die archiefstukken, de chronologie is ook wat raar. Want dat schip, die W.A. Scholte, dat was het schip waarmee de inzending naar Philadelphia ging. En dat is voor het Nutsgebouw in de Weertjestraat geweest. Die van Pieter Menzo Starke, dat is wel oké. Dat koninklijk wapen, dat is ja, dat is ook tijdens 1876. Dus ik zou zeggen, bekijk die archiefpagina gewoon eens. En ja, misschien moeten we ook geen onderscheid maken tussen krantenartikelen en archiefstukken. Misschien is dat, als we dat gewoon bij elkaar zouden doen. Dan hebben we dus krantenartikelen, we hebben plattegronden, we hebben foto's van schepen, we hebben foto's van gebouwen, we hebben geboorteactes. We hebben brieven van, dus met het Koninklijk Huis, dat soort dingen. Dus ik weet niet of dit nou, of je daar echt een onderscheid moet maken tussen archiefstukken en krantenartikelen. Dat zijn allemaal documenten, zeg maar, die de geschiedenis van de fabriek openbaren. Ik weet niet of daar nou per se een herkomstonderscheid moet gemaakt van dit komt uit een archief, dit komt uit een krant. De herkomst is niet zo belangrijk. Het gaat echt om de waarde van zo'n object in het vertellen van de geschiedenis van de fabriek.
+
+
+### Prompt 263 (02:53)
+
+> "NL-RtSA_999-01_1845B_160.jpg"
+
+
+**Claude** (02:54)
+
+Dat is een goed idee, en het maakt het ook eenvoudiger: één tijdlijn met alle documenten, en één leesomgeving. Ik kijk hoe de krantenpagina nu in elkaar zit.
+
+
+### Prompt 264 (02:56)
+
+> ![De pagina Archiefstukken. Olaf heeft Kranten in het menu rood omcirkeld.](site/beelden/gesprek/b8742b94.webp)
+>
+> alle kranten en archiefstukken en geboorteactes en plattegronden en zo op één hoop gaan gooien. En dat noem je een soort tijdlijn. Betekent het ook dat wat nu in de hoofdnavigatie kranten heet, dat nu tijdlijn gaat heten? Of vergis ik me dan?
+
+
+### Prompt 265 (02:58)
+
+> *[afbeelding weggelaten: schermafbeelding van Google, die zet Olaf liever niet op de site]*
+>
+> Ja, je mag deze afbeeldingen wel weglaten, want dat zijn echt screenshots van Google. Dat zijn geen historische screenshots, zeg maar. Dus die mogen wel weg. Die zijn een beetje... Dat is te veel van het goede, zeg maar.
+
+
+### Prompt 266 (02:59)
+
+> ![Het krantenbericht van 8 juli 1863 over het examen, groot in beeld. Er is nog geen knop om het te laten voorlezen.](site/beelden/gesprek/7ac2ae75.webp)
+>
+> Ja, aan deze pagina voegde ook de voorleesfunctie aan toe, hè? Zodat we dat ook kunnen laten voorlezen, net als bij de andere krantenartikelen.
+
+
+### Prompt 267 (03:01)
+
+> Dat de tijdslijn begint bij meneer Starke. Nu we de geboorteakte van Van den Berg hebben, zal die nu dan beginnen met zijn geboorteakte waarschijnlijk. Misschien kan je ook de geboorteakte van meneer Verwaaien opzoeken. Maar dan moeten we wel uitleggen, want je gaat lezen over de Arnhemsche eau de cologne fontein, denk je. En dan krijg je opeens als eerste bericht de geboorteactes van ene meneer Van den Berg en ene meneer Verwaaien en ene menzo Starke. Dan moet je natuurlijk wel uitleggen dat dit de hoofdrolspelers worden in het verhaal over de Arnhemsche eau de cologne fabriek. Want anders weten mensen, kennen de context verder niet.
+
+
+**Claude** (03:01)
+
+Gevonden: Verwaaijen is geboren in Arnhem, september 1846. Ik kijk of het Gelders Archief een scan heeft.
+
+
+**Claude** (03:03)
+
+Raak: dit is het juiste register, met akte 461 tot en met 464. Akte 448 staat drie of vier bladen eerder. Die haal ik nu op en lees ik.
+
+
+**Claude** (03:04)
+
+De akte van Verwaaijen is gevonden en leesbaar: geboren op 24 september 1846 in Arnhem, om negen uur 's avonds. Nu bouw ik de tijdlijn.
+
+
+**Claude** (03:06)
+
+De namen, de regels en de gele vakken kloppen nu op alle 18 akten en brieven. Ik maak nu de voorleestekst voor het artikel uit 1863 en de andere artikelen die al foutloos zijn uitgeschreven.
+
+
+**Claude** (03:09)
+
+De stemmen worden nu op de achtergrond gemaakt. Ondertussen lees ik de drie gedrukte stukken die nog geen tekst hebben, en daarna schrijf ik de pagina.
+
+
+### Prompt 268 (03:11)
+
+> ![De zoekpagina. Olaf heeft de knop In kranten en publicaties rood omcirkeld.](site/beelden/gesprek/4405f081.webp)
+>
+> die actes en zo en al die archiefstukken gelezen hebt, om dat dan ook aan de zoekfunctie hier toe te voegen. Dus dan wil je zoeken in kranten, publicaties, archiefstukken en dergelijke. Dus als dat lukt om dat allemaal te lezen en te indexeren, dan moet dat wel in de zoekfunctie meegenomen worden.
+
+
+**Claude** (03:12)
+
+Alle geluiden zijn klaar. Nu de zoekfunctie: je kunt akten en brieven straks vinden in de oude én de nieuwe spelling.
+
+
+**Claude** (03:12)
+
+De site is met alle nieuwe stukken 959 MB. Mijn eigen grens is 950, dus ik zoek eerst dubbele en onnodig grote bestanden.
+
+
+**Claude** (03:13)
+
+Dit werkt goed: de losse STL's hebben veel driehoekjes die kleiner zijn dan een printer kan maken. Weglaten binnen 0,02 mm scheelt tientallen MB en verandert niets aan de vorm die je print.
+
+
+### Prompt 269 (03:13)
+
+> Ja, en wat ook nog wel interessant is om een soort entiteitenregister te maken. Dus alle personen en namen en plaatsen en andere dingen. Dus gebouwen of dat soort dingen. Dus alle entiteiten, om die allemaal te noemen en daar een soort lijst van te maken. En dan een korte omschrijving erbij. Bijvoorbeeld bij meneer Van den Berg was een directeur van de fabriek, meneer Verwaaien, meneer Starke. Elbers lezen we over. We lezen over meneer Kuipers. We lezen over mevrouw Rutgers Breyer. We lezen over Philadelphia. We lezen over de wereldtentoonstelling. Dus om zeg maar voor elk van die entiteiten een eigen pagina aan te maken. En dan ook daar dus tekst aan te wijden, maar ook de relevante archiefstukken daar ook bij te zetten. En nu wil ik ook dat elke entiteit, ik wil een soort link data gaan maken eigenlijk. Dus dat elke entiteit ook gekoppeld wordt in de teksten. Dus als je dan op de naam van Verwaaien klikt, dan ga je naar die persoonspagina over meneer Verwaaien. Of als je op de naam Menzo Starke klikt, dan ga je naar de persoonspagina van meneer Starke. Nu is er ook een hele geschiedenispagina van meneer Starke. Waarin zijn verhaal van zijn overlijden verteld wordt. Dat is een ander soort pagina. Dat is een heel uitgebreid verhaal. We gaan ook straks daar de brieven die meneer Starke aan de fabriek stuurde vanuit Philadelphia aan toevoegen. Maar je wilt dus op die entiteitenpagina's een soort kleine of encyclopedische artikeltjes hebben over die personen, of over die plaatsen. En dan links onderaan waar je dus door kan verwijzen naar uitgebreidere pagina's of geschiedenissen van die personen. Dus het moet eigenlijk een soort Wikipedia-achtige ding worden. Het zijn dus entiteiten die we willen koppelen in de pagina. Werk dit nu nog niet uit. Zet dit in de backlog. Want dit is nu op dit moment niet heel belangrijk, maar ik wil wel dat het idee vastgelegd wordt.
+
+
+**Claude** (03:13)
+
+Goed idee, ik leg het vast in de backlog en werk het nu niet uit. Daarna ga ik door met de tijdlijn.
+
+
+**Claude** (03:15)
+
+Het werkt. De eerste jaren met maar één document zet ik samen, dan hoef je minder te scrollen. Daarna bekijk ik het leesvenster, zoeken en de telefoonweergave.
+
+
+**Claude** (03:16)
+
+Mooi: de stem loopt mee over het handschrift, oude links komen goed uit en zoeken vindt de akten. Nu de nieuwe beelden voor de gesprekspagina en de telefoonweergave.
+
+
+**Claude** (03:16)
+
+Op de telefoon klopt het ook. Nu de omschrijvingen bij de beelden, een laatste controle en dan online.

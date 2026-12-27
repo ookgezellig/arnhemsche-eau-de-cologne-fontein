@@ -1,0 +1,56 @@
+@ 11.4 29.7 7.25 8.67 0.00
+BURGERLIJKE STAND = Burgerlijke stand.
+
+@ 23.8 67.0 12.21 14.44 0.00
+De ondergemelde Personen zijn in Ondertrouw aangeteekend te Amsterdam = De ondergemelde personen zijn in ondertrouw aangetekend te Amsterdam
+op Donderdag, den 13 November des Jaars 1879 = op donderdag, den dertienden November des jaars 1879.
+
+@ 10.5 67.4 20.74 36.31 0.00
+BRUIDEGOMS-NAAM Johannes Jan Spoelstra = Bruidegomsnaam: Johannes Jan Spoelstra,
+oud 41 Jaren, beroep Kapitein by het Oost Indisch Leger = oud eenenveertig jaren, beroep kapitein bij het Oost-Indisch leger,
+geboren te Geertruidenberg = geboren te Geertruidenberg,
+den 20 September des Jaars 1838 = den twintigsten September des jaars 1838,
+woonplaats Quellijnstraat No. 47 = woonplaats Quellijnstraat, nummer zevenenveertig.
+Weduwenaar van Georgine Angenetha Lucardie = Weduwnaar van Georgine Angenetha Lucardie.
+Naam des Vaders Jan Spoelstra = Naam des vaders: Jan Spoelstra.
+Naam der Moeder Petronella van der Linden, [beiden] overleden = Naam der moeder: Petronella van der Linden, beiden overleden.
+
+@ 16.2 39.1 39.10 40.98 0.00
+De Bewijzen aan BRUIDEGOMS zijde = De bewijzen aan bruidegoms zijde
+ingeleverd, bestaan in: = ingeleverd, bestaan in:
+@ 11.2 36.4 44.34 46.99 0.00
+Geb. acte = geboorteakte,
+Vrouws doodacte = vrouws doodakte,
+@ 7.6 38.5 49.28 52.47 0.00
+Vergunning v. den Minister v. = vergunning van den Minister van
+Koloniën tot het aangaan v. = Koloniën tot het aangaan van
+dit huwelijk verleend.
+@ 47.5 59.0 40.98 42.39 0.00
+Aanmerkingen = Aanmerkingen:
+@ 42.9 67.4 45.22 47.35 0.00
+5 mind. kinderen = vijf minderjarige kinderen.
+
+@ 10.8 65.3 56.54 73.35 0.00
+BRUIDS-NAAM Albertina Klazina Goldbach = Bruidsnaam: Albertina Klazina Goldbach,
+oud 35 Jaren, beroep zonder = oud vijfendertig jaren, zonder beroep,
+geboren te Helder = geboren te Den Helder,
+den 29 April des Jaars 1844 = den negenentwintigsten April des jaars 1844,
+woonplaats Utrechtschestraat No. 49 = woonplaats Utrechtsestraat, nummer negenenveertig.
+Weduwe van Pieter Menso Starke = Weduwe van Pieter Menso Starke,
+die overleden is den 20 Augustus des Jaars 1876 = die overleden is den twintigsten Augustus des jaars 1876.
+Naam des Vaders Willem Goldbach, overleden = Naam des vaders: Willem Goldbach, overleden.
+Naam der Moeder Johanna de Wilde, z. b. w. a. = Naam der moeder: Johanna de Wilde, zonder beroep, wonende alhier.
+
+@ 17.1 37.0 76.42 78.37 0.00
+De Bewijzen aan BRUIDS zijde = De bewijzen aan bruids zijde
+ingeleverd, bestaan in: = ingeleverd, bestaan in:
+@ 8.7 40.6 82.02 90.86 0.00
+Geb. acte. = geboorteakte,
+Mans doodacte. = mans doodakte,
+Notariëele acte constateerende = notariële akte, constaterende
+de identiteit v/den vorigen = de identiteit van den vorigen
+echtgenoot der bruid.
+@ 46.7 58.2 76.18 77.59 0.00
+Aanmerkingen = Aanmerkingen:
+@ 47.1 69.1 82.02 84.14 0.00
+geen Kinderen = geen kinderen.

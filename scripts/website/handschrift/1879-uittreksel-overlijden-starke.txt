@@ -1,0 +1,42 @@
+@ 13.5 30.9 14.07 15.62 0.00
+BURGERLIJKE STAND = Burgerlijke Stand.
+@ 16.3 27.6 18.56 21.01 0.00
+Arrondissement = Arrondissement
+AMSTERDAM = Amsterdam.
+@ 49.3 65.1 13.58 14.89 0.00
+GEMEENTE AMSTERDAM = Gemeente Amsterdam.
+@ 49.5 64.9 18.03 20.48 0.00
+Provincie = Provincie
+NOORD-HOLLAND = Noord-Holland.
+
+@ 12.5 25.2 25.50 30.00 0.00
+R 17 f 135 = 
+@ 26.5 53.8 27.34 30.61 0.00
+UITTREKSEL = Uittreksel
+@ 17.2 50.6 32.45 34.49 0.00
+Uit het Sterf Register van den BURGERLIJKEN STAND = uit het sterfregister van den burgerlijken stand.
+
+@ 16.1 71.6 38.37 40.82 0.00
+Op Twintig Augustus 1800 Zesenzeventig = Op twintig Augustus achttienhonderd zesenzeventig
+is te Philadelphia overleden: = is te Philadelphia overleden
+@ 27.0 54.5 43.27 46.94 0.00
+P. M. Starke = P. M. Starke,
+@ 17.9 62.5 48.17 51.23 0.00
+Agent, oud dertig jaren, gehuwd. = agent, oud dertig jaren, gehuwd.
+
+@ 13.8 71.8 56.13 68.87 0.00
+Ingeschreven alhier Achttien december 1800 = Ingeschreven alhier achttien December achttienhonderd
+Acht en zeventig ingevolge een Uittreksel uit de = achtenzeventig, ingevolge een uittreksel uit de
+registers van Overlijden gehouden te Philadelphia = registers van overlijden gehouden te Philadelphia,
+dato 15 november 1876, en volgens missive van den = dato vijftien November 1876, en volgens missive van den
+Commissaris des Konings, Haarlem, 30 november = Commissaris des Konings, Haarlem, dertig November
+1878.
+
+@ 34.5 66.0 80.10 82.18 0.00
+Het bovenstaande Uittreksel verklaren wij ondergeteekende Ambtenaar van den Burgerlijken = Het bovenstaande uittreksel verklaren wij, ondergetekende Ambtenaar van den Burgerlijken
+Stand dezer Gemeente, voor zooveel het geëxtraheerde betreft, overeenkomstig aan = Stand dezer gemeente, voor zoveel het geëxtraheerde betreft, overeenkomstig aan
+het voormelde Register te zijn. = het voormelde register te zijn.
+@ 29.6 65.5 85.33 87.37 0.00
+AMSTERDAM, den 29 September 1800 Negen-en-Zeventig = Amsterdam, den negenentwintigsten September achttienhonderd negenenzeventig.
+@ 57.9 70.1 87.57 94.51 0.00
+[handtekening onleesbaar] =

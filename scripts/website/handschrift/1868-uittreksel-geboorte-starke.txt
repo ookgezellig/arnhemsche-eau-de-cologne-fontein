@@ -1,0 +1,38 @@
+@ 40.3 58.8 9.05 11.83 0.00
+Burgerlijke Stand = Burgerlijke Stand.
+@ 39.9 60.0 13.84 16.16 0.00
+Arrondissement Winschoten = Arrondissement Winschoten.
+@ 40.3 57.7 18.32 20.64 0.00
+Provincie Groningen = Provincie Groningen.
+@ 41.6 56.5 22.95 25.27 0.00
+Gemeente Wedde.
+
+@ 44.0 51.6 27.28 29.59 0.00
+Extract: = Extract.
+@ 38.6 62.8 30.37 32.37 0.00
+Uit het geboorteregister is geextraheerd: = Uit het geboorteregister is geëxtraheerd:
+@ 36.7 65.4 38.09 48.96 0.31
+dat op den tweeentwintigsten Augustus = dat op den tweeëntwintigsten Augustus
+achttienhonderd vierenveertig te Blyham = achttienhonderd vierenveertig te Blijham
+geboren is Pieter Menso, zoon van Menso
+Pieters Starke, landbouwer te Blyham, = Pieters Starke, landbouwer te Blijham,
+en van diens echtgenoot Elizabeth Derks = en van diens echtgenoot Elisabeth Derks
+Hovinga.
+
+@ 47.1 65.9 53.12 60.37 0.00
+Voor Extract Conform = Voor extract conform,
+Wedde den 20 January 1868. = Wedde, den twintigsten Januari 1868.
+De Burgemeester – Ambtenaar = De Burgemeester, Ambtenaar
+van den Burgerlijken stand. = van den Burgerlijken Stand,
+@ 50.6 59.7 61.61 63.93 0.00
+E: Meurs. = Meurs.
+
+@ 36.4 66.8 69.49 78.14 0.93
+Gezien voor legalisatie der hand¬
+teekening van E. Meurs, Burgemeester = tekening van Meurs, Burgemeester,
+ambtenaar van den Burgerlijken Stand
+der gemeente Wedde, door ons Pre¬
+sident der arrondissements Regtbank = sident der arrondissementsrechtbank
+te Winschoten.
+@ 52.9 62.1 78.14 82.46 0.00
+[handtekening onleesbaar] =

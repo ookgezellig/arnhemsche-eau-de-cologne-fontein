@@ -1,0 +1,42 @@
+@ 0.5 14.0 2.50 7.00 0.00
+N 448. = Nummer vierhonderdachtenveertig.
+
+@ 19.0 97.0 7.50 19.50 1.30
+Op heden den Vijf en twintigsten September des jaars = Op heden, de vijfentwintigste september des jaars
+achtien honderd Zes en veertig compareerde voor ons Jonkheer = achttienhonderd zesenveertig, compareerde voor ons, jonkheer
+Mr. Nedermeijer Ridder van Rosenthal, Wethouder der stad Arnhem. = meester Nedermeijer, ridder van Rosenthal, wethouder der stad Arnhem,
+Provincie Gelderland, Ambtenaar van den Burgerlijken Stand = provincie Gelderland, ambtenaar van de burgerlijke stand,
+@ 20.0 62.5 21.80 26.00 0.40
+Joannes Verwaayen
+@ 35.0 88.5 26.00 30.00 0.60
+oud veertig jaren, Fabrijkant = oud veertig jaren, fabrikant,
+@ 58.5 97.0 29.50 33.50 0.40
+wonende binnen deze gemeente
+@ 20.5 97.5 33.50 37.50 1.30
+aan de Nieuwe Kraan en verklaarde in tegenwoordigheid van = aan de Nieuwe Kraan, en verklaarde in tegenwoordigheid van
+@ 21.0 93.0 37.30 41.30 0.60
+Johannes de Haas oud drie en Vijftig = Johannes de Haas, oud drieënvijftig
+@ 20.0 53.0 41.50 45.50 0.30
+jaren, Boekhouder = jaren, boekhouder,
+@ 88.5 92.0 40.50 44.00 0.00
+en
+@ 21.0 95.0 45.00 49.00 0.60
+Peter Versteeg oud acht en twintig = Peter Versteeg, oud achtentwintig
+@ 20.0 60.5 49.80 53.60 0.40
+jaren, kantoorbediende = jaren, kantoorbediende,
+@ 19.5 98.5 55.20 63.40 1.40
+wonende de eerste in de Bakkerstraat, de tweede op Sint Walburgen alhier = wonende de eerste in de Bakkerstraat, de tweede op Sint Walburgen alhier,
+dat zijne huisvrouw Johanna Jansen, den vier = dat zijn huisvrouw, Johanna Jansen, de vier¬
+en twintigsten dezer, des avonds ten negen ure, = entwintigste dezer, des avonds te negen uur,
+@ 20.0 59.0 66.00 70.00 0.30
+ten zijnen huize alhier = te zijnen huize alhier,
+@ 76.0 97.0 64.50 68.50 0.60
+is bevallen van
+@ 20.5 98.0 71.30 75.20 1.60
+eenen Zoon aan welken hij de voornaamen = een zoon, aan wie hij de voornamen
+geeft van Theodorus Henricus Joannes Marie. = geeft van Theodorus Henricus Joannes Marie.
+@ 21.0 97.0 79.00 83.00 1.30
+Waarvan wij deze acte hebben opgemaakt die na voorlezing door = Waarvan wij deze akte hebben opgemaakt, die na voorlezing door
+den comparant en de getuigen benevens ons is geteekend. = de comparant en de getuigen, benevens ons, is getekend.
+@ 20.0 98.0 86.00 98.00 0.00
+[handtekeningen van J. Verwaaijen, J. de Haas, P. Versteeg en Nedermeijer van Rosenthal] =

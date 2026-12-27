@@ -1,15 +1,17 @@
 """Maakt site/zoekindex.json: de tekst van alle pagina's, alle krantenberichten en de twee artikelen. Wordt aangeroepen door bouw.py.
 
-Bij o staat de tekst in de oude spelling: 1 = overgeschreven van de scan, 2 = door de computer gelezen.
+Bij o staat de tekst in de oude spelling: 1 = overgeschreven van de scan, 2 = door de computer gelezen, 3 = overgeschreven van een handschrift.
 
-Elk stuk: g = 'bron' (kranten en publicaties) of 'site', k = waar het staat, t = titel, u = adres, x = tekst.
+Elk stuk: g = 'bron' (kranten, archiefstukken en publicaties) of 'site', k = waar het staat, t = titel, u = adres, x = tekst.
+Bij akten en brieven is x de oude spelling en m de spelling van nu; zoeken werkt in allebei.
 De tekst van de krantenberichten is die van de voorleesstem: dezelfde woorden, in de spelling van nu.
 """
 import html, io, json, pathlib, re, unicodedata
 import fitz
 from PIL import Image
+from maak_handschrift import oud as handschrift
 W = pathlib.Path(__file__).resolve().parents[2]; TEKST = W / 'scripts/website/voorleesteksten'
-NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'voor.html': 'Voor de fontein', 'na.html': 'Na de fontein', 'maak.html': 'Zelf maken', 'kranten.html': 'Kranten', 'archief.html': 'Archiefstukken', 'starke.html': 'Pieter Menso Starke', 'rechtszaken.html': 'De rechtszaken', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'toegankelijk.html': 'Toegankelijkheid', 'adressen.html': 'Webadressen', 'gesprek.html': 'Het gesprek'}
+NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'voor.html': 'Voor de fontein', 'na.html': 'Na de fontein', 'maak.html': 'Zelf maken', 'tijdlijn.html': 'Tijdlijn', 'brieven.html': 'De brieven aan de koning', 'starke.html': 'Pieter Menso Starke', 'rechtszaken.html': 'De rechtszaken', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'toegankelijk.html': 'Toegankelijkheid', 'adressen.html': 'Webadressen', 'gesprek.html': 'Het gesprek'}
 
 def schoon(t):
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'</?(?:a|b|i|em|strong|span|time|code|cite)\b[^>]*>', '', t))))).strip()
@@ -40,6 +42,8 @@ def duim(naam, beeld):
         DUIM.mkdir(parents=True, exist_ok=True); im = beeld().convert('RGB'); b, h = im.size; h2 = min(h, round(b * 1.25)); im.crop((0, 0, b, h2)).resize((176, max(1, round(176 * h2 / b))), Image.LANCZOS).save(f, quality=78, optimize=True)
     return 'site/beelden/zoek/' + f.name
 
+SOORT = {'krant': 'Krantenbericht', 'akte': 'Akte', 'brief': 'Brief', 'foto': 'Foto', 'tekening': 'Tekening', 'drukwerk': 'Drukwerk'}
+LETTER = {a['bestand']: a['letter'] for a in json.loads((W / 'scripts/website/archief.json').read_text('utf-8')) if 'letter' in a}
 def kranten(lijst):
     """Titel, tekst en samenvatting van elk bericht. lijst komt uit bouw.py."""
     T = {}
@@ -47,9 +51,11 @@ def kranten(lijst):
         for n, x in re.findall(r'^## (\S+)\n(.*?)(?=^## |\Z)', f.read_text('utf-8'), re.S | re.M): T[n] = schoon(x)
     uit = []; C = json.loads((W / 'scripts/website/corpustekst.json').read_text('utf-8'))
     for b in lijst:
+        if b.get('uit') == 'archief': # akten en brieven in de oude spelling, met alinea's
+            h, l = handschrift(b['naam']), LETTER.get(b['naam']); uit.append(dict(g='bron', k=SOORT[b['vorm']], t=b['titel'], n=b['naam'], u='tijdlijn.html#' + b['naam'], x=h or l or schoon(b['staat']), s=schoon(b['tekst']), **({'m': T[b['naam']]} if b['naam'] in T else {}), **({'o': 3} if h else {'o': 1} if l else {}), b=duim(b['naam'], lambda: Image.open(W / b['src'])))); continue
         x = T.get(b['naam']) or (schoon(C[b['naam']][0]) if b['naam'] in C else ''); 
         if not x: print('geen volledige tekst voor de zoekfunctie:', b['naam'])
-        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], n=b['naam'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst']), **({'o': 2 if C[b['naam']][1] else 1} if b['naam'] in C and b['naam'] not in T else {}), b=duim(b['naam'], lambda: Image.open(W / b['src']))))
+        uit.append(dict(g='bron', k=SOORT[b['vorm']], t=b['titel'], n=b['naam'], u='tijdlijn.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst']), **({'o': 2 if C[b['naam']][1] else 1} if b['naam'] in C and b['naam'] not in T else {}), b=duim(b['naam'], lambda: Image.open(W / b['src']))))
     return uit
 
 BLAD = W / 'site/beelden/bladen'
@@ -76,4 +82,4 @@ def artikelen(delen):
 def maak(lijst, delen):
     r = kranten(lijst) + artikelen(delen) + [s for n in NAAM for s in pagina(W / n)]
     (W / 'site/zoekindex.json').write_text(json.dumps(r, ensure_ascii=False, separators=(',', ':')), encoding='utf-8', newline='\n')
-    print('zoekindex.json', len(r), 'stukken,', sum(s['g'] == 'bron' for s in r), 'uit kranten en publicaties')
+    print('zoekindex.json', len(r), 'stukken,', sum(s['g'] == 'bron' for s in r), 'uit kranten, archiefstukken en publicaties')

@@ -615,8 +615,8 @@ gekarteld en verouderd is, en geen strak ruitpatroon.
 
 | Aanwijzing | Wat het zegt |
 |---|---|
-| Een krant van [28 december 1875](kranten.html#1875-12-28-nieuws-van-den-dag) schrijft dat de fontein in een van de zalen van het paleis stond | Het kan dus een andere zaal zijn dan de grote |
-| Een krant van [4 september 1876](kranten.html#1876-09-04-dagblad-van-zuidholland) noemt "de naakte wanden van het Paleis voor Volksvlijt" | Kale muren passen bij de gepleisterde zaal op foto 3 |
+| Een krant van [28 december 1875](tijdlijn.html#1875-12-28-nieuws-van-den-dag) schrijft dat de fontein in een van de zalen van het paleis stond | Het kan dus een andere zaal zijn dan de grote |
+| Een krant van [4 september 1876](tijdlijn.html#1876-09-04-dagblad-van-zuidholland) noemt "de naakte wanden van het Paleis voor Volksvlijt" | Kale muren passen bij de gepleisterde zaal op foto 3 |
 | [Tekening van Willem Hekking jr.](https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-507.jpg), 1864, van een zijzaal | Een boog met een rij grote ronde vlakken, een zware lijst onder de aanzet en een glad gepleisterd gewelf. Foto 3 heeft ze ook |
 | [Stereofoto van Andries Jager](https://commons.wikimedia.org/wiki/File:Frederiksplein_-_Paleis_voor_Volksvlijt_(interieur)-001.jpg), omstreeks 1865, van een tentoonstelling in het paleis | Een gepleisterd gewelf met een strook dakramen, op een zware lijst |
 
@@ -670,7 +670,10 @@ Sindsdien staan de lange brieven er helemaal op. Dit valt op naast de twee artik
 - **De prent.** De grote advertentie met de lijntekening stond al op 14 oktober 1876 in de Arnhemsche Courant.
 - **De leeftijd van Van den Bergh.** Hij is geboren op 25 juni 1845 in Rotterdam ([geboorteakte 1845.1586, Stadsarchief Rotterdam](https://hdl.handle.net/21.12133/8AB2923511124BB79C222F03243C32E9)). In januari 1872 was hij dus 26, zoals deel 1 van het artikel al
   zegt. Op zijn [huwelijksakte van 28 mei 1874](https://permalink.geldersarchief.nl/B7553B76227F4A8AB6E4EBB42B074266) is hij 28, en staan dezelfde ouders: Willem Samuel van den Bergh en Ida Willemina Roodenburg. In de overlijdensadvertentie van 1907 is hij 62.
-  Eén stamboom noemt 25 juli 1845. Dat klopt niet met de akte. Gelezen zijn de gegevens die de archieven van de akten hebben ingevoerd, niet de scans zelf.
+  Eén stamboom noemt 25 juli 1845. Dat klopt niet met de akte. [De geboorteakte zelf](bronnen/archief/1845-geboorteakte-van-den-bergh.jpg) is nu ook gelezen: geboren om elf uur 's avonds, aangegeven op 27 juni. Van de huwelijksakte zijn alleen de ingevoerde gegevens gelezen.
+- **De leeftijd van Verwaaijen.** Hij is geboren op 24 september 1846 in Arnhem ([geboorteakte 448, Gelders Archief](https://permalink.geldersarchief.nl/6063B73D194A4D43808D672D77A26F04), [scan](bronnen/archief/1846-geboorteakte-verwaaijen.jpg)). In januari 1872 was hij 25.
+  In de akte heet hij Theodorus Henricus Joannes Marie. In de brief aan de koning heet hij Theodoor Henri Joan Marie. Dat het dezelfde man is, volgt uit de naam, de stad en zijn huwelijk in Purmerend in 1871, waar hij 24 is en in Arnhem geboren. Zijn vader Joannes was toen steenfabrikant.
+- **De leeftijd van Starke.** Volgens zijn geboorteakte is hij geboren op 22 augustus 1844. Hij stierf dus twee dagen voor zijn 32e verjaardag. In de overlijdensakte uit Amsterdam staat dertig jaar.
 - **De oprichting.** De vergunning uit december 1873 noemt alleen Van den Bergh. De akte met Verwaaijen is van 15 maart 1875 en werkt terug tot
   1 oktober 1873.
 - **De prijs in Parijs.** Een advertentie uit 1879 claimt de hoogste bekroning. Het was een eervolle vermelding.
@@ -728,7 +731,7 @@ Wikimedia Commons en Delpher. Het is geen volledig overzicht.
 - **Verkoop in 1905.** Boven de [advertentie van 28 maart 1905](https://resolver.kb.nl/resolve?urn=MMKB08:000097017:mpeg21:a0037) staat "Wegens vertrek naar Indië". Dat is de reden dat de eigenares stopt. De [openbare verkoop ging niet door](https://resolver.kb.nl/resolve?urn=MMKB08:000096148:mpeg21:a0034), want de zaak was al onderhands verkocht. Daarna komt Oudshoorn in beeld.
 - **Einde.** In 1933 noemt een bericht Verhoeven, aan de Velperweg 83. Op 1 mei 1937 sloot de zaak.
 
-De berichten waarop dit rust staan op de [krantenpagina](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/kranten.html).
+De berichten waarop dit rust staan op de [tijdlijn](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/tijdlijn.html).
 
 ## 23. Wat de presentaties toevoegen
 
@@ -737,9 +740,18 @@ De krantenberichten staan in [bronnen/kranten](bronnen/kranten/README.md), de ak
 
 **De koning heeft de fontein in Amsterdam niet gezien**
 
-- **Te zien:** in [hun brief van eind januari 1876](bronnen/archief/1876-verzoek-aan-de-koning-2.jpg) schrijven Van den Bergh en Verwaaijen dat de etalage al was ingepakt toen koning Willem III op de 25e het Paleis voor Volksvlijt bezocht. Ze bieden hem een afbeelding aan.
+- **Te zien:** in [hun brief van 31 januari 1876](bronnen/archief/1876-verzoek-aan-de-koning-2.jpg) schrijven Van den Bergh en Verwaaijen dat de etalage al was ingepakt toen koning Willem III op de 25e het Paleis voor Volksvlijt bezocht. Ze bieden hem een afbeelding aan.
 - **Afgeleid:** de fontein was dus al voor 25 januari 1876 uit elkaar gehaald. In [de agenda van 8 januari](bronnen/kranten/1876-01-08-nieuws-van-den-dag.jpg) was ze te zien tot en met zondag, de dag erna.
 - **Open vraag:** welke afbeelding kreeg de koning? Het kan de foto zijn die nu bij de Koninklijke Verzamelingen ligt. Dat is een vermoeden, er staat niets over in de brief.
+
+**Het koninklijk wapen, brief voor brief**
+
+- **Te zien:** het verzoek is van 31 januari 1876, het advies van burgemeester Pels Rijcken van 19 februari, de toestemming van 22 maart, de getekende verklaring ging op 24 maart terug en de dankbrief is van 28 maart.
+  De hele tekst staat op [de pagina met de brieven](brieven.html). De beelden staan in [bronnen/archief](bronnen/archief/README.md).
+- **Te zien:** Van den Bergh en Verwaaijen vroegen om het wapen én om de naam Koninklijk. De hofcommissie gaf een "vergunning tot het voeren van het Koninklijk wapen". In de dankbrief heet dat een "personele vergunning". Over de naam staat er niets.
+- **Te zien:** de [Arnhemsche Courant van 25 maart](bronnen/kranten/1876-03-25-arnhemsche-courant.jpg) schrijft dat de fabriek voortaan ook Koninklijke heet.
+- **Open vraag:** keurde de koning de naam apart goed? Dat staat misschien in het diploma of in de verklaring die ze tekenden. Die hebben we niet. Volgens de brief van 24 maart ligt de verklaring in portefeuille 267 van de hofcommissie.
+- **Nog controleren:** Claude schreef de brieven over. Een kenner van oud handschrift heeft er nog niet naar gekeken.
 
 **Pieter Menso Starke, de man bij de fontein**
 

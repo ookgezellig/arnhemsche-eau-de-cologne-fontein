@@ -45,7 +45,10 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - Berichten uit de presentaties staan in `scripts/kranten/presentaties.json` en worden geknipt met `knip_presentaties.py`. Daarna draai je `scripts/website/maak_corpus.py <werkmap>`,
   `scripts/commons/maak_voorstel.py <werkmap>` en `maak_berichten.py`.
 - Elk artikel in `bronnen/kranten/` staat verkleind als WebP in `site/beelden/kranten/`. Alleen een heel lange strook blijft JPG. De grote scan komt niet op een pagina.
-- Akten, brieven en foto's staan in `bronnen/archief/`, met de gegevens in `scripts/website/archief.json`. Dode links staan in `DODE-LINKS.md`.
+- Akten, brieven en foto's staan in `bronnen/archief/`, met de gegevens in `scripts/website/archief.json`. Alles staat samen met de kranten op de tijdlijn (`tijdlijn.html`), op de dag waarop het in het verhaal gebeurde.
+  Het zijn allemaal documenten die de geschiedenis van de fabriek vertellen. Maak geen aparte pagina per herkomst.
+- Een akte of brief overschrijven: maak `scripts/website/handschrift/<naam>.txt`, regel voor regel met de plek op de scan. Draai `maak_handschrift.py <map>` en bekijk de vakken, dan `maak_voorlezen.py` en `bouw.py`.
+- Zet geen schermafbeeldingen van Google of een andere website op de site. Dode links staan in `DODE-LINKS.md`.
 - `bronnen/pptx/` komt nooit in de repo, want daar staan persoonlijke gegevens in.
 - De fontein was niet in Leeuwarden (1881) of Amsterdam (1883). De jaren na 1897 onderzoekt Olaf nog.
 
@@ -61,7 +64,7 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - Elk beeld krijgt een link naar de instelling die het bewaart. De links staan in `site/herkomst.js`. Link alleen naar Wikimedia Commons
   als daar precies hetzelfde bestand staat.
 - Verandert er een onderdeel of figuur? Maak dan de printbestanden opnieuw: `scripts/exporteren.py` voor de fontein, `scripts/figuren_printen.py` voor de mensen
-  in de zaal, en daarna altijd `scripts/website/maak_printbestanden.py`.
+  in de zaal, en daarna altijd `scripts/website/maak_printbestanden.py`, `scripts/website/zuinig_stl.py` en nog eens `maak_printbestanden.py`.
 - Elke knop bij het 3D-model heeft een toets en staat in het venster Toetsen. Een nieuwe parameter in een webadres komt op de pagina Webadressen.
 - Geel is alleen voor het voorlezen. Zoekwoorden en aangewezen dingen zijn roze.
 - Beweegt er iets in de zaal, breng de bezoeker er dan eerst naartoe.

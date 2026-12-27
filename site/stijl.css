@@ -498,3 +498,8 @@ figcaption cite a{display:inline-block;padding:.2rem 0}
 .wegwijs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem}.wegwijs li{padding:.9rem 0;border-top:1px solid rgb(42 26 22/.25)}.wegwijs a{display:block;font-weight:700}
 @media (max-width:760px){.tabbalk{padding-top:.7rem}.tabbalk ul{gap:3px}.tabbalk a{padding:.6rem .5rem}.tabbalk strong{font-size:1.1rem}.tabbalk span{font-size:.95rem}.werelden,.wegwijs{grid-template-columns:minmax(0,1fr)!important}.werelden a{display:block}.werelden img{height:auto!important}}
 .smal{display:none}@media (max-width:820px){.breed{display:none}.smal{display:inline}}
+/* overgeschreven brieven */
+.brief blockquote{margin:1.4rem 0 0;padding:1.3rem 1.5rem;background:#fff;border-left:4px solid var(--gordijn);font-style:normal}.brief blockquote p{margin:0 0 .8em}.brief blockquote p:last-child{margin:0}.brief sup{line-height:0}
+.tijdlijn{padding-top:0}.hoofdrollen{background:#f6ecd9;padding:2.2rem 0 2rem;margin-bottom:2.2rem}.hoofdrollen h2{margin-bottom:.5rem}.hoofdrollen ul{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 2.4rem}.hoofdrollen h3{margin:0 0 .4rem}.hoofdrollen li p{margin:0 0 .6rem}
+.krantmuur small{display:block;font-size:1rem;color:#6a5750;margin-bottom:.15rem}.vormkeus{margin:-.6rem 0 1.4rem}.vormkeus select{font:inherit;min-height:44px;padding:.3em .6em;margin-left:.5em;max-width:100%;border:2px solid var(--inkt);background:#fff;color:var(--inkt);border-radius:0}
+@media (max-width:760px){.hoofdrollen ul{grid-template-columns:1fr}.vormkeus select{display:block;margin:.3rem 0 0;width:100%}}

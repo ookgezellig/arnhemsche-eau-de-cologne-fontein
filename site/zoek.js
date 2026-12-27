@@ -9,9 +9,10 @@ const stuk = s => KRANTEN.find(b => b.naam === s.n) || { naam: s.n, titel: s.t, 
 export function zoekpagina(vak) {
   const veld = vak.querySelector('input'), uit = vak.querySelector('.treffers'), stand = vak.querySelector('.zoekstand'), tabs = [...vak.querySelectorAll('[data-groep]')], meer = vak.querySelector('.meer');
   let index = null, groep = 'bron', zelf = false, treffers = { bron: [], site: [] }, aantal = 20, w;
-  const laad = () => index ||= fetch('site/zoekindex.json').then(r => { if (!r.ok) throw r.status; return r.json() }).then(l => l.map(s => ({ ...s, zt: glad(s.t + ' ' + s.k), zx: glad(s.x), zs: glad(s.s || '') })));
+  const laad = () => index ||= fetch('site/zoekindex.json').then(r => { if (!r.ok) throw r.status; return r.json() }).then(l => l.map(s => ({ ...s, zt: glad(s.t + ' ' + s.k), zx: glad(s.x), zs: glad(s.s || ''), zm: glad(s.m || '') })));
   const tel = (r, t) => (t.match(r) || []).length, begin = (r, t) => { r.lastIndex = 0; let m, n = 0; while (m = r.exec(t)) { if (!m.index || /[^a-z0-9]/.test(t[m.index - 1])) n++ } return n };
   function knip(s, R) { // het stukje tekst waar de meeste zoekwoorden bij elkaar staan
+    const raak = t => R.filter(r => (r.lastIndex = 0, r.test(t))).length; if (s.m && raak(s.zm) > raak(s.zx)) s = { ...s, x: s.m, zx: s.zm }; // een akte of brief: gevonden in de spelling van nu
     const P = []; R.forEach((r, i) => { r.lastIndex = 0; let m; while ((m = r.exec(s.zx)) && P.length < 400) P.push([m.index, m[0].length, i]) }); P.sort((a, b) => a[0] - b[0]);
     if (!P.length) return [schoon(s.s || s.x.slice(0, 220) + '…'), ''];
     let best = 0, bw = 0; P.forEach(([p], i) => { const n = new Set(P.filter(q => q[0] >= p && q[0] < p + 200).map(q => q[2])).size + (!p || /[^a-z0-9]/.test(s.zx[p - 1]) ? .5 : 0); if (n > bw) { bw = n; best = i } });
@@ -29,7 +30,7 @@ export function zoekpagina(vak) {
     const q = veld.value.trim(); history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) + (zelf ? '&in=' + groep : '') : location.pathname); treffers = { bron: [], site: [] }; aantal = 20; const R = delen(q);
     if (R.length) {
       let l; try { l = await laad() } catch { index = null; stand.textContent = 'De zoekindex kon niet worden geladen. Probeer het opnieuw.'; return } if (veld.value.trim() !== q) return;
-      for (const s of l) { if (!R.every(r => (r.lastIndex = 0, r.test(s.zt)) || (r.lastIndex = 0, r.test(s.zx)) || (r.lastIndex = 0, r.test(s.zs)))) continue; const punten = R.reduce((t, r) => t + 12 * tel(r, s.zt) + 4 * tel(r, s.zs) + Math.min(8, tel(r, s.zx)) + 3 * Math.min(4, begin(r, s.zx)), 0) * (s.k === 'Het gesprek' ? .25 : 1); treffers[s.g].push({ s, R, punten }) }
+      for (const s of l) { if (!R.every(r => (r.lastIndex = 0, r.test(s.zt)) || (r.lastIndex = 0, r.test(s.zx)) || (r.lastIndex = 0, r.test(s.zs)) || (r.lastIndex = 0, r.test(s.zm)))) continue; const punten = R.reduce((t, r) => t + 12 * tel(r, s.zt) + 4 * tel(r, s.zs) + Math.min(8, Math.max(tel(r, s.zx), tel(r, s.zm))) + 3 * Math.min(4, Math.max(begin(r, s.zx), begin(r, s.zm))), 0) * (s.k === 'Het gesprek' ? .25 : 1); treffers[s.g].push({ s, R, punten }) }
       for (const k in treffers) treffers[k].sort((a, b) => b.punten - a.punten); if (!zelf) groep = treffers.bron.length || !treffers.site.length ? 'bron' : 'site';
     }
     teken();

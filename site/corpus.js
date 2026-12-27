@@ -1104,7 +1104,7 @@ export const CORPUS = [
   "plek": "rechts, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010129811:mpeg21:a0005",
   "bij": "p. 4, Delpher",
-  "machinaal": true
+  "machinaal": false
  },
  {
   "src": "site/beelden/kranten/1863-07-13-nieuw-amsterdamsch-handels-en-effectenblad.webp",
@@ -1126,7 +1126,7 @@ export const CORPUS = [
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010129815:mpeg21:a0052",
   "bij": "p. 2, Delpher",
-  "machinaal": true
+  "machinaal": false
  },
  {
   "src": "site/beelden/kranten/1865-09-27-algemeen-handelsblad.webp",

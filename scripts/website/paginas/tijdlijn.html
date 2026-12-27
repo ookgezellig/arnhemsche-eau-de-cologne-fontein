@@ -1,0 +1,40 @@
+<!-- titel: Tijdlijn: alle documenten over de fabriek en de fontein -->
+<!-- omschrijving: Kranten, akten, brieven, foto’s en plattegronden over de Arnhemsche Eau de Cologne-fabriek en haar fontein, op volgorde. Om te lezen en te laten voorlezen. -->
+<div class="paginakop"><div class="maat"><h1>Tijdlijn</h1><p>{{aantal}} documenten vertellen samen de geschiedenis van de fabriek en de fontein: krantenberichten, akten, brieven, foto’s, tekeningen en plattegronden. Ze staan op volgorde. Klik op een document om het te vergroten en te lezen. Bij {{stemmen}} documenten kun je de tekst laten voorlezen.</p></div></div>
+<main id="inhoud" class="krantenpagina tijdlijn">
+<section class="hoofdrollen" aria-labelledby="wie"><div class="maat">
+ <h2 id="wie">Drie mannen spelen de hoofdrol</h2>
+ <p>De tijdlijn begint met hun geboorteakten. Zo weet je wie ze zijn als je ze later in de kranten tegenkomt.</p>
+ <ul>
+  <li><h3>Pieter Menso Starke</h3><p>Hij verkocht de eau de cologne bij de fontein in Philadelphia. Daar overleed hij in de zomer van 1876, 31 jaar oud. <a href="starke.html">Lees het verhaal van Starke</a></p><p><a href="bronnen/archief/1844-geboorteakte-starke.jpg" data-krant="1844-geboorteakte-starke">Geboren in Blijham op 22 augustus 1844</a></p></li>
+  <li><h3>Nicolaas van den Bergh</h3><p>Hij begon de fabriek in Arnhem, samen met Verwaaijen. Zij lieten in 1875 de fontein maken. Vanaf 1880 ging hij alleen verder.</p><p><a href="bronnen/archief/1845-geboorteakte-van-den-bergh.jpg" data-krant="1845-geboorteakte-van-den-bergh">Geboren in Rotterdam op 25 juni 1845</a></p></li>
+  <li><h3>Theodoor Verwaaijen</h3><p>Hij was de compagnon van Van den Bergh. Eerst hadden ze samen een oliefabriek, daarna ook de eau-de-colognefabriek. In 1880 gingen ze uit elkaar.</p><p><a href="bronnen/archief/1846-geboorteakte-verwaaijen.jpg" data-krant="1846-geboorteakte-verwaaijen">Geboren in Arnhem op 24 september 1846</a></p></li>
+ </ul>
+</div></section>
+<div class="maat">
+<div class="wissel" role="group" aria-label="Onderwerp"><button type="button" data-toon="" aria-pressed="true">Alles</button><button type="button" data-toon="fontein" aria-pressed="false">De fontein</button><button type="button" data-toon="fabriek" aria-pressed="false">De fabriek</button><button type="button" data-toon="philadelphia" aria-pressed="false">Naar Philadelphia</button><button type="button" data-toon="starke" aria-pressed="false">Pieter Menso Starke</button><button type="button" data-toon="wapen" aria-pressed="false">Koninklijk wapen</button><button type="button" data-toon="tentoonstelling" aria-pressed="false">Andere tentoonstellingen</button><button type="button" data-toon="verkoop" aria-pressed="false">Winkels en reclame</button><button type="button" data-toon="indie" aria-pressed="false">Nederlands-Indië</button><button type="button" data-toon="olie" aria-pressed="false">De oliefabriek</button><button type="button" data-toon="proces" aria-pressed="false">Rechtszaken</button><button type="button" data-toon="concurrent" aria-pressed="false">De concurrent</button><button type="button" data-toon="achtergrond" aria-pressed="false">Achtergrond</button></div>
+<p class="vormkeus"><label>Soort document <select id="vorm"><option value="">Alle soorten</option><option value="krant">Krantenberichten</option><option value="akte">Akten</option><option value="brief">Brieven</option><option value="foto">Foto’s</option><option value="tekening">Tekeningen en plattegronden</option><option value="drukwerk">Kaartjes, advertenties en boeken</option></select></label></p>
+<p class="stand" role="status"></p>
+<div class="krantmuur">{{krantmuur}}</div>
+<p class="geen" id="niets" hidden>Hierbij zijn geen documenten. Kies een ander onderwerp of een andere soort.</p>
+<h2>Waar komen de documenten vandaan?</h2>
+<p>Olaf Janssen verzamelde de meeste documenten voor zijn twee artikelen en zijn lezingen. Een klein deel is gevonden bij het maken van deze site. In het leesvenster staat bij elk document wie het bewaart, met een link als die er is.</p>
+<ul><li><a href="{{repo}}/blob/main/bronnen/kranten/README.md">Lijst van alle krantenberichten</a></li><li><a href="{{repo}}/blob/main/bronnen/archief/README.md">Lijst van akten, brieven en foto’s</a></li><li><a href="{{repo}}/blob/main/DODE-LINKS.md">Links die niet meer werken</a></li></ul>
+<p>De akten en brieven zijn overgeschreven door Claude, een computerprogramma. Een kenner van oud handschrift heeft dat nog niet nagekeken.</p>
+<p>Bij ‘Achtergrond’ gaat het bericht niet over de fabriek zelf. In het leesvenster staat dan waarom het hier toch bij hoort.</p>
+</div>
+</main>
+<script type="module">
+import { koppel, uitAdres, lees, KRANTEN } from './site/lezer.js';
+const li = [...document.querySelectorAll('.krantmuur li')], knoppen = [...document.querySelectorAll('[data-toon]')], vorm = document.getElementById('vorm'), stand = document.querySelector('.stand'); let soort = '';
+const naam = l => l.querySelector('a').dataset.krant, zichtbaar = () => { const n = new Set(li.filter(l => !l.hidden).map(naam)); return KRANTEN.filter(b => n.has(b.naam)) };
+document.querySelector('.hoofdrollen').addEventListener('click', e => { const k = e.target.closest('[data-krant]'); if (!k || e.ctrlKey || e.metaKey || e.shiftKey) return; if (lees(k.dataset.krant)) { e.preventDefault(); e.stopPropagation() } }); // altijd te openen, ook als er een filter aan staat
+koppel(zichtbaar);
+function kies() {
+  knoppen.forEach(a => a.setAttribute('aria-pressed', a.dataset.toon === soort)); li.forEach(l => l.hidden = !!soort && !l.dataset.soort.split(' ').includes(soort) || !!vorm.value && l.dataset.vorm !== vorm.value); document.querySelectorAll('.jaar').forEach(j => j.hidden = !j.querySelector('li:not([hidden])'));
+  const n = li.filter(l => !l.hidden).length; stand.textContent = soort || vorm.value ? n + (n === 1 ? ' document' : ' documenten') : ''; document.getElementById('niets').hidden = !!n;
+}
+const bewaar = () => { kies(); const q = new URLSearchParams(); if (soort) q.set('soort', soort); if (vorm.value) q.set('vorm', vorm.value); history.replaceState(null, '', location.pathname + (q.size ? '?' + q : '')) };
+knoppen.forEach(k => k.onclick = () => { soort = k.dataset.toon; bewaar() }); vorm.onchange = bewaar;
+const q = new URLSearchParams(location.search); if (knoppen.some(k => k.dataset.toon === q.get('soort'))) soort = q.get('soort'); if ([...vorm.options].some(o => o.value === q.get('vorm'))) vorm.value = q.get('vorm'); kies(); uitAdres();
+</script>

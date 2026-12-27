@@ -5,13 +5,24 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 ## 27 december 2026
 
+**Eén tijdlijn met alle documenten**
+
+- Kranten, akten, brieven, foto's en plattegronden staan nu samen op de tijdlijn, op volgorde. De krantenpagina en de pagina Archiefstukken zijn daarin opgegaan. Oude links komen goed uit.
+- Bovenaan staat wie de drie hoofdrolspelers zijn: Starke, Van den Bergh en Verwaaijen, elk met hun geboorteakte. De akten van Van den Bergh en Verwaaijen zijn nieuw.
+- Het Paleis voor Volksvlijt, de fontein in Philadelphia, de tekeningen en de andere foto's staan er ook bij.
+- Achttien akten en brieven zijn overgeschreven en worden voorgelezen, met de gele markering op het handschrift. Ook achttien krantenartikelen hebben nu een stem, zoals het examen van de school van Starke uit 1863.
+- Zoeken werkt nu ook in de akten, brieven en andere stukken, in de oude en de nieuwe spelling.
+- De twee schermafbeeldingen van Google Books zijn weg. De vergunning uit het provincieverslag staat nog in het verhaal.
+- De losse STL-bestanden zijn kleiner gemaakt. Het verschil is hooguit 0,03 mm en bij het printen zie je dat niet.
+
 **Het verhaal in drie hoofdstukken**
 
 - Boven het verhaal staan drie tabbladen: voor de fontein (1872 tot 1875), de fontein (1875 tot 1879) en na de fontein (1880 tot 1937). Voor en na de fontein zijn nieuwe pagina's.
 - Nieuwe pagina over de rechtszaken van Van den Bergh, stap voor stap, met wie er won.
 - Het 3D-model en het verhaal staan nu voorop. Hoe het model is gemaakt en de maten staan onder Achtergrond.
-- Bij 21 krantenberichten die de fabriek niet noemen, staat nu waarom ze er toch bij horen. Op de krantenpagina hebben ze het label Achtergrond.
+- Bij 21 krantenberichten die de fabriek niet noemen, staat nu waarom ze er toch bij horen. Op de tijdlijn hebben ze het label Achtergrond.
 - De uitsnede van het Weekblad van het Recht van 25 september 1884 was niet compleet. De tweede uitspraak staat er nu ook op.
+- Nieuwe pagina met de zes brieven over het koninklijk wapen, helemaal overgeschreven. In het verhaal staat er een nieuw stuk over: Een brief aan de koning.
 - De leeftijd van Van den Bergh is onderbouwd met zijn geboorteakte uit Rotterdam.
 
 **Zelf maken**

@@ -5,12 +5,13 @@ import { alstekst } from './alstekst.js';
 import { BERICHTEN } from './berichten.js';
 import { MEER } from './meer-berichten.js';
 import { CORPUS } from './corpus.js';
+import { ARCHIEF } from './archiefstukken.js';
 import { ARTIKELEN } from './artikelen.js';
 import { VOORLEZEN } from './voorlezen.js';
 const naam = b => b.src.match(/([^/]+)\.(?:jpg|webp)$/)[1], MND = 'januari februari maart april mei juni juli augustus september oktober november december'.split(' ');
-const dag = b => { const [d, m, j] = b.kaart[0].split(' '); return j * 1e4 + MND.indexOf(m) * 100 + +d };
+const dag = b => { if (b.dag) return b.dag[0] * 1e4 + (b.dag[1] - 1) * 100 + b.dag[2]; const [d, m, j] = b.kaart[0].split(' '); return j * 1e4 + MND.indexOf(m) * 100 + +d };
 const maak = b => { const n = naam(b); return { ...b, naam: n, ...(VOORLEZEN[n] ? { stem: n, duur: VOORLEZEN[n], tekstblad: n.includes('tijdschrift') } : {}) } };
-export const KRANTEN = [...BERICHTEN, ...MEER, ...CORPUS].map(maak).sort((a, b) => dag(a) - dag(b)), STUKKEN = ARTIKELEN.map(maak);
+export const KRANTEN = [...BERICHTEN, ...MEER, ...CORPUS, ...ARCHIEF].map(maak).sort((a, b) => dag(a) - dag(b)), STUKKEN = ARTIKELEN.map(maak);
 let bak, toonPrent, lijst = KRANTEN, nr = 0, zoek = null; // zoek: { q, vind } als je uit de zoekresultaten komt
 function bouw() {
   bak = document.createElement('dialog'); bak.className = 'lezer'; bak.setAttribute('aria-labelledby', 'lezertitel');
@@ -22,11 +23,11 @@ function bouw() {
   addEventListener('popstate', () => { const n = inAdres(); if (bak.open) { if (lijst.some(b => b.naam === n)) toon(lijst.findIndex(b => b.naam === n)); else bak.close() } });
 }
 // bij deze onderwerpen is er een pagina met het hele verhaal
-const VERDER = [['proces', 'rechtszaken.html', 'Lees hoe de rechtszaken verliepen'], ['starke', 'starke.html', 'Lees het verhaal van Starke']];
+const VERDER = [['proces', 'rechtszaken.html', 'Lees hoe de rechtszaken verliepen'], ['starke', 'starke.html', 'Lees het verhaal van Starke'], ['wapen', 'brieven.html', 'Lees alle brieven aan de koning']];
 function toon(n) {
   nr = Math.max(0, Math.min(lijst.length - 1, n)); const b = lijst[nr], q = s => bak.querySelector(s), [staat, duiding] = bak.querySelectorAll('.lezertekst > p:not(.vondst)'), v = q('.vondst'), tekst = (e, t) => { e.replaceChildren(); let p = 0; for (const [a, b] of zoek?.vind(t) || []) { const m = document.createElement('mark'); m.textContent = t.slice(a, b); e.append(t.slice(p, a), m); p = b } e.append(t.slice(p)) };
   q('.lezerkop span').textContent = `${nr + 1} van ${lijst.length}`; q('[data-l="-1"]').disabled = !nr; q('[data-l="1"]').disabled = nr === lijst.length - 1;
-  tekst(q('h2'), (b.kop ? b.kop + '. ' : '') + b.titel.replace('Artikel (pdf): ', '')); tekst(staat, b.staat); tekst(duiding, b.duiding); q('.volledig').replaceChildren(alstekst(b.naam)); bak.querySelectorAll('.lezertekst > h3').forEach(h => h.hidden = !b.duiding); q('.verband').hidden = !b.verband; q('.verband p').textContent = b.verband || ''; const m = VERDER.find(([s]) => (b.soort || '').split(' ').includes(s)), k = q('.verder'); k.hidden = !m || location.pathname.endsWith('/' + m[1]); if (m) { k.firstChild.href = m[1]; k.firstChild.textContent = m[2] } v.hidden = true; const a = q('.herkomst a'); a.hidden = !b.knop; if (b.knop) { a.href = b.url; a.textContent = b.knop } q('.herkomst b').replaceChildren(b.knop ? '' : bronregel(b)); q('.herkomst>span').textContent = plekregel(b);
+  tekst(q('h2'), (b.kop ? b.kop + '. ' : '') + b.titel.replace('Artikel (pdf): ', '')); tekst(staat, b.staat); tekst(duiding, b.duiding); q('.volledig').replaceChildren(b.zondertekst ? '' : alstekst(b.naam)); bak.querySelectorAll('.lezertekst > h3').forEach(h => h.hidden = !b.duiding); q('.verband').hidden = !b.verband; q('.verband p').textContent = b.verband || ''; const m = VERDER.find(([s]) => (b.soort || '').split(' ').includes(s)), k = q('.verder'); k.hidden = !m || location.pathname.endsWith('/' + m[1]); if (m) { k.firstChild.href = m[1]; k.firstChild.textContent = m[2] } v.hidden = true; const a = q('.herkomst a'); a.hidden = !b.knop; if (b.knop) { a.href = b.url; a.textContent = b.knop } q('.herkomst b').replaceChildren(b.knop ? '' : bronregel(b)); q('.herkomst>span').textContent = plekregel(b);
   if (inAdres() !== b.naam) history.replaceState(history.state, '', '#' + b.naam); q('.lezertekst').scrollTop = 0; toonPrent(zoek ? { ...b, vind: zoek.vind, gevonden: (n, geplaatst) => { if (lijst[nr] !== b) return; v.hidden = false; v.textContent = !n ? `“${zoek.q.replaceAll('"', "")}” staat niet in de tekst zelf, wel in de titel of de uitleg.` : `“${zoek.q.replaceAll('"', "")}”: ${n} keer gevonden.${geplaatst === n ? ' Je ziet het in roze.' : geplaatst ? ' Je ziet het in roze. Niet elke plek is op de scan aangewezen.' : ' De plek op de scan is niet aangewezen.'}` } } : b); q('h2').focus({ preventScroll: true });
 }
 // Het geopende bericht staat achter het hekje in het adres. Zo kun je het delen, en de terugknop sluit het venster.

@@ -7,6 +7,22 @@ Ideeën van Olaf Janssen voor later. Hier wordt nu niet aan gewerkt.
 - Na de fontein: het onderzoek van Olaf Janssen naar de jaren na 1897 staat in deel 3 van zijn PowerPoints. Dat werkt hij eerst zelf uit. Kijk er nog niet naar.
 - De fontein: de 3D-wereld van Philadelphia krijgt een plek op de homepage, bij "De fontein in 3D". Daar staat nu dat die nog gebouwd moet worden.
 
+## Register van personen, plaatsen en dingen
+
+Een idee van Olaf van 27 december 2026. Nog niet uitwerken.
+
+Een soort kleine Wikipedia bij de site: alle personen, bedrijven, gebouwen, plaatsen en gebeurtenissen uit de documenten op één lijst, met een korte omschrijving.
+
+- **Voorbeelden:** Van den Bergh (directeur van de fabriek), Verwaaijen, Starke, Elbers, Cuypers, mevrouw Rutgers Breijer, Philadelphia, het Paleis voor Volksvlijt, het Nutsgebouw en de wereldtentoonstelling.
+- **Eigen pagina:** elke naam krijgt een kort artikel zoals in een encyclopedie, met de documenten van de tijdlijn die erbij horen.
+- **Links in alle teksten:** klik je ergens op de naam Verwaaijen, dan kom je op zijn pagina. Zo hangt alles aan elkaar (linked data).
+- **Kort en lang apart:** onderaan het artikel staan links naar langere verhalen. Bij Starke is dat [zijn verhaal](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/starke.html). Daar komen later ook de brieven bij die hij uit Philadelphia aan de fabriek stuurde.
+- **Eerst uitzoeken:** welke namen genoeg voorkomen voor een eigen pagina, hoe je verschillende spellingen koppelt (Kuipers is Cuypers), en of er een Wikidata-nummer bij past.
+
+## Meer artikelen laten voorlezen
+
+142 krantenartikelen hebben nog geen stem. Hun tekst is door de computer van de scan gelezen en heeft nog fouten. Die moet eerst per artikel worden nagekeken. Samen is het ongeveer 4 tot 5 uur geluid, zo'n 70 MB. Kijk dus ook naar de grootte van de site.
+
 ## 1. Geanimeerde fontein
 
 **Gedaan.** Op de website lopen de stralen naar de drie kommen. Je kunt ze aan- en uitzetten.
