@@ -14,6 +14,15 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 - De losse vellen en platen staan per bouwmanier in een carrousel. Een klik opent een vel groot. Elk vel is te downloaden als pdf of JPG op ware grootte, elke plaat als SVG of DXF.
 - De printbestanden bij het 3D-model staan nu altijd in de uitleg rechts. Onder het beeld wijst één knop ernaartoe.
 
+**Uit de presentaties van Olaf Janssen**
+
+- 109 krantenberichten erbij, elk in zijn geheel uitgeknipt. 107 komen uit de drie presentaties, twee advertenties van De Dorstige Pleïaden vulden een gat. De krantenpagina heeft nu ook knoppen per onderwerp.
+- Ook de 49 berichten uit de noten van deel 2 staan nu op de krantenpagina.
+- Nieuw: de pagina Archiefstukken, met akten, brieven, advertenties en foto's, zoals die van het Nutsgebouw.
+- Nieuw: [een overzicht van links die niet meer werken](DODE-LINKS.md), met waar het kan een nieuw adres of een kopie.
+- Alle nieuwe krantenberichten staan in de controlepagina voor Wikimedia Commons.
+- Nieuw in de bevindingen: de koning heeft de fontein in Amsterdam niet gezien, want ze was al ingepakt.
+
 **Kranten**
 
 - Alle uitsneden zijn naast de krantenpagina gelegd. Bij 23 berichten ontbrak een deel. Die staan er nu helemaal op, ook als ze over meer kolommen of pagina's lopen.

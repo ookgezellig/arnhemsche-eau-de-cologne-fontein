@@ -92,24 +92,27 @@ def strook(f):
     "de uitsnede uit bronnen/kranten; een lange strook wordt smaller gemaakt, anders is hij te zwaar om te laden"
     im = Image.open(BRON / (f + '.jpg')).convert('RGB')
     return im.resize((900, round(im.height * 900 / im.width)), 3) if im.height > 5000 and im.width > 900 else im
+def bewaar(im, f):
+    "WebP is een derde kleiner dan JPG, maar kan niet hoger zijn dan 16383 beeldpunten"
+    src = f"site/beelden/kranten/{f}.{'jpg' if im.height > 16000 else 'webp'}"
+    im.save(W / src, quality=74, **({'optimize': True, 'progressive': True} if src.endswith('jpg') else {'method': 4})); return src
 def main():
     UIT.mkdir(parents=True, exist_ok=True); L = []
     for (f, krant, datum, p, url, noot, tekst), plek, (staat, duiding) in zip(B, PLEK, UITLEG):
         if f:
-            im = strook(f); src, wand = f'site/beelden/kranten/{f}.jpg', f'site/beelden/kranten/{f}-muur.jpg'
-            im.save(W / src, quality=82, optimize=True, progressive=True)
+            im = strook(f); src, wand = bewaar(im, f), f'site/beelden/kranten/{f}-muur.jpg'
             k = leg(im); m = 640 if k.size == im.size else 1500; k = k.resize((m, round(k.height * m / k.width)), 3); k.save(W / wand, quality=80, optimize=True)
         else: src = wand = 'site/beelden/bronnen/advertentie-1876.jpg'; im = k = Image.open(W / src)
         L.append({'src': src, 'wand': wand, 'maat': im.size, **({'wandmaat': k.size} if im.height > im.width * GRENS else {}), 'titel': f'{krant}, {datum}', 'kaart': [datum, krant.split(':')[0]], 'tekst': tekst, 'staat': staat, 'duiding': duiding, 'plek': plek, **({'passage': PASSAGES[f]} if f in PASSAGES else {}), 'url': url, 'bij': f'p. {p}, ' + ('Collectie Zeeland' if 'hdl.handle.net' in url else 'Delpher')})
     (W / 'site/berichten.js').write_text('// Gemaakt door scripts/website/maak_berichten.py\nexport const BERICHTEN = ' + json.dumps(L, ensure_ascii=False, indent=1) + ';\n', 'utf-8')
-    print(len(L), 'berichten,', sum(p.stat().st_size for p in UIT.glob('*-muur.jpg')) // 1024, 'kB op de muur,', sum(p.stat().st_size for p in UIT.glob('*.jpg')) // 1024, 'kB samen')
+    print(len(L), 'berichten,', sum(p.stat().st_size for p in UIT.glob('*-muur.jpg')) // 1024, 'kB op de muur,', sum(p.stat().st_size for p in UIT.glob('*.*')) // 1024, 'kB samen')
 def meer():
     """Berichten die alleen op de krantenpagina en in het verhaal staan, niet aan de muur van de 3D-zaal."""
     L = []
     for b in MEER:
-        im = strook(b['bestand']); src = f"site/beelden/kranten/{b['bestand']}.jpg"
+        im = strook(b['bestand'])
         if im.width > 1400: im = im.resize((1400, round(im.height * 1400 / im.width)), 3)
-        im.save(W / src, quality=82, optimize=True, progressive=True)
+        src = bewaar(im, b['bestand'])
         L.append({'src': src, 'maat': im.size, 'soort': b['soort'], 'titel': f"{b['krant']}, {b['datum']}", 'kaart': [b['datum'], b['krant']], 'kort': b['kort'], 'tekst': b['samenvatting'], 'staat': b['staat'], 'duiding': b['duiding'], 'plek': b['plek'][0].lower() + b['plek'][1:].rstrip('.'), **({'passage': PASSAGES[b['bestand']], 'passagenaam': f"Naar de {b['soort']}"} if b['bestand'] in PASSAGES else {}), 'url': b['url'], 'bij': (f"p. {b['pagina']}, " if b['pagina'] else '') + ('Delpher' if 'resolver.kb.nl' in b['url'] else 'Wikimedia Commons')})
     (W / 'site/meer-berichten.js').write_text('// Gemaakt door scripts/website/maak_berichten.py uit scripts/kranten/meer_berichten.json\nexport const MEER = ' + json.dumps(L, ensure_ascii=False, indent=1) + ';\n', 'utf-8'); print(len(L), 'berichten erbij')
 def tabel():
@@ -129,14 +132,31 @@ Deze berichten staan op de krantenpagina en in het verhaal, maar hangen niet in 
 
 | Noot | Krant | Over | Uitsnede | Plek op de pagina | Wat erin staat |
 |---|---|---|---|---|---|
-''' + '\n'.join(f"| {b['noot'] or 'Geen'} | [{b['krant']}, {b['datum']}{', p. ' + str(b['pagina']) if b['pagina'] else ''}]({b['url']}) | {b['soort']} | [{b['bestand']}.jpg]({b['bestand']}.jpg) | {b['plek']} | {b['samenvatting']} |" for b in MEER) + NOTENKOP + '\n'.join(f"| {re.sub('[a-z]', '', n['noot'])} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}](https://resolver.kb.nl/resolve?urn={n['artikel']}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']} |" for n in NOTEN) + STAART, 'utf-8')
+''' + '\n'.join(f"| {b['noot'] or 'Geen'} | [{b['krant']}, {b['datum']}{', p. ' + str(b['pagina']) if b['pagina'] else ''}]({b['url']}) | {b['soort']} | [{b['bestand']}.jpg]({b['bestand']}.jpg) | {b['plek']} | {b['samenvatting']} |" for b in MEER) + NOTENKOP + '\n'.join(f"| {re.sub('[a-z]', '', n['noot'])} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}](https://resolver.kb.nl/resolve?urn={n['artikel']}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']} |" for n in NOTEN) + PRESKOP + '\n'.join(presrij(n) for n in PRES) + '\n' + STAART, 'utf-8')
 MAANDEN = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 NOTEN = json.loads((W / 'scripts/kranten/noten.json').read_text('utf-8'))
+PRES = json.loads((W / 'scripts/kranten/presentaties.json').read_text('utf-8'))
+DEELNAAM = {'d1': 'deel 1', 'd2': 'deel 2', 'lv': 'lange versie'}
+def presrij(n):
+    dia = {}
+    for d in n['dia']: a, b = d.split(':'); dia.setdefault(DEELNAAM[a], []).append(b)
+    link = 'https://resolver.kb.nl/resolve?urn=' + n['artikel'] if 'artikel' in n else n['url']
+    return f"| {'<br>'.join(f'{k} dia ' + ', '.join(sorted(v, key=int)) for k, v in dia.items()) or 'Niet in de presentaties, later gevonden'} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}]({link}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']} |"
+PRESKOP = """
+
+## Berichten uit de presentaties
+
+Olaf Janssen gebruikte deze berichten in drie presentaties. Ze zijn opnieuw en in hun geheel uitgeknipt en staan op de krantenpagina.
+De plek op de pagina staat op het plaatje in [het controleoverzicht](../../commons/controle.html). Akten en brieven staan in [bronnen/archief](../archief/README.md).
+
+| Presentatie | Krant | Uitsnede | Wat het is |
+|---|---|---|---|
+"""
 NOTENKOP = """
 
 ## Berichten uit de noten van deel 2
 
-Uitgeknipt om na te kijken voor Wikimedia Commons. Ze staan nog niet op de site. De plek op de pagina staat
+Deze staan op de krantenpagina. Ze zijn nog niet nagekeken voor Wikimedia Commons. De plek op de pagina staat
 op het plaatje in [het controleoverzicht](../../commons/controle.html). De teksten zijn door de computer gelezen.
 
 | Noot | Krant | Uitsnede | Wat het is |

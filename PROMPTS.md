@@ -5642,3 +5642,219 @@ Alles werkt, ook op telefoonformaat. Nu de documentatie, de linkcontrole en de l
 **Claude** (01:12)
 
 Die drie "fouten" zijn juist de berichten die over twee pagina's lopen. De controle moet dat nu goedkeuren.
+
+
+**Claude** (01:14)
+
+Alles in orde, 123 links zonder fout. De trage groottecontrole stop ik, die doe ik sneller. Daarna vastleggen en online zetten.
+
+
+### Prompt 239 (01:14)
+
+> " bronnen\pptx\Deel1\ArnhemscheEdCF_LopendOnderzoek_Deel1.pptx" + " bronnen\pptx\Presentaties\lange-versie-hele-verhaal" + " bronnen\pptx\Deel2\ArnhemscheEdCF_LopendOnderzoek_Deel2.pptx" Horen. Ja. Hey, op de aangegeven paden die hier zit, daar zie je een drietal PowerPoint files. En die gebruik ik voor mijn onderzoek naar de geschiedenis van de eau de cologne fabriek en de fontein. Dus kun jij deze PowerPoints analyseren. Er staan heel veel bronvermeldingen in, naar heel veel krantenartikelen en ook uitsneden uit krantenartikelen. Kun jij al die uitsneden uit de krantenartikelen in een aparte map opslaan en aan de hand van de bronvermeldingen, de URL's, die artikelen op Delver opzoeken en daar dan verse uitsneden van maken volgens de manier die we net hebben bedacht. Dus die verbeterde manier. Als dat niet lukt, neem dan de screenshots of de uitsneden zoals ik die in de PowerPoint heb opgenomen. Je zult ook tegen gaan komen dat er andere bronnen zijn dan Delver. Er zijn ook geboorteactes en archiefbestanden en zo. Kijk of je die kunt openen. Of die bronnen nog geldig zijn, want dit zijn bestanden van bijna 10 jaar geleden. Dus het kan zijn dat URL's niet meer werken. Maak daar dan een overzicht van, dus misschien moet ik dat nog met de hand proberen te doen. Maar aan de hand van deze presentaties, de eerste deel van deel 1, dat gaat over de beginjaren van de Arnhemsche eau de cologne fabriek. Dus dat is eigenlijk het eerste deel van die PDF die ik op Wikimedia Commons heb gepubliceerd. Dat komt overeen met deel 1 PowerPoint. De deel 2 van de PowerPoint, deel 2, dat komt overeen met het tweede artikel dat ik op Wikimedia Commons heb gepubliceerd. En er is ook nog een derde PowerPoint, dat heet dan, even kijken hoe heet dat, het lange versie hele verhaal heet die. Dat is een samengevatte versie van de hele geschiedenis. Maar het gaat er vooral om dat je hier aan de hand van de artikelen en de uitsneden die je hier allemaal ziet, nieuwe informatie krijgt waarschijnlijk over de geschiedenis van de fabriek. Je zult ook merken dat er al artikelen in staan die je al uitgesneden hebt, die al bekend zijn. Die hoef je dan niet te vervangen. Maar ik wil wel dat je alle artikelen nu gaat opzoeken in Delver. Als je dat nog niet gedaan hebt. Als ze al bestaan in de huidige voorraad van artikelen die we al gedownload hebben, dan hoef je dat niet over te doen. En wat ik vervolgens wil doen, maar dat moet je maar even in de backlog zeggen. We hebben dan, dat is een aparte actie dus, we hebben nu al heel veel krantenartikelen verzameld. Over de fabriek en over de fontein en over de Philadelphia en over de wereldtentoonstelling en over de tentoonstelling in Parijs. Dus dan wil ik eigenlijk dat we op basis van allerlei zoektermen die al in die bestaande artikelen staan, op zoek gaan naar bronnen in Delver die we nog niet eerder gezien hebben. Ik heb best wel veel onderzoek gedaan in Delver, maar het kan natuurlijk zijn dat ik artikelen gemist heb. Hè? Dat hoeft niet alleen op basis van tekst te zijn, maar je kan ook bijvoorbeeld naar die visueel zoeken doen. Dus er staan bijvoorbeeld van die advertenties in, die hebben een bepaalde layout. Bijvoorbeeld die advertenties van met die medaille en het keizerlijke wapen van Brazilië. Dus op basis daarvan zou je ook in kranten misschien kunnen gaan zoeken naar krantenberichten of advertenties die we nog niet eerder zijn tegengekomen in ons onderzoek. En dat is dan de periode 1873 tot 1932, toen de fabriek opgegeven werd. Dus kijk of je dan bijvoorbeeld op basis van de namen van de Berg en Verwaaien en die Elise Sophie Breyer, die we ook tegengekomen, en die Oudshoorn, die gaan we ook tegengekomen. En ook de tentoonstellingen waar ze aan hebben deelgenomen. Kan je kijken of je dan op basis van al die informatie die je al weet, en alle mogelijke zoektermen die we daar dus uit zouden kunnen halen naar Delver toe, of je op basis daarvan nieuwe informatie over de fabriek in kranten kan ontdekken. Dat zou ik heel interessant vinden. En laat me dat dan weten als je nieuwe kandidaten hebt gevonden. En maak er een overzicht van, zodat ik die nog naderhand kan beoordelen. Alle nieuwe uitsneden die we nu gaan maken, uiteindelijk wil ik die allemaal op Wikimedia Commons gaan plaatsen. En we hadden daar al een beoordelingsformulier voor gemaakt. Hè? Dus voeg alle nieuwe artikelen die je nu gaat vinden, of die je uit de PowerPoint presentatie gaat halen, voeg die allemaal aan dat formulier voor Wikimedia Commons toe. Zodat ik dat met de hand nog kan beoordelen wat ik daarvan naar Wikimedia Commons wil gaan zetten. Die krantenartikelen die we gaan vinden, die moeten ook uiteindelijk in de app komen. Dus in de pagina waar alle andere krantenartikelen al bij staan. Of tijdschriftartikelen, dat kan ook misschien. Of boeken uit boekenpagina's en boeken of zo. Andere inhoud in Delver. En ook uit andere bronnen, Gelders archief zal je tegenkomen bijvoorbeeld. Dus uiteindelijk moet er een heel corpus komen van allerlei gedigitaliseerde krantenartikelen, uitsneden uit geboorteactes, advertenties in tijdschriften, aantekeningen in archieven, al dat soort spul, dat wil ik allemaal verzameld hebben. En dat staat grotendeels al gelinkt vanuit in die presentatie. Dus zou je daarmee aan de slag kunnen gaan. En ja, kijk hoe ver je daarmee gaat komen.
+
+
+**Claude** (01:16)
+
+Het versturen brak af door de grootte. Ik probeer het opnieuw op de achtergrond, en lees intussen de PowerPoints uit.
+
+
+**Claude** (01:17)
+
+Goed leesbaar materiaal. Eerst alle tekst per dia lezen.
+
+
+**Claude** (01:17)
+
+Een goudmijn: onder meer de complete rechtszaak Elbers tegen Van den Bergh, het faillissement en tientallen Indische advertenties. Nu de rest, en vergelijken met wat er al is.
+
+
+**Claude** (01:18)
+
+Nu precies nagaan welke berichten nog geen uitsnede hebben, en hoe de knipscripts daarop aansluiten.
+
+
+**Claude** (01:18)
+
+De meeste berichten uit de noten waren er al. Er zijn 103 KB-verwijzingen zonder uitsnede. Daarvan haal ik nu de structuurdata van de KB op.
+
+
+**Claude** (01:18)
+
+Naamsbotsing met een Python-onderdeel. Hernoemen en opnieuw.
+
+
+**Claude** (01:21)
+
+De site wordt nog opgebouwd bij GitHub. Intussen de beeldherkenning.
+
+
+**Claude** (01:22)
+
+33 van de 33 teruggevonden, dat werkt uitstekend. Terwijl de rest van de scans binnenkomt: de andere krantenbanken (Leiden, Haarlem, Alkmaar, Zeeland).
+
+
+**Claude** (01:25)
+
+Prachtig materiaal: brieven uit het Koninklijk Huisarchief, het Amsterdamsche Gids-artikel van 29 januari 1876, geboorte- en huwelijksaktes van Starke. Verder met zoeken.
+
+
+**Claude** (01:25)
+
+Alle knipsels uit Delpher zijn gelokaliseerd, en de site met de vorige versie staat live. Nu per bericht bekijken waar het hele artikel begint en eindigt, met een liniaal ernaast.
+
+
+**Claude** (01:26)
+
+Haarscherp. Twee topvondsten: de grote prent van de fontein in De Standaard van 30 oktober 1876, en de aankoop van goederen voor Philadelphia aan boord van de W.A. Scholten. De rest.
+
+
+**Claude** (01:26)
+
+Alle 85 zijn duidelijk te plaatsen. Voor de langere stukken (tentoonstellingslijsten, handelsregister, burgerlijke stand) haal ik de volledige omvang uit de structuurdata.
+
+
+**Claude** (01:29)
+
+Ik bepaal nu van de lange stukken waar het artikel echt begint en eindigt, zodat ik ze straks heel kan uitknippen.
+
+
+**Claude** (01:31)
+
+Alles is nu op de millimeter te bepalen. Nog zes randgevallen bekijken.
+
+
+**Claude** (01:31)
+
+Alle randen staan vast. Nu leg ik de ruim honderd nieuwe berichten vast, met titel, uitleg en vakken, en knip ik ze op ware grootte uit.
+
+
+**Claude** (01:34)
+
+Beide sigarenadvertenties kunnen helemaal. Vakken aanpassen, en alle uitsneden bekijken.
+
+
+**Claude** (01:34)
+
+Vrijwel alles staat er heel op. Vier randen corrigeer ik, en van de regionale kranten (zonder leesbare tekst) schrijf ik de tekst zelf over.
+
+
+**Claude** (01:38)
+
+De 156 extra berichten zijn klaar voor de site. Ik bouw ze nu in op de krantenpagina, in de zoekfunctie en in het Commons-formulier.
+
+
+**Claude** (01:44)
+
+Het overzicht van de links is klaar: 98 van de 205 werken nog, en van 21 adresboeken heb ik het nieuwe adres. Nu verzamel ik de akten, brieven en adresboeken.
+
+
+### Prompt 240 (01:44)
+
+> in een van de PowerPoints zag ik allerlei advertenties die nog met de dorstige pleiaden van meneer Starke te maken hadden. Heb jij die ook nu apart ergens opgeslagen?
+
+
+**Claude** (01:44)
+
+Ik kijk de dia's over De Dorstige Pleïaden (36 tot en met 40) nu na, met het ontbrekende bericht van 16 december 1867 erbij.
+
+
+**Claude** (01:45)
+
+Gevonden: Delpher heeft er nog meer. Ik lees de treffers uit 1867 en 1868 om de advertenties van Starke te scheiden van de rest.
+
+
+### Prompt 241 (01:46)
+
+> bronnen/kranten/presentaties/, Dit staat in een aparte folder, hè? Die screenshot of die artikelen uit de presentatie. Is daar een reden voor? Of kunnen we ze gewoon in de bovenliggende folder kopiëren? We hadden dat ook al eerder gezien met een eerdere brononderzoekactie. Daar had je dan ook in een aparte folder gezet. Is dat hier per se nodig?
+
+
+**Claude** (01:46)
+
+Dan zet ik ze nu in `bronnen/kranten/`, bij de rest.
+
+
+### Prompt 242 (01:47)
+
+> kijken. Je moet wel kijken of die bestanden in die presentatiesfolder, of daar geen overlap zit met de krantenartikelen uit de bovenliggende folder. Dus als het uit dezelfde krant komt, dezelfde datum, dan hoef je er maar eentje te onthouden, zeg maar, of te bewaren. Maar dan moet ik wel nagaan of ze dan ook inhoudelijk identiek zijn. Dus zou je dat kunnen doen en dan, ze moeten geen doublures tussen die artikelen zijn, zeg maar, dat er 2 keer hetzelfde artikel voorkomt.
+
+
+**Claude** (01:48)
+
+Ik leg alle bestanden met dezelfde datum naast elkaar.
+
+
+**Claude** (01:49)
+
+Nu kijk ik de belangrijkste archiefstukken van dichtbij na, zoals een artikel uit de Amsterdamsche Gids van 29 januari 1876. Dat is een nieuwe bron over de fontein.
+
+
+**Claude** (01:53)
+
+Nu de archiefpagina, de krantenlijst en alle documentatie. Daarna bouwen.
+
+
+### Prompt 243 (01:53)
+
+> ![Dia uit de presentatie van Olaf: de advertentie van 4 februari 1878 naast een foto van het Nutsgebouw. Het bijschrift bij de foto is rood omcirkeld.](site/beelden/gesprek/915b0f41.webp)
+>
+> ![De foto van de Weerdjesstraat op de website van het Gelders Archief, met de licentie CC0.](site/beelden/gesprek/df8cdf8e.webp)
+>
+> Ik weet ook dat er in een van mijn presentaties komt ook het pand aan de Weertjesstraat. Er staat ook een afbeelding in. Ik zie dat er al een afbeelding is. Dat is" bronnen\kranten\1924-06-07-arnhemsche-courant.jpg" deze. Maar ik zie er in de presentatie staat er Even kijken hoor, als ik kijken, staat dat ding? Nee, kan ik niet zo snel terugvinden, maar ik meen dat ik er ergens stond. Ja. Misschien het eerste deel. Even kijken. Nee, vergis ik me. Nee, kan ik niet zo snel vinden waar dat ding stond. Even zien hoor. Ja, hier zo, kijk. Die staat hier. Deze bedoel ik, in de PowerPoint. Kijk, daar staat deze plaat. En die het nutsgebouw kijken of die link het nog doet. Van het Gelders archief. Het ishttp://www.geldersarchief.nl/zoeken/?mivast=37&mizig=284&miadt=37&miaet=14&micode=1501-04&minr=23926817&milang=nl&misort=last_mod%7Cdesc&mizk_alle=weerdjesstraat&miview=ldt deze link. Kijk even of die nog werkt. Ja, die werkt nog. Oké, dan zie ik dit als ik daarheen ga. Dus die zou je ook proberen te kunnen opzoeken. Dit soort extra beelden. Want het geeft dan een gevoel hoe dat nutsgebouw eruit zag waar die fontein volgens mij nog een keer gestaan heeft. Hè?
+
+
+**Claude** (01:55)
+
+De site is nu 958 MB en mijn eigen grens is 950. Ik zoek uit waar veilig te besparen is.
+
+
+**Claude** (01:57)
+
+De site zit nog 8 MB boven mijn grens. De krantenbeelden op de site zijn verkleinde kopieën. Die maak ik lichter door er WebP van te maken. De scans in `bronnen/kranten/` blijven zoals ze zijn.
+
+
+**Claude** (02:00)
+
+Ik maak de nieuwe uitsneden nog iets zuiniger op en meet daarna opnieuw.
+
+
+**Claude** (02:00)
+
+Dat scheelt 13 MB. Ik kijk of de bouwtekeningen nog goed zijn, bouw de site opnieuw en maak het Commons-voorstel bij met de nieuwe uitsneden.
+
+
+### Prompt 244 (02:01)
+
+> site\beelden\kranten +  bronnen\kranten Ik zie dat er nog verschil is tussen de krantenfolder in de bronnenfolder en de krantenfolder in de sitebeelden krantenfolder, zeg maar. Ga je alle artikelen die je nou gevonden hebt in de bronnen, alle krantenartikelen ook in de site opnemen? En zo ja, doe dat dan verkleind in WebP. Het hoeft natuurlijk geen hoge resolutiebeelden te zijn die op de site komen te staan.
+
+
+**Claude** (02:02)
+
+Dat doe ik nu meteen: van alle 158 berichten een verkleinde WebP. De grote scan blijft bereikbaar in `bronnen/kranten/`.
+
+
+### Prompt 245 (02:03)
+
+> ![Het venster Eigenschappen van de map site in Windows: 163 MB groot, 277 MB op schijf, 1.247 bestanden.](site/beelden/gesprek/cc4d9819.webp)
+>
+> " site" Als ik naar de grootte van die site folder kijk in Windows, dan zie ik maar 277 of 163 MB. Hoe kom jij dan, zie je dat screenshot, hoe kom jij dan bij bijna 1 gig uit?
+
+
+**Claude** (02:04)
+
+Elk artikel uit `bronnen/kranten` staat nu ook als lichte versie op de site. Er moet nog een paar MB af. Dat haal ik uit de oudere krantenbeelden en de schermafdrukken op de gesprekspagina.
+
+
+### Prompt 246 (02:04)
+
+> Hey, is er een workaround om die 1 gig heen? Zou ik bijvoorbeeld kunnen betalen voor GitHub, dat ik meer ruimte ga krijgen dan 1 gig? Ik heb nu niet een betaald account bij GitHub, zou dat helpen?
+
+
+### Prompt 247 (02:05)
+
+> wat van de dingen zelf gingen bouwen, dan had je volgens mij een paar bestanden die heel groot waren. Wat van die grote STL-bestanden of zo. Klopt dat?
+
+
+**Claude** (02:05)
+
+Alles op de site ziet er goed uit. Nog een paar kleine correcties, dan de telefoonweergave en de links.

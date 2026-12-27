@@ -1,7 +1,7 @@
 // Gemaakt door scripts/website/maak_berichten.py uit scripts/kranten/meer_berichten.json
 export const MEER = [
  {
-  "src": "site/beelden/kranten/1867-starke-reclamekaart.jpg",
+  "src": "site/beelden/kranten/1867-starke-reclamekaart.webp",
   "maat": [
    1400,
    902
@@ -21,7 +21,7 @@ export const MEER = [
   "bij": "Wikimedia Commons"
  },
  {
-  "src": "site/beelden/kranten/1873-12-10-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1873-12-10-arnhemsche-courant.webp",
   "maat": [
    900,
    277
@@ -41,7 +41,7 @@ export const MEER = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1874-01-01-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1874-01-01-arnhemsche-courant.webp",
   "maat": [
    890,
    573
@@ -61,7 +61,7 @@ export const MEER = [
   "bij": "p. 6, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1874-01-05-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1874-01-05-arnhemsche-courant.webp",
   "maat": [
    890,
    440
@@ -81,7 +81,7 @@ export const MEER = [
   "bij": "p. 5, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1875-03-20-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1875-03-20-arnhemsche-courant.webp",
   "maat": [
    890,
    960
@@ -101,7 +101,7 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1875-12-01-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1875-12-01-nieuws-van-den-dag.webp",
   "maat": [
    1400,
    729
@@ -121,7 +121,7 @@ export const MEER = [
   "bij": "p. 8, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-01-01-vaderland.jpg",
+  "src": "site/beelden/kranten/1876-01-01-vaderland.webp",
   "maat": [
    850,
    1191
@@ -141,7 +141,7 @@ export const MEER = [
   "bij": "p. 5, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-01-09-tilburgsche-courant.jpg",
+  "src": "site/beelden/kranten/1876-01-09-tilburgsche-courant.webp",
   "maat": [
    1400,
    657
@@ -161,7 +161,7 @@ export const MEER = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-03-01-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1876-03-01-arnhemsche-courant.webp",
   "maat": [
    900,
    615
@@ -181,7 +181,7 @@ export const MEER = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-03-25-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1876-03-25-arnhemsche-courant.webp",
   "maat": [
    890,
    310
@@ -201,7 +201,7 @@ export const MEER = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-06-24-zwolsche-courant.jpg",
+  "src": "site/beelden/kranten/1876-06-24-zwolsche-courant.webp",
   "maat": [
    1400,
    257
@@ -221,7 +221,7 @@ export const MEER = [
   "bij": "p. 5, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-08-26-overveluwsch-weekblad.jpg",
+  "src": "site/beelden/kranten/1876-08-26-overveluwsch-weekblad.webp",
   "maat": [
    1294,
    510
@@ -241,7 +241,7 @@ export const MEER = [
   "bij": "p. 4, Wikimedia Commons"
  },
  {
-  "src": "site/beelden/kranten/1876-10-14-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1876-10-14-arnhemsche-courant.webp",
   "maat": [
    1400,
    1795
@@ -261,7 +261,7 @@ export const MEER = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-12-06-algemeen-handelsblad.jpg",
+  "src": "site/beelden/kranten/1876-12-06-algemeen-handelsblad.webp",
   "maat": [
    990,
    292
@@ -281,7 +281,7 @@ export const MEER = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1877-03-23-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1877-03-23-arnhemsche-courant.webp",
   "maat": [
    900,
    547
@@ -301,7 +301,7 @@ export const MEER = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1877-12-15-noordbrabantsche-courant.jpg",
+  "src": "site/beelden/kranten/1877-12-15-noordbrabantsche-courant.webp",
   "maat": [
    870,
    208
@@ -321,7 +321,7 @@ export const MEER = [
   "bij": "p. 5, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-04-19-bataviaasch-handelsblad.jpg",
+  "src": "site/beelden/kranten/1878-04-19-bataviaasch-handelsblad.webp",
   "maat": [
    1400,
    495
@@ -341,7 +341,7 @@ export const MEER = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-06-13-utrechtsch-dagblad.jpg",
+  "src": "site/beelden/kranten/1878-06-13-utrechtsch-dagblad.webp",
   "maat": [
    838,
    10546
@@ -363,7 +363,7 @@ export const MEER = [
   "bij": "p. 1, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-06-13-vaderland.jpg",
+  "src": "site/beelden/kranten/1878-06-13-vaderland.webp",
   "maat": [
    836,
    10348
@@ -385,7 +385,7 @@ export const MEER = [
   "bij": "p. 1, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-06-17-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1878-06-17-nieuws-van-den-dag.webp",
   "maat": [
    845,
    6354
@@ -407,7 +407,7 @@ export const MEER = [
   "bij": "p. 7, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-06-19-algemeen-handelsblad.jpg",
+  "src": "site/beelden/kranten/1878-06-19-algemeen-handelsblad.webp",
   "maat": [
    900,
    7967
@@ -429,7 +429,7 @@ export const MEER = [
   "bij": "p. 5, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-09-20-makassaarsch-handelsblad.jpg",
+  "src": "site/beelden/kranten/1878-09-20-makassaarsch-handelsblad.webp",
   "maat": [
    1400,
    490
@@ -449,7 +449,7 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1879-02-14-locomotief.jpg",
+  "src": "site/beelden/kranten/1879-02-14-locomotief.webp",
   "maat": [
    840,
    1325
@@ -491,7 +491,7 @@ export const MEER = [
   "bij": "p. 1, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1879-10-08-leeuwarder-courant.jpg",
+  "src": "site/beelden/kranten/1879-10-08-leeuwarder-courant.webp",
   "maat": [
    890,
    855
@@ -511,7 +511,7 @@ export const MEER = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1880-12-07-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1880-12-07-arnhemsche-courant.webp",
   "maat": [
    890,
    1235
@@ -531,7 +531,7 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1881-07-21-grondwet.jpg",
+  "src": "site/beelden/kranten/1881-07-21-grondwet.webp",
   "maat": [
    800,
    770
@@ -551,7 +551,7 @@ export const MEER = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1881-12-06-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1881-12-06-nieuws-van-den-dag.webp",
   "maat": [
    575,
    1775
@@ -571,7 +571,7 @@ export const MEER = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1886-05-27-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1886-05-27-nieuws-van-den-dag.webp",
   "maat": [
    565,
    720
@@ -591,7 +591,7 @@ export const MEER = [
   "bij": "p. 7, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1887-adresboek.jpg",
+  "src": "site/beelden/kranten/1887-adresboek.webp",
   "maat": [
    1209,
    475
@@ -611,7 +611,7 @@ export const MEER = [
   "bij": "p. 100, Wikimedia Commons"
  },
  {
-  "src": "site/beelden/kranten/1889-adresboek.jpg",
+  "src": "site/beelden/kranten/1889-adresboek.webp",
   "maat": [
    1268,
    1064
@@ -631,7 +631,7 @@ export const MEER = [
   "bij": "p. na 388, Wikimedia Commons"
  },
  {
-  "src": "site/beelden/kranten/1897-12-30-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1897-12-30-arnhemsche-courant.webp",
   "maat": [
    880,
    845
@@ -651,7 +651,7 @@ export const MEER = [
   "bij": "p. 6, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1898-02-01-groninger-courant.jpg",
+  "src": "site/beelden/kranten/1898-02-01-groninger-courant.webp",
   "maat": [
    825,
    695
@@ -671,7 +671,7 @@ export const MEER = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1898-02-02-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1898-02-02-nieuws-van-den-dag.webp",
   "maat": [
    590,
    486
@@ -691,7 +691,7 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1898-08-21-bredasche-courant.jpg",
+  "src": "site/beelden/kranten/1898-08-21-bredasche-courant.webp",
   "maat": [
    905,
    1860
@@ -711,7 +711,7 @@ export const MEER = [
   "bij": "p. 6, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1898-09-23-volksdagblad.jpg",
+  "src": "site/beelden/kranten/1898-09-23-volksdagblad.webp",
   "maat": [
    825,
    1595
@@ -731,7 +731,7 @@ export const MEER = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1899-01-01-staatscourant.jpg",
+  "src": "site/beelden/kranten/1899-01-01-staatscourant.webp",
   "maat": [
    1345,
    1512
@@ -751,7 +751,7 @@ export const MEER = [
   "bij": "p. 25 en 26, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1899-07-10-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1899-07-10-arnhemsche-courant.webp",
   "maat": [
    875,
    7696
@@ -773,7 +773,7 @@ export const MEER = [
   "bij": "p. 10, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1900-04-24-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1900-04-24-arnhemsche-courant.webp",
   "maat": [
    1400,
    563
@@ -793,7 +793,7 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1905-03-28-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1905-03-28-arnhemsche-courant.webp",
   "maat": [
    860,
    1246
@@ -813,7 +813,7 @@ export const MEER = [
   "bij": "p. 8, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1905-06-21-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1905-06-21-arnhemsche-courant.webp",
   "maat": [
    890,
    1057
@@ -833,7 +833,7 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1907-07-30-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1907-07-30-arnhemsche-courant.webp",
   "maat": [
    860,
    492
@@ -853,7 +853,7 @@ export const MEER = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1937-05-01-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1937-05-01-arnhemsche-courant.webp",
   "maat": [
    800,
    294

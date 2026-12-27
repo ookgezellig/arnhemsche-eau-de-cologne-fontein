@@ -1,5 +1,7 @@
 """Maakt site/zoekindex.json: de tekst van alle pagina's, alle krantenberichten en de twee artikelen. Wordt aangeroepen door bouw.py.
 
+Bij o staat de tekst in de oude spelling: 1 = overgeschreven van de scan, 2 = door de computer gelezen.
+
 Elk stuk: g = 'bron' (kranten en publicaties) of 'site', k = waar het staat, t = titel, u = adres, x = tekst.
 De tekst van de krantenberichten is die van de voorleesstem: dezelfde woorden, in de spelling van nu.
 """
@@ -7,7 +9,7 @@ import html, io, json, pathlib, re, unicodedata
 import fitz
 from PIL import Image
 W = pathlib.Path(__file__).resolve().parents[2]; TEKST = W / 'scripts/website/voorleesteksten'
-NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'maak.html': 'Zelf maken', 'kranten.html': 'Kranten', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'toegankelijk.html': 'Toegankelijkheid', 'adressen.html': 'Webadressen', 'gesprek.html': 'Het gesprek'}
+NAAM = {'index.html': 'Homepage', 'details.html': 'Details', 'maak.html': 'Zelf maken', 'kranten.html': 'Kranten', 'archief.html': 'Archiefstukken', 'bouwverhaal.html': 'Bouwverhaal', 'bevindingen.html': 'Bevindingen', 'bronnen.html': 'Bronnen en keuzes', 'printen.html': 'Zelf printen', 'toegankelijk.html': 'Toegankelijkheid', 'adressen.html': 'Webadressen', 'gesprek.html': 'Het gesprek'}
 
 def schoon(t):
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'</?(?:a|b|i|em|strong|span|time|code|cite)\b[^>]*>', '', t))))).strip()
@@ -43,11 +45,11 @@ def kranten(lijst):
     T = {}
     for f in TEKST.glob('*.txt'):
         for n, x in re.findall(r'^## (\S+)\n(.*?)(?=^## |\Z)', f.read_text('utf-8'), re.S | re.M): T[n] = schoon(x)
-    uit = []
+    uit = []; C = json.loads((W / 'scripts/website/corpustekst.json').read_text('utf-8'))
     for b in lijst:
-        x = T.get(b['naam']); 
+        x = T.get(b['naam']) or (schoon(C[b['naam']][0]) if b['naam'] in C else ''); 
         if not x: print('geen volledige tekst voor de zoekfunctie:', b['naam'])
-        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], n=b['naam'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst']), b=duim(b['naam'], lambda: Image.open(W / b['src']))))
+        uit.append(dict(g='bron', k='Krantenbericht' if 'Reclamekaart' not in b['titel'] and 'dresboek' not in b['titel'] else 'Andere bron', t=b['titel'], n=b['naam'], u='kranten.html#' + b['naam'], x=x or schoon(b['staat']), s=schoon(b['tekst']), **({'o': 2 if C[b['naam']][1] else 1} if b['naam'] in C and b['naam'] not in T else {}), b=duim(b['naam'], lambda: Image.open(W / b['src']))))
     return uit
 
 BLAD = W / 'site/beelden/bladen'

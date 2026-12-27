@@ -55,7 +55,7 @@ def beeld(blok):
         doel.parent.mkdir(parents=True, exist_ok=True)
         im = Image.open(io.BytesIO(ruw)).convert("RGB")
         im.thumbnail((1600, 1600))
-        im.save(doel, quality=80)
+        im.save(doel, quality=68)
     return f"![{keus['alt']}](site/beelden/gesprek/{naam}.webp)"
 
 

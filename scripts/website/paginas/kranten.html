@@ -1,19 +1,19 @@
 <!-- titel: De fontein in de krant: alle berichten op volgorde -->
 <!-- omschrijving: Alle krantenberichten over de Arnhemsche Eau de Cologne-fontein en de fabriek op een rij, om te lezen en te laten voorlezen. -->
-<div class="paginakop"><div class="maat"><h1>De fontein in de krant</h1><p>{{aantal}} berichten en advertenties, op volgorde. Klik op een bericht om het te vergroten, te laten voorlezen of naar de originele krantenpagina te gaan.</p></div></div>
+<div class="paginakop"><div class="maat"><h1>De fontein in de krant</h1><p>{{aantal}} berichten en advertenties, op volgorde. Klik op een bericht om het te vergroten, te lezen of naar de originele krantenpagina te gaan. Zestig berichten kun je ook laten voorlezen.</p></div></div>
 <main id="inhoud" class="maat krantenpagina">
-<div class="wissel" role="group" aria-label="Welke berichten"><button type="button" data-toon="" aria-pressed="true">Alles</button><button type="button" data-toon="fontein" aria-pressed="false">De fontein</button><button type="button" data-toon="fabriek" aria-pressed="false">De fabriek</button></div>
+<div class="wissel" role="group" aria-label="Welke berichten"><button type="button" data-toon="" aria-pressed="true">Alles</button><button type="button" data-toon="fontein" aria-pressed="false">De fontein</button><button type="button" data-toon="fabriek" aria-pressed="false">De fabriek</button><button type="button" data-toon="verkoop" aria-pressed="false">Winkels en reclame</button><button type="button" data-toon="indie" aria-pressed="false">Nederlands-Indië</button><button type="button" data-toon="philadelphia" aria-pressed="false">Naar Philadelphia</button><button type="button" data-toon="tentoonstelling" aria-pressed="false">Andere tentoonstellingen</button><button type="button" data-toon="starke" aria-pressed="false">Pieter Menso Starke</button><button type="button" data-toon="olie" aria-pressed="false">De oliefabriek</button><button type="button" data-toon="proces" aria-pressed="false">Rechtszaken</button><button type="button" data-toon="concurrent" aria-pressed="false">De concurrent</button></div>
+<p class="stand" role="status"></p>
 <div class="krantmuur">{{krantmuur}}</div>
-<p>Van deze berichten noemt Olaf Janssen er 33 in zijn twee artikelen. De andere 27 zijn gevonden bij het maken van deze site. <a href="{{repo}}/blob/main/bronnen/kranten/README.md">Per bericht staat in deze lijst</a> bij welke noot het hoort.</p>
-<p>De originelen staan in Delpher en in Krantenbank Zeeland. Andere bronnen, zoals foto’s en tekeningen, vind je bij <a href="index.html#bronnen">het bronmateriaal</a>.</p>
+<p>Olaf Janssen verzamelde de meeste van deze berichten voor zijn twee artikelen en zijn lezingen. Een klein deel is gevonden bij het maken van deze site. <a href="{{repo}}/blob/main/bronnen/kranten/README.md">Per bericht staat in deze lijst</a> waar het vandaan komt.</p>
+<p>De originelen staan in Delpher, bij Collectie Zeeland, Erfgoed Leiden, het Noord-Hollands Archief en het Regionaal Archief Alkmaar. Akten en brieven staan bij <a href="archief.html">de archiefstukken</a>. Andere bronnen, zoals foto’s en tekeningen, vind je bij <a href="index.html#bronnen">het bronmateriaal</a>.</p>
 </main>
 <script type="module">
 import { koppel, uitAdres, KRANTEN } from './site/lezer.js';
-let soort = ''; const knoppen = [...document.querySelectorAll('[data-toon]')];
-koppel(() => KRANTEN.filter(b => !soort || (b.soort || 'fontein') === soort));
-const kies = k => { soort = k.dataset.toon; knoppen.forEach(a => a.setAttribute('aria-pressed', a === k)); document.querySelectorAll('.krantmuur li').forEach(l => l.hidden = !!soort && l.dataset.soort !== soort); document.querySelectorAll('.jaar').forEach(j => j.hidden = !j.querySelector('li:not([hidden])')) };
+let soort = ''; const past = s => s.split(' ').includes(soort); const knoppen = [...document.querySelectorAll('[data-toon]')];
+koppel(() => KRANTEN.filter(b => !soort || past(b.soort || 'fontein')));
+const kies = k => { soort = k.dataset.toon; knoppen.forEach(a => a.setAttribute('aria-pressed', a === k)); document.querySelectorAll('.krantmuur li').forEach(l => l.hidden = !!soort && !past(l.dataset.soort)); document.querySelectorAll('.jaar').forEach(j => j.hidden = !j.querySelector('li:not([hidden])')); document.querySelector('.stand').textContent = soort ? `${document.querySelectorAll('.krantmuur li:not([hidden])').length} berichten` : '' };
 knoppen.forEach(k => k.onclick = () => { kies(k); history.replaceState(null, '', soort ? '?soort=' + soort : location.pathname) });
 const vooraf = knoppen.find(k => k.dataset.toon && k.dataset.toon === new URLSearchParams(location.search).get('soort')); if (vooraf) kies(vooraf);
-document.querySelector('.wissel').hidden = !document.querySelector('.krantmuur [data-soort=fabriek]');
 uitAdres();
 </script>

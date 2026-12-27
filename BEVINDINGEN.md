@@ -558,7 +558,7 @@ noemt die draken, die van 1876 slangenkoppen.
 | December 1875 tot januari 1876 | Paleis voor Volksvlijt, Amsterdam | [Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:a0008) en [de advertentie van 5 januari 1876](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:a0008) (rechtsonder op de pagina) |
 | 1876 | Philadelphia, "voor het bureau der Nederl. Hoofdcommissie", tegen de balustrade van de Braziliaanse afdeling | [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:a0007) en [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:a00045) |
 | Maart 1877 | Nutszaal, Arnhem: alleen een "kolossale vergulde beeldengroep" | [Arnhemsche Courant, 24 maart 1877](https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:a0003) |
-| Februari 1878 | Grote zaal van het Nutsgebouw, Arnhem: de etalage "met werkende Fonteinen", bestemd voor Parijs | [Arnhemsche Courant, 4 februari 1878](https://resolver.kb.nl/resolve?urn=MMKB08:000095332:mpeg21:a0024) |
+| Februari 1878 | Grote zaal van het Nutsgebouw, Arnhem: de etalage "met werkende Fonteinen", bestemd voor Parijs | [Arnhemsche Courant, 4 februari 1878](https://resolver.kb.nl/resolve?urn=MMKB08:000095332:mpeg21:a0024). [Foto van het gebouw rond 1970](bronnen/archief/1970-nutsgebouw-weerdjesstraat-arnhem.jpg) |
 | 1878 | Wereldtentoonstelling, Parijs | [Rotterdamsch Nieuwsblad, 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:a0041) |
 | 1879 | Musis Sacrum, Arnhem | [Rotterdamsch Nieuwsblad, 25 augustus 1879](https://resolver.kb.nl/resolve?urn=ddd:011006498:mpeg21:a0017) |
 
@@ -722,6 +722,37 @@ Wikimedia Commons en Delpher. Het is geen volledig overzicht.
 - **Einde.** In 1933 noemt een bericht Verhoeven, aan de Velperweg 83. Op 1 mei 1937 sloot de zaak.
 
 De berichten waarop dit rust staan op de [krantenpagina](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/kranten.html).
+
+## 23. Wat de presentaties toevoegen
+
+De drie presentaties van Olaf Janssen staan vol bronnen die niet in zijn artikelen zitten. Die zijn hier voor het eerst bij elkaar gezet.
+De krantenberichten staan in [bronnen/kranten](bronnen/kranten/README.md), de akten, brieven en foto's in [bronnen/archief](bronnen/archief/README.md).
+
+**De koning heeft de fontein in Amsterdam niet gezien**
+
+- **Te zien:** in [hun brief van eind januari 1876](bronnen/archief/1876-verzoek-aan-de-koning-2.jpg) schrijven Van den Bergh en Verwaaijen dat de etalage al was ingepakt toen koning Willem III op de 25e het Paleis voor Volksvlijt bezocht. Ze bieden hem een afbeelding aan.
+- **Afgeleid:** de fontein was dus al voor 25 januari 1876 uit elkaar gehaald. In [de agenda van 8 januari](bronnen/kranten/1876-01-08-nieuws-van-den-dag.jpg) was ze te zien tot en met zondag, de dag erna.
+- **Open vraag:** welke afbeelding kreeg de koning? Het kan de foto zijn die nu bij de Koninklijke Verzamelingen ligt. Dat is een vermoeden, er staat niets over in de brief.
+
+**Pieter Menso Starke, de man bij de fontein**
+
+- Hij kreeg in 1863 [een getuigschrift](bronnen/kranten/1863-07-13-nieuw-amsterdamsch-handels-en-effectenblad.jpg) van een handelsschool in Amsterdam.
+- Zijn vader gaf hem in 1866 [toestemming om zelf zaken te doen](bronnen/kranten/1866-12-06-staatscourant.jpg). Op 1 januari 1867 begon hij met J.G. Verlee een likeurstokerij. Verlee stopte op [1 april 1868](bronnen/kranten/1868-04-09-algemeen-handelsblad.jpg).
+- Zijn stokerij heette De Dorstige Pleïaden. Er is een [visitekaart in kleur](bronnen/archief/1867-visitekaart-dorstige-pleiaden.jpg) en er zijn [advertenties voor punsch](bronnen/kranten/1867-12-09-algemeen-handelsblad.jpg).
+- **Waarschijnlijk een grap uit een boek:** De Dorstige Pleiaden is ook de naam van een studentenclub in de roman *Klaasje Zevenster* van Jacob van Lennep. Een toneelstuk met die naam trok begin 1867 langs de theaters, precies toen de stokerij begon. Zie de [Arnhemsche Courant van 7 januari 1867](https://resolver.kb.nl/resolve?urn=MMKB08:000086717:mpeg21:a0020). Dat Starke zijn zaak ernaar noemde, staat nergens.
+- Hij trouwde op 14 februari 1868 en stierf op 20 augustus 1876 in Philadelphia. Zijn schuldeisers werden twee keer [opgeroepen](bronnen/kranten/1877-11-30-algemeen-handelsblad.jpg). De erfenis was in [oktober 1878](bronnen/kranten/1878-11-20-algemeen-handelsblad.jpg) afgehandeld.
+- Zijn weduwe hertrouwde in 1879, verloor in 1883 ook haar tweede man en [stierf in 1908](bronnen/kranten/1908-11-05-nieuws-van-den-dag.jpg).
+
+**De fabriek**
+
+- Voor de eau de cologne hadden de twee een stoomolieslagerij. Die begon op [1 februari 1872](bronnen/kranten/1872-02-05-arnhemsche-courant.jpg) en werd in [september 1876](bronnen/kranten/1876-09-22-arnhemsche-courant.jpg) afgewikkeld.
+- In maart 1876 werkten er vrouwen in de fabriek. Zij gaven [samen met hun baas tien gulden](bronnen/kranten/1876-03-27-arnhemsche-courant.jpg) voor de slachtoffers van de watersnood.
+- De Nederlandse inzending vertrok op [22 februari 1876](bronnen/kranten/1876-02-24-standaard.jpg) uit Vlissingen en was op [8 maart](bronnen/kranten/1876-03-11-tijd.jpg) in New York. De fontein wordt in die berichten niet apart genoemd.
+- In [De Standaard van 30 oktober 1876](bronnen/kranten/1876-10-30-standaard.jpg) staat een grote prent van de fontein.
+- In Nederlands-Indië verkochten minstens negen winkels en agenten de eau de cologne, vanaf [december 1875](bronnen/kranten/1875-12-24-java-bode.jpg).
+- In Arnhem zat ook een andere fabriek, de [Nederlandsche Eau de Cologne-Fabriek van Eberson](bronnen/kranten/1881-09-13-drentsche-en-asser-courant.jpg) aan de Koningstraat. Verwar die twee niet.
+- Van den Bergh werd in [1897](bronnen/kranten/1897-08-28-leidsch-dagblad.jpg) verkoper van de Staatsloterij. Na de brand van januari 1898 was de [nieuwe fabriek](bronnen/kranten/1898-04-26-nieuws-van-den-dag.jpg) in april klaar.
+- In 1933 [stopte mevrouw Oudshoorn](bronnen/kranten/1933-01-10-arnhemsche-courant.jpg) en [begon Verhoeven opnieuw](bronnen/kranten/1933-04-22-arnhemsche-courant.jpg). De fabriek verhuisde in 1934 naar Oosterbeek en in 1936 terug naar Arnhem.
 
 ## Hoe dit tot stand kwam
 

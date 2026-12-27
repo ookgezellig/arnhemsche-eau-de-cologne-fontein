@@ -1,7 +1,7 @@
 // Gemaakt door scripts/website/maak_berichten.py
 export const BERICHTEN = [
  {
-  "src": "site/beelden/kranten/1875-11-09-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1875-11-09-arnhemsche-courant.webp",
   "wand": "site/beelden/kranten/1875-11-09-arnhemsche-courant-muur.jpg",
   "maat": [
    850,
@@ -20,7 +20,7 @@ export const BERICHTEN = [
   "bij": "p. 1, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1875-11-10-dagblad-van-zuidholland.jpg",
+  "src": "site/beelden/kranten/1875-11-10-dagblad-van-zuidholland.webp",
   "wand": "site/beelden/kranten/1875-11-10-dagblad-van-zuidholland-muur.jpg",
   "maat": [
    815,
@@ -39,7 +39,7 @@ export const BERICHTEN = [
   "bij": "p. 1, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1875-12-21-java-bode.jpg",
+  "src": "site/beelden/kranten/1875-12-21-java-bode.webp",
   "wand": "site/beelden/kranten/1875-12-21-java-bode-muur.jpg",
   "maat": [
    1000,
@@ -58,7 +58,7 @@ export const BERICHTEN = [
   "bij": "p. 4, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1875-12-28-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1875-12-28-nieuws-van-den-dag.webp",
   "wand": "site/beelden/kranten/1875-12-28-nieuws-van-den-dag-muur.jpg",
   "maat": [
    860,
@@ -77,7 +77,7 @@ export const BERICHTEN = [
   "bij": "p. 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1875-12-29-dagblad-van-zuidholland.jpg",
+  "src": "site/beelden/kranten/1875-12-29-dagblad-van-zuidholland.webp",
   "wand": "site/beelden/kranten/1875-12-29-dagblad-van-zuidholland-muur.jpg",
   "maat": [
    770,
@@ -96,7 +96,7 @@ export const BERICHTEN = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1875-12-31-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1875-12-31-arnhemsche-courant.webp",
   "wand": "site/beelden/kranten/1875-12-31-arnhemsche-courant-muur.jpg",
   "maat": [
    862,
@@ -134,7 +134,7 @@ export const BERICHTEN = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-01-07-nieuwe-goessche-courant.jpg",
+  "src": "site/beelden/kranten/1876-01-07-nieuwe-goessche-courant.webp",
   "wand": "site/beelden/kranten/1876-01-07-nieuwe-goessche-courant-muur.jpg",
   "maat": [
    1108,
@@ -153,7 +153,7 @@ export const BERICHTEN = [
   "bij": "p. 1, Collectie Zeeland"
  },
  {
-  "src": "site/beelden/kranten/1876-05-15-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1876-05-15-nieuws-van-den-dag.webp",
   "wand": "site/beelden/kranten/1876-05-15-nieuws-van-den-dag-muur.jpg",
   "maat": [
    852,
@@ -177,7 +177,7 @@ export const BERICHTEN = [
   "bij": "p. 5, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-07-25-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1876-07-25-nieuws-van-den-dag.webp",
   "wand": "site/beelden/kranten/1876-07-25-nieuws-van-den-dag-muur.jpg",
   "maat": [
    858,
@@ -201,7 +201,7 @@ export const BERICHTEN = [
   "bij": "p. 2 en 3, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-09-04-dagblad-van-zuidholland.jpg",
+  "src": "site/beelden/kranten/1876-09-04-dagblad-van-zuidholland.webp",
   "wand": "site/beelden/kranten/1876-09-04-dagblad-van-zuidholland-muur.jpg",
   "maat": [
    831,
@@ -221,7 +221,7 @@ export const BERICHTEN = [
   "bij": "p. 5, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1876-09-22-nieuws-van-den-dag.jpg",
+  "src": "site/beelden/kranten/1876-09-22-nieuws-van-den-dag.webp",
   "wand": "site/beelden/kranten/1876-09-22-nieuws-van-den-dag-muur.jpg",
   "maat": [
    852,
@@ -245,7 +245,7 @@ export const BERICHTEN = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1877-03-24-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1877-03-24-arnhemsche-courant.webp",
   "wand": "site/beelden/kranten/1877-03-24-arnhemsche-courant-muur.jpg",
   "maat": [
    850,
@@ -265,7 +265,7 @@ export const BERICHTEN = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-02-04-arnhemsche-courant.jpg",
+  "src": "site/beelden/kranten/1878-02-04-arnhemsche-courant.webp",
   "wand": "site/beelden/kranten/1878-02-04-arnhemsche-courant-muur.jpg",
   "maat": [
    853,
@@ -284,7 +284,7 @@ export const BERICHTEN = [
   "bij": "p. 2, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.jpg",
+  "src": "site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad.webp",
   "wand": "site/beelden/kranten/1878-07-31-rotterdamsch-nieuwsblad-muur.jpg",
   "maat": [
    783,
@@ -332,7 +332,7 @@ export const BERICHTEN = [
   "bij": "p. 1, Delpher"
  },
  {
-  "src": "site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.jpg",
+  "src": "site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad.webp",
   "wand": "site/beelden/kranten/1879-08-25-rotterdamsch-nieuwsblad-muur.jpg",
   "maat": [
    806,

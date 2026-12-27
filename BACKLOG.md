@@ -127,3 +127,19 @@ Vraag van Olaf, 27 december 2026. Een aparte actie, na het verwerken van de Powe
 - **Zoeken op tekst:** alle namen en woorden uit de berichten die we al hebben. Bijvoorbeeld Van den Bergh en Verwaaijen, Elise Sophie Breijer, Rutgers, Oudshoorn, en de tentoonstellingen waar de fabriek aan meedeed. Ook met oude spelling en leesfouten van de computer.
 - **Zoeken op beeld:** advertenties met een vaste opmaak, zoals die met de medailles en het keizerlijke wapen van Brazilië.
 - **Resultaat:** een overzicht van kandidaten, dat Olaf beoordeelt voordat er iets op de site of Wikimedia Commons komt.
+
+## Vervolg op de presentaties
+
+- **Voorlezen:** de 158 berichten uit de noten en de presentaties hebben nog geen geluid. De meeste teksten zijn door de computer gelezen en moeten eerst worden overgeschreven.
+- **Roze zoekwoorden:** in die berichten wordt een gevonden woord nog niet op de scan aangewezen.
+- **Amerikaanse kranten:** The New York Herald en Der Deutsche Correspondent uit 1876 staan in de presentaties, maar zijn nog niet uitgeknipt.
+- **Boeken en tijdschriften:** in de presentaties staan er meer dan er nu op de archiefpagina staan.
+- **Hele artikel van de Amsterdamsche Gids:** van 29 januari 1876 is er alleen het begin. De rest ligt in het Stadsarchief Amsterdam, archief 30576.
+- **Foto van de Koningstraat 30:** de foto op Flickr is van een ander. Vraag eerst toestemming.
+
+## De site kleiner maken
+
+GitHub Pages zet nu de hele repo online, bijna 950 MB van de 1000. Ook met een betaald account blijft die grens 1 GB. Twee manieren om ruimte te maken:
+
+- **Alleen online zetten wat de site nodig heeft.** De scans in `bronnen/`, `ontwerp/` en `commons/` blijven in de repo, maar tellen dan niet mee.
+- **De grote downloads naar GitHub Releases.** De STL-bestanden zijn samen bijna 250 MB en zitten ook nog eens in de zips.

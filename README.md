@@ -75,11 +75,12 @@ BEVINDINGEN.md    nieuwe bevindingen over de fontein, met zekerheid
 BOUWVERHAAL.md    hoe het model ontstond
 PRINTEN.md        hoe je het print en in elkaar zet
 BRONNEN.md        bronnen, verschillen en keuzes
+DODE-LINKS.md     links uit de presentaties die niet meer werken
 BRONNEN-UITZOEKEN.md  bronnen waar nog een link of recht ontbreekt
 PROMPTS.md        het gesprek
 CHANGELOG.md      wat er per dag is veranderd
 BACKLOG.md        wat nog open staat
-bronnen/          artikelen, foto's, tekeningen en krantenberichten, ongewijzigd
+bronnen/          artikelen, foto's, tekeningen, krantenberichten en archiefstukken, ongewijzigd
 3d-modellen/
   printen/        3MF met kleuren en STL, in printstand
   figuren/        de mensen in de zaal: 3MF met kleuren en STL

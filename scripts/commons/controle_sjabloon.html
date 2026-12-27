@@ -29,7 +29,7 @@ fieldset{border:0;padding:0;margin:.8rem 0 0}legend{font-weight:700;padding:0}
 <div class="inleiding"><h1>Krantenberichten controleren voor Wikimedia Commons</h1>
 <p>Er is nog niets geüpload. Open bij elk bericht de krant, kijk of het op de genoemde plek staat en kies wat ermee moet gebeuren. Je kunt de teksten hier aanpassen.</p>
 <p>Je antwoorden blijven bewaard in deze browser. Klik onderaan op ‘Antwoorden downloaden’ of ‘kopiëren’ en geef het resultaat aan Claude.</p></div>
-<div class="inleiding"><p>Bij de berichten uit de noten van deel 2 is de tekst door de computer gelezen. Daar staan nog fouten in. Dezelfde plek op de pagina zie je op het kleine plaatje, met een roze kader.</p>
+<div class="inleiding"><p>Bij de berichten uit de noten van deel 2 en uit de presentaties is de tekst meestal door de computer gelezen. Daar staan nog fouten in. Bij elk bericht staat of dat zo is. Dezelfde plek op de pagina zie je op het kleine plaatje, met een roze kader.</p>
 <p>Wat al op Commons staat, vind je hier niet.</p></div>
 <div class="kies" role="group" aria-label="Welke berichten"></div>
 <div id="lijst"></div></main>
@@ -49,7 +49,7 @@ document.getElementById('lijst').append(...D.map((d, n) => {
     el('div', { className: 'beeld' }, el('a', { href: '../' + d.bestand, target: '_blank', rel: 'noopener', tabIndex: 0 }, el('img', { src: '../' + d.bestand, loading: 'lazy', width: d.maat[0], height: d.maat[1], alt: `Uitsnede: ${d.krant}, ${d.datum_tekst}` })), el('p', {}, `${d.maat[0]} bij ${d.maat[1]} beeldpunten. Klik voor het beeld op ware grootte.`),
       ...(d.plekbeeld ? [el('p', {}, 'Hier staat het op de pagina:'), el('img', { src: '../' + d.plekbeeld, loading: 'lazy', className: 'plekbeeld', alt: 'De hele krantenpagina met een kader om het bericht' })] : [])),
     el('div', {}, el('h2', {}, `${n + 1}. ${d.krant}, ${d.datum_tekst}`),
-      el('dl', {}, ...rij('Pagina', d.pagina), ...rij('Plek op de pagina', d.plek[0].toUpperCase() + d.plek.slice(1)), ...rij('Noot bij het artikel', d.noot || 'niet genoemd, nieuw gevonden'), ...rij('Categorieën', d.categorieen.join(' · '))),
+      el('dl', {}, ...rij('Pagina', d.pagina), ...rij('Plek op de pagina', d.plek[0].toUpperCase() + d.plek.slice(1)), ...(d.dia ? rij('In de presentatie', d.dia) : rij('Noot bij het artikel', d.noot || 'niet genoemd, nieuw gevonden')), ...rij('De tekst', d.machinaal ? 'door de computer gelezen' : 'overgetypt van de scan'), ...rij('Categorieën', d.categorieen.join(' · '))),
       el('p', { className: 'links' }, el('a', { href: d.pagina_link, target: '_blank', rel: 'noopener' }, 'Open de krantenpagina'), ...(d.delpher ? d.bronnen.map((b, k) => el('a', { href: b, target: '_blank', rel: 'noopener' }, d.bronnen.length > 1 ? `Open het artikel, deel ${k + 1}` : 'Open het artikel')) : [])),
       el('p', { className: d.oordeel.startsWith('Twijfel') ? 'twijfel' : '' }, d.oordeel),
       el('fieldset', { className: 'vink' }, el('legend', {}, 'Gecontroleerd'), ...VINK.map(([k, t]) => el('label', {}, el('input', { type: 'checkbox', checked: !!v[k], onchange: e => { v[k] = e.target.checked; bewaar() } }), t))),
@@ -57,7 +57,7 @@ document.getElementById('lijst').append(...D.map((d, n) => {
       el('fieldset', { className: 'keus' }, el('legend', {}, 'Wat moet ermee gebeuren?'), ...[['plaatsen', 'Plaatsen op Commons'], ['niet', 'Niet plaatsen'], ['later', 'Later beslissen']].map(([w, t]) => el('label', {}, el('input', { type: 'radio', name: 'k' + i, checked: v.keuze === w, onchange: () => { v.keuze = w; bewaar() } }), t))),
       el('label', { htmlFor: 'op-' + i }, 'Opmerking'), el('textarea', { id: 'op-' + i, value: v.opmerking || '', oninput: e => { v.opmerking = e.target.value; bewaar() } })));
 }));
-const GROEP = [['', 'Alles'], ['fontein', 'Over de fontein'], ['fabriek', 'Over de fabriek'], ['noten', 'Uit de noten van deel 2'], ['open', 'Nog te beoordelen']], telt = (d, g) => !g || (g === 'open' ? !V[d.id].keuze : d.groep === g);
+const GROEP = [['', 'Alles'], ['fontein', 'Over de fontein'], ['fabriek', 'Over de fabriek'], ['noten', 'Uit de noten van deel 2'], ['presentaties', 'Uit de presentaties'], ['open', 'Nog te beoordelen']], telt = (d, g) => !g || (g === 'open' ? !V[d.id].keuze : d.groep === g);
 document.querySelector('.kies').append(...GROEP.map(([g, t], n) => el('button', { type: 'button', 'aria-pressed': String(!n), onclick: e => { document.querySelectorAll('.kies button').forEach(k => k.setAttribute('aria-pressed', k === e.currentTarget)); D.forEach(d => document.getElementById('b' + d.id).hidden = !telt(d, g)) } }, g === 'open' ? t : `${t} (${D.filter(d => telt(d, g)).length})`)));
 const uit = () => JSON.stringify({ gemaakt: new Date().toISOString().slice(0, 10), berichten: V }, null, 1);
 document.getElementById('download').onclick = () => { const a = el('a', { href: URL.createObjectURL(new Blob([uit()], { type: 'application/json' })), download: 'commons-akkoord.json' }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000) };

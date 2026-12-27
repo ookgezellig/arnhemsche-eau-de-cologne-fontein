@@ -90,7 +90,7 @@ def main():
     werk = Path(sys.argv[1]); (werk / 'in').mkdir(parents=True, exist_ok=True); (werk / 'uit').mkdir(exist_ok=True); T, S = lees(), {}
     namen = [a for a in sys.argv[2:] if a != 'controle']; T = {n: v for n, v in T.items() if not namen or n in namen}
     for n in T:
-        f = next((f for m in ('kranten', 'artikelen', 'bronnen') if (f := W / f'site/beelden/{m}/{n}.jpg').exists()), None)
+        f = next((f for m in ('kranten', 'artikelen', 'bronnen') for e in ('webp', 'jpg') if (f := W / f'site/beelden/{m}/{n}.{e}').exists()), None)
         if not f or 'tijdschrift' in n: continue  # van het tijdschrift hangt alleen de voorkant aan de muur; daar loopt de markering over de tekst zelf
         i = Image.open(f).convert('L'); k = 2; D = [(0, i.height)] if i.height <= 3000 else stukken(i, math.ceil(i.height / 2500)); S[n] = (f, i.size, k, D)  # een lange strook gaat in stukken: een te groot beeld kan de tekstherkenning niet aan
         for d, (y0, y1) in enumerate(D):

@@ -118,7 +118,7 @@ def delen(alleen=''):
         x=zet(B[1],1130,y,'Rechterzijde');T.hor(x+e,x+B[1].width-e,y+B[1].height+22,m1(sy),y+B[1].height-e)
         y=890;x=zet(B[2],430,y,'Bovenzijde');zet(B[3],1130,y,'Doorsnede door het midden');T.put(K,1420,480);T.lab(1720,1110,'Zoals het gemonteerd zit')
         T.noot(['Vet: maat van de print in mm. Dun: maat bij de echte fontein in cm, geschat. Printbestand: 3d-modellen/printen/3mf/'+f'{g}_{len(ex)}x.3mf' if not g.startswith('stang') else 'Vet: maat van de print in mm. Dun: maat bij de echte fontein in cm, geschat. Zaag op maat na passen; de staaf schuift door de leeuwtjes.'])
-        T.im.save(f'{UIT}/delen/{nr:02d}-{g}.png')
+        T.im.convert('RGB').quantize(256,method=0,dither=0).save(f'{UIT}/delen/{nr:02d}-{g}.png',optimize=True)
 def m1(x):return f'{nl(x,1)} mm print\n{nl(x*SCHAAL/10)} cm echt'
 if __name__=='__main__':
     for a in sys.argv[1:] or('aanzicht','doorsnede','uiteen','delen'):   # bijvoorbeeld: delen:zuiltje,flessenring_glas

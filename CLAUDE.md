@@ -41,6 +41,12 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
   4. Schrijf de hele tekst over van de scan in `voorleesteksten/`. Een onleesbare plek wordt `[onleesbaar]`.
   5. Pas samenvatting, wat er staat en duiding aan, maak het geluid (`maak_voorlezen.py`) en de markering (`maak_meelezen.py`) opnieuw, en draai `maak_berichten.py`.
   6. Zet bij een lang artikel de eerste woorden van het stuk over de fontein in `scripts/kranten/passages.json`. Dan komt er een knop "Naar de fontein".
+- Zet uitsneden nooit in een aparte map, ook niet bij een nieuwe zoekactie. Controleer eerst of het artikel er al is: zelfde krant en dag, dan de inhoud vergelijken.
+- Berichten uit de presentaties staan in `scripts/kranten/presentaties.json` en worden geknipt met `knip_presentaties.py`. Daarna draai je `scripts/website/maak_corpus.py <werkmap>`,
+  `scripts/commons/maak_voorstel.py <werkmap>` en `maak_berichten.py`.
+- Elk artikel in `bronnen/kranten/` staat verkleind als WebP in `site/beelden/kranten/`. Alleen een heel lange strook blijft JPG. De grote scan komt niet op een pagina.
+- Akten, brieven en foto's staan in `bronnen/archief/`, met de gegevens in `scripts/website/archief.json`. Dode links staan in `DODE-LINKS.md`.
+- `bronnen/pptx/` komt nooit in de repo, want daar staan persoonlijke gegevens in.
 - De fontein was niet in Leeuwarden (1881) of Amsterdam (1883). De jaren na 1897 onderzoekt Olaf nog.
 
 ## Website

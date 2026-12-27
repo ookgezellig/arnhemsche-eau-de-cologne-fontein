@@ -89,7 +89,7 @@ def omzetten(t):
 MENU = [('index.html#verhaal', 'Verhaal'), ('index.html#zaal3d', '3D-model'), ('kranten.html', 'Kranten'), ('details.html', 'Details'), ('maak.html', 'Zelf maken')]
 ACHTER = [('bouwverhaal.html', 'Bouwverhaal', 'Hoe is het 3D-model gemaakt?'), ('bevindingen.html', 'Bevindingen', 'Wat weten we nu over de echte fontein?'),
           ('bronnen.html', 'Bronnen en keuzes', 'Waar berust het model op, en wat is ingevuld?'), ('gesprek.html', 'Het gesprek', 'Wat zeiden Olaf en Claude tegen elkaar?')]
-OVER = [('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
+OVER = [('archief.html', 'Archiefstukken'), ('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
 ICOON = "site/beelden/logo.svg"
 VANDAAG = datetime.date.today(); MAANDNAAM = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 COMMONS = 'https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._'
@@ -172,9 +172,9 @@ def document(bron, naam):
 # Krantenberichten: dezelfde gegevens als aan de muur van de zaal, plus de berichten die alleen op de site staan
 def kranten():
     lees = lambda f, k: json.loads(re.search(k + r' = (\[.*\]);?\s*$', (W / f).read_text(encoding='utf-8'), re.S)[1]) if (W / f).exists() else []
-    l = lees('site/berichten.js', 'BERICHTEN') + lees('site/meer-berichten.js', 'MEER')
+    l = lees('site/berichten.js', 'BERICHTEN') + lees('site/meer-berichten.js', 'MEER') + lees('site/corpus.js', 'CORPUS')
     for b in l:
-        b['naam'] = re.search(r'([^/]+)\.jpg$', b['src'])[1]; d = b['kaart'][0].split(); MND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
+        b['naam'] = re.search(r'([^/]+)\.(?:jpg|webp)$', b['src'])[1]; d = b['kaart'][0].split(); MND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
         b['dag'] = (int(d[-1]), MND.index(d[1]) + 1, int(d[0])) if len(d) == 3 else (int(d[-1]), 0, 0); b.setdefault('soort', 'fontein')
     return sorted(l, key=lambda b: b['dag'])
 
@@ -184,13 +184,13 @@ def knipsel(m):
     return f'<figure class="knipsel{" laag" if b["maat"][0] > 1.35 * b["maat"][1] else ""}"><a href="{b["src"]}" data-krant="{naam}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt="Krantenbericht: {html.escape(b["titel"])}"><span>Lees het hele bericht</span></a><figcaption>{bij or html.escape(b["tekst"], quote=False)} <cite>{html.escape(b["titel"], quote=False)}</cite></figcaption></figure>'
 
 def krantbladen(_):
-    return '\n'.join(f'<li><a class="blad" href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt="Krantenbericht: {html.escape(b["titel"])}"></a><div><h3>{html.escape(b["titel"], quote=False)}</h3><p>{html.escape(b["tekst"], quote=False)}</p><p><a class="knop" href="{b["src"]}" data-krant="{b["naam"]}">Lees of beluister het bericht</a></p><p class="herkomst"><a href="{b["url"]}">{html.escape(b["bij"], quote=False)}</a></p></div></li>' for b in KRANT)
+    return '\n'.join(f'<li><a class="blad" href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt="Krantenbericht: {html.escape(b["titel"])}"></a><div><h3>{html.escape(b["titel"], quote=False)}</h3><p>{html.escape(b["tekst"], quote=False)}</p><p><a class="knop" href="{b["src"]}" data-krant="{b["naam"]}">Lees of beluister het bericht</a></p><p class="herkomst"><a href="{b["url"]}">{html.escape(b["bij"], quote=False)}</a></p></div></li>' for b in KRANT if "klein" not in b) # de extra berichten staan alleen op de krantenpagina
 
 def krantmuur(_):
     uit, jaar = [], None
     for b in KRANT:
         if b['dag'][0] != jaar: uit.append(('</ul></section>' if jaar else '') + f'<section class="jaar"><h2 id="j{b["dag"][0]}">{b["dag"][0]}</h2><ul>'); jaar = b['dag'][0]
-        uit.append(f'<li data-soort="{b["soort"]}"{' class="laag"' if b["maat"][0] > 1.35 * b["maat"][1] else ""}><a href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b["src"]}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt=""><strong>{html.escape(b["titel"], quote=False)}</strong><span>{html.escape(b["tekst"], quote=False)}</span></a></li>')
+        uit.append(f'<li data-soort="{b["soort"]}"{' class="laag"' if b["maat"][0] > 1.35 * b["maat"][1] else ""}><a href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b.get("klein", b["src"])}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt=""><strong>{html.escape(b["titel"], quote=False)}</strong><span>{html.escape(b.get("kop", b["tekst"]), quote=False)}</span></a></li>')
     return ''.join(uit) + '</ul></section>'
 
 # Alle standen van het 3D-model die in het webadres passen, met een link per stand
@@ -211,6 +211,14 @@ def zaalpraat(_):
     g = ast.literal_eval(re.search(r'^GESPREK = (\[.*?^\])', (W / 'scripts/website/maak_gesprekken.py').read_text(encoding='utf-8'), re.S | re.M)[1])
     return '<ol class="zaalpraat">' + ''.join('<li><p>' + '<br>'.join(f'<strong>{x[0].capitalize()}:</strong> {x[1]}' for x in l if isinstance(x, tuple)) + '</p></li>' for l in g) + '</ol>'
 
+# Akten en brieven uit de presentaties; de gegevens staan in archief.json, de beelden in bronnen/archief
+ARCHIEF = json.loads((W / 'scripts/website/archief.json').read_text(encoding='utf-8'))
+def archief(_):
+    uit = []; e = lambda s: html.escape(s, quote=True)
+    for g in dict.fromkeys(a['groep'] for a in ARCHIEF):
+        uit.append(f'<section class="jaar"><h2 id="{slug(g)}">{g}</h2><ul>' + ''.join(f'<li{" class=laag" if a["maat"][0] > 1.35 * a["maat"][1] else ""}><a href="bronnen/archief/{a["bestand"]}.jpg" data-url="{e(a["url"])}" data-bij="{e(a["bron"])}"><img loading="lazy" src="site/beelden/archief/{a["bestand"]}.webp" width="{a["maat"][0]}" height="{a["maat"][1]}" alt=""><strong>{e(a["titel"])}</strong><span>{e(a["tekst"])}</span></a></li>' for a in ARCHIEF if a['groep'] == g) + '</ul></section>')
+    return ''.join(uit)
+
 KRANT = []
 def pagina(f):
     t = f.read_text(encoding='utf-8'); titel = re.search(r'<!-- titel: (.*?) -->', t)[1]; om = re.search(r'<!-- omschrijving: (.*?) -->', t)[1]
@@ -218,14 +226,14 @@ def pagina(f):
     for _ in (0, 1): # een deel mag zelf ook een deel invoegen
         t = re.sub(r'\{\{deel:([\w-]+)\}\}', lambda m: (f.parent / 'delen' / (m[1] + '.html')).read_text(encoding='utf-8').rstrip(), t)
     t = re.sub(r'\{\{knipsel:(.*?)\}\}', knipsel, t); t = re.sub(r'\{\{krantbladen\}\}', krantbladen, t); t = re.sub(r'\{\{krantmuur\}\}', krantmuur, t)
-    for k, w in (('standlijst', standlijst), ('standkeuze', standkeuze), ('zaalpraat', zaalpraat)): t = re.sub(r'\{\{' + k + r'\}\}', w, t)
+    for k, w in (('archief', archief), ('standlijst', standlijst), ('standkeuze', standkeuze), ('zaalpraat', zaalpraat)): t = re.sub(r'\{\{' + k + r'\}\}', w, t)
     # onderdelen die nog in de maak zijn verschijnen pas als hun bestand er is
     t = re.sub(r'<!--als (\S+)-->(.*?)<!--/als-->', lambda m: m[2] if (W / m[1]).exists() else '', t, flags=re.S)
-    t = t.replace('{{aantal}}', str(len(KRANT))).replace('{{deel1}}', DEEL1).replace('{{deel2}}', DEEL2).replace('{{repo}}', REPO)
+    t = t.replace('{{aantal}}', str(len(KRANT))).replace('{{archiefaantal}}', str(len(ARCHIEF))).replace('{{deel1}}', DEEL1).replace('{{deel2}}', DEEL2).replace('{{repo}}', REPO)
     for s in set(re.findall(r'(?:src|href)="((?!https?:|#|data:|mailto:)[^"#?]+)', t)):
         if not (W / s).exists() and s not in KLAAR: print(f.name, 'verwijst naar iets dat er niet is:', s)
     frame(f.name, titel, t.strip(), 'scripts/website/paginas/' + f.name, om); print(f.name)
-KLAAR = {'toegankelijk.html', 'adressen.html', 'zoeken.html', 'index.html', 'kranten.html', 'details.html', 'maak.html', *PAGINAS.values()}
+KLAAR = {'toegankelijk.html', 'adressen.html', 'zoeken.html', 'index.html', 'kranten.html', 'archief.html', 'details.html', 'maak.html', *PAGINAS.values()}
 
 # Het gesprek, uit PROMPTS.md, als berichten onder elkaar
 def klikbaar(t):

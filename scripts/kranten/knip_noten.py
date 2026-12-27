@@ -21,13 +21,13 @@ def blad(p, werk):
     im = Image.open(haal(f'https://imageviewer.kb.nl/ImagingService/imagingService?id={p}:image&w={kop["width"]}', Path(f'{n}-echt.jpg'))).convert('RGB')
     t = haal(f'https://resolver.kb.nl/resolve?urn={p}:alto', Path(f'{n}.alto')).read_text('utf-8', 'replace')
     return im, t, im.width / float(re.search(r'WIDTH="(\d+)', re.search(r'<Page\b[^>]*>', t)[0])[1])
-def knip(delen, doel, werk):
+def knip(delen, doel, werk, kwaliteit=92):
     S = []
     for p, (x, y0, y1, b) in delen:
         im, _, s = blad(p, werk); S.append(im.crop([round(v * s) for v in (x, y0, x + b, y1)]))
     w = max(d.width for d in S); vel = Image.new('RGB', (w, sum(d.height for d in S)), 'white'); y = 0
     for d in S: vel.paste(d, (0, y)); y += d.height
-    vel.save(doel, quality=92); return vel.size
+    vel.save(doel, quality=kwaliteit, optimize=True, progressive=True); return vel.size
 def plek(delen, doel, werk):
     "kleine afbeelding van de hele pagina, met een kader om het bericht"
     B = []
