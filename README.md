@@ -75,6 +75,7 @@ BEVINDINGEN.md    nieuwe bevindingen over de fontein, met zekerheid
 BOUWVERHAAL.md    hoe het model ontstond
 PRINTEN.md        hoe je het print en in elkaar zet
 BRONNEN.md        bronnen, verschillen en keuzes
+HOSTING.md        waar de site en de bronnen kunnen staan als het te groot wordt
 DODE-LINKS.md     links uit de presentaties die niet meer werken
 BRONNEN-UITZOEKEN.md  bronnen waar nog een link of recht ontbreekt
 PROMPTS.md        het gesprek

@@ -139,7 +139,17 @@ Vraag van Olaf, 27 december 2026. Een aparte actie, na het verwerken van de Powe
 
 ## De site kleiner maken
 
-GitHub Pages zet nu de hele repo online, bijna 950 MB van de 1000. Ook met een betaald account blijft die grens 1 GB. Twee manieren om ruimte te maken:
+De site is bijna 950 MB en GitHub Pages stopt bij 1 GB. In [HOSTING.md](HOSTING.md) staat wat er kan, met kosten en een advies.
 
-- **Alleen online zetten wat de site nodig heeft.** De scans in `bronnen/`, `ontwerp/` en `commons/` blijven in de repo, maar tellen dan niet mee.
-- **De grote downloads naar GitHub Releases.** De STL-bestanden zijn samen bijna 250 MB en zitten ook nog eens in de zips.
+## Het dossier Starke
+
+Er is nu een pagina over Pieter Menso Starke. Olaf heeft nog meer. Dat moet er nog bij:
+
+- brieven van het Nederlandse consulaat in Amerika
+- brieven tussen Starke en de directeuren van de fabriek
+- documenten over zijn overlijden in Philadelphia
+- zijn visitekaartje uit Philadelphia
+- zijn adressen in Amsterdam, uit de bevolkingsregisters
+- wat hij deed tussen 1868 en 1876
+
+Maak eerst ruimte op de site. Kijk per stuk de rechten na en let op persoonlijke gegevens. Zet de scans nog niet in de repo, want die is openbaar.

@@ -318,7 +318,7 @@ th,td{text-align:left;padding:.7em 1.2em .7em 0;border-bottom:1px solid color-mi
 
 /* Het verhaal */
 .stuk{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:1.5rem 4rem;padding:3rem 0;border-top:1px solid rgb(42 26 22/.18)}
-.stuk h3{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:.5em}.stuk>div:first-child p:last-child{margin-bottom:0}
+.stuk h2,#vervolg h2{margin-bottom:.5em}.stuk h3{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:.5em}.stuk>div:first-child p:last-child{margin-bottom:0}
 .stuk>div:last-child{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:flex-start}.stuk figure{flex:1 1 40%;min-width:0}.stuk figure:nth-child(3):not(.laag) a{max-height:14rem}
 .stuk figcaption{font-size:1.05rem;line-height:1.35}cite{display:block;font-style:normal;font-size:.95rem;opacity:.75;margin-top:.15em}
 .stuk .los a{display:inline-block;max-width:100%;text-decoration:none;box-shadow:0 0 0 1px rgb(42 26 22/.25)}.stuk .los img{display:block;width:auto;max-width:100%;max-height:27rem}

@@ -18,6 +18,7 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 - 109 krantenberichten erbij, elk in zijn geheel uitgeknipt. 107 komen uit de drie presentaties, twee advertenties van De Dorstige Pleïaden vulden een gat. De krantenpagina heeft nu ook knoppen per onderwerp.
 - Ook de 49 berichten uit de noten van deel 2 staan nu op de krantenpagina.
+- Nieuw: een eigen pagina over Pieter Menso Starke, de man die in Philadelphia bij de fontein stond. Er komt nog meer bij.
 - Nieuw: de pagina Archiefstukken, met akten, brieven, advertenties en foto's, zoals die van het Nutsgebouw.
 - Nieuw: [een overzicht van links die niet meer werken](DODE-LINKS.md), met waar het kan een nieuw adres of een kopie.
 - Alle nieuwe krantenberichten staan in de controlepagina voor Wikimedia Commons.

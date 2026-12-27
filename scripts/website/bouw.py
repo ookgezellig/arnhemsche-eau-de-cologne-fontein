@@ -89,7 +89,7 @@ def omzetten(t):
 MENU = [('index.html#verhaal', 'Verhaal'), ('index.html#zaal3d', '3D-model'), ('kranten.html', 'Kranten'), ('details.html', 'Details'), ('maak.html', 'Zelf maken')]
 ACHTER = [('bouwverhaal.html', 'Bouwverhaal', 'Hoe is het 3D-model gemaakt?'), ('bevindingen.html', 'Bevindingen', 'Wat weten we nu over de echte fontein?'),
           ('bronnen.html', 'Bronnen en keuzes', 'Waar berust het model op, en wat is ingevuld?'), ('gesprek.html', 'Het gesprek', 'Wat zeiden Olaf en Claude tegen elkaar?')]
-OVER = [('archief.html', 'Archiefstukken'), ('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
+OVER = [('starke.html', 'Pieter Menso Starke'), ('archief.html', 'Archiefstukken'), ('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
 ICOON = "site/beelden/logo.svg"
 VANDAAG = datetime.date.today(); MAANDNAAM = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 COMMONS = 'https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._'
@@ -219,13 +219,17 @@ def archief(_):
         uit.append(f'<section class="jaar"><h2 id="{slug(g)}">{g}</h2><ul>' + ''.join(f'<li{" class=laag" if a["maat"][0] > 1.35 * a["maat"][1] else ""}><a href="bronnen/archief/{a["bestand"]}.jpg" data-url="{e(a["url"])}" data-bij="{e(a["bron"])}"><img loading="lazy" src="site/beelden/archief/{a["bestand"]}.webp" width="{a["maat"][0]}" height="{a["maat"][1]}" alt=""><strong>{e(a["titel"])}</strong><span>{e(a["tekst"])}</span></a></li>' for a in ARCHIEF if a['groep'] == g) + '</ul></section>')
     return ''.join(uit)
 
+def stuk(m):
+    naam, _, bij = m[1].partition('|'); a = next(a for a in ARCHIEF if a['bestand'] == naam); e = lambda s: html.escape(s, quote=True)
+    return f'<figure class="knipsel{" laag" if a["maat"][0] > 1.35 * a["maat"][1] else ""}"><a href="bronnen/archief/{naam}.jpg" data-stuk="{naam}" data-titel="{e(a["titel"])}" data-tekst="{e(a["tekst"])}" data-url="{e(a["url"])}" data-bij="{e(a["bron"])}"><img loading="lazy" src="site/beelden/archief/{naam}.webp" width="{a["maat"][0]}" height="{a["maat"][1]}" alt="{e(a["titel"])}"><span>Bekijk groot</span></a><figcaption>{bij or e(a["tekst"])} <cite>{e(a["bron"])}</cite></figcaption></figure>'
+
 KRANT = []
 def pagina(f):
     t = f.read_text(encoding='utf-8'); titel = re.search(r'<!-- titel: (.*?) -->', t)[1]; om = re.search(r'<!-- omschrijving: (.*?) -->', t)[1]
     t = re.sub(r'<!-- (titel|omschrijving): .*? -->\n?', '', t)
     for _ in (0, 1): # een deel mag zelf ook een deel invoegen
         t = re.sub(r'\{\{deel:([\w-]+)\}\}', lambda m: (f.parent / 'delen' / (m[1] + '.html')).read_text(encoding='utf-8').rstrip(), t)
-    t = re.sub(r'\{\{knipsel:(.*?)\}\}', knipsel, t); t = re.sub(r'\{\{krantbladen\}\}', krantbladen, t); t = re.sub(r'\{\{krantmuur\}\}', krantmuur, t)
+    t = re.sub(r'\{\{knipsel:(.*?)\}\}', knipsel, t); t = re.sub(r'\{\{stuk:(.*?)\}\}', stuk, t); t = re.sub(r'\{\{krantbladen\}\}', krantbladen, t); t = re.sub(r'\{\{krantmuur\}\}', krantmuur, t)
     for k, w in (('archief', archief), ('standlijst', standlijst), ('standkeuze', standkeuze), ('zaalpraat', zaalpraat)): t = re.sub(r'\{\{' + k + r'\}\}', w, t)
     # onderdelen die nog in de maak zijn verschijnen pas als hun bestand er is
     t = re.sub(r'<!--als (\S+)-->(.*?)<!--/als-->', lambda m: m[2] if (W / m[1]).exists() else '', t, flags=re.S)
@@ -233,7 +237,7 @@ def pagina(f):
     for s in set(re.findall(r'(?:src|href)="((?!https?:|#|data:|mailto:)[^"#?]+)', t)):
         if not (W / s).exists() and s not in KLAAR: print(f.name, 'verwijst naar iets dat er niet is:', s)
     frame(f.name, titel, t.strip(), 'scripts/website/paginas/' + f.name, om); print(f.name)
-KLAAR = {'toegankelijk.html', 'adressen.html', 'zoeken.html', 'index.html', 'kranten.html', 'archief.html', 'details.html', 'maak.html', *PAGINAS.values()}
+KLAAR = {'toegankelijk.html', 'adressen.html', 'zoeken.html', 'index.html', 'kranten.html', 'archief.html', 'starke.html', 'details.html', 'maak.html', *PAGINAS.values()}
 
 # Het gesprek, uit PROMPTS.md, als berichten onder elkaar
 def klikbaar(t):

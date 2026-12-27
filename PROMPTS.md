@@ -5858,3 +5858,33 @@ Elk artikel uit `bronnen/kranten` staat nu ook als lichte versie op de site. Er 
 **Claude** (02:05)
 
 Alles op de site ziet er goed uit. Nog een paar kleine correcties, dan de telefoonweergave en de links.
+
+
+### Prompt 248 (02:06)
+
+> Kun je iets meer vertellen over GitHub releases? Wat kan ik daar kwijt? Dat ken ik nog niet. Moet ik daar nog iets speciaals voor doen? Moet ik daar nog... Is dat een soort file storage op GitHub of zo? Moet ik daar nog voor betalen? Moet ik nog zelf iets doen? Kan je dat uitleggen?
+
+
+**Claude** (02:07)
+
+De homepage ging stuk op de nieuwe WebP-namen, dus de controle was nuttig. Dat herstel ik, en ik kijk de FamilySearch-links na.
+
+
+**Claude** (02:08)
+
+FamilySearch vraagt je om in te loggen, precies zoals het er al bij staat. Nu de homepage.
+
+
+### Prompt 249 (02:08)
+
+> Ik denk dat we ook in het verhaal van de fabriek ook een apart hoofdstuk moeten maken van meneer Starke. Dus Pieter Menzo Starke. Over hem is veel bekend. Hè? Hij is eerst met de Dorstige Pleiade begonnen, daar zijn krantenartikelen voor. Vervolgens is hij getrouwd met mevrouw Goldbach. Hij is toen naar Philadelphia uitgezonden waar hij overleden is. En ik heb nog veel meer documentatie over die man, over zijn overlijden. En de hele afhandeling van zijn overlijden in Amerika. Dus ik denk dat het fijn is om daar al voor te bereiden dat dat echt ook een heel groot onderdeel wordt van het verhaal van de fabriek. En ik heb allerlei brieven die van de Nederlands consulaat uit Amerika. Ik heb scans van zijn overlijdensberichten. Ik heb brieven die hij geschreven heeft met de directeuren van de Berg en Verwaaien toen hij in Amerika zat. Ik heb zijn visitekaartje toen hij in Amerika was. Allemaal dat soort dingen heb ik nog. En dat zou ik allemaal aan het dossier van meneer Starke willen toevoegen. Alleen dat gaat natuurlijk nooit passen binnen die 1 gig van de site. Dus misschien moeten we kijken of we een andere hoster dan GitHub kunnen gaan zoeken. Om de site op te draaien en ook alle bronnen en zo op te slaan. Zou je daar eens wat onderzoek naar willen doen?
+
+
+**Claude** (02:08)
+
+Eerst zet ik dit resultaat online. Daarna begin ik aan Starke en het hostingonderzoek.
+
+
+**Claude** (02:09)
+
+De push loopt. Ondertussen maak ik de pagina over Starke en schrijf ik het hostingonderzoek op.
