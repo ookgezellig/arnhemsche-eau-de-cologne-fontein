@@ -86,10 +86,12 @@ def omzetten(t):
 
 
 # Kop en voet, op elke pagina dezelfde
-MENU = [('index.html#verhaal', 'Verhaal'), ('index.html#zaal3d', '3D-model'), ('kranten.html', 'Kranten'), ('details.html', 'Details'), ('maak.html', 'Zelf maken')]
+MENU = [('index.html#verhaal', 'Verhaal'), ('index.html#zaal3d', '3D-model'), ('kranten.html', 'Kranten'), ('maak.html', 'Zelf maken'), ('index.html#achtergrond', '<span class="breed">Achtergrond</span><span class="smal">Meer</span>')]
+HOOFDSTUKKEN = [('voor.html', 'Voor de fontein', '1872 tot 1875'), ('index.html#verhaal', 'De fontein', '1875 tot 1879'), ('na.html', 'Na de fontein', '1880 tot 1937')]
+ONDER = {'index.html': 1, 'starke.html': 1, 'voor.html': 0, 'na.html': 2, 'rechtszaken.html': 2} # bij welk hoofdstuk een pagina hoort
 ACHTER = [('bouwverhaal.html', 'Bouwverhaal', 'Hoe is het 3D-model gemaakt?'), ('bevindingen.html', 'Bevindingen', 'Wat weten we nu over de echte fontein?'),
           ('bronnen.html', 'Bronnen en keuzes', 'Waar berust het model op, en wat is ingevuld?'), ('gesprek.html', 'Het gesprek', 'Wat zeiden Olaf en Claude tegen elkaar?')]
-OVER = [('starke.html', 'Pieter Menso Starke'), ('archief.html', 'Archiefstukken'), ('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
+OVER = [('details.html', 'Details en maten'), ('archief.html', 'Archiefstukken'), ('toegankelijk.html', 'Toegankelijkheid'), ('adressen.html', 'Webadressen van het 3D-model')] # alleen in de voet
 ICOON = "site/beelden/logo.svg"
 VANDAAG = datetime.date.today(); MAANDNAAM = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 COMMONS = 'https://commons.wikimedia.org/wiki/File:De_Arnhemsche_Eau_de_Colognefabriek,_1873-1937,_Reconstructie_van_een_bedrijfsgeschiedenis_aan_de_hand_van_historische_krantenberichten._'
@@ -141,7 +143,7 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 {inhoud}
 <footer class="sitevoet" id="voet" tabindex="-1"><div class="maat">
  <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
- <div><h2>De fontein</h2><ul>{lijstje(menu, naam)}</ul></div>
+ <div><h2>Het verhaal</h2><ul>{lijstje([(u, t) for u, t, _ in HOOFDSTUKKEN] + [('starke.html', 'Pieter Menso Starke'), ('rechtszaken.html', 'De rechtszaken')] + MENU[1:4], naam)}</ul></div>
  <div><h2>Over de reconstructie</h2><ul>{lijstje([(u, t) for u, t, _ in ACHTER] + OVER, naam)}</ul></div>
  <div><h2>Zelf verder zoeken</h2><ul><li><a href="{DEEL1}">Artikel van <span class="naam">Olaf Janssen</span>, deel 1</a></li><li><a href="{DEEL2}">Artikel van <span class="naam">Olaf Janssen</span>, deel 2</a></li><li><a href="{REPO}/blob/main/BRONNEN-UITZOEKEN.md">Bronnen die we nog zoeken</a></li><li><a href="{REPO}">Alle bestanden op GitHub</a></li></ul></div>
  <div class="slot"><p>Het onderzoek naar de fontein is van <span class="naam">Olaf Janssen</span>. Het 3D-model en deze site zijn in 2026 <a href="gesprek.html">in gesprek met Claude</a> gemaakt.</p>
@@ -157,6 +159,19 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 </body>
 </html>
 """), encoding='utf-8', newline='\n')
+
+def hoofdstukken(naam):
+    return '<nav class="tabbalk" aria-label="Hoofdstukken van het verhaal"><ul class="maat">' + ''.join(f'<li><a href="{u}"{(" aria-current=" + ("page" if naam in ("index.html", u) else "true")) if ONDER.get(naam) == i else ""}><strong>{t}</strong> <span>{j}</span></a></li>' for i, (u, t, j) in enumerate(HOOFDSTUKKEN)) + '</ul></nav>'
+
+LEES = '''<script type="module">
+import { koppel, uitAdres, KRANTEN } from './site/lezer.js';
+import { vergroot } from './site/lichtbak.js';
+const namen = new Set([...document.querySelectorAll('[data-krant]')].map(a => a.dataset.krant));
+koppel(() => KRANTEN.filter(b => namen.has(b.naam))); uitAdres();
+const alle = [...document.querySelectorAll('[data-stuk],.los>a')];
+const lijst = alle.map(a => a.dataset.stuk ? { src: a.getAttribute('href'), titel: a.dataset.titel, tekst: a.dataset.tekst, url: a.dataset.url, bij: a.dataset.bij, herkomst: a.dataset.url ? '' : a.dataset.bij } : { src: a.getAttribute('href'), titel: a.nextElementSibling.firstChild.textContent.trim(), tekst: '', url: '', bij: '', herkomst: a.nextElementSibling.querySelector('cite')?.textContent || '' });
+alle.forEach((a, n) => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(lijst, n) }));
+</script>'''
 
 def achterbalk(naam):
     return '<nav class="achterbalk" aria-label="Over de reconstructie"><ul class="maat">' + ''.join(f'<li><a href="{u}"{" aria-current=page" if u == naam else ""}><strong>{t}</strong> <span>{v}</span></a></li>' for u, t, v in ACHTER) + '</ul></nav>'
@@ -190,7 +205,7 @@ def krantmuur(_):
     uit, jaar = [], None
     for b in KRANT:
         if b['dag'][0] != jaar: uit.append(('</ul></section>' if jaar else '') + f'<section class="jaar"><h2 id="j{b["dag"][0]}">{b["dag"][0]}</h2><ul>'); jaar = b['dag'][0]
-        uit.append(f'<li data-soort="{b["soort"]}"{' class="laag"' if b["maat"][0] > 1.35 * b["maat"][1] else ""}><a href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b.get("klein", b["src"])}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt=""><strong>{html.escape(b["titel"], quote=False)}</strong><span>{html.escape(b.get("kop", b["tekst"]), quote=False)}</span></a></li>')
+        uit.append(f'<li data-soort="{b["soort"]}"{' class="laag"' if b["maat"][0] > 1.35 * b["maat"][1] else ""}><a href="{b["src"]}" data-krant="{b["naam"]}"><img loading="lazy" src="{b.get("klein", b["src"])}" width="{b["maat"][0]}" height="{b["maat"][1]}" alt=""><strong>{html.escape(b["titel"], quote=False)}</strong><span>{html.escape(b.get("kop", b["tekst"]), quote=False)}</span>{"<em>Achtergrond, noemt de fabriek niet</em>" if "verband" in b else ""}</a></li>')
     return ''.join(uit) + '</ul></section>'
 
 # Alle standen van het 3D-model die in het webadres passen, met een link per stand
@@ -231,13 +246,14 @@ def pagina(f):
         t = re.sub(r'\{\{deel:([\w-]+)\}\}', lambda m: (f.parent / 'delen' / (m[1] + '.html')).read_text(encoding='utf-8').rstrip(), t)
     t = re.sub(r'\{\{knipsel:(.*?)\}\}', knipsel, t); t = re.sub(r'\{\{stuk:(.*?)\}\}', stuk, t); t = re.sub(r'\{\{krantbladen\}\}', krantbladen, t); t = re.sub(r'\{\{krantmuur\}\}', krantmuur, t)
     for k, w in (('archief', archief), ('standlijst', standlijst), ('standkeuze', standkeuze), ('zaalpraat', zaalpraat)): t = re.sub(r'\{\{' + k + r'\}\}', w, t)
+    t = t.replace('{{hoofdstukken}}', hoofdstukken(f.name)).replace('{{leesscript}}', LEES)
     # onderdelen die nog in de maak zijn verschijnen pas als hun bestand er is
     t = re.sub(r'<!--als (\S+)-->(.*?)<!--/als-->', lambda m: m[2] if (W / m[1]).exists() else '', t, flags=re.S)
     t = t.replace('{{aantal}}', str(len(KRANT))).replace('{{archiefaantal}}', str(len(ARCHIEF))).replace('{{deel1}}', DEEL1).replace('{{deel2}}', DEEL2).replace('{{repo}}', REPO)
     for s in set(re.findall(r'(?:src|href)="((?!https?:|#|data:|mailto:)[^"#?]+)', t)):
         if not (W / s).exists() and s not in KLAAR: print(f.name, 'verwijst naar iets dat er niet is:', s)
     frame(f.name, titel, t.strip(), 'scripts/website/paginas/' + f.name, om); print(f.name)
-KLAAR = {'toegankelijk.html', 'adressen.html', 'zoeken.html', 'index.html', 'kranten.html', 'archief.html', 'starke.html', 'details.html', 'maak.html', *PAGINAS.values()}
+KLAAR = {'toegankelijk.html', 'adressen.html', 'zoeken.html', 'index.html', 'kranten.html', 'archief.html', 'starke.html', 'rechtszaken.html', 'voor.html', 'na.html', 'details.html', 'maak.html', *PAGINAS.values()}
 
 # Het gesprek, uit PROMPTS.md, als berichten onder elkaar
 def klikbaar(t):

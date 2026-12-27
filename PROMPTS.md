@@ -5928,3 +5928,137 @@ Git was eerst de repo aan het opruimen, nu is de push echt bezig. Tweede deel: d
 **Claude** (02:14)
 
 De eerste push is klaar. Ik check nog twee advertenties van De Dorstige Pleïaden die ik er zelf bij zette, leg de lijst vast en zet alles online.
+
+
+**Claude** (02:15)
+
+GitHub is de site nog aan het opbouwen. Daar wacht ik op, op de achtergrond.
+
+
+**Claude** (02:15)
+
+Ik vond **17 krantenberichten** die niet in je twee artikelen staan en ook niet in je drie presentaties. Of je ze op een andere manier al kende, kan ik niet zien.
+
+**De Dorstige Pleïaden**
+- [Algemeen Handelsblad, 9 december 1867](https://resolver.kb.nl/resolve?urn=ddd:010138346:mpeg21:a0052): dezelfde punschadvertentie als die van 16 december in je presentatie, maar een week eerder. Dit is de enige die ik via een advertentie van jou vond.
+
+**De fontein in Nederland**
+- [Dagblad van Zuidholland, 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:a00011): de fontein is van zink. Een advertentie in je deel 1 citeert deze krant, maar noemt 11 november.
+- [Java-bode, 21 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010485063:mpeg21:a0020): het nieuws haalde Batavia.
+- [Dagblad van Zuidholland, 29 december 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884155:mpeg21:a00017): de fontein staat in het Paleis voor Volksvlijt.
+- [Het vaderland, 1 januari 1876](https://resolver.kb.nl/resolve?urn=MMKB23:001400001:mpeg21:a00012): ziet het wapen van Arnhem, waar andere kranten het Amerikaanse noemen.
+- [Arnhemsche Courant, 25 maart 1876](https://resolver.kb.nl/resolve?urn=MMKB08:000089802:mpeg21:p002): de fabriek mag het koninklijk wapen voeren.
+- [Arnhemsche Courant, 24 maart 1877](https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:a0003): een vergulde beeldengroep uit de etalage is terug in Arnhem.
+
+**Philadelphia**
+- [Het nieuws van den dag, 15 mei 1876](https://resolver.kb.nl/resolve?urn=ddd:010062539:mpeg21:a0064): de fontein stond er al op 27 april, voor de opening.
+- [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:a00045): er kwam gewoon water uit in plaats van eau de cologne.
+
+**Parijs, 1878**
+- [Utrechtsch dagblad, 13 juni](https://resolver.kb.nl/resolve?urn=MMUTRA04:253128160:mpeg21:a00005): telt drie dragende beelden in plaats van vier.
+- [Het vaderland, 13 juni](https://resolver.kb.nl/resolve?urn=MMKB23:001403136:mpeg21:a00003): dames laten de hele dag hun zakdoek besprenkelen.
+- [Het nieuws van den dag, 17 juni](https://resolver.kb.nl/resolve?urn=ddd:010061496:mpeg21:a0069): mooi gemaakt, maar te bont.
+- [Algemeen Handelsblad, 19 juni](https://resolver.kb.nl/resolve?urn=ddd:010102467:mpeg21:a0041): een ‘monsterfontein’ met drie dunne straaltjes.
+- [Dagblad van Zuidholland, 7 oktober](https://resolver.kb.nl/resolve?urn=MMKB19:003585031:mpeg21:a00002): een open brief met kritiek op de Nederlandse inzending.
+
+**De weduwe Rutgers**
+- [Bredasche Courant, 21 augustus 1898](https://resolver.kb.nl/resolve?urn=MMSAB05:259495143:mpeg21:a00029): een loflied op haar, bij de tentoonstelling van Vrouwenarbeid.
+- [Volksdagblad, 23 september 1898](https://resolver.kb.nl/resolve?urn=MMKB19:002058145:mpeg21:a00010): over vrouwen aan het hoofd van een fabriek.
+- [Arnhemsche Courant, 24 april 1900](https://resolver.kb.nl/resolve?urn=MMKB08:000094596:mpeg21:a0013): ze laat haar water onderzoeken en adverteert ermee.
+
+De lijst staat ook onderaan in [BEVINDINGEN.md](BEVINDINGEN.md).
+
+## Wat er verder klaar is
+- **Starke:** hij heeft een [eigen pagina](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/starke.html), van zijn geboorte tot de erfenis, met kranten en akten. Onderaan staat wat er van jou nog bij komt.
+- **Philadelphia:** staat in [BACKLOG.md](BACKLOG.md) als tweede deel, voor na de fontein.
+- **Online:** alles is verstuurd. GitHub bouwt de site nog op, dus de nieuwe pagina's werken nu nog niet. Ik controleer ze zodra dat klaar is.
+
+## Een andere hoster
+Verhuizen hoeft nu niet. Mijn advies is om op GitHub te blijven en drie dingen te doen:
+1. Alleen online zetten wat de site echt gebruikt. De rest blijft gewoon in de repo.
+2. De printbestanden naar GitHub Releases verplaatsen. Dat is gratis.
+3. Nieuwe grote scans bewaren bij Wikimedia Commons, Internet Archive of Zenodo, met een lichte versie op de site.
+
+De eerste twee maken naar schatting een halve GB vrij. Voor lichte versies van je Starke-brieven is dat ruim genoeg. Of de 3D-wereld van Philadelphia er ook in past, weet ik nog niet.
+
+Wil je later toch alles op één plek, dan kost Hetzner ongeveer € 4 per maand voor 50 GB, zonder btw. De hele vergelijking staat in [HOSTING.md](HOSTING.md).
+
+Zal ik de printbestanden naar GitHub Releases verplaatsen en alleen nog online zetten wat de site gebruikt?
+
+
+### Prompt 252 (02:16)
+
+> ![Het leesvenster met een artikel uit het Algemeen Handelsblad van 28 juli 1881 over de wedstrijd in Leeuwarden. Rechts staat bijna geen uitleg.](site/beelden/gesprek/aefaaf1f.webp)
+>
+> http://localhost:8138/kranten.html#1881-07-28-algemeen-handelsblad Hey, ik zie hier bijvoorbeeld een voorbeeld van een krantenartikel dat eigenlijk puur illustratief is. In dit artikel wordt, zover ik kan lezen, helemaal niks over de fontein of over meneer Van den Berg of over de eau de cologne uit Arnhem verteld. Maar dit geeft wel een soort beeld van die tentoonstelling in Leeuwarden. Dus zou je dat ook in de uitleg bij het artikel kunnen doen, dat dit dus een soort tekstillustratie is, een illustratie in tekst voor die tentoonstelling, want dat moet wel uitgelegd worden, want er komt verder niks voor over de fontein of de fabriek. Dus dat moet je dan wel toelichten. Doe dat ook voor andere artikelen die niet echt een directe link hebben met de fabriek, de fontein, meneer Starke of andere medewerkers van meneer Van den Berg en meneer Van Waaien en zo. Dat 1. En vervolgens 2. Er is ook nog die hele episode over die rechtsgang die in het tweede deel terechtkomt. Er zijn eigenlijk meerdere rechtszaken volgens mij. Er zijn krantenartikelen van en ik heb dat ook in hoofdlijnen in mijn PDF-artikel, mijn tweede artikel in het Arnhems Historisch Tijdschrift, heb ik dat ook uitgelegd. Dus er moet ook wel aan de hand van de bronnen, de krantenartikelen en de rechtbankverslagen, moet daar ook wel duidelijk zijn hoe die rechtsgang ongeveer verlopen is.
+
+
+**Claude** (02:18)
+
+Eén ding klopt nog niet: de tekst van 25 september 1884 bevat maar één van de twee arresten die de titel noemt. Ik bekijk de pagina.
+
+
+**Claude** (02:18)
+
+De vorige ronde staat live en alle nieuwe pagina's werken. En raak: het tweede arrest van 21 mei 1884 ontbreekt in de uitsnede en loopt door op pagina 3. Ik haal dat erbij.
+
+
+**Claude** (02:18)
+
+Dit maakt het verhaal een stuk beter: de rechtbank gaf Elbers eerst zelfs geld. Nu nog de laatste twijfelgevallen bij de achtergrondberichten.
+
+
+**Claude** (02:19)
+
+Nu alles inbouwen: de uitleg in het leesvenster en in het Commons-formulier, het volledige arrest en de nieuwe pagina.
+
+
+### Prompt 253 (02:25)
+
+> we op de site, omdat het hoofdonderwerp van deze site is de Arnhemsche eau de cologne fontein. Dat we wel een soort grens moeten trekken, dat alles na 1879, dus na dat de fontein in Arnhem heeft gestaan, dat zeggen zeg maar iets van na de fontein. En die hele rechtsgang die je nu uitwerkt, die is van latere datum. Hè? Die is wel relevant voor de geschiedenis van de fabriek, maar niet zozeer de geschiedenis van de fontein. Dus je zou de hele episode over deze rechtsgang, die hele episode over mevrouw Rutgers-Breyer en alles wat daarna komt over die Verhoeven en de Oudshoorn, alles wat je daarover kan vinden. Misschien moet dat in een soort apart hoofdstuk op de site. Hè? Dus dat is allemaal na de fontein. Zodat we wel dat beschreven hebben, maar wel afgebakend van alles wat met de fontein te maken heeft. Dus zou je dat willen doen? Een soort aparte sectie op de site maken van, noem het na de fontein. En daar dan de geschiedenis van de fabriek beschrijven. Die na de fontein kwam. Misschien is het een idee om dat ook van voor de fontein te doen, want de heren Van den Berg en Verwaaien die begonnen eerst met een stoomolieslagerij en die hadden al dus eau de cologne verkoop voordat ze überhaupt naar Philadelphia gingen met die fontein. Hè. Dat was in 1873 werd die fabriek opgericht. Toen werd er al bij in de Roggestraat, geloof ik, Roggeveen, zag ik de naam, daar werd het al verkocht. Dus voordat er überhaupt die fontein was en voordat de deelname aan de Philadelphia tentoonstelling was de fabriek al in bedrijf. Aan de Bergstraat, geloof ik, kan je dat nagaan. Dus het is misschien handig om zeg maar 3 hoofdstukken te maken voor de fontein, over de fontein en dan na de fontein, zoiets. Zodat we dus de geschiedenis van die fabriek goed uit kunnen beelden. En dan het gedeelte wat met de fontein te maken heeft, daar willen we dus 2 3D-werelden in maken. Het ene het Paleis van Volksvlijt, wat we nu al gedaan hebben. En zoals ook al in de backlog staat, straks ook nog een 3D-wereld van dat tentoonstellingsgebouw in Philadelphia en het Nederlands paviljoen. Dus zou je dat in de site kunnen inbouwen. Waarbij natuurlijk het verhaal van de fabriek en die 3D-modellen centraal staat. En hoe dat hele model dan gemaakt is. En alle maten van de fabriek, dus alle achtergrondinformatie, zeg maar. Dat is dan zeg maar secundaire informatie.
+
+
+**Claude** (02:26)
+
+Goed dat je dit nu zegt, dan krijgt de pagina over de rechtszaken meteen haar plek. Ik kijk hoe de homepage nu is opgebouwd en zoek de Bergstraat en de Roggestraat op in de bronnen.
+
+
+**Claude** (02:26)
+
+Allebei kloppen. De vergunning is voor een huis aan de Bergstraat, en Neervoort verkocht in de Roggestraat. Nu het midden van de homepage en het menu.
+
+
+**Claude** (02:26)
+
+Ik heb genoeg voor de twee nieuwe hoofdstukken. Nog even kijken hoe het menu, de kaarten en de bouwstenen technisch werken.
+
+
+### Prompt 254 (02:27)
+
+> ![De homepage bij het kopje Het verhaal van de fontein, met daarboven een zwart vlak.](site/beelden/gesprek/9e6694f7.webp)
+>
+> ![Het laatste stuk van het verhaal, En de fabriek?, met een advertentie en een plattegrond.](site/beelden/gesprek/cdc4bf79.webp)
+>
+> bijvoorbeeld hier 3 tabbladen kunnen maken. Hè? Voor de fontein, over de fontein en na de fontein of zo. Zoiets. Waarbij je dus de 3 periodes, of de 3 fases van de fabriek eigenlijk helemaal kan vertellen. Ja, hoe het verder ging, eigenlijk doe je dat al. Dus dat laatste stuk van het verhaal, dus dit stuk eigenlijk, dat zou je dan in een apart tabblad verder kunnen uitwerken. Hè? Daarbij opmerken natuurlijk dat ik nog veel meer onderzoek nog heb. Het staat eigenlijk in deel 3 van die PowerPoints. Daar moet je nog niet naar kijken, maar dat moet ik nog verder uitwerken. Maar de focus moet natuurlijk zijn de fontein en Philadelphia en de deelnames in Parijs en Arnhem. Dus met die kanttekeningen kun je verder gaan.
+
+
+**Claude** (02:27)
+
+Je eerste beeld laat precies de plek zien: de tabbladen komen boven "Het verhaal van de fontein". Ik schrijf nu de twee nieuwe hoofdstukken en zet alles op zijn plek.
+
+
+**Claude** (02:30)
+
+De tabbladen werken. Op de telefoon schuift het vergrootglas naar een tweede regel, dus dat menu maak ik korter. Ook kijk ik naar het zwarte vlak boven in je schermafdruk.
+
+
+### Prompt 255 (02:30)
+
+> ![De krantenpagina met berichten uit 1884. Olaf heeft het label Achtergrond rood omcirkeld.](site/beelden/gesprek/980d5d3c.webp)
+>
+> http://localhost:8138/kranten.html?soort=proces Hier lijkt iets niet helemaal goed te gaan. Een gekke knop, achtergrond heet die. Kan je daar eens naar kijken?
+
+
+**Claude** (02:31)
+
+Het label leest nu als gewone tekst op een eigen regel. Dan zet ik je beelden met een omschrijving in het gesprek.

@@ -132,8 +132,9 @@ Deze berichten staan op de krantenpagina en in het verhaal, maar hangen niet in 
 
 | Noot | Krant | Over | Uitsnede | Plek op de pagina | Wat erin staat |
 |---|---|---|---|---|---|
-''' + '\n'.join(f"| {b['noot'] or 'Geen'} | [{b['krant']}, {b['datum']}{', p. ' + str(b['pagina']) if b['pagina'] else ''}]({b['url']}) | {b['soort']} | [{b['bestand']}.jpg]({b['bestand']}.jpg) | {b['plek']} | {b['samenvatting']} |" for b in MEER) + NOTENKOP + '\n'.join(f"| {re.sub('[a-z]', '', n['noot'])} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}](https://resolver.kb.nl/resolve?urn={n['artikel']}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']} |" for n in NOTEN) + PRESKOP + '\n'.join(presrij(n) for n in PRES) + '\n' + STAART, 'utf-8')
+''' + '\n'.join(f"| {b['noot'] or 'Geen'} | [{b['krant']}, {b['datum']}{', p. ' + str(b['pagina']) if b['pagina'] else ''}]({b['url']}) | {b['soort']} | [{b['bestand']}.jpg]({b['bestand']}.jpg) | {b['plek']} | {b['samenvatting']} |" for b in MEER) + NOTENKOP + '\n'.join(f"| {re.sub('[a-z]', '', n['noot'])} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}](https://resolver.kb.nl/resolve?urn={n['artikel']}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']}{achter(n['bestand'])} |" for n in NOTEN) + PRESKOP + '\n'.join(presrij(n) for n in PRES) + '\n' + STAART, 'utf-8')
 MAANDEN = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
+VERBAND = json.loads((W / 'scripts/kranten/uitleg.json').read_text('utf-8')); achter = lambda f: '. *Achtergrond, noemt de fabriek niet.*' if 'verband' in VERBAND.get(f, {}) else ''
 NOTEN = json.loads((W / 'scripts/kranten/noten.json').read_text('utf-8'))
 PRES = json.loads((W / 'scripts/kranten/presentaties.json').read_text('utf-8'))
 DEELNAAM = {'d1': 'deel 1', 'd2': 'deel 2', 'lv': 'lange versie'}
@@ -141,7 +142,7 @@ def presrij(n):
     dia = {}
     for d in n['dia']: a, b = d.split(':'); dia.setdefault(DEELNAAM[a], []).append(b)
     link = 'https://resolver.kb.nl/resolve?urn=' + n['artikel'] if 'artikel' in n else n['url']
-    return f"| {'<br>'.join(f'{k} dia ' + ', '.join(sorted(v, key=int)) for k, v in dia.items()) or 'Niet in de presentaties, later gevonden'} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}]({link}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']} |"
+    return f"| {'<br>'.join(f'{k} dia ' + ', '.join(sorted(v, key=int)) for k, v in dia.items()) or 'Niet in de presentaties, later gevonden'} | [{n['krant']}, {int(n['datum'][8:])} {MAANDEN[int(n['datum'][5:7]) - 1]} {n['datum'][:4]}, p. {n['pagina']}]({link}) | [{n['bestand']}.jpg]({n['bestand']}.jpg) | {n['titel_nl']}{achter(n['bestand'])} |"
 PRESKOP = """
 
 ## Berichten uit de presentaties

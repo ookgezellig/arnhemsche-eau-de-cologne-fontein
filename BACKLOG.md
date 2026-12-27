@@ -2,6 +2,11 @@
 
 Ideeën van Olaf Janssen voor later. Hier wordt nu niet aan gewerkt.
 
+## Drie hoofdstukken verder uitwerken
+
+- Na de fontein: het onderzoek van Olaf Janssen naar de jaren na 1897 staat in deel 3 van zijn PowerPoints. Dat werkt hij eerst zelf uit. Kijk er nog niet naar.
+- De fontein: de 3D-wereld van Philadelphia krijgt een plek op de homepage, bij "De fontein in 3D". Daar staat nu dat die nog gebouwd moet worden.
+
 ## 1. Geanimeerde fontein
 
 **Gedaan.** Op de website lopen de stralen naar de drie kommen. Je kunt ze aan- en uitzetten.

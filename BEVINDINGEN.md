@@ -691,14 +691,18 @@ drukte de uitspraken af. Er waren twee cassatiezaken, met een verschillende uitk
 
 | Datum | Rechter | Uitkomst | Bron |
 |---|---|---|---|
+| 22 mei 1882 | Rechtbank Arnhem | Het beslag van Elbers wordt opgeheven en hij betaalt de schade. De meeste eisen van beide kanten worden afgewezen | Genoemd in de latere uitspraken |
 | 28 juni 1883 | Rechtbank Arnhem | Wijst een verweer van Van den Bergh af | Genoemd in de latere uitspraken |
 | 24 juni 1883, elders 27 juni | Gerechtshof Arnhem | Elbers moet binnen zes weken rekening en verantwoording afleggen | Weekblad 4964, 17 december 1883 |
+| 29 november 1883 | Rechtbank Arnhem | Keurt de rekening van Elbers goed. Van den Bergh moet f 2846,945 betalen, met 6% rente | Genoemd in het arrest van 21 mei 1884 |
 | 13 februari 1884 | Gerechtshof Arnhem | Eerste zaak: Elbers krijgt ongelijk | Weekblad, 25 september 1884 |
-| 21 mei 1884 | Gerechtshof Arnhem | Tweede zaak: Elbers krijgt ongelijk over zijn verantwoording | Weekblad, 25 september 1884 |
+| 21 mei 1884 | Gerechtshof Arnhem | Tweede zaak: het vonnis van 29 november 1883 wordt vernietigd. In de rekening staan alleen eindbedragen, geen ontvangsten en uitgaven | Weekblad, 25 september 1884 |
 | 20 maart 1885 | Hoge Raad | Eerste zaak: **Elbers wint**. Het arrest van het hof wordt vernietigd, het vonnis van de rechtbank geldt weer, en de tegenpartij betaalt de kosten | Weekblad 5149, 18 mei 1885 |
 | 8 mei 1885 | Hoge Raad | Tweede zaak: **Elbers verliest**. Zijn beroep wordt verworpen en hij betaalt de kosten | Weekblad 5166, 6 juli 1885 |
 
 - **Te zien:** de uitspraken zelf. De uitsneden staan in [bronnen/kranten](bronnen/kranten/README.md).
+- **Het faillissement** van 3 april 1884 kwam niet door deze zaak. De stoomververij Gombault & Zoon ging failliet, en Van den Bergh was mede-eigenaar ([De Tijd, 12 april 1884](bronnen/kranten/1884-04-12-tijd.jpg)). Het hof bevestigde dat op 5 november 1884 ([Weekblad, 2 november 1885](bronnen/kranten/1885-11-02-weekblad-van-het-recht.jpg)).
+- Het hele verloop in gewone taal staat op de pagina [De rechtszaken](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/rechtszaken.html).
 - **Onzeker:** de samenvatting is van Claude, geen jurist. Wat de rechtbank daarna met de eerste zaak deed, is niet gezocht.
 - **Weerleggen kan met** het procesdossier of een vervolguitspraak van de rechtbank in Arnhem.
 

@@ -5,6 +5,14 @@ De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staa
 
 ## 27 december 2026
 
+**Het verhaal in drie hoofdstukken**
+
+- Boven het verhaal staan drie tabbladen: voor de fontein (1872 tot 1875), de fontein (1875 tot 1879) en na de fontein (1880 tot 1937). Voor en na de fontein zijn nieuwe pagina's.
+- Nieuwe pagina over de rechtszaken van Van den Bergh, stap voor stap, met wie er won.
+- Het 3D-model en het verhaal staan nu voorop. Hoe het model is gemaakt en de maten staan onder Achtergrond.
+- Bij 21 krantenberichten die de fabriek niet noemen, staat nu waarom ze er toch bij horen. Op de krantenpagina hebben ze het label Achtergrond.
+- De uitsnede van het Weekblad van het Recht van 25 september 1884 was niet compleet. De tweede uitspraak staat er nu ook op.
+
 **Zelf maken**
 
 - Nieuw: de kijkdoos, de zaal met de fontein in een doos. 9 vellen A4 en 2 vellen uitleg. Nog niet nagebouwd.

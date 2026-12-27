@@ -11,6 +11,8 @@ W = Path(__file__).resolve().parents[2]; sys.dont_write_bytecode = True; sys.pat
 import knip_presentaties as P
 K = P.K; KLEIN = W / 'site/beelden/kranten/klein'
 MAAND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
+# een langere omschrijving, en bij berichten die de fabriek niet noemen de reden waarom ze hier staan
+UITLEG = json.loads((W / 'scripts/kranten/uitleg.json').read_text('utf-8'))
 # het onderwerp van de berichten uit de noten, op nummer van de noot
 NOOT = {'5b': 'tentoonstelling fontein', '8a': 'tentoonstelling', '8b': 'tentoonstelling', '23a': 'tentoonstelling', '24a': 'tentoonstelling', '24b': 'tentoonstelling', '24c': 'tentoonstelling', '24d': 'tentoonstelling', '26': 'tentoonstelling',
   '17': 'indie', '18a': 'indie', '18b': 'indie', '18c': 'indie', '18d': 'indie', '21a': 'indie', '33a': 'olie', '35a': 'proces olie', '35b': 'proces olie', '36': 'proces', '44b': 'verkoop', '45': 'verkoop'}
@@ -28,8 +30,9 @@ def een(b, werk):
     tekst, machinaal = P.lees(b, werk) if pres else ('\n\n'.join(K.lees(b['delen'], werk)), True)
     im = Image.open(W / bron).convert('RGB'); src, maat = verklein(im, f); b2 = 440; im = im.crop((0, 0, im.width, min(im.height, round(im.width * 1.15)))); im.resize((b2, round(im.height * b2 / im.width)), 3).save(KLEIN / f'{f}.webp', quality=62)
     j, m, d = b['datum'].split('-'); datum = f'{int(d)} {MAAND[int(m) - 1]} {j}'; w = P.bewaarder(b) if pres else 'Delpher'
-    v = {'src': src, 'klein': f'site/beelden/kranten/klein/{f}.webp', 'maat': maat, 'soort': onderwerp(b), 'titel': f"{b['krant']}, {datum}", 'kaart': [datum, b['krant']], 'kop': b['titel_nl'], 'tekst': b.get('tekst') or b['titel_nl'] + '.',
-         'staat': b.get('tekst') or b['titel_nl'] + '.', 'duiding': '', 'plek': K.plekwoord(b['delen'], werk), 'url': P.link(b), 'bij': f"p. {b['pagina']}, {w}", 'machinaal': machinaal}
+    u = UITLEG.get(f, {}); omschrijving = u.get('tekst') or b.get('tekst') or b['titel_nl'] + '.'
+    v = {'src': src, 'klein': f'site/beelden/kranten/klein/{f}.webp', 'maat': maat, 'soort': onderwerp(b) + (' achtergrond' if 'verband' in u else ''), 'titel': f"{b['krant']}, {datum}", 'kaart': [datum, b['krant']], 'kop': b['titel_nl'], 'tekst': omschrijving,
+         'staat': omschrijving, 'duiding': '', **({'verband': u['verband']} if 'verband' in u else {}), 'plek': K.plekwoord(b['delen'], werk), 'url': P.link(b), 'bij': f"p. {b['pagina']}, {w}", 'machinaal': machinaal}
     return v, f, [tekst, machinaal]
 def main(werk):
     KLEIN.mkdir(parents=True, exist_ok=True)

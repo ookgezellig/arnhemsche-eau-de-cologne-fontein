@@ -54,6 +54,9 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - De html-bestanden in de hoofdmap worden gemaakt met `python scripts/website/bouw.py`. Pas ze niet met de hand aan.
   De teksten staan in `scripts/website/paginas/` en in de md-bestanden.
 - Bekijk wijzigingen op een groot scherm en op telefoonformaat voordat je ze online zet.
+- Het verhaal heeft drie hoofdstukken: voor de fontein (tot 1875), de fontein (tot en met 1879) en na de fontein. De nadruk ligt op de fontein en de 3D-werelden. Hoe het model is gemaakt en de maten zijn achtergrond.
+- Deel 3 van Olafs PowerPoints, over de jaren na 1897, blijft dicht tot hij zegt dat het mag.
+- Noemt een bericht de fabriek, de fontein, Starke of een andere medewerker niet? Zet dan in `scripts/kranten/uitleg.json` bij `verband` waarom het er toch bij hoort. Een langere samenvatting komt daar bij `tekst`.
 - Voorgelezen berichten krijgen alleen de mannenstem.
 - Elk beeld krijgt een link naar de instelling die het bewaart. De links staan in `site/herkomst.js`. Link alleen naar Wikimedia Commons
   als daar precies hetzelfde bestand staat.

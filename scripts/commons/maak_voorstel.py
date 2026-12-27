@@ -18,6 +18,7 @@ from knip_presentaties import PRES, bewaarder, link as preslink, lees as preslee
 EIGEN_CAT = {'Arnhemsche Courant', 'Het Nieuws van den Dag', 'Rotterdamsch Nieuwsblad'}  # krantencategorieën die op Commons bestaan
 MAAND = 'januari februari maart april mei juni juli augustus september oktober november december'.split()
 ADV = [('ddd:010062413:mpeg21:p002', (3022, 4938, 5168, 872))]
+UITLEG = json.loads((Path(__file__).resolve().parents[2] / 'scripts/kranten/uitleg.json').read_text('utf-8'))
 def dia(l): return ', '.join({'d1': 'deel 1', 'd2': 'deel 2', 'lv': 'lange versie'}[d.split(':')[0]] + ' dia ' + d.split(':')[1] for d in l)
 def wikitekst(v):
     e = lambda t: t.replace('|', '{{!}}')
@@ -54,7 +55,7 @@ def main(werk):
         link = preslink(m) if pres else KB + m['artikel'] if noten else m['url']; delpher = not pres or 'artikel' in m; tr, machinaal = preslees(m, werk) if pres else ('', noten); tr = tr if pres else '\n\n'.join(lees(delen, werk)) if noten else (W / 'scripts/website/voorleesteksten' / f'{f}.txt').read_text('utf-8').split('\n', 1)[1].strip()
         jong = int(j) >= 1907; oordeel = ('Twijfel over de rechten: ' + ('de maker van de foto is onbekend. Ga eerst na of de foto vrij is.' if int(j) < 1930 else f'de krant is uit {j} en kan in de Verenigde Staten nog beschermd zijn.')) if jong else 'De eau de cologne of de fabriek wordt hier genoemd.' if re.search('(?i)cologne|coulogne', tr) else 'De fabriek zelf wordt niet genoemd. Het stuk hoort wel bij het verhaal.'
         v = dict(id=f, groep=m['groep'], bestand=doel.relative_to(W).as_posix(), maat=maat, naam=f'{nl}, {krant} {kort}.jpg', krant=krant, datum=iso, datum_tekst=tekst, datum_kort=kort, pagina=str(m['pagina']), plek=plekwoord(delen, werk) if noten else m['plek'].rstrip('.')[0].lower() + m['plek'].rstrip('.')[1:],
-            noot=f"noot {re.sub('[a-z]', '', m['noot'])}, deel 2" if noten and not pres else '' if pres else m['noot'] or '', pagina_link=KB + delen[0][0] if delpher else link, bronnen=[link], delpher=delpher, **({} if delpher else {'bewaarder': bewaarder(m)}), **({'dia': dia(m['dia'])} if pres else {}), categorieen=[CAT] + ([krant] if krant in EIGEN_CAT else []), caption_nl=f'{nl}, {krant}, {j}', caption_en=f'{en}, {krant}, {j}', beschrijving=nl + '.' + (' ' + m['tekst'] if pres else ''), oordeel=oordeel, transcriptie=tr, machinaal=machinaal)
+            noot=f"noot {re.sub('[a-z]', '', m['noot'])}, deel 2" if noten and not pres else '' if pres else m['noot'] or '', pagina_link=KB + delen[0][0] if delpher else link, bronnen=[link], delpher=delpher, **({} if delpher else {'bewaarder': bewaarder(m)}), **({'dia': dia(m['dia'])} if pres else {}), categorieen=[CAT] + ([krant] if krant in EIGEN_CAT else []), caption_nl=f'{nl}, {krant}, {j}', caption_en=f'{en}, {krant}, {j}', beschrijving=' '.join(filter(None, [nl + '.', UITLEG.get(f, {}).get('tekst') or (m['tekst'] if pres else ''), UITLEG.get(f, {}).get('verband')])), oordeel=oordeel, transcriptie=tr, machinaal=machinaal)
         if jong: v['licentie'] = '{{PD-anon-70-EU}}' + ('\n{{PD-US-expired}}' if int(j) < 1931 else '')
         (UIT / 'plekken').mkdir(exist_ok=True); plekbeeld(delen, UIT / 'plekken' / f'{f}.webp', werk); v['plekbeeld'] = f'commons/plekken/{f}.webp'
         v['wikitekst'] = wikitekst(v); return v

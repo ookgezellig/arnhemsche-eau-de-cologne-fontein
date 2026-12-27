@@ -14,8 +14,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Rechtszaak over lijnzaad tegen de firma Van den Bergh",
-  "tekst": "Rechtszaak over lijnzaad tegen de firma Van den Bergh.",
-  "staat": "Rechtszaak over lijnzaad tegen de firma Van den Bergh.",
+  "tekst": "De firma Van Dam en Dros eist 5.650 gulden van Van den Bergh en Co. voor een partij lijnzaad. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "De firma Van Dam en Dros eist 5.650 gulden van Van den Bergh en Co. voor een partij lijnzaad. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "in het midden, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000093531:mpeg21:a0032",
@@ -80,8 +80,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Vervolg van de rechtszaak over lijnzaad",
-  "tekst": "Vervolg van de rechtszaak over lijnzaad.",
-  "staat": "Vervolg van de rechtszaak over lijnzaad.",
+  "tekst": "Anderhalf jaar later loopt de zaak over het lijnzaad nog steeds. Er zijn intussen getuigen gehoord. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Anderhalf jaar later loopt de zaak over het lijnzaad nog steeds. Er zijn intussen getuigen gehoord. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "in het midden, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000087366:mpeg21:a0035",
@@ -322,8 +322,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Vrouwe Kooij eist geld van haar man en Verwaaijen",
-  "tekst": "Vrouwe Kooij eist geld van haar man en Verwaaijen.",
-  "staat": "Vrouwe Kooij eist geld van haar man en Verwaaijen.",
+  "tekst": "Mevrouw C.H. Kooij is de vrouw van Van den Bergh. Ze eist geleend geld terug van zijn twee bedrijven: 37.863 gulden van de oliefabriek en 20.195,15 gulden van de eau-de-colognefabriek. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Mevrouw C.H. Kooij is de vrouw van Van den Bergh. Ze eist geleend geld terug van zijn twee bedrijven: 37.863 gulden van de oliefabriek en 20.195,15 gulden van de eau-de-colognefabriek. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "rechts, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000090459:mpeg21:a0063",
@@ -359,16 +359,17 @@ export const CORPUS = [
    905,
    2643
   ],
-  "soort": "tentoonstelling",
+  "soort": "tentoonstelling achtergrond",
   "titel": "Leeuwarder Courant, 4 juli 1881",
   "kaart": [
    "4 juli 1881",
    "Leeuwarder Courant"
   ],
   "kop": "De jury's van de nationale wedstrijd in Leeuwarden",
-  "tekst": "De jury's van de nationale wedstrijd in Leeuwarden.",
-  "staat": "De jury's van de nationale wedstrijd in Leeuwarden.",
+  "tekst": "Een lijst van alle juryleden bij de wedstrijd in Leeuwarden, per vak.",
+  "staat": "Een lijst van alle juryleden bij de wedstrijd in Leeuwarden, per vak.",
   "duiding": "",
+  "verband": "De Arnhemse fabriek deed in 1881 mee aan deze tentoonstelling en kreeg een zilveren medaille. De fontein stond daar niet. In deze lijst staat de fabriek niet. Je ziet er wel aan hoe de prijzen werden verdeeld.",
   "plek": "links, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010587956:mpeg21:a0072",
   "bij": "p. 6, Delpher",
@@ -388,8 +389,8 @@ export const CORPUS = [
    "Leeuwarder Courant"
   ],
   "kop": "Zilveren medaille voor de eau de cologne in Leeuwarden",
-  "tekst": "Zilveren medaille voor de eau de cologne in Leeuwarden.",
-  "staat": "Zilveren medaille voor de eau de cologne in Leeuwarden.",
+  "tekst": "De lijst met bekroningen in Leeuwarden. De eau de cologne krijgt een zilveren medaille voor inzendingen buiten de wedstrijd.",
+  "staat": "De lijst met bekroningen in Leeuwarden. De eau de cologne krijgt een zilveren medaille voor inzendingen buiten de wedstrijd.",
   "duiding": "",
   "plek": "rechts, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010587975:mpeg21:a0025",
@@ -410,8 +411,8 @@ export const CORPUS = [
    "Het Nieuws van den Dag"
   ],
   "kop": "Zilveren medaille voor Van den Bergh in Leeuwarden",
-  "tekst": "Zilveren medaille voor Van den Bergh in Leeuwarden.",
-  "staat": "Zilveren medaille voor Van den Bergh in Leeuwarden.",
+  "tekst": "De uitslag uit Leeuwarden in een landelijke krant. Van den Bergh krijgt een zilveren medaille.",
+  "staat": "De uitslag uit Leeuwarden in een landelijke krant. Van den Bergh krijgt een zilveren medaille.",
   "duiding": "",
   "plek": "in het midden, onderaan, en loopt door in de volgende kolom",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010063489:mpeg21:a0039",
@@ -425,16 +426,17 @@ export const CORPUS = [
    985,
    5038
   ],
-  "soort": "tentoonstelling",
+  "soort": "tentoonstelling achtergrond",
   "titel": "Algemeen Handelsblad, 28 juli 1881",
   "kaart": [
    "28 juli 1881",
    "Algemeen Handelsblad"
   ],
   "kop": "De nationale wedstrijd van nijverheid in Leeuwarden",
-  "tekst": "De nationale wedstrijd van nijverheid in Leeuwarden.",
-  "staat": "De nationale wedstrijd van nijverheid in Leeuwarden.",
+  "tekst": "Het eerste deel van een verslag over de wedstrijd in Leeuwarden. Je leest wie het organiseerde, waar het geld vandaan kwam en wat de krant ervan vond. Volgens de schrijver geeft de tentoonstelling geen volledig beeld van de Nederlandse nijverheid.",
+  "staat": "Het eerste deel van een verslag over de wedstrijd in Leeuwarden. Je leest wie het organiseerde, waar het geld vandaan kwam en wat de krant ervan vond. Volgens de schrijver geeft de tentoonstelling geen volledig beeld van de Nederlandse nijverheid.",
   "duiding": "",
+  "verband": "De Arnhemse fabriek deed in 1881 mee aan deze tentoonstelling en kreeg een zilveren medaille. De fontein stond daar niet. In dit artikel komen de fabriek, Van den Bergh en de fontein niet voor. Het staat hier om een beeld te geven van de tentoonstelling.",
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010101730:mpeg21:a0008",
   "bij": "p. 2, Delpher",
@@ -454,8 +456,8 @@ export const CORPUS = [
    "Leeuwarder Courant"
   ],
   "kop": "Uitreiking van de medailles van de nationale wedstrijd in Leeuwarden",
-  "tekst": "Uitreiking van de medailles van de nationale wedstrijd in Leeuwarden.",
-  "staat": "Uitreiking van de medailles van de nationale wedstrijd in Leeuwarden.",
+  "tekst": "Een lange lijst met alle prijzen, die op een feestelijke avond werden uitgereikt. Van den Bergh staat onder het kopje ‘Wegens voorwerpen, ter opluistering ingezonden’.",
+  "staat": "Een lange lijst met alle prijzen, die op een feestelijke avond werden uitgereikt. Van den Bergh staat onder het kopje ‘Wegens voorwerpen, ter opluistering ingezonden’.",
   "duiding": "",
   "plek": "in het midden, onderaan, en loopt door op de volgende pagina",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010588070:mpeg21:a0005",
@@ -520,8 +522,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Elbers tegen Van den Bergh voor de rechtbank",
-  "tekst": "Elbers tegen Van den Bergh voor de rechtbank.",
-  "staat": "Elbers tegen Van den Bergh voor de rechtbank.",
+  "tekst": "Elbers wil dat Van den Bergh zijn rekening officieel aanneemt en het verschil uitbetaalt. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Elbers wil dat Van den Bergh zijn rekening officieel aanneemt en het verschil uitbetaalt. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "links, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000089731:mpeg21:a0045",
@@ -542,8 +544,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Van den Bergh tegen Elbers voor het gerechtshof",
-  "tekst": "Van den Bergh tegen Elbers voor het gerechtshof.",
-  "staat": "Van den Bergh tegen Elbers voor het gerechtshof.",
+  "tekst": "Het hoger beroep van Van den Bergh tegen het vonnis van 22 mei 1882. Ook Verwaaijen en de vader van Van den Bergh zijn erbij betrokken. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Het hoger beroep van Van den Bergh tegen het vonnis van 22 mei 1882. Ook Verwaaijen en de vader van Van den Bergh zijn erbij betrokken. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "links, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000091108:mpeg21:a0048",
@@ -586,8 +588,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Nieuwe eis van Elbers tegen Van den Bergh en Verwaaijen",
-  "tekst": "Nieuwe eis van Elbers tegen Van den Bergh en Verwaaijen.",
-  "staat": "Nieuwe eis van Elbers tegen Van den Bergh en Verwaaijen.",
+  "tekst": "Elbers eist geld van Van den Bergh en Verwaaijen samen. De krant noemt hem J.H. Elbers, kantoorbediende in Arnhem. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Elbers eist geld van Van den Bergh en Verwaaijen samen. De krant noemt hem J.H. Elbers, kantoorbediende in Arnhem. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "in het midden, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000094960:mpeg21:a0060",
@@ -608,8 +610,8 @@ export const CORPUS = [
    "Weekblad van het Regt"
   ],
   "kop": "Arrest van het gerechtshof in de zaak van Van den Bergh tegen Elbers",
-  "tekst": "Arrest van het gerechtshof in de zaak van Van den Bergh tegen Elbers.",
-  "staat": "Arrest van het gerechtshof in de zaak van Van den Bergh tegen Elbers.",
+  "tekst": "Het gerechtshof geeft Van den Bergh gelijk. Elbers moet binnen zes weken laten zien wat hij als winkelier ontving en uitgaf. Doet hij dat niet, dan mogen zijn spullen worden verkocht, tot een bedrag van 5.000 gulden.",
+  "staat": "Het gerechtshof geeft Van den Bergh gelijk. Elbers moet binnen zes weken laten zien wat hij als winkelier ontving en uitgaf. Doet hij dat niet, dan mogen zijn spullen worden verkocht, tot een bedrag van 5.000 gulden.",
   "duiding": "",
   "plek": "links, halverwege, en loopt door op de volgende pagina",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001669126:00001",
@@ -623,16 +625,17 @@ export const CORPUS = [
    710,
    1285
   ],
-  "soort": "proces",
+  "soort": "proces achtergrond",
   "titel": "De Tijd, 12 april 1884",
   "kaart": [
    "12 april 1884",
    "De Tijd"
   ],
   "kop": "Faillissement van Gombault en Zoon",
-  "tekst": "Faillissement van Gombault en Zoon.",
-  "staat": "Faillissement van Gombault en Zoon.",
+  "tekst": "Een lijst met faillissementen in het hele land. Bij Arnhem staat Gombault & Zoon, een chemische wasserij en stoomververij. De curator is mr. S. Roes.",
+  "staat": "Een lijst met faillissementen in het hele land. Bij Arnhem staat Gombault & Zoon, een chemische wasserij en stoomververij. De curator is mr. S. Roes.",
   "duiding": "",
+  "verband": "Van den Bergh staat er niet bij, maar hij was mede-eigenaar van Gombault & Zoon. Daardoor ging hij zelf ook failliet.",
   "plek": "links, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010266346:mpeg21:a0047",
   "bij": "p. 4, Delpher",
@@ -652,8 +655,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "De zaak Elbers komt bij de Hoge Raad",
-  "tekst": "De zaak Elbers komt bij de Hoge Raad.",
-  "staat": "De zaak Elbers komt bij de Hoge Raad.",
+  "tekst": "De eerste vermelding van de zaak bij de Hoge Raad. Elbers staat tegenover curator Roes en Van den Bergh. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "De eerste vermelding van de zaak bij de Hoge Raad. Elbers staat tegenover curator Roes en Van den Bergh. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "in het midden, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001670065:00004",
@@ -674,8 +677,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Rechtszaak van Van den Bergh tegen Gombault",
-  "tekst": "Rechtszaak van Van den Bergh tegen Gombault.",
-  "staat": "Rechtszaak van Van den Bergh tegen Gombault.",
+  "tekst": "Van den Bergh eist geld van zijn zakenpartner Gombault. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Van den Bergh eist geld van zijn zakenpartner Gombault. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "rechts, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000089961:mpeg21:a0039",
@@ -696,8 +699,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Pleidooien in de zaak Elbers op 16 januari",
-  "tekst": "Pleidooien in de zaak Elbers op 16 januari.",
-  "staat": "Pleidooien in de zaak Elbers op 16 januari.",
+  "tekst": "Op 16 januari 1885 mogen de advocaten hun verhaal doen bij de Hoge Raad. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Op 16 januari 1885 mogen de advocaten hun verhaal doen bij de Hoge Raad. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001670090:00003",
@@ -709,7 +712,7 @@ export const CORPUS = [
   "klein": "site/beelden/kranten/klein/1884-09-25-weekblad-van-het-recht.webp",
   "maat": [
    520,
-   3768
+   9154
   ],
   "soort": "proces",
   "titel": "Weekblad van het Recht, 25 september 1884",
@@ -718,12 +721,12 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Arresten van het gerechtshof van 13 februari en 21 mei 1884 in de zaak Elbers",
-  "tekst": "Arresten van het gerechtshof van 13 februari en 21 mei 1884 in de zaak Elbers.",
-  "staat": "Arresten van het gerechtshof van 13 februari en 21 mei 1884 in de zaak Elbers.",
+  "tekst": "Twee uitspraken van het gerechtshof, van 13 februari en 21 mei 1884. Van den Bergh wint ze allebei. In de tweede staat ook dat hij van de rechtbank eerst 2.846 gulden aan Elbers moest betalen. Dat gaat nu niet door.",
+  "staat": "Twee uitspraken van het gerechtshof, van 13 februari en 21 mei 1884. Van den Bergh wint ze allebei. In de tweede staat ook dat hij van de rechtbank eerst 2.846 gulden aan Elbers moest betalen. Dat gaat nu niet door.",
   "duiding": "",
-  "plek": "links, onderaan, en loopt door in de volgende kolom",
+  "plek": "links, onderaan, en loopt door op de volgende pagina",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001670096:00002",
-  "bij": "p. 2, Delpher",
+  "bij": "p. 2 en 3, Delpher",
   "machinaal": true
  },
  {
@@ -740,8 +743,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Tweede beroep van Elbers bij de Hoge Raad",
-  "tekst": "Tweede beroep van Elbers bij de Hoge Raad.",
-  "staat": "Tweede beroep van Elbers bij de Hoge Raad.",
+  "tekst": "Elbers gaat ook tegen de tweede uitspraak van het hof naar de Hoge Raad. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "Elbers gaat ook tegen de tweede uitspraak van het hof naar de Hoge Raad. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "in het midden, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001670102:00004",
@@ -762,8 +765,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Pleidooien in de zaak Elbers op 13 maart",
-  "tekst": "Pleidooien in de zaak Elbers op 13 maart.",
-  "staat": "Pleidooien in de zaak Elbers op 13 maart.",
+  "tekst": "In de tweede zaak zijn de advocaten op 13 maart 1885 aan de beurt. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
+  "staat": "In de tweede zaak zijn de advocaten op 13 maart 1885 aan de beurt. In dit bericht staat alleen de agenda van de rechter, niet wat er is beslist.",
   "duiding": "",
   "plek": "in het midden, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001670112:00004",
@@ -784,8 +787,8 @@ export const CORPUS = [
    "Arnhemsche Courant"
   ],
   "kop": "Vergadering in het faillissement van Gombault en Van den Bergh",
-  "tekst": "Vergadering in het faillissement van Gombault en Van den Bergh.",
-  "staat": "Vergadering in het faillissement van Gombault en Van den Bergh.",
+  "tekst": "Curator Roes roept de schuldeisers van Gombault en Zoon op voor 7 januari 1885. Van den Bergh staat erbij als een van de twee eigenaren die zelf ook failliet zijn.",
+  "staat": "Curator Roes roept de schuldeisers van Gombault en Zoon op voor 7 januari 1885. Van den Bergh staat erbij als een van de twee eigenaren die zelf ook failliet zijn.",
   "duiding": "",
   "plek": "links, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000090060:mpeg21:a0011",
@@ -806,8 +809,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Gepleit bij de Hoge Raad in de zaak Elbers",
-  "tekst": "Gepleit bij de Hoge Raad in de zaak Elbers.",
-  "staat": "Gepleit bij de Hoge Raad in de zaak Elbers.",
+  "tekst": "De advocaten hebben in de eerste zaak hun verhaal gedaan. Op 30 januari volgt het advies aan de Hoge Raad.",
+  "staat": "De advocaten hebben in de eerste zaak hun verhaal gedaan. Op 30 januari volgt het advies aan de Hoge Raad.",
   "duiding": "",
   "plek": "links, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001703008:00004",
@@ -828,8 +831,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Advies aan de Hoge Raad om Elbers gelijk te geven",
-  "tekst": "Advies aan de Hoge Raad om Elbers gelijk te geven.",
-  "staat": "Advies aan de Hoge Raad om Elbers gelijk te geven.",
+  "tekst": "Advocaat-generaal Polis geeft de Hoge Raad advies: vernietig de uitspraak van het hof en geef Elbers gelijk.",
+  "staat": "Advocaat-generaal Polis geeft de Hoge Raad advies: vernietig de uitspraak van het hof en geef Elbers gelijk.",
   "duiding": "",
   "plek": "rechts, onderaan, en loopt door op de volgende pagina",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001703013:00003",
@@ -872,8 +875,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Uitspraak van 20 maart 1885 en advies in de tweede zaak Elbers",
-  "tekst": "Uitspraak van 20 maart 1885 en advies in de tweede zaak Elbers.",
-  "staat": "Uitspraak van 20 maart 1885 en advies in de tweede zaak Elbers.",
+  "tekst": "Elbers wint de ene zaak bij de Hoge Raad. In de andere zaak is het advies om hem ongelijk te geven.",
+  "staat": "Elbers wint de ene zaak bij de Hoge Raad. In de andere zaak is het advies om hem ongelijk te geven.",
   "duiding": "",
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001703031:00003",
@@ -894,8 +897,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Tweede beroep van Elbers verworpen",
-  "tekst": "Tweede beroep van Elbers verworpen.",
-  "staat": "Tweede beroep van Elbers verworpen.",
+  "tekst": "Elbers verliest de andere zaak bij de Hoge Raad. Zijn beroep wordt verworpen.",
+  "staat": "Elbers verliest de andere zaak bij de Hoge Raad. Zijn beroep wordt verworpen.",
   "duiding": "",
   "plek": "links, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001703048:00004",
@@ -916,8 +919,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Arrest van de Hoge Raad van 20 maart 1885 in de zaak Elbers",
-  "tekst": "Arrest van de Hoge Raad van 20 maart 1885 in de zaak Elbers.",
-  "staat": "Arrest van de Hoge Raad van 20 maart 1885 in de zaak Elbers.",
+  "tekst": "De hele uitspraak van 20 maart 1885. Elbers mag eisen dat Van den Bergh zijn rekening bekijkt. Het hof had dat niet mogen tegenhouden.",
+  "staat": "De hele uitspraak van 20 maart 1885. Elbers mag eisen dat Van den Bergh zijn rekening bekijkt. Het hof had dat niet mogen tegenhouden.",
   "duiding": "",
   "plek": "links, halverwege, en loopt door op de volgende pagina",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001703051:00001",
@@ -938,8 +941,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Arrest van de Hoge Raad van 8 mei 1885 in de zaak Elbers",
-  "tekst": "Arrest van de Hoge Raad van 8 mei 1885 in de zaak Elbers.",
-  "staat": "Arrest van de Hoge Raad van 8 mei 1885 in de zaak Elbers.",
+  "tekst": "De hele uitspraak van 8 mei 1885. Een stapel boeken en een eindbedrag zijn nog geen rekening. Elbers had zelf alle ontvangsten en uitgaven moeten opschrijven.",
+  "staat": "De hele uitspraak van 8 mei 1885. Een stapel boeken en een eindbedrag zijn nog geen rekening. Elbers had zelf alle ontvangsten en uitgaven moeten opschrijven.",
   "duiding": "",
   "plek": "links, halverwege, en loopt door in de volgende kolom",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001703068:00001",
@@ -960,8 +963,8 @@ export const CORPUS = [
    "Weekblad van het Recht"
   ],
   "kop": "Arrest over de stoomververij van Gombault en Van den Bergh",
-  "tekst": "Arrest over de stoomververij van Gombault en Van den Bergh.",
-  "staat": "Arrest over de stoomververij van Gombault en Van den Bergh.",
+  "tekst": "Het hof bevestigt op 5 november 1884 dat Gombault en Zoon failliet is. Van den Bergh was in zijn eentje in beroep gegaan, tegen de zin van zijn partner. Hij moet de kosten zelf betalen.",
+  "staat": "Het hof bevestigt op 5 november 1884 dat Gombault en Zoon failliet is. Van den Bergh was in zijn eentje in beroep gegaan, tegen de zin van zijn partner. Hij moet de kosten zelf betalen.",
   "duiding": "",
   "plek": "links, halverwege, en loopt door in de volgende kolom",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB07:001703111:00001",
@@ -1041,16 +1044,17 @@ export const CORPUS = [
    870,
    1395
   ],
-  "soort": "fabriek",
+  "soort": "fabriek achtergrond",
   "titel": "Arnhemsche Courant, 7 juni 1924",
   "kaart": [
    "7 juni 1924",
    "Arnhemsche Courant"
   ],
   "kop": "Foto van het Nutsgebouw in de Weerdjesstraat",
-  "tekst": "Foto van het Nutsgebouw in de Weerdjesstraat.",
-  "staat": "Foto van het Nutsgebouw in de Weerdjesstraat.",
+  "tekst": "Een foto van het Nutsgebouw in de Weerdjesstraat in Arnhem. Volgens het bijschrift zat de Remonstrantse Kerk er van 1878 tot 1903.",
+  "staat": "Een foto van het Nutsgebouw in de Weerdjesstraat in Arnhem. Volgens het bijschrift zat de Remonstrantse Kerk er van 1878 tot 1903.",
   "duiding": "",
+  "verband": "De fontein stond in februari 1878 in dit gebouw, voordat ze naar Parijs ging. Dat staat niet bij de foto, maar wel in de Arnhemsche Courant van 4 februari 1878.",
   "plek": "links, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000105143:mpeg21:a0091",
   "bij": "p. 13, Delpher",
@@ -1063,16 +1067,17 @@ export const CORPUS = [
    880,
    1460
   ],
-  "soort": "fabriek",
+  "soort": "fabriek achtergrond",
   "titel": "Arnhemsche Courant, 4 januari 1929",
   "kaart": [
    "4 januari 1929",
    "Arnhemsche Courant"
   ],
   "kop": "Foto van notaris S.T.J. Roes",
-  "tekst": "Foto van notaris S.T.J. Roes.",
-  "staat": "Foto van notaris S.T.J. Roes.",
+  "tekst": "Notaris S.T.J. Roes krijgt op eigen verzoek ontslag.",
+  "staat": "Notaris S.T.J. Roes krijgt op eigen verzoek ontslag.",
   "duiding": "",
+  "verband": "Roes was in 1884 en 1885 de curator van Van den Bergh, toen die failliet was. Daarover gaat dit bericht niet.",
   "plek": "rechts, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000107023:mpeg21:a0040",
   "bij": "p. 5, Delpher",
@@ -1085,7 +1090,7 @@ export const CORPUS = [
    1100,
    231
   ],
-  "soort": "starke",
+  "soort": "starke achtergrond",
   "titel": "Nieuw Amsterdamsch handels- en effectenblad, 8 juli 1863",
   "kaart": [
    "8 juli 1863",
@@ -1095,6 +1100,7 @@ export const CORPUS = [
   "tekst": "De Inrigting voor Onderwijs in Koophandel en Nijverheid in Amsterdam nodigt mensen uit voor het openbaar examen op 10 juli 1863. Dit is de school waar Pieter Menso Starke op zat, de latere agent in Philadelphia. Hijzelf staat er niet in.",
   "staat": "De Inrigting voor Onderwijs in Koophandel en Nijverheid in Amsterdam nodigt mensen uit voor het openbaar examen op 10 juli 1863. Dit is de school waar Pieter Menso Starke op zat, de latere agent in Philadelphia. Hijzelf staat er niet in.",
   "duiding": "",
+  "verband": "De fabriek bestond nog niet. Dit was de school van Pieter Menso Starke, die later bij de fontein in Philadelphia stond. Zijn naam staat er niet in.",
   "plek": "rechts, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010129811:mpeg21:a0005",
   "bij": "p. 4, Delpher",
@@ -1129,7 +1135,7 @@ export const CORPUS = [
    1090,
    660
   ],
-  "soort": "starke",
+  "soort": "starke achtergrond",
   "titel": "Algemeen Handelsblad, 27 september 1865",
   "kaart": [
    "27 september 1865",
@@ -1139,6 +1145,7 @@ export const CORPUS = [
   "tekst": "Vergadering over de school waar Starke had gezeten. Dokter Sarphati vertelt hoe het ervoor staat. De school blijft bestaan als handelsschool van drie jaar. Starke zelf wordt niet genoemd.",
   "staat": "Vergadering over de school waar Starke had gezeten. Dokter Sarphati vertelt hoe het ervoor staat. De school blijft bestaan als handelsschool van drie jaar. Starke zelf wordt niet genoemd.",
   "duiding": "",
+  "verband": "Het gaat over de vroegere school van Pieter Menso Starke. Hij had zijn getuigschrift toen al twee jaar. Zijn naam staat er niet in.",
   "plek": "in het midden, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010140051:mpeg21:a0039",
   "bij": "p. 5, Delpher",
@@ -1855,7 +1862,7 @@ export const CORPUS = [
    1100,
    1084
   ],
-  "soort": "philadelphia",
+  "soort": "philadelphia achtergrond",
   "titel": "Nederlandsche Staatscourant, 15 februari 1876",
   "kaart": [
    "15 februari 1876",
@@ -1865,6 +1872,7 @@ export const CORPUS = [
   "tekst": "De hoofdcommissie meldt dat alle Nederlandse inzendingen op 21 februari uit Vlissingen vertrekken met de W.A. Scholten. De fontein wordt niet apart genoemd.",
   "staat": "De hoofdcommissie meldt dat alle Nederlandse inzendingen op 21 februari uit Vlissingen vertrekken met de W.A. Scholten. De fontein wordt niet apart genoemd.",
   "duiding": "",
+  "verband": "De fontein reisde waarschijnlijk met dit schip naar Amerika, samen met de andere Nederlandse inzendingen. Het bericht noemt de fontein en de fabriek niet, maar laat zien hoe de reis ging.",
   "plek": "in het midden, onderaan, en loopt door op de volgende pagina",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000147604:mpeg21:p003",
   "bij": "p. 3, Delpher",
@@ -1877,7 +1885,7 @@ export const CORPUS = [
    965,
    527
   ],
-  "soort": "philadelphia",
+  "soort": "philadelphia achtergrond",
   "titel": "Algemeen Handelsblad, 23 februari 1876",
   "kaart": [
    "23 februari 1876",
@@ -1887,6 +1895,7 @@ export const CORPUS = [
   "tekst": "Scheepsbericht. De stoomboot is op 22 februari uit Vlissingen vertrokken met de goederen voor de tentoonstelling.",
   "staat": "Scheepsbericht. De stoomboot is op 22 februari uit Vlissingen vertrokken met de goederen voor de tentoonstelling.",
   "duiding": "",
+  "verband": "De fontein reisde waarschijnlijk met dit schip naar Amerika, samen met de andere Nederlandse inzendingen. Het bericht noemt de fontein en de fabriek niet, maar laat zien hoe de reis ging.",
   "plek": "in het midden, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010099926:mpeg21:a0032",
   "bij": "p. 3, Delpher",
@@ -1899,7 +1908,7 @@ export const CORPUS = [
    820,
    987
   ],
-  "soort": "philadelphia",
+  "soort": "philadelphia achtergrond",
   "titel": "De Standaard, 24 februari 1876",
   "kaart": [
    "24 februari 1876",
@@ -1909,6 +1918,7 @@ export const CORPUS = [
   "tekst": "Hele verslag van het vertrek uit Vlissingen, met de namen van de commissie. Ook zijn er onderofficieren en acht werklieden mee om alles op te bouwen.",
   "staat": "Hele verslag van het vertrek uit Vlissingen, met de namen van de commissie. Ook zijn er onderofficieren en acht werklieden mee om alles op te bouwen.",
   "duiding": "",
+  "verband": "De fontein reisde waarschijnlijk met dit schip naar Amerika, samen met de andere Nederlandse inzendingen. Het bericht noemt de fontein en de fabriek niet, maar laat zien hoe de reis ging.",
   "plek": "rechts, halverwege, en loopt door in de volgende kolom",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:011066107:mpeg21:a0006",
   "bij": "p. 1, Delpher",
@@ -1921,7 +1931,7 @@ export const CORPUS = [
    890,
    534
   ],
-  "soort": "philadelphia",
+  "soort": "philadelphia achtergrond",
   "titel": "Zwolsche Courant, 25 februari 1876",
   "kaart": [
    "25 februari 1876",
@@ -1931,6 +1941,7 @@ export const CORPUS = [
   "tekst": "Een lijst met schepen. De W.A. Scholten heeft op 22 februari de reis naar New York voortgezet.",
   "staat": "Een lijst met schepen. De W.A. Scholten heeft op 22 februari de reis naar New York voortgezet.",
   "duiding": "",
+  "verband": "De fontein reisde waarschijnlijk met dit schip naar Amerika, samen met de andere Nederlandse inzendingen. Het bericht noemt de fontein en de fabriek niet, maar laat zien hoe de reis ging.",
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMHCO01:000068369:mpeg21:p002",
   "bij": "p. 2, Delpher",
@@ -1943,7 +1954,7 @@ export const CORPUS = [
    835,
    1127
   ],
-  "soort": "philadelphia",
+  "soort": "philadelphia achtergrond",
   "titel": "De Grondwet, 27 februari 1876",
   "kaart": [
    "27 februari 1876",
@@ -1953,6 +1964,7 @@ export const CORPUS = [
   "tekst": "Ongeveer hetzelfde verslag als in De Standaard.",
   "staat": "Ongeveer hetzelfde verslag als in De Standaard.",
   "duiding": "",
+  "verband": "De fontein reisde waarschijnlijk met dit schip naar Amerika, samen met de andere Nederlandse inzendingen. Het bericht noemt de fontein en de fabriek niet, maar laat zien hoe de reis ging.",
   "plek": "in het midden, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMGARO01:000167461:mpeg21:p002",
   "bij": "p. 2, Delpher",
@@ -1965,7 +1977,7 @@ export const CORPUS = [
    750,
    410
   ],
-  "soort": "philadelphia",
+  "soort": "philadelphia achtergrond",
   "titel": "De Tijd, 11 maart 1876",
   "kaart": [
    "11 maart 1876",
@@ -1975,6 +1987,7 @@ export const CORPUS = [
   "tekst": "Een telegram meldt dat de Scholten op 8 maart in New York was, met de commissie en de goederen.",
   "staat": "Een telegram meldt dat de Scholten op 8 maart in New York was, met de commissie en de goederen.",
   "duiding": "",
+  "verband": "De fontein reisde waarschijnlijk met dit schip naar Amerika, samen met de andere Nederlandse inzendingen. Het bericht noemt de fontein en de fabriek niet, maar laat zien hoe de reis ging.",
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010264057:mpeg21:a0017",
   "bij": "p. 2, Delpher",
@@ -2713,7 +2726,7 @@ export const CORPUS = [
    885,
    837
   ],
-  "soort": "fabriek",
+  "soort": "fabriek achtergrond",
   "titel": "Arnhemsche Courant, 18 oktober 1880",
   "kaart": [
    "18 oktober 1880",
@@ -2723,6 +2736,7 @@ export const CORPUS = [
   "tekst": "F.W. Braat koopt de machines en modellen van de Koninklijke Zinkfabriek in Arnhem. Olaf Janssen onderzocht of die fabriek het zink van de fontein maakte. In het bericht staat dat niet.",
   "staat": "F.W. Braat koopt de machines en modellen van de Koninklijke Zinkfabriek in Arnhem. Olaf Janssen onderzocht of die fabriek het zink van de fontein maakte. In het bericht staat dat niet.",
   "duiding": "",
+  "verband": "De zinkfabriek van Van der Made maakte de fontein. Dat staat niet in dit bericht, maar wel in de Arnhemsche Courant van 9 november 1875. Hier lees je hoe het met die fabriek afliep.",
   "plek": "links, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000090479:mpeg21:a0046",
   "bij": "p. 7, Delpher",
@@ -2735,7 +2749,7 @@ export const CORPUS = [
    905,
    514
   ],
-  "soort": "tentoonstelling",
+  "soort": "tentoonstelling achtergrond",
   "titel": "Leeuwarder Courant, 22 juni 1881",
   "kaart": [
    "22 juni 1881",
@@ -2745,6 +2759,7 @@ export const CORPUS = [
   "tekst": "De fabriek deed hier mee, maar de fontein was er niet.",
   "staat": "De fabriek deed hier mee, maar de fontein was er niet.",
   "duiding": "",
+  "verband": "De Arnhemse fabriek deed in 1881 mee aan deze tentoonstelling en kreeg een zilveren medaille. De fontein stond daar niet. Deze aankondiging noemt de fabriek niet.",
   "plek": "in het midden, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010587946:mpeg21:a0002",
   "bij": "p. 4, Delpher",
@@ -2757,7 +2772,7 @@ export const CORPUS = [
    690,
    795
   ],
-  "soort": "tentoonstelling",
+  "soort": "tentoonstelling achtergrond",
   "titel": "Haarlemsch Advertentieblad, 23 juli 1881",
   "kaart": [
    "23 juli 1881",
@@ -2767,6 +2782,7 @@ export const CORPUS = [
   "tekst": "Ook buiten Friesland werd de tentoonstelling aangekondigd.",
   "staat": "Ook buiten Friesland werd de tentoonstelling aangekondigd.",
   "duiding": "",
+  "verband": "De Arnhemse fabriek deed in 1881 mee aan deze tentoonstelling en kreeg een zilveren medaille. De fontein stond daar niet. Deze aankondiging noemt de fabriek niet.",
   "plek": "links, bovenaan",
   "url": "https://nha.courant.nu/issue/HA/1881-07-23/edition/0/page/2",
   "bij": "p. 2, Noord-Hollands Archief",
@@ -2779,7 +2795,7 @@ export const CORPUS = [
    1100,
    557
   ],
-  "soort": "tentoonstelling",
+  "soort": "tentoonstelling achtergrond",
   "titel": "Leeuwarder Courant, 25 juli 1881",
   "kaart": [
    "25 juli 1881",
@@ -2789,6 +2805,7 @@ export const CORPUS = [
   "tekst": "Op 24 juli worden de bekroningen bekendgemaakt, een dag later gaat de tentoonstelling open.",
   "staat": "Op 24 juli worden de bekroningen bekendgemaakt, een dag later gaat de tentoonstelling open.",
   "duiding": "",
+  "verband": "De Arnhemse fabriek deed in 1881 mee aan deze tentoonstelling en kreeg een zilveren medaille. De fontein stond daar niet. Deze aankondiging gaat alleen over de opening.",
   "plek": "rechts, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010587974:mpeg21:a0049",
   "bij": "p. 8, Delpher",
@@ -2801,7 +2818,7 @@ export const CORPUS = [
    1100,
    556
   ],
-  "soort": "tentoonstelling",
+  "soort": "tentoonstelling achtergrond",
   "titel": "Provinciale Drentsche en Asser Courant, 6 augustus 1881",
   "kaart": [
    "6 augustus 1881",
@@ -2811,6 +2828,7 @@ export const CORPUS = [
   "tekst": "Aankondiging in Assen.",
   "staat": "Aankondiging in Assen.",
   "duiding": "",
+  "verband": "De Arnhemse fabriek deed in 1881 mee aan deze tentoonstelling en kreeg een zilveren medaille. De fontein stond daar niet. Deze aankondiging noemt de fabriek niet.",
   "plek": "rechts, bovenaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMDA03:000097366:mpeg21:a0019",
   "bij": "p. 4, Delpher",
@@ -2823,7 +2841,7 @@ export const CORPUS = [
    1100,
    343
   ],
-  "soort": "concurrent",
+  "soort": "concurrent achtergrond",
   "titel": "Provinciale Drentsche en Asser Courant, 13 september 1881",
   "kaart": [
    "13 september 1881",
@@ -2833,6 +2851,7 @@ export const CORPUS = [
   "tekst": "Th. Eberson heeft de Nederlandsche Eau de Cologne-Fabriek in de Koningstraat in Arnhem. Dat is een andere fabriek dan die van de fontein.",
   "staat": "Th. Eberson heeft de Nederlandsche Eau de Cologne-Fabriek in de Koningstraat in Arnhem. Dat is een andere fabriek dan die van de fontein.",
   "duiding": "",
+  "verband": "Dit gaat over een andere fabriek in Arnhem, die van Eberson. Die had niets met de fontein te maken. Het bericht laat zien dat Van den Bergh in zijn eigen stad concurrentie had.",
   "plek": "rechts, onderaan",
   "url": "https://resolver.kb.nl/resolve?urn=MMDA03:000097398:mpeg21:a0017",
   "bij": "p. 4, Delpher",
@@ -2845,7 +2864,7 @@ export const CORPUS = [
    1100,
    356
   ],
-  "soort": "concurrent",
+  "soort": "concurrent achtergrond",
   "titel": "Zwolsche Courant, 3 oktober 1881",
   "kaart": [
    "3 oktober 1881",
@@ -2855,6 +2874,7 @@ export const CORPUS = [
   "tekst": "Bijna dezelfde advertentie, nu voor Zwolle en omgeving.",
   "staat": "Bijna dezelfde advertentie, nu voor Zwolle en omgeving.",
   "duiding": "",
+  "verband": "Dit gaat over een andere fabriek in Arnhem, die van Eberson. Die had niets met de fontein te maken. Het bericht laat zien dat Van den Bergh in zijn eigen stad concurrentie had.",
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMHCO01:000074806:mpeg21:a0021",
   "bij": "p. 3, Delpher",
@@ -2911,7 +2931,7 @@ export const CORPUS = [
    1100,
    239
   ],
-  "soort": "concurrent",
+  "soort": "concurrent achtergrond",
   "titel": "Arnhemsche Courant, 27 augustus 1883",
   "kaart": [
    "27 augustus 1883",
@@ -2921,6 +2941,7 @@ export const CORPUS = [
   "tekst": "De concurrent aan de Koningstraat zoekt een nette jongeman.",
   "staat": "De concurrent aan de Koningstraat zoekt een nette jongeman.",
   "duiding": "",
+  "verband": "Dit gaat over een andere fabriek in Arnhem, die van Eberson. Die had niets met de fontein te maken. Het bericht laat zien dat Van den Bergh in zijn eigen stad concurrentie had.",
   "plek": "rechts, halverwege",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000091477:mpeg21:a0019",
   "bij": "p. 3, Delpher",
