@@ -4,12 +4,13 @@ De tekstherkenning van Windows leest de scan (lees_scan.ps1). Die woorden, in ou
 de voorgelezen tekst gelegd. Een woord dat niet is herkend, krijgt de open plek tussen zijn buren. Lukt dat ook niet, dan
 krijgt het geen plek. Een plek is [links, boven, breed, hoog] in tienduizendsten van het beeld.
 
-    python scripts/website/maak_meelezen.py <werkmap> [controle]     met controle: tekent alle plekken op de scans
+    python scripts/website/maak_meelezen.py <werkmap> [controle] [namen]     met controle: tekent alle plekken op de scans
 """
 import json, math, re, statistics, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageOps
+from kolommen import stukken
 from lijnen import lijn, kaal, afstand
 from maak_voorlezen import getal, lees
 
@@ -87,18 +88,20 @@ def plekken(tekst, woorden, kolom=None):
 
 def main():
     werk = Path(sys.argv[1]); (werk / 'in').mkdir(parents=True, exist_ok=True); (werk / 'uit').mkdir(exist_ok=True); T, S = lees(), {}
+    namen = [a for a in sys.argv[2:] if a != 'controle']; T = {n: v for n, v in T.items() if not namen or n in namen}
     for n in T:
         f = next((f for m in ('kranten', 'artikelen', 'bronnen') if (f := W / f'site/beelden/{m}/{n}.jpg').exists()), None)
         if not f or 'tijdschrift' in n: continue  # van het tijdschrift hangt alleen de voorkant aan de muur; daar loopt de markering over de tekst zelf
-        i = Image.open(f).convert('L'); k = 1 if i.height > 4000 else 2; S[n] = (f, i.size, k)
-        if not (werk / f'uit/{n}.json').exists() or not (werk / f'in/{n}.png').exists(): ImageOps.expand(i.resize((i.width * k, i.height * k), Image.LANCZOS), RAND, 255).save(werk / f'in/{n}.png')
-    if any(not (werk / f'uit/{n}.json').exists() for n in S): subprocess.run(['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(Path(__file__).parent / 'lees_scan.ps1'), str((werk / 'in').resolve()), str((werk / 'uit').resolve())], check=True)
+        i = Image.open(f).convert('L'); k = 2; D = [(0, i.height)] if i.height <= 3000 else stukken(i, math.ceil(i.height / 2500)); S[n] = (f, i.size, k, D)  # een lange strook gaat in stukken: een te groot beeld kan de tekstherkenning niet aan
+        for d, (y0, y1) in enumerate(D):
+            if not (werk / f'uit/{n}~{d}.json').exists() or not (werk / f'in/{n}~{d}.png').exists(): ImageOps.expand(i.crop((0, y0, i.width, y1)).resize((i.width * k, (y1 - y0) * k), Image.LANCZOS), RAND, 255).save(werk / f'in/{n}~{d}.png')
+    if any(not (werk / f'uit/{n}~{d}.json').exists() for n in S for d in range(len(S[n][3]))): subprocess.run(['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(Path(__file__).parent / 'lees_scan.ps1'), str((werk / 'in').resolve()), str((werk / 'uit').resolve())], check=True)
     with ProcessPoolExecutor(4) as pool: list(pool.map(een, S, S.values(), [T[n] for n in S], [werk] * len(S)))
 
 
 def een(n, bron, alineas, werk):
-    f, (b, h), k = bron; tekst = [w for a in alineas for w in a.split()]; q = KOLOM.get(n); q = q and (q[0] * h * k + RAND, q[1] * b * k + RAND)
-    U, g = plekken(tekst, json.loads((werk / f'uit/{n}.json').read_text('utf-8'))['woorden'], q); V = [[[(x - RAND) / k / b, (y - RAND) / k / h, w / k / b, z / k / h] for x, y, w, z in v] for v in U]
+    f, (b, h), k, D = bron; tekst = [w for a in alineas for w in a.split()]; q = KOLOM.get(n); q = q and (q[0] * h * k + RAND, q[1] * b * k + RAND)
+    U, g = plekken(tekst, [[a, x, y + D[d][0] * k, *m] for d in range(len(D)) for a, x, y, *m in json.loads((werk / f'uit/{n}~{d}.json').read_text('utf-8'))['woorden']], q); V = [[[(x - RAND) / k / b, (y - RAND) / k / h, w / k / b, z / k / h] for x, y, w, z in v] for v in U]
     (W / f'site/geluid/plek-{n}.json').write_text(json.dumps([[[round(c * 1e4) for c in p] for p in v] for v in V], separators=(',', ':')), 'utf-8')
     print(f'{n}: {len(tekst)} woorden, {g} herkend, {sum(map(bool, V)) - g} ertussen gevonden, zonder plek: {" ".join(t for t, v in zip(tekst, V) if not v)}', flush=True)
     if 'controle' in sys.argv:

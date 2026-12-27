@@ -62,7 +62,7 @@ Voorbereid, nog niet geüpload. Eerst controleert Olaf Janssen alles met de hand
   29 over de fabriek en 49 uit de noten van deel 2. Per bericht zie je de uitsnede, de link, de plek op de pagina,
   de captions en de tekst. De tekst bij de noten is door de computer gelezen en bevat fouten.
 - **Al op Commons:** 14 berichten die op de site staan. Die zijn overgeslagen.
-- **Bestanden:** de uitsneden staan in [commons/bestanden/](commons/bestanden), op de resolutie van de scan.
+- **Bestanden:** de uitsneden staan in [bronnen/kranten/](bronnen/kranten), op de resolutie van de scan.
   De gegevens staan in [commons/voorstel.json](commons/voorstel.json).
 - **Voorbeeld:** opgezet zoals de [aankondiging van 4 februari 1878](https://commons.wikimedia.org/wiki/File:Aankondiging_bezichtiging_reukwaterfontein_van_Cuypers_in_het_Nutsgebouw_in_Arnhem,_Arnhemsche_courant_04-02-1878.jpg).
 - **Categorie:** `Arnhemse Eau de Cologne fontein`, plus de categorie van de krant als die bestaat.
@@ -84,10 +84,10 @@ Bronnen waar nog een link of recht ontbreekt, staan in [BRONNEN-UITZOEKEN.md](BR
 
 ## 9. De fontein op andere manieren maken
 
-Klaar zijn de 3D-print, het ontwerp van steentjes, de bouwplaat van karton, het lagenmodel van karton en de houten versie voor een lasersnijder en een freesmachine.
+Klaar zijn de 3D-print, het ontwerp van steentjes, de kijkdoos, de bouwplaat van karton, het lagenmodel van karton en de houten versie voor een lasersnijder en een freesmachine.
 Geen ervan is al echt gebouwd.
 
-**Eerst proberen:** één standaard van de bouwplaat, laag 100 tot en met 106 van het lagenmodel, één figuur in 3D-print, en de pasproef op houten plaat 1. Open de DXF-bestanden ook in het programma van de
+**Eerst proberen:** één standaard van de bouwplaat, één leeuwtje van het lagenmodel, één figuur in 3D-print, en de pasproef op houten plaat 1. Open de DXF-bestanden ook in het programma van de
 lasersnijder; dat is nog niet gedaan.
 
 **Freesmachine:** de pasproef frezen, en de DXF-bestanden openen in een CAM-programma. Bruggetjes en snelheden stelt de gebruiker daar zelf in.
@@ -96,7 +96,6 @@ Andere ideeën:
 
 | Idee | Wat je nodig hebt | Moeilijk? |
 |---|---|---|
-| Kijkdoos van de zaal, met de fontein in laagjes | Printer, schoenendoos, schaar | Makkelijk, leuk met kinderen |
 | Patroon voor borduren of strijkkralen, vooraanzicht | Raster van het vooraanzicht in 13 kleuren | Makkelijk |
 | Zeep of gips uit een gietvorm, zeep met de geur van eau de cologne | 3D-geprinte mal, siliconen | Gemiddeld. Alleen met een vereenvoudigde vorm |
 | De fontein in Minecraft | Omzetten naar blokken, liefst groter dan ware grootte | Gemiddeld |
@@ -105,6 +104,9 @@ Andere ideeën:
 
 - De maagd staat in 1879 op een ronde plaat met losse pootjes. Vergelijk dat met foto 3 en pas het model aan als het in 1876 ook zo was.
 - Vergelijk ook de mantel en het haar van achteren.
+
+- **Scans van Het Nieuwe Instituut.** Bij foto 1 en 2 ([CUBA ph103](https://zoeken.nieuweinstituut.nl/nl/archieven/details/CUBA/path/2.1.4.3)) staan elk twee scans. In de repo zit van elke foto er één. De tweede is misschien de achterkant, want bij ph103.1 noemt het archief een stempel. De virusscanner van Olaf blokkeert de server met de scans (`hni-cdn.qonqord.cloud`), dus ze zijn niet bekeken. Vraag ze op bij het instituut.
+- Voor een boek of artikel: het instituut geeft foto 1 en 2 alleen vrij voor studie en niet-commercieel gebruik. Vraag eerst toestemming.
 
 ## 11. Website
 
@@ -115,3 +117,13 @@ Andere ideeën:
 - De voet van de site mooier maken. Olaf komt daar op terug.
 - De fabriek na 1897: aanvullen als het onderzoek van Olaf klaar is.
 - De site is nu ongeveer 800 MB groot. GitHub Pages staat 1 GB toe. Komen er nog veel grote bestanden bij, zet de printbestanden dan ergens anders neer, bijvoorbeeld bij een release.
+
+## Nieuwe berichten zoeken in Delpher
+
+Vraag van Olaf, 27 december 2026. Een aparte actie, na het verwerken van de PowerPoints in zijn onderzoek.
+
+- **Doel:** berichten, advertenties en stukken in boeken en tijdschriften vinden die nog niet in de verzameling zitten.
+- **Periode:** 1873 tot 1932, toen de fabriek werd opgegeven.
+- **Zoeken op tekst:** alle namen en woorden uit de berichten die we al hebben. Bijvoorbeeld Van den Bergh en Verwaaijen, Elise Sophie Breijer, Rutgers, Oudshoorn, en de tentoonstellingen waar de fabriek aan meedeed. Ook met oude spelling en leesfouten van de computer.
+- **Zoeken op beeld:** advertenties met een vaste opmaak, zoals die met de medailles en het keizerlijke wapen van Brazilië.
+- **Resultaat:** een overzicht van kandidaten, dat Olaf beoordeelt voordat er iets op de site of Wikimedia Commons komt.

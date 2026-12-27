@@ -10,7 +10,7 @@ import { maakBezoekers } from './bezoekers.js';
 import { ZAALUITLEG } from './zaaluitleg.js';
 import { dame } from './dame.js';
 import { smeedwerk } from './smeedwerk.js';
-import { bouwPaleis, nokmaat, DOORGANG, BRON_TOT, PLAAT as BOGENLIJST, TRAP, SPIEGEL, trapHoogte, trapTree } from './paleis.js';
+import { bouwPaleis, nokmaat, DOORGANG, BRON_TOT, EIND, NOKVOET as DAKVOET, PLAAT as BOGENLIJST, TRAP, SPIEGEL, trapHoogte, trapTree } from './paleis.js';
 const HOOG = 1.6, LAAG = .35, KAMER = { x0: -14.7, x1: 3.62, z0: -12.1, z1: 14, h: 8.7 }, DOEK = -2.02;
 
 // Stand van de fotograaf bij CUBA_ph103.1a.jpg, teruggerekend uit de foto. raam = uitsnede in fotopixels.
@@ -170,7 +170,7 @@ precision highp float; uniform vec4 lijn; out vec4 u; void main(){u=lijn;}`;
 // u loopt langs de muur van links naar rechts voor wie ervoor staat; muur: 0 rechts, 1 achter, 2 links.
 const LIJST = .1, bordhoog = k => 180 + 58 * (k?.length > 2 ? k.length - 2 : 0); // een bordje met meer regels wordt hoger
 function HANG(l, K) {
-  const breed = 1.32, tussen = .18, smal = 1.04, hoekzuil = 1.5, g = l.filter(b => b.galerij), vorm = b => b.maat[0] / b.maat[1], deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : vorm(b) < .4 ? 1.24 : 1;
+  const breed = 1.32, tussen = .18, smal = 1.04, hoekzuil = 1.5, g = l.filter(b => b.galerij), vorm = b => { const [w, h] = b.wandmaat || b.maat; return w / h }, deel = b => vorm(b) > 1.4 ? .74 : vorm(b) > 1 ? .88 : vorm(b) < .4 ? 1.24 : 1;
   const H = Math.min(2.9, (13.4 - .5 * (g.length - 1)) / g.reduce((t, b) => t + vorm(b) * deel(b), 0)); let v = -.75, muur = 0; // de rij begint naast de fontein; aan het eind van de rechtermuur blijft plaats over voor de doorgang
   return l.map((b, n) => {
     if (b.galerij && muur < 2) { muur = 2; v = Math.max(1.85, (K.z1 + 3.1 - g.reduce((t, b) => t + H * deel(b) * vorm(b), 0) - .5 * (g.length - 1)) / 2) }
@@ -260,12 +260,12 @@ export async function start(doek, opties = {}) {
   for (const [a, b, bron] of muren) {
     const r = norm([b[0] - a[0], 0, b[1] - a[1]]), n = [r[2], 0, -r[0]], naarBinnen = punt(n, [(K.x0 + K.x1) / 2 - a[0], 0, (K.z0 + K.z1) / 2 - a[1]]) > 0 ? n : n.map(v => -v);
     const q = (e, [u, y]) => [e[0] + naarBinnen[0] * u, y, e[1] + naarBinnen[2] * u];
-    { const y = bron ? 6.2 : 5.5, W = (l, h) => vier(q(a, [0, l]), q(b, [0, l]), q(b, [0, h]), q(a, [0, h])); vlak(W(0, y), wand, 2); vlak(W(y, HOOGWAND), '#dccfb6', 3, .95, bron ? { nietFoto: true } : {}) } // achter de galerij is de muur glad en licht, zoals op de foto's uit 1864
-    const t = [], lam = [], hoog = [], F = { alleenFoto: true }; // hoog: wat boven de fries zit. Dat hoort bij de foto; in de zaal staat daar het ranke ijzerwerk van paleis.js
+    { const y = bron ? 6.2 : 5.5, W = (l, h) => vier(q(a, [0, l]), q(b, [0, l]), q(b, [0, h]), q(a, [0, h])); vlak(W(0, y), wand, 2); vlak(W(y, HOOGWAND), '#dccfb6', 3, .95) } // achter de galerij is de muur glad en licht, zoals op de foto's uit 1864
+    const t = [], lam = [], hoog = [], F = {}; // hoog: wat boven de fries zit
     for (const l of bron ? lijst : [lijst[0]]) for (let i = 1; i < l.length; i++) (l === lijst[0] ? lam : l === lijst[1] ? t : hoog).push(...vier(q(a, l[i - 1]), q(b, l[i - 1]), q(b, l[i]), q(a, l[i])));
     if (bron) { // het eind van de kroonlijst, waar de galerij begint: dicht gestukt tot aan de muur
       const rand = [...lijst[1]]; for (let i = 0; i <= 12; i++) { const h = i / 12 * Math.PI / 2; rand.push([.85 * (1 - Math.cos(h)), 6.2 + 1.49 * Math.sin(h)]) } for (const l of lijst.slice(2)) rand.push(...l);
-      for (let i = 1; i < rand.length; i++) if (rand[i][1] > rand[i - 1][1]) (rand[i][1] > 6.2 ? hoog : t).push(...vier(q(b, [0, rand[i - 1][1]]), q(b, rand[i - 1]), q(b, rand[i]), q(b, [0, rand[i][1]]))) }
+      for (let i = 1; i < rand.length; i++) if (rand[i][1] > rand[i - 1][1]) (rand[i][1] > 6.2 ? hoog : t).push(...vier(q(b, [0, rand[i - 1][1]]), q(b, rand[i - 1]), q(b, rand[i]), q(b, [0, rand[i][1]]))); hoog.push(...vier(q(b, [0, 9.4]), q(b, [1.5, 9.4]), q(b, [1.5, BOGENLIJST]), q(b, [0, BOGENLIJST]))) }
     if (t.length) vlak(t, wit); if (hoog.length) vlak(hoog, wit, 3, .85, F); vlak(lam, '#c3ae8b'); // op de foto heeft de lambrisering bijna de toon van de wand, met een lichtere bovenrand
     if (bron) { // de holle overgang van muur naar gewelf: glad gestukt, dus met doorlopende normalen
       const c = i => { const a = i / 24 * Math.PI / 2; return [[.85 * (1 - Math.cos(a)), 6.2 + 1.49 * Math.sin(a)], norm([naarBinnen[0] * Math.cos(a) / .85, -Math.sin(a) / 1.49, naarBinnen[2] * Math.cos(a) / .85])] }, k = [], N = [];
@@ -301,12 +301,19 @@ export async function start(doek, opties = {}) {
       for (const [x0, t0, x1, t1] of [[a0 - .04, .12, a1 + .04, .2], [a0 - .04, .8, a1 + .04, .88], [a0 - .04, .12, a0, .88], [a1, .12, a1 + .04, .88]]) rand.push(...vier(pl(x0, ...S(t0, .03)), pl(x1, ...S(t0, .03)), pl(x1, ...S(t1, .03)), pl(x0, ...S(t1, .03)))) } }
     vlak(veld, '#cdbf9f', 3, .85, F); vlak(rand, wit, 3, .85, F);
   }
-  { // het stuk gewelf en de gordelboog met ronde velden die op de foto boven het gordijn uitkomen. De rest van het dak staat in paleis.js.
-    const cx = (K.x0 + K.x1) / 2, cy = 7.8, R = Math.hypot(K.x1 - 1.68 - cx, 9.45 - cy), h0 = Math.asin((9.45 - cy) / R), za = K.z0 + 1.68, zb = K.z1 - 1.68, BRONVAK = [za, -5.4, .5], hoek = t => h0 + (Math.PI - 2 * h0) * t, op = (rad, h, z) => [cx + rad * Math.cos(h), cy + rad * Math.sin(h), z];
+  { // achter het gordijn: het gestukte gewelf en de gordelboog met ronde velden die op de foto boven het doek uitkomen. Het loopt tot EIND; daar sluit een muur aan op het hoge glazen dak uit paleis.js.
+    // Op de foto is alleen de rechterhelft te zien. De linkerhelft is gespiegeld, en de muur bij EIND is ingevuld.
+    const cx = (K.x0 + K.x1) / 2, cy = 7.8, R = Math.hypot(K.x1 - 1.68 - cx, 9.45 - cy), h0 = Math.asin((9.45 - cy) / R), za = K.z0 + 1.68, zb = K.z1 - 1.68, BRONVAK = [za, EIND, 1], hoek = t => h0 + (Math.PI - 2 * h0) * t, op = (rad, h, z) => [cx + rad * Math.cos(h), cy + rad * Math.sin(h), z];
     const N = 48, dak = [], n = [], bogen = [], schijf = [], strook = (l, r0, z0, r1, z1, a = 0, b = 1, m = N) => { for (let i = 0; i < m; i++) { const p = hoek(a + (b - a) * i / m), q = hoek(a + (b - a) * (i + 1) / m); l.push(...vier(op(r0, p, z0), op(r0, q, z0), op(r1, q, z1), op(r1, p, z1))) } };
     for (let i = 0; i < N; i++) { const p = hoek(i / N * BRONVAK[2]), q = hoek((i + 1) / N * BRONVAK[2]), a = [-Math.cos(p), -Math.sin(p), 0], b = [-Math.cos(q), -Math.sin(q), 0]; dak.push(...vier(op(R - .03, p, za), op(R - .03, p, BRONVAK[1]), op(R - .03, q, BRONVAK[1]), op(R - .03, q, za))); n.push([a, a, b], [a, b, b]) }
-    vlak(dak, '#e9dfca', 3, .85, { N: n, alleenFoto: true });
-    { const z = za + .25, q = []; for (let i = 0; i < N; i++) q.push([[cx, 9.45, z], op(R, hoek(i / N), z), op(R, hoek((i + 1) / N), z)]); vlak(q, '#e9dfca', 3, .85, { alleenFoto: true }) } // op de foto loopt het pleisterwerk hier door; in de zaal zit er het waaierraam van het Paleis
+    vlak(dak, '#e9dfca', 3, .85, { N: n });
+    { const z = za + .25, q = [], y = BOGENLIJST - .02, s = Math.asin((y - cy) / R), H = i => s + (Math.PI - 2 * s) * i / N; for (let i = 0; i < N; i++) q.push([[cx, y, z], op(R, H(i), z), op(R, H(i + 1), z)]); vlak(q, '#e9dfca', 3, .85); const x = op(R, s, z)[0] - cx; vlak([[.05, 0, .16], [.09, .16, .24]].flatMap(([d, a, b]) => [...vier([cx - x, y + a, z + d], [cx + x, y + a, z + d], [cx + x, y + b, z + d], [cx - x, y + b, z + d]), ...vier([cx - x, y + a, z - .2], [cx + x, y + a, z - .2], [cx + x, y + a, z + d], [cx - x, y + a, z + d])]), wit) } // de muur boven de galerij
+    { // de muur tussen het lage gewelf en het hoge dak, met lijsten langs de boog
+      const q = [], dy = DAKVOET - 9.45, hoogte = h => { const e = Math.abs(h - Math.PI / 2), r = (e < .4 ? R / Math.cos(.4 - e) : R) + .02, p = op(r, h, EIND); return [p[0], p[1] + dy, p[2]] };
+      for (let i = 0; i < N; i++) { const a = hoek(i / N), b = hoek((i + 1) / N); q.push(...vier(op(R - .03, a, EIND), op(R - .03, b, EIND), hoogte(b), hoogte(a))) }
+      for (const k of [-1, 1]) { const x = cx + k * R * Math.cos(h0); q.push(...vier([x, 9.4, EIND], [x + k * .7, 9.4, EIND], [x + k * .7, DAKVOET + .1, EIND], [x, DAKVOET + .1, EIND])) } vlak(q, '#e6dbc5', 3, .85);
+      for (const [a, b, u] of [[-.03, .16, .1], [.16, .22, .05], [.62, .68, .05], [.68, .76, .08]]) { const v = EIND + u; strook(bogen, R + a, v, R + b, v); strook(bogen, R + a, EIND, R + a, v); strook(bogen, R + b, EIND, R + b, v) }
+    }
     for (const z of [-7]) {
       const r0 = R - 1.46, d = .14; strook(bogen, r0, z - d, r0, z + d);
       for (const k of [1, -1]) { // kraagsteen onder de boog: niet op de foto te zien, hier ingevuld
@@ -325,7 +332,7 @@ export async function start(doek, opties = {}) {
         }
       }
     }
-    vlak(bogen, wit, 3, .85, { alleenFoto: true }); vlak(schijf, '#cfc09f', 3, .85, { alleenFoto: true }); // in de zaal zit hier de bovenste verdieping van het Paleis
+    vlak(bogen, wit, 3, .85); vlak(schijf, '#cfc09f', 3, .85);
   }
   { // de muur boven en naast de doorgang
     const { z, b, h } = DOORGANG, r = b / 2, p = (y, s) => [K.x1, y, z + s], w = [...vier(p(h + r, -r), p(h + r, r), p(5.5, r), p(5.5, -r))], N = 16; vlak(vier(p(5.5, -r), p(5.5, r), p(HOOGWAND, r), p(HOOGWAND, -r)), '#dccfb6', 3, .95);
@@ -334,7 +341,7 @@ export async function start(doek, opties = {}) {
   { // lichte band op de muur naast het gordijn, die met de holle overgang mee omhoog loopt; plek en breedte volgen uit de foto
     const t = [], hoog = [], z0 = -2.38, z1 = -2.23, l = [[0, .72], [0, 5.44]]; for (let i = 0; i <= 14; i++) { const a = i / 14 * Math.PI / 2; l.push([.85 * (1 - Math.cos(a)), 6.2 + 1.49 * Math.sin(a), Math.cos(a), Math.sin(a)]) }
     const uit = ([u, y, c = 1, d = 0], e) => [K.x1 - u - e * c, y - e * d]; for (let i = 1; i < l.length; i++) { const dik = q => .04 + .11 * (q[2] ?? 1) * (q[3] ?? 0), A = uit(l[i - 1], dik(l[i - 1])), B = uit(l[i], dik(l[i])), C = uit(l[i - 1], 0), D = uit(l[i], 0), w = i > 1 ? hoog : t; w.push(...vier([...A, z0], [...A, z1], [...B, z1], [...B, z0])); for (const z of [z0, z1]) w.push(...vier([...A, z], [...B, z], [...D, z], [...C, z])) }
-    vlak(t, '#f6efe0'); vlak(hoog, '#f6efe0', 3, .85, { alleenFoto: true });
+    vlak(t, '#f6efe0'); vlak(hoog, '#f6efe0', 3, .85);
   }
   // Gordijn: plooien, bovenrand en stof komen uit de foto (scripts/website/maak_gordijn.py). Links van de foto gaan ze gespiegeld verder.
   const gordijn = await (async () => {
@@ -725,17 +732,17 @@ export async function start(doek, opties = {}) {
   }
   // In het fotobeeld worden model en zaal een klein stukje bijgetrokken, zodat de vergelijking met de foto zuiver is; zie site/inpassing.js.
   let beweegt = false, klok = 0;
-  function inpas(u, l) {
-    if (s.wijze !== 'foto' || !l?.p.length || window.zonderInpas) return gl.uniform1f(u.pasn, 0);
+  function inpas(u, l) { // k: bij het wegdraaien van de foto loopt de bijstelling vloeiend terug naar nul
+    const k = s.wijze === 'foto' ? 1 : s.wijze === 'rond' ? 1 - klem((Math.abs(s.ra) + Math.abs(s.rb)) / .4, 0, 1) : 0; if (!k || !l?.p.length || window.zonderInpas) return gl.uniform1f(u.pasn, 0);
     const { raam: [x0, y0, x1, y1] } = FOTO, vorm = doek.width / doek.height, W = Math.max(x1 - x0, (y1 - y0) * vorm); gl.uniform1f(u.pasn, l.p.length); gl.uniform1f(u.pasb, .5 / l.s ** 2); gl.uniform2f(u.pass, 2 / W, -2 * vorm / W);
-    gl.uniform3fv(u.pasp, l.p.flatMap(q => q.slice(0, 3))); gl.uniform2fv(u.pasw, l.p.flatMap(q => q.slice(3)));
+    gl.uniform3fv(u.pasp, l.p.flatMap(q => q.slice(0, 3))); gl.uniform2fv(u.pasw, l.p.flatMap(q => q.slice(3).map(v => v * k * k * (3 - 2 * k))));
   }
   function vakTekenen(PV, o) {
     gl.useProgram(verf.p); const u = verf.u; gl.uniformMatrix4fv(u.PV, false, PV); gl.uniformMatrix4fv(u.L, false, L); gl.uniform3fv(u.oog, o); gl.uniform3fv(u.zon, zon); gl.bindTexture(gl.TEXTURE_2D, (pas ? kaartLos : kaartHeel).st); gl.uniform1i(u.schaduw, 0); gl.uniform1i(u.ruis, 1); gl.uniform1i(u.stof, 2); gl.uniform1i(u.smeed, 3); gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, smeed); gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, gordijn.stof); gl.activeTexture(gl.TEXTURE0); inpas(u, null);
     gl.enable(gl.CULL_FACE); gl.cullFace(gl.BACK);
-    const alsFoto = s.wijze === 'foto' || (s.wijze === 'rond' && Math.abs(s.ra) + Math.abs(s.rb) < .05); // bij het begin van het draaien nog precies als op de foto
+    const alsFoto = s.wijze === 'foto' || s.wijze === 'rond'; // ook tijdens het draaien geen vlaggen en geen gordijndraad, anders verspringt het beeld bij de eerste beweging
     const schuil = s.wijze === 'foto'; // op het fotobeeld bedekt het gordijn alles wat erachter staat
-    const laag = (l, dubbel, dun = 1, kant) => { for (const d of l) { if (d.uit || (kant !== undefined && kant !== !!d.kant) || (d.deel && !inBeeld(d)) || buitenBeeld(d, PV) || (alsFoto ? d.nietFoto || (s.wijze === 'foto' && (d === dm || d.omlijst)) : d.alleenFoto) || (d.achter && schuil)) continue; if (dubbel || d.dubbel) gl.disable(gl.CULL_FACE); else gl.enable(gl.CULL_FACE); gl.uniformMatrix4fv(u.M, false, d.M); gl.uniform3fv(u.kleur, d.kleur); gl.uniform1f(u.metaal, d.metaal); gl.uniform1f(u.ruw, d.ruw); gl.uniform1f(u.dekking, d.dekking * dun); gl.uniform1f(u.soort, d.soort); teken(d) } };
+    const laag = (l, dubbel, dun = 1, kant) => { for (const d of l) { if (d.uit || (kant !== undefined && kant !== !!d.kant) || (d.deel && !inBeeld(d)) || buitenBeeld(d, PV) || (alsFoto && d.nietFoto) || (s.wijze === 'foto' && (d === dm || d.omlijst)) || (d.achter && schuil)) continue; if (dubbel || d.dubbel) gl.disable(gl.CULL_FACE); else gl.enable(gl.CULL_FACE); gl.uniformMatrix4fv(u.M, false, d.M); gl.uniform3fv(u.kleur, d.kleur); gl.uniform1f(u.metaal, d.metaal); gl.uniform1f(u.ruw, d.ruw); gl.uniform1f(u.dekking, d.dekking * dun); gl.uniform1f(u.soort, d.soort); teken(d) } };
     if (pas && los?.figuur) { // een figuur uit de zaal, apart in beeld
       const { b, f } = los.figuur; gl.disable(gl.CULL_FACE); gl.uniformMatrix4fv(u.M, false, b.M); gl.uniform3fv(u.kleur, b.kleur); gl.uniform1f(u.metaal, 0); gl.uniform1f(u.ruw, .85); gl.uniform1f(u.soort, 6); gl.uniform1f(u.dekking, 1); gl.bindVertexArray(b.vao); gl.drawElements(gl.TRIANGLES, f.n, gl.UNSIGNED_INT, f.van * 4); return;
     }
@@ -806,6 +813,11 @@ export async function start(doek, opties = {}) {
     // de rijen zuilen als vlakken: daarop zitten de galerij en de bogen
     for (const [as, plek, zin] of [[0, K.x0 + LIJN, -1], [0, K.x1 - LIJN, 1], [2, K.z0 + LIJN, -1], [2, K.z1 - LIJN, 1]]) { if (d[as] * zin <= 0) continue; const t = (plek - o[as]) / d[as], p = bij(t); if (t < 0 || p[0] < K.x0 + LIJN - .2 || p[0] > K.x1 - LIJN + .2 || p[2] < K.z0 + LIJN - .2 || p[2] > K.z1 - LIJN + .2 ) continue; if (p[1] > DEK - .6 && p[1] < DEK + .98 && !(as === 0 && zin > 0 && p[2] < BRON_TOT)) raak('galerij', t); else if (p[1] > KAP - .1 && p[1] < PLAAT - .05) raak('bogen', t) }
     { const t = [0, 2].map(i => ((d[i] > 0 ? [K.x1, 0, K.z1] : [K.x0, 0, K.z0])[i] - o[i]) / (d[i] || 1e-9)), e = Math.min(...t), p = bij(e); if (p[1] > PLAAT && !(d[0] > 0 && p[2] < BRON_TOT && t[0] < t[1] && p[1] < PLAAT)) raak(p[1] < NOKVOET + 1 ? 'bovenste' : t[1] < t[0] && p[1] < NOKVOET + 6 ? 'waaierraam' : 'dak', e); else if (d[0] > 0 && t[0] < t[1] && Math.abs(p[2] - DOORGANG.z) < DOORGANG.b / 2 && p[1] > 1.9 && p[1] < DOORGANG.h + DOORGANG.b / 2) raak('doorgang', e, [-1, 1].flatMap(g => [[K.x1, 0, DOORGANG.z + g * DOORGANG.b / 2], [K.x1, DOORGANG.h + DOORGANG.b / 2, DOORGANG.z + g * DOORGANG.b / 2]])) }
+    { // de muur van de foto rechts, het lage gewelf achter het gordijn en de muur erboven
+      const cx = (K.x0 + K.x1) / 2, laag = x => 7.8 + Math.sqrt(Math.max(0, 7.66 ** 2 - (x - cx) ** 2)), t = (K.x1 - 1 - o[0]) / (d[0] || 1e-9), p = bij(t), e = (EIND - o[2]) / (d[2] || 1e-9), q = bij(e);
+      if (d[0] > 0 && p[1] > 6.5 && p[1] < PLAAT && p[2] < BRON_TOT && p[2] > K.z0) raak('muurbogen', t);
+      if (o[2] > EIND && e > 0 && q[1] > 9.45 && q[1] < 19.6) raak('fotogewelf', e);
+      if (o[2] < EIND) for (let t = .5; t < 20; t += .1) { const p = bij(t); if (p[2] > EIND) break; if (p[1] > 9.3 && p[1] > laag(p[0])) { raak('fotogewelf', t); break } if (p[2] < K.z0 + 1.93 && p[1] > PLAAT) { raak('fotogewelf', t); break } } }
     for (const plek of [K.z1, K.z0]) { const t = (plek - o[2]) / (d[2] || 1e-9), p = bij(t); if (t > 0 && p[1] > 3.5 && p[1] < 5.46 && p[0] > TRAP.x1 && p[0] < K.x1) raak('houtwand', t) } // de houten wand onder de galerij
     for (const [as, plek] of [[0, K.x0], [2, K.z1], [2, K.z0]]) { const t = (plek - o[as]) / (d[as] || 1e-9), p = bij(t); if (t > 0 && p[1] > DEK + .3 && p[1] < 9.9 && p[0] > K.x0 - .1 && p[0] < K.x1 && p[2] > K.z0 - .1 && p[2] < K.z1 + .1) raak('ramen', t) }
     for (let t = .3; t < 30 && (!best || t < best.t); t += .05) { const p = bij(t), h = trapHoogte(p[0], p[2]); if (h !== null && p[1] > Math.max(0, h - .3) && p[1] < h + 1.05) { const q = TRAP; raak('trap', t, [[q.x0, 0, q.z0], [q.x1, 0, q.z0], [q.x1, 3, 12.6], [-11.4, 4, 13.6], [q.xe, DEK + 1, K.z1], [q.xe, DEK, q.cz + q.r]].map(([a, b, c]) => [a, b, p[2] < .95 ? SPIEGEL(c) : c])); break } }
@@ -818,12 +830,13 @@ export async function start(doek, opties = {}) {
   // Het stuk zaal dat bij een vlag of een deel van het gebouw hoort: de hoekpunten voor het roze kader, en van welke kant je kijkt. bij: het stuk waarop is geklikt.
   function ruimte(id, bij) {
     const L = K.x0 + LIJN, R = K.x1 - LIJN, doos = (x0, x1, y0, y1, z0, z1) => [x0, x1].flatMap(x => [y0, y1].flatMap(y => [z0, z1].map(z => [x, y, z]))), lr = palen.filter(p => Math.abs(p[0] - L) < .01).map(p => p[1]).filter(z => z > 0).sort((a, b) => a - b), [za, zb] = [lr[0], lr[2]], er = palen.filter(p => Math.abs(p[1] - K.z1 + LIJN) < .01).map(p => p[0]).filter((x, i, l) => x > TRAP.zuil - .1 && l.indexOf(x) === i).sort((a, b) => a - b);
-    if (id.startsWith('vlag_')) { const m = q => [0, 1, 2].map(i => q.reduce((t, a) => t + a[i], 0) / q.length), l = vlaggen.filter(v => v.soort === id.slice(5)).map(v => v.punten.flat()).filter(q => gordijnstand.doel || (m(q)[2] > DOEK) === (s.z > DOEK)), af = q => { const [x, , z] = m(q); return Math.hypot(x - s.x, z - s.z) }, q = bij || l.sort((a, b) => af(a) - af(b))[0], c = m(q); return { punten: q, kant: [-5.5 - c[0], -2.6, (c[2] > DOEK ? 5 : -6.5) - c[2]], min: 3 } }
+    if (id.startsWith('vlag_')) { const m = q => [0, 1, 2].map(i => q.reduce((t, a) => t + a[i], 0) / q.length), l = vlaggen.filter(v => v.soort === id.slice(5)).map(v => v.punten.flat()).filter((q, i, a) => a.every(p => (m(p)[2] > EIND) !== (s.z > EIND)) || (m(q)[2] > EIND) === (s.z > EIND)), af = q => { const [x, , z] = m(q); return Math.hypot(x - s.x, z - s.z) }, q = bij || l.sort((a, b) => af(a) - af(b))[0], c = m(q); return { punten: q, kant: [-5.5 - c[0], -2.6, (c[2] > EIND ? 5 : -6.5) - c[2]], min: 3 } }
     const B = {
       zuilen: [bij || doos(L - .2, L + .2, 0, DEK, lr[2] - .2, lr[2] + .2), [1, .02, .25]], galerij: [doos(L, L, DEK - .9, DEK + .98, za, zb), [1, -.12, .3]], bogen: [doos(L, L, KAP + .1, PLAAT, za, lr[1]), [1, -.3, .3]], muurbogen: [doos(R, K.x1, 6.2, PLAAT, -2.45, BRON_TOT), [-1, -.42, .35]],
       trap: [bij && bij[0][2] < DOEK ? bij : [[TRAP.x0, 0, TRAP.z0], [TRAP.x1, 0, TRAP.z0], [TRAP.x1, 3, 12.6], [-11.4, 4, 13.6], [TRAP.xe, DEK + 1, K.z1], [TRAP.xe, DEK, TRAP.cz + TRAP.r]], [.45, .02, bij && bij[0][2] < DOEK ? 1 : -1]],
       houtwand: [doos(er[1] - .2, er[3] + .2, 3.6, 5.5, K.z1, K.z1), [.12, -.12, -1]], ramen: [doos(er[1], er[2], DEK + .35, 9.95, K.z1, K.z1), [.12, -.05, -1]], bovenste: [doos(L - .4, L - .4, PLAAT + .2, NOKVOET, za, zb), [1, -.45, .3]],
       dak: [doos(-9, -2.1, 18.7, 20.3, 5, 8.2), [0, -1, -1]], gordelboog: [doos(-11.6, .6, NOKVOET, 19.2, 10.6, 10.6), [0, -.55, -1]], waaierraam: [doos(-10.6, -.4, NOKVOET, NOKVOET + 5.3, K.z1 - 1.68, K.z1 - 1.68), [0, -.35, -1]],
+      fotogewelf: [doos(-13, 1.9, 9.45, 15.6, EIND, EIND), [0, -.45, 1]],
       doorgang: [doos(K.x1, K.x1, 0, DOORGANG.h + 1.2, DOORGANG.z - 1.2, DOORGANG.z + 1.2), [-1, .02, -.35]], gordijn: [doos(-5.6, 3.4, 0, 7.45, DOEK, DOEK), [-.25, -.05, 1]] }[id];
     return { punten: B[0], kant: B[1] };
   }

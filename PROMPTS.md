@@ -5092,3 +5092,553 @@ Van minuten naar 12 seconden. Nu alles wegschrijven.
 **Claude** (15:12)
 
 De tabel laat zien dat laag 107 tot 109 leeg zijn: het model heeft 106 lagen. Ook valt laag 74 weg in de lijst. Beide herstel ik.
+
+
+**Claude** (15:17)
+
+De controle vond bronlinks die te dicht op elkaar staan. Dat herstel ik, en dan draai ik de overige proeven.
+
+
+**Claude** (15:18)
+
+De printknoppen werken bij alle 56 onderdelen en figuren. Nu wacht ik op de grote proefronde.
+
+
+**Claude** (15:25)
+
+Alles goed tot nu toe. De proeven die een schermmaat nodig hebben, start ik apart.
+
+
+**Claude** (15:28)
+
+Alles slaagt. Ik zet de versie online.
+
+
+**Claude** (15:33)
+
+Alles staat online: de [site](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/) en de repo zijn bijgewerkt. Op de live site kloppen alle nagekeken pagina's en zijn alle printbestanden bereikbaar.
+
+**Nieuw**
+- **Printbestanden:** in het 3D-model staan knoppen om te printen bij elk onderdeel en alle 14 figuren, ook de kinderwagen. Je kiest 3MF met de kleuren van de kleding, of STL, waar geen kleuren in passen. Een vrouw wordt 14 cm hoog en past bij de geprinte fontein. Alleen de stang print je niet; die zaag je van messing.
+- **[Lagenmodel van karton](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/maak.html#lagen):** 106 lagen op 26 vellen A4, 31,8 cm hoog. Er zijn ook bestanden voor een lasersnijder.
+- **Documentatie:** README, CLAUDE.md, backlog, changelog en de uitleg op de site zijn bij.
+
+**Nog niet getest**
+- Er is nog niets geprint, gesneden of gebouwd. Alles is alleen op de computer nagerekend.
+- De site is niet bekeken in Firefox, op een echte telefoon of met een schermlezer.
+
+**Goed om te weten**
+- **Zaal:** geen bron zegt in welke zaal van het Paleis voor Volksvlijt de fontein stond. Verzonnen zijn de ruimte achter het gordijn, de mensen op de galerij en het kind op de trap. Bij Bronnen en keuzes staat per deel wat een foto laat zien en wat is ingevuld.
+- **Foto uit 1879:** op de scherpere scan staat de maagd op een ronde plaat met losse pootjes, met een lange gladde mantel en krullend haar. Het model is daar nog niet op aangepast; het staat in de backlog.
+- **Links naar Commons:** die staan er alleen als het precies hetzelfde bestand is. De lijntekening, de stereofoto en de meeste krantenknipsels hebben er dus geen.
+- **Ruimte:** de site is ongeveer 800 MB en GitHub staat 1 GB toe. Veel grote bestanden kunnen er niet meer bij.
+
+**Andere manieren om de fontein te maken** (nog niets van gemaakt)
+
+| Idee | Moeilijk? |
+|---|---|
+| Kijkdoos van de zaal, met de fontein in laagjes | Makkelijk, leuk met kinderen |
+| Patroon voor borduren of strijkkralen, in 13 kleuren | Makkelijk |
+| Zeep of gips uit een gietvorm, zeep met de geur van eau de cologne | Gemiddeld, in een eenvoudigere vorm |
+| De fontein in Minecraft | Gemiddeld |
+
+Ik zou met de kijkdoos beginnen, want de zaal en de figuren zijn er al.
+
+Welke van deze vier wil je op Zelf maken hebben?
+
+
+### Prompt 216 (23:23)
+
+> Maak de kijkdoos
+
+
+**Claude** (23:23)
+
+Ik kijk eerst wat ik van de zaal en de figuren kan hergebruiken, en maak dan de kijkdoos.
+
+
+### Prompt 217 (23:28)
+
+> ![De website van het Nieuwe Instituut met de presentatietekening en de foto van de reukwaterfontein. De scans zijn grijze vlakken.](site/beelden/gesprek/d166c400.webp)
+>
+> https://zoeken.nieuweinstituut.nl/nl/archieven/details/CUBA/path/2.1.4.3 Hoi, hey, ik zie dat je deze URL geopend hebt. En dat is prima, want het gaat over de reukwaterfontein. Ik krijg dit te zien. Een shotje inplakken. Ik weet niet precies de context waarom je dit geopend hebt, maar je kan hem wel verder gebruiken.
+
+
+**Claude** (23:28)
+
+Ik ben de beelden voor de kijkdoos aan het maken. Tussendoor kijk ik of deze archiefpagina al in onze bronnen staat, want de gebruiksvoorwaarden bij de foto lijken me belangrijk.
+
+
+**Claude** (23:29)
+
+Nuttig: ons bronnenoverzicht noemt bij foto 1 en 2 nog geen archiefnummer en geen voorwaarden. Dat vul ik aan, en daarna ga ik door met de fontein in laagjes.
+
+
+### Prompt 218 (23:29)
+
+> Op die link, hè, op die pagina, kan jij die scans zien als ik ze in mijn browser open. Dan zie ik een tripwire service. Of op een van de URL. En die wordt door mij door mijn antivirus detectieiii tegengehouden.f Eeni triplei IFi service. 1, 2, 3, dus een IIIF,i triplei IFi service.f Dus kan jij die laten tonen van buiten de context van de presentatieomgeving? Kan je ze downloaden bijvoorbeeld? Dat zie jij.
+
+
+**Claude** (23:30)
+
+Ik kijk welke adressen de pagina voor de scans gebruikt, en of ze hier gewoon laden.
+
+
+### Prompt 219 (23:30)
+
+> ![Dezelfde pagina van het Nieuwe Instituut, met een rode cirkel om de grijze vlakken waar de scans horen te staan.](site/beelden/gesprek/6b4289a7.webp)
+
+
+**Claude** (23:30)
+
+De grijze vakken die je omcirkelt zijn kleine voorbeelden. Ze komen van een andere server, `hni-cdn.qonqord.cloud`. Ik kijk of die hier wel laden.
+
+
+### Prompt 220 (23:30)
+
+> Deze plaatjes, die kan ik dus niet zien. De thumbnails, kan jij ze bekijken voor mij? Want ik kan er zelf door mijn antivirus software niet bij.
+
+
+**Claude** (23:31)
+
+Ik heb de archiefpagina verwerkt. Nu teken ik de kijkdoos zelf.
+
+
+### Prompt 221 (23:35)
+
+> ![De kijker met een bericht uit de Arnhemsche Courant van 1 januari 1874. De link naar pagina 6 in Delpher is rood omcirkeld.](site/beelden/gesprek/4013e1db.webp)
+>
+> https://resolver.kb.nl/resolve?urn=MMKB08:000086286:mpeg21:a0022 + https://resolver.kb.nl/resolve?urn=MMKB08:000086286:mpeg21:p005 Bij dit artikel was ik op die link klik die ik met rood aangegeven heb. Dus dat is in de app, is dat deze + even de link inhttp://localhost:8138/kranten.html?soort=fabriek#1874-01-01-arnhemsche-courant plakken. Van 1 januari 1874. Als ik dan op die rode link klik, dan ga ik naar dat artikel met A0022 op het einde. Maar als ik daarop klik, dan blijkt dat op pagina 5 te staan. Hè. Dan zie je dan in die URL zie je P005. Terwijl jij beweert dat we op pagina 6 zou staan. Als ik inderdaad naar pagina 6 van Delphi ga, dus ik klik even door, dus dan ga ik naar even kijken, dan ga ik dus naar deze pagina die ik nu inplak.https://resolver.kb.nl/resolve?urn=MMKB08:000086286:mpeg21:p006 Deze pagina. En daar zie ik inderdaad dat op de beweerde locatie, hè, in de linker kolom onder het midden van de bladzijde, daar staat inderdaad dat artikel wat wij zochten. Alleen dus wel op pagina 6. En jij stuurt mij nu naar pagina 5. Dus zou jij dit willen nagaan en doe dat ook voor alle andere krantenartikelen. Dus al die, hoe hebben we het er? Al die al die 60 artikelen zien we toch nu. Dus ga dat gewoon na of inderdaad dat artikelnummer, hè, dus dat A0022, dat inderdaad dat op de juiste pagina staat. Hè, niet op pagina P005, zoals jij beweert, maar dat moet dan op pagina 6 staan. Hè.
+
+
+**Claude** (23:36)
+
+Ik pak dit eerst op, want het gaat om de juistheid van de bronnen. Ik vraag bij de KB per krant op welke pagina('s) elk artikelnummer staat en vergelijk dat met wat wij erbij zetten.
+
+
+**Claude** (23:38)
+
+Van de 60 berichten op de site zijn er twee links fout: 1 januari 1874 en 1 januari 1899. In het Commons-voorstel vond ik er nog vier. Ik herstel ze nu en zoek nog één grensgeval uit.
+
+
+### Prompt 222 (23:38)
+
+> Ja, het kan inderdaad zo zijn dat een artikel over meerdere pagina's doorloopt. Dus het kan zijn dat dat artikel A0022, dat inderdaad op pagina 5 begint en op pagina 6 doorloopt. Maar dat kan je dus zelf controleren. Het gaat juist om het correcte paginanummer. Dus je hoeft niet voor elk artikel het artikelnummer op te zoeken, zolang je maar het goede paginanummer vindt, waarop de daadwerkelijke advertentie te vinden is. En dan kan je met een indicatie van waar het op de pagina staat, bijvoorbeeld in de linkerkolom iets onder het midden. Zoiets kan je dan de locatie wel duiden. Dat lijkt me prima. Ja, trouwens, onder één voorbehoud, als je wel het juiste artikelnummer vindt, als het dus niet over meerdere pagina's doorloopt, en je vindt met het artikelnummer wel het juiste artikel wat we daadwerkelijk zoeken, dan in dat geval is het handig om wel het artikelnummer rechtstreeks op te nemen als link. Omdat dat dan nauwkeuriger is. Dan hoef je niet op de pagina zelf te gaan lopen zoeken naar die advertentie. En ook straks met het oog, want ik wil al deze afscans dan straks op Wikimedia Commons zetten. En dan in de bronvermelding is natuurlijk een artikelnummer, zoals A0022, nauwkeuriger en daarmee beter dan een paginanummer. Dus met dit voorbehoud gaat verder.
+
+
+**Claude** (23:38)
+
+Duidelijk, dat is precies de regel die ik nu toepas. Ik zoek bij elke paginalink of er een artikelnummer is dat op de goede pagina begint en ons bericht bevat.
+
+
+**Claude** (23:39)
+
+Alle 123 links kloppen nu: 14 gaan voortaan rechtstreeks naar het artikel. De controle zelf staat als script in de repo. Terug naar de kijkdoos.
+
+
+### Prompt 223 (23:41)
+
+> ![De website op een telefoon, met een vrouw in een lichtblauwe japon. Een rode cirkel wijst de plek aan waar scrollen niet lukt.](site/beelden/gesprek/a7b1deb3.webp)
+>
+> Nog een bug gevonden. Als ik op mobiel kijk, dan zie ik ongeveer dit. En wat me dan niet lukt als ik met mijn muis op de aangegeven locatie ga staan, of met mijn vinger eigenlijk, als ik op mijn mobiel te kijken, en ik ga op die rode plek staan, dan lukt het scrollen niet. Dus dan kan ik niet naar onderen scrollen, zeg maar, met mijn vinger. Wat ik ook zie is dat die labels met kleur 3NF en STL, die zitten onder elkaar, zie je. En ik vind het ook niet zo mooi of logisch eigenlijk, want zelf printen, dat ziet eruit als een knop. Terwijl het gaat om die met kleur en STL. Dat zijn de daadwerkelijke dingen waarop je kunt klikken. Dus dat moet je iets anders vormgeven. Dus zelf printen, dat doet denken aan een knop. En die andere twee, dus dat moet meer een header zijn of zo. Dus misschien kan je het zo vormgeven. En wat ook lastig is, als ik helemaal... ik zie op mobiel eigenlijk nooit de footer. Daar is heel lastig bij te komen. Dus daar moet je misschien een knop maken van helemaal naar beneden of zo. Daar moet je een oplossing voor zien te vinden.
+
+
+**Claude** (23:43)
+
+Deze bug pak ik nu op, terwijl de computer de beelden van de kijkdoos opnieuw maakt. Daarin was de stof van het gordijn zijn plooien kwijt.
+
+
+**Claude** (23:45)
+
+De plooien van het gordijn zijn terug. Nu de telefoonversie.
+
+
+### Prompt 224 (23:45)
+
+> ![De knoppen Met kleur (3MF) en STL onder een onderdeel, rood omcirkeld.](site/beelden/gesprek/ac017a9a.webp)
+>
+> Wat hier gebeurt, als je nu op die twee links klikt, dus met kleur 3MF of STL, dan download je meteen die bestanden. Dus je klikt erop, je weet misschien niet wat het is, je klikt erop en je downloadt ze meteen. Misschien moet er eerst een extra schermpje komen, een pop-up of een module, waarin je zegt van je gaat nu het 3D-bestand downloaden. En dan wat je er dan mee moet doen, zeg maar. Dus bijvoorbeeld neem dit mee naar een 3D-printer, een 3D-printpartij, stuur dit op. Geef wat uitleg wat die bestanden dan doen en wat de vervolgstappen zouden moeten zijn. Als je die bestanden gaat downloaden, en dan moet je dus een optie hebben van oké, ik wil ze daadwerkelijk downloaden. Of ik wil annuleren. Dat je denkt, oh nee, dit wil ik nog niet. Laat maar.
+
+
+**Claude** (23:47)
+
+Het venster neem ik meteen mee. Eerst kijk ik of het scrollprobleem na te bootsen is.
+
+
+### Prompt 225 (23:48)
+
+> ![Het stuk over het lagenmodel van karton op de website, met de oude tekening zonder ridders en leeuwen.](site/beelden/gesprek/6be5a3c2.webp)
+>
+> Ik zie hier bij het model van de laag in karton, daar ontbreken de ridders die de kom dragen. Ook de schalen, de opvangschalen ontbreken. Dus dit is best wel grof. De leeuwtjes ontbreken. Dus dit is een heel grof model. Het moet wat verfijnder. Ik weet niet of dat in de praktijk kan. Misschien zijn de details te klein. Ik zie dat ook bijvoorbeeld de vrouw, de maagd bovenop, ook niet heel goed uitgebeeld is. Dus is dat mogelijk of niet? En als het niet mogelijk is, moet je dat uitleggen, dat alle fijne details niet meekomen bij deze manier van vervaardigen. Of je moet misschien met karton, uit losse velletjes karton, die schalen dan kunnen opbouwen, dat je dat als een soort losse elementen zou kunnen toevoegen. Dus dat je niet alles uit één laag karton snijdt, maar dat je meerdere substapeltjes van karton op elkaar moet stapelen om uiteindelijk de gele fontein te krijgen.
+
+
+**Claude** (23:48)
+
+Dat zoek ik daarna uit. Eerst maak ik de telefoonversie en het downloadvenster af.
+
+
+**Claude** (23:50)
+
+Downloaden, annuleren en de knop naar beneden werken. De veegproef scrolt nergens, ook niet in de nieuwe versie. Ik ga na of dat aan de proef ligt of aan de pagina.
+
+
+**Claude** (23:52)
+
+De 3D-zaal is te zwaar voor deze proefopstelling. Ik test daarom dezelfde pagina zonder het 3D-beeld: de indeling en de scrollregels blijven dan gelijk.
+
+
+### Prompt 226 (23:52)
+
+> ![De knop Naar de printbestanden op de pagina Zelf maken, rood omcirkeld.](site/beelden/gesprek/60f1527e.webp)
+>
+> Hier als je de knop duwt naar de printbestanden, dan word je doorverwezen naar de github.com. link. Zoals je ziet. Dat is deze.https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein/tree/main/3d-modellen/printen/3mf Ik vind dat wat ruw, omdat je dan opeens de website of de app verlaat. Je wordt opeens naar de ruwe data op GitHub gestuurd. Dat moet je wel kunnen blijven doen, maar ik vind ook dat er een soort eigenlijk een zip download. Dus misschien moet je het alle printbestanden als een zip download aanbieden. Je hebt daar ook weer een tussenschermpje van wilt u het hele zipbestand downloaden. En dan misschien met een opsomming van alle bestanden. Of download de individuele bestanden vanaf de repo. Dat is misschien wat een leuke manier. En doe dat dan alle ook voor de figuurtjes. Klik. Ja, dan ga je ook naar de klikken. Ja, je kan daar ook op de kies een figuurtje klikken, zie ik. Hoi, dan ga je het. Oké, dat kan wel. Maar ik weer die figuurtjes. Moet je ook een zippakketje aan met alle figuurtjes. Dat zou misschien beter zijn. Dat geldt ook voor die lasersnijdplaten. Ook een zipbestandje van maken. En dan wel ook in het zipbestand een uitlegbestand toevoegen, een handleiding of toelichting in ieder geval. Zodat je in één keer alle pakketten kunt downloaden, zeg maar. Dat lijkt me even genoeg input voor nu.
+
+
+**Claude** (23:53)
+
+Goed, die pakketten komen er. Ik kijk eerst hoe groot ze worden, want de site mag niet boven 1 GB uitkomen.
+
+
+**Claude** (23:53)
+
+Dat past: de zips worden samen ongeveer 110 MB en de repo blijft onder de 800 MB. Nu eerst de vraag over het karton. Ik meet hoe groot de ontbrekende delen op deze schaal zijn.
+
+
+### Prompt 227 (23:55)
+
+> "Ik kijk eerst hoe groot ze worden, want de site mag niet boven 1 GB uitkomen." Ja, dat heb je natuurlijk op GitHub. Die site mag niet groter dan 1 gig worden. Hoe groot is de site op dit moment?
+
+
+### Prompt 228 (23:56)
+
+> we ruimte zouden willen besparen in het repo, waar zouden we dan het beste op kunnen bezuinigen? Ik denk bijvoorbeeld aan dat ding in lagen van karton. Dat misschien niet heel netjes of die bouwplaat lijkt me niet zo groot. Wat zijn de grote bestanden zeg maar bij het zelf maken?
+
+
+### Prompt 229 (23:57)
+
+> Oké, dan als ik je verantwoord goed begrijp, dan hoeven we nu nog geen maatregelen te treffen wat betreft die STL's, maar houd het wel in de gaten. Dus zet misschien in de cloud of zo, .md. Cloud MD, om dat er wel steeds gecontroleerd wordt op bij elke toevoeging op de site onder de grens van 1 gigabyte blijft.
+
+
+**Claude** (23:58)
+
+Dat is een heel ander model dan op je schermafbeelding. Alleen de drie opvangschalen vallen nog weg. Ik kijk waarom.
+
+
+## 27-12-2026
+
+
+**Claude** (00:00)
+
+Terwijl het kartonmodel rekent, maak ik de zips, het keuzevenster en de controle op 1 GB.
+
+
+### Prompt 230 (00:02)
+
+> ![Het 3D-model met een vak waarin tekstregels staan terwijl er een beeld wordt geladen.](site/beelden/gesprek/bc7e1fc5.webp)
+>
+> Hier zie je, als je het beeld, een detail van het gebouw wil laden, dan zie je in het middenstuk een skeleton verschijnen als het beeld nog even moet laden. Maar de skeleton impliceert hier dat dit een soort tekst zou zijn. Je ziet regels, dus dan zou je verwachten hier komen regels tekst. Terwijl hier een afbeelding gaat verschijnen. Dus het skeleton moet dan ook een blok zijn, denk ik. Of zo'n pulserend blok. Dat in ieder geval dat geen tekst, maar een blok, een afbeelding komt te staan. Dus gaat het ook op andere plekken in de app na. Van als er tekst moet verschijnen, dan moet er inderdaad zo'n regel, een skeleton met regels komen. Als er een blok moet verschijnen, dan moet dat blok ook een beetje in dezelfde vorm komen als de te verwachte afbeelding al daar.
+
+
+**Claude** (00:05)
+
+De zaal is te zwaar voor schermafbeeldingen in deze proef. Ik test de kijker los, zonder de zaal.
+
+
+**Claude** (00:06)
+
+Het laadvlak heeft nu de vorm van het beeld dat komt. Terwijl het kartonmodel verder rekent, werk ik de teksten en documentatie bij.
+
+
+**Claude** (00:07)
+
+De nieuwe schermafbeeldingen bevatten geen persoonlijke gegevens. Ik zet ze erbij met een omschrijving en werk de teksten bij.
+
+
+### Prompt 231 (00:08)
+
+> ![Het 3D-model met een wandpaneel. De downloadknoppen in het rechtervlak zijn rood omcirkeld.](site/beelden/gesprek/f94527bb.webp)
+>
+> ![De vrouw in het wit in het 3D-model. De downloadknoppen onder het beeld in het midden zijn rood omcirkeld.](site/beelden/gesprek/e9cec04e.webp)
+>
+> ![Een man met hoge hoed. De downloadknoppen staan dubbel, in het midden en rechts, en zijn rood omcirkeld.](site/beelden/gesprek/b3768d87.webp)
+>
+> Hey, volgens mij is er een verschil in de weergave van het printen tussen de eau de cologne fontein onderdelen en de figuren, de poppetjes. Bij de poppetjes staan de printknoppen zowel op het middenstuk, het middelste gedeelte, als in het rechterpane, in het rechtergebied onderaan. Terwijl als ik een eau de cologne fontein onderdeel wil printen, dan staat er in het middenstuk alleen bekijk de 3 bestanden. En dan word je doorverwezen naar de bestanden in het rechterdeel. Eigenlijk vind ik dat mooier, ook al is het maar, zelfs als het maar 1 bestand is, zeg maar, dus niet een paar bestanden dat je hoeft te printen, dan wil ik eigenlijk dat het downloaden van de STL's en de MF3's, of 3MF's moet ik zeggen, dat altijd in het rechter gebied gebeurt, de rechter P. Ja, bijvoorbeeld, ja, dat gebeurt nu ook. Dus ik verwijs altijd naar het rechter gedeelte voor het downloaden van de bestanden, net als bij de eau de cologne fontein onderdelen, net als bij de figuren en poppetjes gebeurt.
+
+
+**Claude** (00:09)
+
+Het kartonmodel is bijna klaar met rekenen. Intussen zet ik de printknoppen om: in het midden blijft één knop over, het downloaden gebeurt rechts.
+
+
+**Claude** (00:11)
+
+De teksten en documentatie zijn bij. Het kartonmodel rekent nog één keer met de juiste laagnummers. Intussen test ik de nieuwe printknop in de echte zaal.
+
+
+**Claude** (00:12)
+
+Het werkt, ook met een ingeklapt rechterdeel, maar de hele pagina schuift mee en de kop verdwijnt achter de knoppen. Ik laat alleen het rechterdeel schuiven.
+
+
+### Prompt 232 (00:12)
+
+> ![De schuif tussen foto en 3D-model. De boog rechtsboven achter het gordijn is rood omcirkeld.](site/beelden/gesprek/d19dde57.webp)
+>
+> ![Het 3D-model in de stand van de foto, met de boog rechtsboven rood omcirkeld.](site/beelden/gesprek/fc1dba11.webp)
+>
+> ![Het 3D-model een klein stukje gedraaid. Rechtsboven is de boog verdwenen, rood omcirkeld.](site/beelden/gesprek/55b66d72.webp)
+>
+> Nog een heel raar ding eigenlijk. Dat gaat over die afbeelding met die slider. Dus dat je tussen die foto en die 3D-model kunt beschuiven. Als die slider ergens halverwege staat, zoals het eerste screenshot te zien is, dan als je dan in de hoek rechtsboven kijkt, dan zie je die geornamenteerde randen. Als je de slider helemaal naar links trekt, dus het hele 3D-model daarmee onthult en ook aanzet, triggert, dan daar rechtsboven is hetzelfde. Maar zodra ik dan enigszins met mijn muis het 3D-model ga draaien, dan verandert opeens de constructie van het plafond rechtsboven. Dus daar zit een soort discontinuïteit in. En als ik dan met mijn muis heel voorzichtig weer het 3D-model terugdraai, dan verschijnt opeens die rand weer. Dus daar zit een soort glitch in, zeg maar. Die moet je dus oplossen, want het moet wel gewoon continu bewegen. Dus ik denk eigenlijk op basis van wat ik hier zie, is dat achter het gordijn, zeg maar, de boel niet goed gemodelleerd is. Dus ik denk dat we achter het gordijn, ik zal ook even kijken door het gordijn opzij te doen. Ja, achter het gordijn zit zo'n boog met van die gaten erin, zo'n gietijzeren boog of zo. En in het model is die er helemaal niet. Dus ik denk dat we daar nog wat werk hebben om dat goed continu te maken. Dat die glitch opgelost wordt, dus dat het stuk achter het gordijn, dat er waarschijnlijk anders uitziet dan tot we nu toe in het model hebben gemodelleerd.
+
+
+**Claude** (00:16)
+
+Dat is een duidelijke verbetering: de boog en het plafond van de foto zitten nu echt in de zaal, en het beeld verspringt niet meer. Ik meet het nog na en kijk achter het gordijn.
+
+
+### Prompt 233 (00:17)
+
+> kijkdoos zie ik dat je die vellen als rechtstreekse download van WebP-bestanden aanbiedt. Dat is niet een heel courant formaat, zeg maar, voor de gemiddelde gebruiker. De gemiddelde gebruiker wil misschien iets van JPEG of PNG. Hoewel je zal de kijkdoos waarschijnlijk als de PDF downloaden en dan de PDF afdrukken. En vanaf daar dan met die uitgeprinte PDF-velletjes het doen. Dus hoe nuttig is het om die WebP-bestanden aan te bieden? Ja, we doen het ook voor de vellen van de bouwplaat trouwens, zie ik. Kijken. Kan je WebP-bestanden gewoon makkelijk uitprinten? Dat is eigenlijk mijn vraag. Is dat een courant printformaat? Ja, ik zie het ook dat het bij het kartonmodel gedaan wordt. En ook bij de lasersnijdformaten zie je ook WebP. Misschien is het aardig om die vellen, zeg maar, om dat allemaal in een soort carousel te zetten op de website. Nu heb je allemaal onder elkaar, zeg maar. Misschien moet je dat in een soort lightbox-achtige carousel allemaal onderbrengen, al die losse vellen. En dan een knopje download of zo bij elk vel aanbieden. Zodat je actief, dat de gebruiker echt die vellen moet downloaden in plaats van gewoon aanklikken.
+
+
+**Claude** (00:17)
+
+Het verspringen is weg: elke kleine draai geeft nu een even kleine verandering in beeld. Eén rand achter de galerij hangt nog los, die maak ik netjes. Daarna komen de vellen in een carrousel.
+
+
+**Claude** (00:18)
+
+Achter het gordijn klopt het nu ook. Nu de vellen: ik maak per vel een pdf en een JPG op ware grootte, en zet ze in een carrousel.
+
+
+**Claude** (00:21)
+
+Bijna goed: de carrousels voor de houten platen werken, maar die van de kijkdoos, bouwplaat en het karton worden nog niet ingevoegd. Dat zit in het bouwscript, ik herstel het en test opnieuw.
+
+
+### Prompt 234 (00:23)
+
+> ![Een man met hoge hoed. De drie bronnen in het rechtervlak staan als één tekstblok en zijn rood omcirkeld.](site/beelden/gesprek/76acdf9b.webp)
+>
+> ![Hetzelfde beeld, met een rode stip getekend voor elk van de drie bronnen.](site/beelden/gesprek/32d74e55.webp)
+>
+> Het gaat me hier om de tekst, de opmaak van de tekst in het rechte vlak. We zien daar Frühjahrsmodern 1877, Journal de Chapelier en een overzicht van de Fashion Institute of Technology. Het lijkt een groot tekstblok. Ik wil dat bijvoorbeeld met bullet points hebben of zo. Dat dit 3 dingen zijn, die Frühjahrsmode, die Journaal en die Fashion Institute. Dus je kan daar dan misschien iets van 3 bullets voorzetten of zo. Dus dat 3 aparte bronnen zijn, zoals ik in het screenshotje gesuggereerd heb.
+
+
+### Prompt 235 (00:23)
+
+> Doe dat dan uiteraard ook op andere plekken waar dit soort opmaak voorkomt.
+
+
+**Claude** (00:25)
+
+Drie losse bronnen als bullets is veel duidelijker, die maak ik nu. De kijkdoos was nog niet klaar binnen de tijd; die loopt nu apart door.
+
+
+**Claude** (00:27)
+
+De bullets staan erin, ook op de pagina's Zelf maken, Bronnen en Bevindingen. Terwijl de kijkdoos nog wordt gemaakt, werk ik de documentatie en het gesprekslogboek bij.
+
+
+**Claude** (00:27)
+
+De kijkdoos is klaar. Ik bekijk hem samen met de nieuwe schermbeelden, die ik op persoonlijke gegevens nakijk.
+
+
+**Claude** (00:28)
+
+De kijkdoos is toch niet vernieuwd: het laden van de zaal liep vast. Ik zoek uit waarom. De schermbeelden zijn in orde, er staan geen persoonlijke gegevens op.
+
+
+**Claude** (00:29)
+
+Gevonden: het hulpservertje kon te weinig aanvragen tegelijk aan, waardoor een bestand wegviel. Dat is zo verholpen.
+
+
+**Claude** (00:30)
+
+De drie bullets staan er, precies zoals op je schets. De knop naar de printbestanden scrolt alleen niet mee, dat maak ik nu goed.
+
+
+**Claude** (00:30)
+
+Hij scrolt toch wel goed: de browser was alleen traag doordat de kijkdoos ernaast werd gemaakt. Nu nog op telefoonformaat.
+
+
+**Claude** (00:32)
+
+De zaal laadt nu binnen vijf seconden. Alleen het wachten zelf bleef hangen op het tekenen van het scherm. Dat pas ik aan en dan loopt hij door.
+
+
+**Claude** (00:33)
+
+Alle zips zijn heel en bevatten geen persoonlijke gegevens. Een los vel meet precies A4 op 100%. De kijkdoos wordt nu gemaakt; zodra die klaar is, bekijk ik hem en zet ik alles online.
+
+
+### Prompt 236 (00:33)
+
+> ![De krantenpagina van 10 november 1875 in Delpher. Het hele artikel over de fontein is rood omcirkeld.](site/beelden/gesprek/cf76354d.webp)
+>
+> ![Hetzelfde bericht op de website. De eerste twee alinea’s van het artikel ontbreken.](site/beelden/gesprek/02829935.webp)
+>
+> https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:p00001 + http://localhost:8138/kranten.html#1875-11-10-dagblad-van-zuidholland Hey. Het gaat me hier even om het automatisch uitgesneden hebben van de juiste artikelen. Het artikel wat nu in de app staat van 10 november 1875, daar is een stuk van uitgesneden zoals je in het tweede screenshot gaat zien, of ziet. Maar als ik dan naar dat artikel in Delver ga, dat zie je eigenlijk in het eerste screenshot en dan op de URL die ik noem, op pagina 0001, of 00001, 40, dan zie ik dat het artikel dat daadwerkelijk over die fontein gaat, is een stuk groter. Met andere woorden, je hebt slechts een deel van het artikel uitgesneden. Dus wat ik wil doen, en dat zie ik ook op andere plekken in de app, kun je nog eens een keer al die artikelen opnieuw bekijken en uitsnijden, want je mist stukjes artikel die ook relevant zijn voor de geschiedenis van de eau de cologne fontein. Dus het uitsnijden uit Delft geautomatiseerd, dat gaat nog niet helemaal goed. Zou je dat nog eens kunnen bekijken en dan, mocht het nodig zijn, de artikelen opnieuw uitsnijden, zodat ze niet alleen stukken van de artikelen gevonden worden, maar die hele artikelen.
+
+
+**Claude** (00:33)
+
+Je hebt gelijk: het bericht begint bij "Bewijst de expositie" en loopt door tot "doen uitreiken", en onze uitsnede mist het begin. Ik loop alle ongeveer 60 berichten na tegen de hele krantenpagina en snijd opnieuw uit wat niet compleet is.
+
+
+### Prompt 237 (00:34)
+
+> En natuurlijk daarna moet je ze ook weer opnieuw transcriberen. Je moet het voorlezen aanpassen. Je moet de samenvatting van het artikel zoals je dat in het rechter deel van de app hebt gedaan. Die moet je waarschijnlijk ook aanpassen. De duiding. De hele tekst natuurlijk die getranscribeerd wordt. Die moet je dan ook aanpassen. Omdat je nu een groter artikel hebt gevonden. Dus kan je dat allemaal nog eens een keer nagaan voor mij. En ik ga je straks ook nog nieuwe links geven waarschijnlijk. Waarbij je datzelfde moet doen. Dus als je nou met je oude logica, je oude algoritme die artikelen probeert te vinden, dan gaat dat waarschijnlijk niet goed. Dus je moet dat ook aanpassen.
+
+
+**Claude** (00:34)
+
+De nieuwe beelden voor de kijkdoos waren al klaar; alleen het in elkaar zetten van de vellen was afgebroken. Dat laat ik nu afmaken terwijl de krantenpagina's binnenkomen.
+
+
+### Prompt 238 (00:36)
+
+> zijn dat een artikel of op meerdere kolommen doorloopt, of op meerdere pagina's, of het eerste artikel staat niet rechtstreeks onder het tweede. Dan moet je dus meerdere uitsneden maken en die samenvoegen tot één enkel artikel. Maar dat moet je uit de structuurdata van de krant denk ik kunnen halen, hoe de artikelen precies lopen en welke kolom het vervolg is op de andere. En misschien kan je dat ook zelf door gewoon de structuur van zo'n krantenpagina te bekijken. En dan zie je wel wat de logische blokken, kolommen en indeling van een krantenpagina is.
+
+
+**Claude** (00:36)
+
+Dat klopt, en de KB levert die structuur per artikel mee. Ik zet nu voor elk bericht de artikelvakken van de KB naast onze uitsnede, zodat ik zie waar iets doorloopt.
+
+
+**Claude** (00:36)
+
+De KB telt vaak een hele rubriek als één artikel, dus die gegevens alleen zijn niet genoeg. Ik kijk daarom zelf naar de scheidingslijntjes en de tekst boven en onder elk bericht.
+
+
+**Claude** (00:38)
+
+Tot nu toe is van de twaalf eerste berichten alleen 10 november 1875 onvolledig. Ik ga door met de rest.
+
+
+**Claude** (00:38)
+
+Weer twee onvolledige gevonden (24 maart 1877 en 6 februari 1878), en een paar lange reisverslagen waarvan alleen de alinea over de fontein was geknipt. Ik ga verder met de volgende vellen.
+
+
+**Claude** (00:38)
+
+Weer twee: in 10 juli 1899 ontbraken vier regels middenin, en bij 28 maart 1905 de kop "Wegens vertrek naar Indië". Alle krantenpagina's zijn nu binnen, dus nu de rest.
+
+
+**Claude** (00:40)
+
+De KB-indeling lees ik nu met een eigen script. Dat struikelde over een naam, dat herstel ik. De vijf vellen die ik nog niet had gezien, bekijk ik er meteen bij.
+
+
+**Claude** (00:40)
+
+De rechtszaken zijn compleet, op wat rolvermeldingen van een paar regels na die bij zo'n lijst horen. Nu lees ik van alle verdachte berichten het hele artikel, over de kolommen heen.
+
+
+**Claude** (00:42)
+
+De begin- en eindregels kloppen met wat Olaf noemde. Nu de kleinere gevallen.
+
+
+**Claude** (00:42)
+
+Nieuw én leuk: de fabriek stond in 1905 te koop "Wegens vertrek naar Indië". Die kop ontbrak. Ik bekijk de vier lijsten en de Parijse brief.
+
+
+**Claude** (00:45)
+
+De kolommen voor de muur werken. Nu mijn eigen uitsneden toepassen.
+
+
+**Claude** (00:46)
+
+De lijst loopt door met de koloniale groep. Even kijken waar die eindigt.
+
+
+**Claude** (00:46)
+
+Die uitslagenlijst beslaat nog kolommen vol. Ik neem het hele eerste deel, tot het nieuwe kopje "Koloniale tentoonstelling", en zeg dat erbij.
+
+
+**Claude** (00:46)
+
+Regelopmaak (één bericht per regel) behouden, dan beide knippen.
+
+
+**Claude** (00:47)
+
+Alle twaalf zijn heel. Nu de teksten van deze berichten.
+
+
+**Claude** (00:48)
+
+Sterke vondst: de brief van 15 mei 1876 is van 27 april, dus de fontein stond er al vóór de opening. Ik voeg de teksten samen.
+
+
+**Claude** (00:50)
+
+Alle tekst is binnen. De laatste drie erbij.
+
+
+**Claude** (00:53)
+
+Terwijl dat draait: het controlescript voor de uitsneden.
+
+
+**Claude** (00:54)
+
+Het controlescript werkt. Nu de documentatie, terwijl het voorlezen doorloopt.
+
+
+**Claude** (00:57)
+
+Eén van de twee heeft dubbele aanhalingstekens. Vervangen met een ruimer patroon.
+
+
+**Claude** (01:00)
+
+De site is ineens 1710 MB, dat kan niet van de kranten komen. Uitzoeken.
+
+
+**Claude** (01:00)
+
+`bronnen/pptx/` is nieuw en niet van mij. Even kijken wat het is.
+
+
+**Claude** (01:00)
+
+Dat zijn Olafs eigen lopende onderzoekspresentaties, net in de map gezet. Die horen niet zomaar openbaar te worden. Ik sluit ze alleen op deze computer uit van git en laat de map verder met rust.
+
+
+**Claude** (01:01)
+
+De gele markering klopt over de hele lengte. Maar de site is nu 960 MB, boven mijn eigen grens van 950. Kijken wat er groeide.
+
+
+**Claude** (01:08)
+
+Bijna elk woord is op de scan teruggevonden. Eén bestand was even bezet; opnieuw draaien.
+
+
+**Claude** (01:10)
+
+De knop werkt en alle tekst, geluid en markering kloppen onderling. Nu de muur in de zaal, de telefoon en het toetsenvenster.
+
+
+**Claude** (01:10)
+
+Op smalle vlakken past de knoppenrij niet. Ik laat hem netjes over twee rijen lopen en geef de knop meteen een toets (N).
+
+
+**Claude** (01:11)
+
+Alles werkt, ook op telefoonformaat. Nu de documentatie, de linkcontrole en de laatste controles.
+
+
+**Claude** (01:12)
+
+Die drie "fouten" zijn juist de berichten die over twee pagina's lopen. De controle moet dat nu goedkeuren.

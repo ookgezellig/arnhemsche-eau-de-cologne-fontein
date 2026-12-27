@@ -4,6 +4,7 @@ import { VLAGGEN } from './vlaggen.js';
 import { plekje } from './smeedwerk.js';
 // Maten in meters, y omhoog. De muur rechts bij het gordijn staat op de foto van de fontein en komt uit zaal.js; daar blijft dit van af.
 export const DOORGANG = { z: 12.3, b: 2.1, h: 3.35 }; // midden, breedte en hoogte tot waar de boog begint; de top ligt een halve breedte hoger
+export const EIND = -5.4; // hier begint achter het gordijn het lagere, gestukte gewelf van de foto (zaal.js); een gestukte muur sluit de hoge zaal daar af
 export const BRON_TOT = 2.98; // tot deze z loopt rechts de gestukte kroonlijst van de foto; daar voorbij begint de galerij
 // De trap in de hoek linksachter begint recht op de eindmuur af en draait dan in één vloeiende bocht naar rechts, omhoog naar de galerij. Zo staat hij op de foto van Wegner en Mottu.
 // cx en cz: het midden van de bocht; r: de binnenkant; br: de breedte; aan en uit: het rechte begin en eind; xe: waar hij op de galerij uitkomt; zuil: de zuil ernaast; dak: tot waar de galerij boven de trap open is
@@ -38,7 +39,7 @@ export function zuilen(K, bladen) {
 }
 
 export function bouwPaleis({ vlak, vier, K, bladen }) {
-  const rijen = zuilen(K, bladen), ijzer = [], ijzerN = [], donker = [], stuc = [], gat = [], glas = [], roede = [], hout = [], kant = [], kantUV = [], schaduw = [], nokken = [], nokUV = [], koof = [], koofN = [], X1 = K.x1, cx = (K.x0 + K.x1) / 2;
+  const rijen = zuilen(K, bladen), ijzer = [], ijzerN = [], donker = [], stuc = [], gat = [], glas = [], roede = [], hout = [], kant = [], kantUV = [], schaduw = [], nokken = [], nokUV = [], X1 = K.x1, cx = (K.x0 + K.x1) / 2;
   const norm = a => { const l = Math.hypot(...a) || 1; return a.map(v => v / l) };
   // Een balk tussen twee punten: breedte langs de vloer dwars op de richting, hoogte omhoog
   const blok = (l, x0, x1, y0, y1, z0, z1) => { const p = (x, y, z) => [x, y, z]; l.push(...vier(p(x0, y0, z0), p(x1, y0, z0), p(x1, y1, z0), p(x0, y1, z0)), ...vier(p(x0, y0, z1), p(x1, y0, z1), p(x1, y1, z1), p(x0, y1, z1)), ...vier(p(x0, y0, z0), p(x0, y0, z1), p(x0, y1, z1), p(x0, y1, z0)), ...vier(p(x1, y0, z0), p(x1, y0, z1), p(x1, y1, z1), p(x1, y1, z0)), ...vier(p(x0, y1, z0), p(x1, y1, z0), p(x1, y1, z1), p(x0, y1, z1)), ...vier(p(x0, y0, z0), p(x1, y0, z0), p(x1, y0, z1), p(x0, y0, z1))) };
@@ -47,7 +48,7 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
   const los = []; // hoekig ijzerwerk, met de normaal van het vlak
 
   // Alles gaat per kleur in een bak. giet maakt er vormen van; apart doet dat met wat f toevoegt, zodat het een eigen kenmerk krijgt (alleen in het fotobeeld, juist niet in het fotobeeld, of achter het gordijn).
-  const bakken = { ijzer, ijzerN, los, donker, stuc, gat, glas, roede, hout, kant, kantUV, schaduw, nokken, nokUV, koof, koofN }, giet = (b, o = {}) => { const V = (l, ...r) => l.length && vlak(l, ...r); V(b.ijzer, '#dacfb8', 3, .55, { N: b.ijzerN, ...o }); V(b.los, '#d5c9b0', 3, .55, o); V(b.donker, '#b8a684', 3, .8, o); V(b.gat, '#5b4f3d', 3, .9, o); V(b.koof, '#e3d9c2', 3, .95, { N: b.koofN, ...o }); V(b.schaduw, '#7d6f58', 3, .95, o); V(b.kant, '#e6dbc4', 2.8, .55, { UV: b.kantUV, kant: true, ...o }); V(b.nokken, '#8b7d63', 2.8, .55, { UV: b.nokUV, kant: true, ...o }); V(b.stuc, '#e6dcc8', 3, .9, o); V(b.glas, '#e8ecec', 4, .85, o); V(b.roede, '#8d8672', 3, .6, o); V(b.hout, '#cbbb9b', 3, .8, o) };
+  const bakken = { ijzer, ijzerN, los, donker, stuc, gat, glas, roede, hout, kant, kantUV, schaduw, nokken, nokUV }, giet = (b, o = {}) => { const V = (l, ...r) => l.length && vlak(l, ...r); V(b.ijzer, '#dacfb8', 3, .55, { N: b.ijzerN, ...o }); V(b.los, '#d5c9b0', 3, .55, o); V(b.donker, '#b8a684', 3, .8, o); V(b.gat, '#5b4f3d', 3, .9, o); V(b.schaduw, '#7d6f58', 3, .95, o); V(b.kant, '#e6dbc4', 2.8, .55, { UV: b.kantUV, kant: true, ...o }); V(b.nokken, '#8b7d63', 2.8, .55, { UV: b.nokUV, kant: true, ...o }); V(b.stuc, '#e6dcc8', 3, .9, o); V(b.glas, '#e8ecec', 4, .85, o); V(b.roede, '#8d8672', 3, .6, o); V(b.hout, '#cbbb9b', 3, .8, o) };
   const apart = (o, f) => { const n = Object.entries(bakken).map(([k, l]) => [k, l.length]); f(); giet(Object.fromEntries(n.map(([k, m]) => [k, bakken[k].splice(m)])), o) };
 
   // ---------- zuil: bundel van vier ranke schachten op een voetstuk, met ringen en een bladkapiteel
@@ -154,24 +155,11 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
     for (let i = 0; i < n; i++) for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) los.push(...vier(P(i, r, c), P(i, r, c + 1), P(i, r + 1, c + 1), P(i, r + 1, c)));
     plat(T, 0, len, y, y + h, -d, .1);
   }
-  { // rechts, waar geen galerij is. In het fotobeeld een gestukt veld boven de lijst van de foto; in de zaal een rij bogen die met open steunen aan de muur hangt. Dat laatste is bedacht, in de stijl van het ijzerwerk van het Paleis.
+  { // rechts, waar geen galerij is: boven de sierlijst van de foto (zaal.js) een gestukt veld, tot aan de bovenste verdieping. Dat veld is ingevuld.
     const T = RIJ.rechts[0], a = K.z0 + LIJN, n = Math.round((BRON_TOT - a) / 2.7), st = (BRON_TOT - a) / n;
     for (let i = 0; i < n; i++) { const Q = (s, y, d) => T(a + st * i + s, y, d), v = KAP + .36;
-      apart({ alleenFoto: true }, () => { plat(Q, 0, st, 9.4, PLAAT, -.16, .1, stuc); for (const [y, h] of [[9.62, .03], [PLAAT - .2, .03]]) plat(Q, .3, st - .3, y - h, y + h, -.19, -.16); for (const s of [.3, st - .3]) plat(Q, s - .03, s + .03, 9.62, PLAAT - .2, -.19, -.16) });
+      plat(Q, 0, st, 9.4, PLAAT, -.16, .1, stuc); for (const [y, h] of [[9.62, .03], [PLAAT - .2, .03]]) plat(Q, .3, st - .3, y - h, y + h, -.19, -.16); for (const s of [.3, st - .3]) plat(Q, s - .03, s + .03, 9.62, PLAAT - .2, -.19, -.16);
       plat(Q, 0, st, PLAAT, PLAAT + .14, -.12, .12); plat(Q, 0, st, PLAAT + .14, PLAAT + .2, -.2, .16); plat(Q, 0, st, PLAAT + .2, PLAAT + .27, -.24, .2); bovenste(Q, st);
-      apart({ nietFoto: true }, () => {
-        // de muur buigt boven de lijst naar binnen, glad gestukt, tot onder de kroonlijst. Eronder en op de naden een lichte rib op een kraagsteentje.
-        const y0 = 6.2, top = PLAAT - .62, M = 24, C = (h, e = 0) => [LIJN * Math.cos(h) - e * Math.cos(h), y0 + (top - y0) * Math.sin(h) - e * Math.sin(h)], P = (s, [d, y]) => Q(s, y, d);
-        for (let k = 0; k < M; k++) { const g = k / M * AS / 2, h = (k + 1) / M * AS / 2, nn = q => { const l = Math.hypot(Math.cos(q) / LIJN, Math.sin(q) / (top - y0)); return [-Math.cos(q) / LIJN / l, -Math.sin(q) / (top - y0) / l, 0] }, a = nn(g), b = nn(h); koof.push(...vier(P(0, C(g)), P(st, C(g)), P(st, C(h)), P(0, C(h)))); koofN.push([a, a, b], [a, b, b]);
-          for (const m of i ? [0] : [.09, 0]) for (const [w, e] of [[.09, .05], [.05, .08]]) { const A = C(g, e), B = C(h, e); los.push(...vier(P(m - w, A), P(m + w, A), P(m + w, B), P(m - w, B))); for (const k of [-1, 1]) los.push(...vier(P(m + k * w, A), P(m + k * w, B), P(m + k * w, C(h)), P(m + k * w, C(g)))) } }
-        for (const s of [i ? -1 : 0, i === n - 1 ? st : -1]) if (s >= 0) for (let k = 0; k < M; k++) stuc.push([P(s, [LIJN, top]), P(s, C(k / M * AS / 2)), P(s, C((k + 1) / M * AS / 2))]); // de zijkanten dicht
-        for (const [w, y, d] of [[.13, .0, .12], [.1, -.07, .09], [.06, -.13, .05]]) plat(Q, -w, w, y0 + y, y0 + y + .07, LIJN - d, LIJN);
-        // de sierlijst van de foto, van onder naar boven: dunne richels, een parelrand, een dikke bladrand, gladde lijsten en een smal bladrandje
-        for (const [y, h, d] of [[-.03, .035, .035], [.015, .03, .06], [.055, .04, .09], [.095, .07, .07], [.345, .05, .33], [.395, .025, .36], [.42, .045, .345], [.555, .03, .45], [.585, .035, .48]]) plat(Q, 0, st, top + y, top + y + h, -d, .3);
-        for (let s = 0, m = Math.round(st / .07), w = st / m; s < m; s++) kist(Q, w * s + .012, w * (s + 1) - .012, top + .1, top + .15, -.105, -.07);
-        bladrand(Q, st, top + .165, .18, .09, .22, .115); bladrand(Q, st, top + .465, .09, .345, .09, .075);
-        plat(Q, 0, st, PLAAT - .1, PLAAT, -.07, .07); for (let s = .06; s < st; s += .14) plat(Q, s - .035, s + .035, PLAAT + .06, PLAAT + .13, -.17, -.12);
-      });
     }
   }
   // De galerij houdt rechts op. Op die twee plekken staat een hekje dwars op de galerij, met een ligger eronder. Ook dat is ingevuld.
@@ -233,7 +221,7 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
     const mr = (r0 + r1) / 2; for (const e of [-.05, .05]) kantband('band', (h, r) => [cx + r * Math.cos(h), cy + r * Math.sin(h), z + e], h0, AS - h0, r0 + .12, r1 - .14, Math.round(mr * (AS - 2 * h0) / .36)); nok(z);
     for (let i = 0; i < 48; i++) { const p = i / 48, q = (i + 1) / 48; schaduw.push(...vier(op(r0 + .08, p, z), op(r0 + .08, q, z), op(r1 - .1, q, z), op(r1 - .1, p, z))) }
   };
-  gordel(BRON_TOT); gordel(10.6); apart({ nietFoto: true }, () => gordel(-7));
+  gordel(BRON_TOT); gordel(10.6);
 
   // ---------- kopgevels: onder de galerij de muur, erboven een groot waaierraam met een rand van ronde ruiten
   for (const [z, g] of [[zb, -1], [za, 1]]) {
@@ -265,8 +253,8 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
 
   // ---------- vlaggen aan schuine stokken onder het gewelf
   let doek = {}, stok = [], knop = []; const vlaggen = [], kleur = (k, ...t) => (doek[k] ||= []).push(...t);
-  function vlag(x, z, n, soort, i) { // n: richting de zaal in
-    const zij = [-n[1], n[0]], y = PLAAT - .42, L = 2.9, hel = .52, A = [x + n[0] * .2, y, z + n[1] * .2], p = s => [A[0] + n[0] * L * Math.cos(hel) * s, A[1] + L * Math.sin(hel) * s, A[2] + n[1] * L * Math.cos(hel) * s];
+  function vlag(x, z, n, soort, i, y = PLAAT - .42) { // n: richting de zaal in
+    const zij = [-n[1], n[0]], L = 2.9, hel = .52, A = [x + n[0] * .2, y, z + n[1] * .2], p = s => [A[0] + n[0] * L * Math.cos(hel) * s, A[1] + L * Math.sin(hel) * s, A[2] + n[1] * L * Math.cos(hel) * s];
     for (let k = 0; k < 6; k++) { const a = k / 3 * AS, b = (k + 1) / 3 * AS, q = (s, h, r) => { const o = p(s); return [o[0] + zij[0] * r * Math.cos(h) - n[0] * Math.sin(hel) * r * Math.sin(h), o[1] + Math.cos(hel) * r * Math.sin(h), o[2] + zij[1] * r * Math.cos(h) - n[1] * Math.sin(hel) * r * Math.sin(h)] }; stok.push(...vier(q(0, a, .024), q(0, b, .024), q(1.02, b, .016), q(1.02, a, .016))); for (const [s0, r0, s1, r1] of [[1.0, .02, 1.02, .05], [1.02, .05, 1.045, .02]]) knop.push(...vier(q(s0, a, r0), q(s0, b, r0), q(s1, b, r1), q(s1, a, r1))) }
     // c: over de breedte van het doek (langs de stok), v: omlaag. Het doek valt in plooien die naar onderen dieper worden en naar elkaar toe trekken.
     const lang = 2.65, D = (c, v) => { const s = .2 + .78 * c, o = p(s), w = v * v * .3 + v * .16, m = p(.59), f = 1 - w, golf = (.03 + .11 * v) * Math.sin(c * 15 + i * 1.7) + .05 * v * Math.sin(c * 6 + v * 3 + i); return [m[0] + (o[0] - m[0]) * f + zij[0] * golf, o[1] + (m[1] - o[1]) * w * .8 - lang * v - .1 * v * Math.sin(c * AS), m[2] + (o[2] - m[2]) * f + zij[1] * golf] };
@@ -283,8 +271,8 @@ export function bouwPaleis({ vlak, vier, K, bladen }) {
   let nr = 0; const hang = (l, n, sla = () => false) => l.forEach(([x, z], i) => { if (!sla(x, z, i)) vlag(x, z, n, ['land', 'arnhem', 'stad', 'land', 'gelderland'][nr++ % 5], nr) });
   hang(rijen.rechts, [-1, 0], (x, z, i) => i === rijen.rechts.length - 1); hang(rijen.links, [1, 0], (x, z, i) => !i || i === rijen.links.length - 1); hang(rijen.achter, [0, -1], (x, z, i) => !i || i === rijen.achter.length - 1);
   const KLEUR = { rood: '#a8322c', wit: '#e9e2d0', blauw: '#2f4a7c', zwart: '#26221f', goud: '#c99b35' }, hijs = o => { for (const [k, t] of Object.entries(doek)) vlak(t, KLEUR[k], 3, .95, { vlag: true, ...o }); vlak(stok, '#6b4a2a', 3, .6, o); vlak(knop, '#c79a3c', 0, .35, { metaal: .85, ...o }); doek = {}; stok = []; knop = [] }; hijs();
-  // ook boven de muur zonder galerij en achter het gordijn; niet in het fotobeeld, want op de foto hangen daar geen vlaggen
-  { const a = K.z0 + LIJN, st = (BRON_TOT - a) / 5; hang([1, 2, 3, 4].map(i => [X1 - LIJN, a + st * i]), [-1, 0]); hang(rijen.voor, [0, 1], (x, z, i) => !i || i === rijen.voor.length - 1); hijs({ nietFoto: true }) }
+  // ook boven de muur zonder galerij en op de muur boven het lage gewelf; niet in het fotobeeld, want op de foto hangen daar geen vlaggen
+  { const a = K.z0 + LIJN, st = (BRON_TOT - a) / 5; hang([2, 3, 4].map(i => [X1 - LIJN, a + st * i]), [-1, 0]); { const x0 = K.x0 + LIJN, b = X1 - LIJN - x0, laag = x => cy - NOKVOET + 9.45 + Math.sqrt(R * R - (x - cx) ** 2); for (const f of [.2, .4, .6, .8]) vlag(x0 + b * f, EIND, [0, 1], ['land', 'arnhem', 'stad', 'land', 'gelderland'][nr++ % 5], nr, laag(x0 + b * f) + 1.1) } hijs({ nietFoto: true }) }
 
   giet(bakken);
   return { palen: [...gehad].length ? Object.values(rijen).flat() : [], vlaggen, DEK, LIJN, KAP, PLAAT, NOKVOET };

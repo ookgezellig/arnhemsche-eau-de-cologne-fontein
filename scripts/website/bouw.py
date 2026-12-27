@@ -106,7 +106,17 @@ def in_hoofddeel(h):
     """Zet de kop met de titel (en op de homepage het 3D-model) ook in <main>, zodat een schermlezer met een sprong bij de titel is."""
     return re.sub(r'(<div class="(?:paginakop|scherm)"[^>]*>.*?)<main id="inhoud"([^>]*)>(.*?)</main>', r'<main id="inhoud">\n\1<div\2>\3</div>\n</main>', h.replace('<main class="chat" id="inhoud">', '<main id="inhoud" class="chat">'), count=1, flags=re.S)
 
+def bronpunten(t):
+    """Staan er in een tabelvak alleen losse links achter elkaar, dan wordt dat een lijst met punten. Links die uit een cijfer bestaan blijven naast elkaar."""
+    A = r'<a [^>]*>(?:(?!</a>).)*</a>'
+    def f(m):
+        l = re.findall(A, m[1])
+        if any(len(re.sub('<[^>]+>', '', a)) < 4 for a in l): return m[0]
+        return '<td><ul class="bronpunten">' + ''.join(f'<li>{a}</li>' for a in l) + '</ul></td>'
+    return re.sub(rf'<td>\s*({A}(?:(?:,| en|, en|;)\s+{A})+)\.?\s*</td>', f, t)
+
 def frame(naam, titel, inhoud, bron, omschrijving=''):
+    inhoud = bronpunten(inhoud)
     inhoud = in_hoofddeel(inhoud)
     thuis = naam == 'index.html'; menu = [(u.replace('index.html', '') if thuis else u, t) for u, t in MENU]
     (W / naam).write_text(nieuw_tabblad(f"""<!DOCTYPE html>
@@ -127,9 +137,9 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
 </head>
 <body>
 <a class="spring-naar" href="#inhoud">Naar de inhoud</a>
-<header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul>{lijstje(menu, naam)}<li class="zoekknop"><a href="zoeken.html" title="Zoeken"{" aria-current=page" if naam == "zoeken.html" else ""}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span class="alleen-voor">Zoeken</span></a></li></ul></nav></div></header>
+<header class="sitekop"><div class="maat"><a class="merk" href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="56" height="60" alt="">De Arnhemsche Eau de Cologne-fontein</a><nav aria-label="Hoofdmenu"><ul>{lijstje(menu, naam)}<li class="zoekknop"><a href="zoeken.html" title="Zoeken"{" aria-current=page" if naam == "zoeken.html" else ""}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><span class="alleen-voor">Zoeken</span></a></li></ul></nav><button type="button" class="naareind" aria-label="Naar de onderkant van de pagina" title="Naar de onderkant van de pagina"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13m-6-6 6 6 6-6M4 21h16"/></svg></button></div></header>
 {inhoud}
-<footer class="sitevoet"><div class="maat">
+<footer class="sitevoet" id="voet" tabindex="-1"><div class="maat">
  <div class="voetmerk"><a href="index.html" title="Naar de homepage"><img src="site/beelden/logo.svg" width="112" height="120" alt="Logo: de fontein"><strong>De Arnhemsche Eau de Cologne-fontein</strong></a></div>
  <div><h2>De fontein</h2><ul>{lijstje(menu, naam)}</ul></div>
  <div><h2>Over de reconstructie</h2><ul>{lijstje([(u, t) for u, t, _ in ACHTER] + OVER, naam)}</ul></div>
@@ -140,8 +150,10 @@ def frame(naam, titel, inhoud, bron, omschrijving=''):
  <p><button type="button" class="letterkeuze" aria-pressed="false">Letter zonder schreven</button></p></div>
 </div></footer>
 <script>{{/* oude links naar een hoofdstuk dat een ander nummer kreeg of is verhuisd */const o=decodeURIComponent(location.hash.slice(1)),m=/^\\d+-(.+)/.exec(o);if(m&&!document.getElementById(o)){{if(m[1]==="de-bezoekers-op-de-website")location.replace("bronnen.html#de-figuren-in-het-3d-model");else{{const d=[...document.querySelectorAll("[id]")].find(e=>e.id.replace(/^\\d+-/,"")===m[1]);if(d)location.replace("#"+d.id)}}}}else if(o==="hoe-zag-het-paleis-voor-volksvlijt-er-vanbinnen-uit"&&!document.getElementById(o))location.replace("bronnen.html#de-zaal-in-het-3d-model")}}</script>
+<script type="module">import {{ laadblok }} from "./site/laadblok.js";document.querySelectorAll("main img[src]").forEach(laadblok)</script>
 <script>{{const z=new URLSearchParams(location.search).get("zoek");if(z)import("./site/markeer.js").then(m=>m.markeer(z))}}</script>
 <script>{{const k=document.querySelector(".letterkeuze"),h=document.documentElement.classList,z=()=>k.setAttribute("aria-pressed",h.contains("rustig"));z();k.onclick=()=>{{const y=k.getBoundingClientRect().top;h.toggle("rustig");z();scrollBy({{top:k.getBoundingClientRect().top-y,behavior:"instant"}});try{{localStorage.setItem("letter",h.contains("rustig")?"rustig":"")}}catch{{}}}}}}</script>
+<script>{{const k=document.querySelector(".naareind"),v=document.getElementById("voet"),e=document.documentElement,laag=()=>scrollY>200&&scrollY+innerHeight>=v.offsetTop+Math.min(200,v.offsetHeight/2);let op=false;const zet=()=>{{if(laag()===op)return;op=!op;k.classList.toggle("op",op);k.title=op?"Terug naar boven":"Naar de onderkant van de pagina";k.setAttribute("aria-label",k.title)}};addEventListener("scroll",zet,{{passive:true}});k.onclick=()=>{{if(op)return scrollTo({{top:0,behavior:"instant"}});const ga=()=>scrollTo({{top:e.scrollHeight,behavior:"instant"}});ga();v.focus({{preventScroll:true}});/* beelden die onderweg laden maken de pagina langer */let n=0;const t=setInterval(()=>{{if(++n>8)clearInterval(t);else ga()}},150);for(const s of["touchstart","wheel","keydown","pointerdown"])addEventListener(s,()=>clearInterval(t),{{once:true,passive:true}})}}}}</script>
 </body>
 </html>
 """), encoding='utf-8', newline='\n')
@@ -203,7 +215,8 @@ KRANT = []
 def pagina(f):
     t = f.read_text(encoding='utf-8'); titel = re.search(r'<!-- titel: (.*?) -->', t)[1]; om = re.search(r'<!-- omschrijving: (.*?) -->', t)[1]
     t = re.sub(r'<!-- (titel|omschrijving): .*? -->\n?', '', t)
-    t = re.sub(r'\{\{deel:([\w-]+)\}\}', lambda m: (f.parent / 'delen' / (m[1] + '.html')).read_text(encoding='utf-8').rstrip(), t)
+    for _ in (0, 1): # een deel mag zelf ook een deel invoegen
+        t = re.sub(r'\{\{deel:([\w-]+)\}\}', lambda m: (f.parent / 'delen' / (m[1] + '.html')).read_text(encoding='utf-8').rstrip(), t)
     t = re.sub(r'\{\{knipsel:(.*?)\}\}', knipsel, t); t = re.sub(r'\{\{krantbladen\}\}', krantbladen, t); t = re.sub(r'\{\{krantmuur\}\}', krantmuur, t)
     for k, w in (('standlijst', standlijst), ('standkeuze', standkeuze), ('zaalpraat', zaalpraat)): t = re.sub(r'\{\{' + k + r'\}\}', w, t)
     # onderdelen die nog in de maak zijn verschijnen pas als hun bestand er is
@@ -288,3 +301,9 @@ if __name__ == '__main__':
         if n != 'gesprek.html': document(b, n) if (W / b).exists() else print('nog niet klaar:', b)
     gesprek()
     zoekindex.maak(KRANT, [DEEL1, DEEL2])
+
+# GitHub Pages neemt een site tot 1 GB aan
+import subprocess
+_l = subprocess.run(['git', 'ls-files', '-co', '--exclude-standard', '-z'], cwd=W, capture_output=True).stdout.decode('utf-8').split('\0'); _g = sum((W / f).stat().st_size for f in _l if f and (W / f).is_file()) / 1e6
+print(f'De site is {_g:.0f} MB. De grens is 1000 MB.')
+if _g > 950: raise SystemExit('Te groot voor GitHub Pages. Bespaar eerst, bijvoorbeeld op de losse STL-bestanden in 3d-modellen.')

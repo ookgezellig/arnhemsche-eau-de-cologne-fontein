@@ -845,8 +845,8 @@ export const ZAALUITLEG = {
   "soort": "paleis",
   "titel": "De muur zonder galerij",
   "kort": "Een gladde muur die naar binnen buigt, naar de foto van de fontein. Klik voor de bron.",
-  "tekst": "Op de foto van de fontein is rechts een muur zonder galerij te zien. Bovenaan loopt een band met vakken en een lijst. Daarboven buigt de gladde muur naar binnen, tot onder een sierlijst. Die heeft dunne richels, een fijn getand randje, een dikke rand van bladeren, gladde lijsten en nog een smal bladrandje. Naast het gordijn loopt een lichte rib met de bocht mee.",
-  "vul": "Op de foto begint de kroonlijst eerder. Hier is de bocht hoger gemaakt, zodat hij aansluit op de bovenste verdieping van de grote zaal. De sierlijst volgt de foto van onder naar boven, maar is kleiner. De vorm van de bladeren is vereenvoudigd, want op de foto zijn ze niet scherp. Boven de lijst zie je op de foto nog een plafond met vakken. Dat staat hier niet, want daar begint de bovenste verdieping. Van de ribben is er op de foto één te zien. De andere zijn herhaald. Kies je Originele foto, dan zie je eerst de lijst zoals op de foto.",
+  "tekst": "Op de foto van de fontein is rechts een muur zonder galerij te zien. Bovenaan loopt een band met vakken en een lijst. Daarboven buigt de gladde muur naar binnen, tot onder een sierlijst. Die heeft dunne richels, een rand van bladeren en een getand randje. Boven de lijst liggen schuine vakken, tot aan het plafond. Naast het gordijn loopt een lichte rib met de bocht mee.",
+  "vul": "De maten zijn uit de foto teruggerekend en dus geschat. De bladeren zijn vereenvoudigd, want op de foto zijn ze niet scherp. Het gladde veld boven de vakken en de bovenste verdieping zijn ingevuld: dat stuk staat niet op de foto.",
   "beelden": [
    {
     "src": "site/beelden/paleis/muurlijst-foto.jpg",
@@ -870,12 +870,41 @@ export const ZAALUITLEG = {
    }
   ]
  },
+ "fotogewelf": {
+  "soort": "paleis",
+  "titel": "Het gewelf achter het gordijn",
+  "kort": "Een gestukte boog met ronde velden, naar de foto van de fontein. Klik voor de bron.",
+  "tekst": "Boven het gordijn is op de foto van de fontein een stuk plafond te zien. Je herkent een brede boog met een rij ronde velden, en daarachter een gestukt gewelf. Het glazen dak van de grote zaal is er niet te zien. Hekking tekende in een zijzaal van het Paleis ook zo’n boog.",
+  "vul": "Op de foto zie je alleen een stukje van de rechterkant. De linkerkant is gespiegeld. Waar dit lage gewelf ophoudt en het hoge glazen dak begint, is niet bekend. De muur ertussen, met de vlaggen, is dus bedacht.",
+  "beelden": [
+   {
+    "src": "site/beelden/paleis/muurlijst-foto.jpg",
+    "bij": "De muur en de sierlijst op de foto van de fontein, 1875 of 1876. Uitsnede. Koninklijke Verzamelingen",
+    "url": "https://www.koninklijkeverzamelingen.nl/collectie/reukwaterfontein-voor-de-wereldtening-43125"
+   },
+   {
+    "src": "bronnen/paleis/hekking-zijzaal-1864.jpg",
+    "bij": "Een zijzaal, tekening van Willem Hekking jr., 1864",
+    "url": "https://commons.wikimedia.org/wiki/File:Willem_Hekking,_Afb_KOG-AA-2-24-507.jpg"
+   }
+  ],
+  "links": [
+   {
+    "naam": "Alle beelden van het interieur op Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Paleis_voor_Volksvlijt_interior"
+   },
+   {
+    "naam": "Lees meer op Wikipedia: Paleis voor Volksvlijt",
+    "url": "https://nl.wikipedia.org/wiki/Paleis_voor_Volksvlijt"
+   }
+  ]
+ },
  "gordijn": {
   "soort": "paleis",
   "titel": "Het gordijn",
   "kort": "Naar de foto van de fontein. Klik voor de bron.",
   "tekst": "Voor de foto hing er een groot doek achter de fontein. De plooien, de bovenrand en de tekening van de stof in het model zijn van de foto afgeleid. Met de knop Gordijn opzij schuif je het weg.",
-  "vul": "De foto is eenkleurig, dus het rood is gekozen. Links van de foto is het doek met hetzelfde patroon aangevuld, tot aan de galerij. Waar het aan hing, is op de foto niet te zien. De draad van muur tot muur, de ringen en het openschuiven zijn dus bedacht, net als de ruimte erachter.",
+  "vul": "De foto is eenkleurig, dus het rood is gekozen. Links van de foto is het doek met hetzelfde patroon aangevuld, tot aan de galerij. Waar het aan hing, is op de foto niet te zien. De draad van muur tot muur, de ringen en het openschuiven zijn dus bedacht. Van de ruimte erachter toont de foto alleen een stukje plafond.",
   "beelden": [
    {
     "src": "site/beelden/paleis/gordijn-foto.jpg",

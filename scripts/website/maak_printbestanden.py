@@ -37,6 +37,8 @@ for g, titel in json.loads((W / 'scripts/website/onderdelen.json').read_text('ut
         if m: G[g] = [x.replace('$1', m[1] if m.groups() else '') for x in l]; break
     else: G[g] = [g] if g in B else []
     print('  ', g, '|', titel, '->', G[g] or 'GEEN'); assert all(x in B for x in G[g]), G[g]
+for D in (B, FIG):
+    for b in D.values(): b['kb'] = [max(1, round((W / b[k]).stat().st_size / 1000)) for k in ('mf', 'stl')]
 (W / 'site/printbestanden.js').write_text('// Gemaakt door scripts/website/maak_printbestanden.py. Maten in mm, breed, diep en hoog, in printstand.\nconst STUK = ' + json.dumps(B, separators=(',', ':')) + ';\nexport const FIGUUR = ' + json.dumps(FIG, separators=(',', ':')) + ';\nconst REGELS = ' + json.dumps(REGELS, separators=(',', ':')) + ''';
 // de printstukken bij een naam in het 3D-model, als [naam, bestanden]
 export function printstukken(g) {

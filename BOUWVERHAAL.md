@@ -259,16 +259,28 @@ Het resultaat is 25,5 cm hoog en 15,4 cm breed, op een schaal van ongeveer 1 op 
 
 Opnieuw maken: `python scripts/bouwplaat.py`.
 
+### De kijkdoos
+
+De [kijkdoos](kijkdoos) is de zaal in het klein, met de fontein in laagjes achter elkaar. Je plakt 9 vellen A4 in een doos en kijkt door een gat naar binnen. Bij de pdf zitten 2 vellen uitleg.
+
+- **Hoe het werkt:** de vellen zijn plaatjes van het 3D-model, elk van een ander stuk van de zaal.
+- **Wat is nagerekend:** alles past op A4, elk figuur heeft een voetje om op te staan en door het gat zie je de fontein bijna helemaal vrij.
+- **Wat niet is nagerekend:** of er genoeg licht in de doos komt. Niemand heeft hem nog gemaakt.
+
+Opnieuw maken: `python scripts/kijkdoos_beelden.py` en daarna `python scripts/kijkdoos.py`.
+
 ### In lagen, als een hoogtekaart
 
-Het [lagenmodel](lagenmodel) is de fontein in 106 horizontale plakken van 3 mm karton. Het wordt 31,8 cm hoog en 19,8 cm breed, ongeveer 1 op 17.
+Het [lagenmodel](lagenmodel) is de fontein in 85 horizontale plakken van 3 mm karton. Het wordt 33 cm hoog en 19,8 cm breed, ongeveer 1 op 17.
 
-- **Hoe het werkt:** een script snijdt het 3D-model in plakken en legt de 205 stukken op 26 vellen A4. Kleine stukken liggen in het gat van de grote ringen. Op elke laag staat een stippellijn voor de volgende.
+- **Hoe het werkt:** een script snijdt het 3D-model in plakken en legt de 173 stukken op 26 vellen A4. Kleine stukken liggen in het gat van de grote ringen. Op elke laag staat een stippellijn voor de volgende.
+- **Losse figuren:** in de eerste versie waren de maagd, de ridders en de wapens niet te herkennen, want een horizontale plak van een arm of een gezicht is maar een vlekje. Ze zijn nu losse stapeltjes van 2 mm karton, rechtop gesneden van achter naar voren. Dat zijn 119 stukken op één vel. Ook acht leeuwtjes doen nu mee.
 - **Stevig:** satéprikkers gaan door de hoeken van de kast, door de standaards en door de zuil.
-- **Wat is nagerekend:** elk stuk past op het papier, niets overlapt en elk stuk rust op de laag eronder. Het kleinste stuk is 27 vierkante millimeter.
+- **Wat is nagerekend:** elk stuk past op het papier, niets overlapt, elk stuk rust op de laag eronder en elke figuur heeft een voet om op te staan. Het kleinste stuk is 15 vierkante millimeter.
 - **Wat niet is nagerekend:** of het stevig genoeg is en hoe lang het snijden duurt. Niemand heeft het nog gemaakt.
-- **Dikker gemaakt:** wat smaller is dan 2,6 mm kun je niet netjes snijden. Rijen flesjes werden daardoor een golvende rand. De zuiltjes zijn rechte strookjes.
-- **Weggelaten:** de stang, de deurtjes, de leeuwtjes op de zuiltjes, de vrouw in het wit en de zwaarden van twee ridders.
+- **Dikker gemaakt:** te smalle delen kun je niet netjes snijden. Rijen flesjes werden daardoor een golvende rand, en de benen van een ridder één blokje.
+- **Gedrukt in plaats van gesneden:** gezichten en plooien staan op het papier.
+- **Weggelaten:** de drakenkoppen, de stang, de deurtjes, de leeuwenkopjes boven, de vrouw in het wit en de zwaarden van twee ridders.
 
 Opnieuw maken: `python scripts/karton_lagen.py`.
 

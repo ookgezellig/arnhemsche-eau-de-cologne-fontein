@@ -169,7 +169,7 @@ dof en iets oneffen. De korrel, de spikkels en de precieze tint zijn ingevuld.
 om afwijkend, groter glas gaat is redelijk zeker, de vormen zijn dat niet.
 
 **Wat de kranten zeggen.** Een ooggetuige zag in 1875 "prachtige flacons van verschillende grootten en vorm"
-([Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003)). De krant uit
+([Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:a0008)). De krant uit
 1879 noemt "tallooze kristallen flacons" op "sierlijke étagères".
 
 **Ingevuld in het model:** alle kleuren, het figuurtje op het etiket van soort 4, hoe het etiket van soort 1 rondom verder
@@ -278,7 +278,7 @@ De twee schattingen van de zijde schelen 4 tot 6%. De plattegrond gaat voor, wan
 schaal.
 
 **Wat de krant zegt.** De Arnhemsche Courant van
-[9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:p001) geeft de oudste maten: een hoogte van
+[9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:a0002) geeft de oudste maten: een hoogte van
 "ongeveer zes meter", en een breedte van "ruim vijf meter" voor "het voetstuk met de drie ontvangbekkens".
 
 - De "ruim vijf meter" kan de diagonaal zijn geweest. Dat is een vermoeden.
@@ -385,7 +385,7 @@ Op foto 3 zijn **drie** ridders te zien. Vanaf het midden van de zuil staan ze o
 
 | Aanwijzing | Wijst op |
 |---|---|
-| Het nieuws van den dag, [28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003), door iemand die de fontein in Amsterdam zag: "terwijl het geheel gedragen wordt door vier beelden" | vier |
+| Het nieuws van den dag, [28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:a0008), door iemand die de fontein in Amsterdam zag: "terwijl het geheel gedragen wordt door vier beelden" | vier |
 | Drie op 50 graden beslaan nog geen derde deel van de omtrek | niet gelijk verdeeld; aan de achterkant is ruimte voor meer |
 | De stereofoto toont er één, aan de linkerkant | sluit niets uit |
 | Geen enkele foto toont de rechterachterkant onder de schaal | geen bewijs voor of tegen |
@@ -395,16 +395,16 @@ rechtsachter zou dit beslissen.
 
 ## 10. Goud en zink
 
-**Rood en groen.** Het [Rotterdamsch Nieuwsblad van 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005)
+**Rood en groen.** Het [Rotterdamsch Nieuwsblad van 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:a0041)
 schrijft over de fontein op de wereldtentoonstelling in Parijs: "Voorts is het heele ding hard rood en leelijk groen geverfd".
 Dat is de enige gevonden tekst die de kleuren noemt, en ze passen bij de presentatietekening. Het bericht is van twee jaar na
 Philadelphia. Dat de fontein in de tussentijd is overgeschilderd, is niet uit te sluiten.
 
-**Bont.** Volgens het [Dagblad van Zuidholland van 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005)
+**Bont.** Volgens het [Dagblad van Zuidholland van 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:a00045)
 vonden sommigen de fontein in Amsterdam "wat te bont van kleur". Dat pleit voor kleur vanaf het begin, zonder te zeggen welke.
 Een krant uit 1875 noemt het voetstuk een "sierlijk geschilderd en rijk geornamenteerd vierkant".
 
-**Zink als materiaal.** Het [Dagblad van Zuidholland van 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:p00001)
+**Zink als materiaal.** Het [Dagblad van Zuidholland van 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:a00011)
 schrijft "een zes meter hooge fontein (van zink)".
 
 **Goud.** Er was zichtbaar verguldsel:
@@ -497,11 +497,11 @@ camera van bevinding 1 en nog niet met de camera van bevinding 12. Het model is 
 
 | Bron | Tekst |
 |---|---|
-| [Arnhemsche Courant, 9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:p001) | Het reservoir kan "driehonderd liter bevatten". "Een dag lang kan de fontein dit welriekende water uitspuiten, dat in het voetstuk weder wordt opgevangen, waarvan een gedeelte daartoe is ingerigt" |
-| [Dagblad van Zuidholland, 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:p00001) | De fontein kan "een dag lang achtereen springen" |
-| [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:p002) | De fontein "uit drie slangenkoppen spuit en het water in drie schoone vazen werpt" |
-| [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005) | De eau de cologne had "in den laatsten tijd" plaatsgemaakt voor gewoon water uit Philadelphia |
-| [Dagblad van Zuidholland, 7 oktober 1878](https://resolver.kb.nl/resolve?urn=MMKB19:003585031:mpeg21:p00001) | In Parijs: "een paar dunne straaltjes .... water" |
+| [Arnhemsche Courant, 9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:a0002) | Het reservoir kan "driehonderd liter bevatten". "Een dag lang kan de fontein dit welriekende water uitspuiten, dat in het voetstuk weder wordt opgevangen, waarvan een gedeelte daartoe is ingerigt" |
+| [Dagblad van Zuidholland, 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:a00011) | De fontein kan "een dag lang achtereen springen" |
+| [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:a0007) | De fontein "uit drie slangenkoppen spuit en het water in drie schoone vazen werpt" |
+| [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:a00045) | De eau de cologne had "in den laatsten tijd" plaatsgemaakt voor gewoon water uit Philadelphia |
+| [Dagblad van Zuidholland, 7 oktober 1878](https://resolver.kb.nl/resolve?urn=MMKB19:003585031:mpeg21:a00002) | In Parijs: "een paar dunne straaltjes .... water" |
 | Bericht uit 1879, in artikel 2 | Een "nooit ophoudende dunne straal" |
 
 Geen bron noemt een pomp, leidingen, afvoeren, een kraan of een vulopening.
@@ -554,19 +554,22 @@ noemt die draken, die van 1876 slangenkoppen.
 
 | Wanneer | Waar | Bron |
 |---|---|---|
-| November 1875 | Zinkfabriek van Van der Made, Arnhem | [Arnhemsche Courant, 9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:p001) |
-| December 1875 tot januari 1876 | Paleis voor Volksvlijt, Amsterdam | [Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:p003) en [de advertentie van 5 januari 1876](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:p002) (rechtsonder op de pagina) |
-| 1876 | Philadelphia, "voor het bureau der Nederl. Hoofdcommissie", tegen de balustrade van de Braziliaanse afdeling | [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:p002) en [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:p00005) |
-| Maart 1877 | Nutszaal, Arnhem: alleen een "kolossale vergulde beeldengroep" | [Arnhemsche Courant, 24 maart 1877](https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:p002) |
+| November 1875 | Zinkfabriek van Van der Made, Arnhem | [Arnhemsche Courant, 9 november 1875](https://resolver.kb.nl/resolve?urn=MMKB08:000086642:mpeg21:a0002) |
+| December 1875 tot januari 1876 | Paleis voor Volksvlijt, Amsterdam | [Het nieuws van den dag, 28 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010062343:mpeg21:a0008) en [de advertentie van 5 januari 1876](https://resolver.kb.nl/resolve?urn=ddd:010062413:mpeg21:a0008) (rechtsonder op de pagina) |
+| 1876 | Philadelphia, "voor het bureau der Nederl. Hoofdcommissie", tegen de balustrade van de Braziliaanse afdeling | [Het nieuws van den dag, 25 juli 1876](https://resolver.kb.nl/resolve?urn=ddd:010062602:mpeg21:a0007) en [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:a00045) |
+| Maart 1877 | Nutszaal, Arnhem: alleen een "kolossale vergulde beeldengroep" | [Arnhemsche Courant, 24 maart 1877](https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:a0003) |
 | Februari 1878 | Grote zaal van het Nutsgebouw, Arnhem: de etalage "met werkende Fonteinen", bestemd voor Parijs | [Arnhemsche Courant, 4 februari 1878](https://resolver.kb.nl/resolve?urn=MMKB08:000095332:mpeg21:a0024) |
-| 1878 | Wereldtentoonstelling, Parijs | [Rotterdamsch Nieuwsblad, 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:p005) |
-| 1879 | Musis Sacrum, Arnhem | [Rotterdamsch Nieuwsblad, 25 augustus 1879](https://resolver.kb.nl/resolve?urn=ddd:011006498:mpeg21:p005) |
+| 1878 | Wereldtentoonstelling, Parijs | [Rotterdamsch Nieuwsblad, 31 juli 1878](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:a0041) |
+| 1879 | Musis Sacrum, Arnhem | [Rotterdamsch Nieuwsblad, 25 augustus 1879](https://resolver.kb.nl/resolve?urn=ddd:011006498:mpeg21:a0017) |
 
 **De advertentie van januari 1876.** Voor 25 cent was "De Monster-Etalage", "vervaardigd door den architect P. J. H. Cuypers", enkele dagen
 te zien. De fontein stond dus compleet in Amsterdam voordat ze naar Philadelphia ging. Dat ondersteunt dat foto 1, 2 en 3 daar zijn gemaakt, maar
 bewijst het niet: de advertentie noemt geen foto.
 
-**De beeldengroep van 1877.** Welke beelden dit waren, staat er niet. In dezelfde zaal ontsprong een aparte eau de cologne-fontein uit "een tusschen
+**Al voor de opening in Philadelphia.** De krant van 15 mei 1876 drukt [een brief van 27 april 1876](https://resolver.kb.nl/resolve?urn=ddd:010062539:mpeg21:a0064) af. De verslaggever ziet de fontein
+dan al in de zaal staan, dertien dagen voor de opening op 10 mei. Of ze klaar was en al spoot, staat er niet.
+
+**De beeldengroep van 1877.** De groep stond op een tentoonstelling met de prijzen van een loterij, voor gereedschap voor leerlingen van de Ambachtsschool. Welke beelden dit waren, staat er niet. In dezelfde zaal ontsprong een aparte eau de cologne-fontein uit "een tusschen
 groen verscholen rotsje". Dat was dus een andere fontein.
 
 **Februari 1878.** Deze aankondiging staat ook in deel 2 van het artikel van Olaf Janssen. De fontein was dus na Philadelphia terug in Arnhem en werkte nog. Ze was "bekroond met de Medaille"
@@ -582,14 +585,14 @@ omdat er nog auteursrecht op kan rusten: [De Tijd, 24 december 1958](https://res
 
 ## 17. De zaal achter de fontein
 
-Op foto 3 is boven het gordijn een deel van de zaal te zien. In de fotostand toont de website dat stuk zoals op de foto. De rest van de zaal volgt andere beelden van het
+Op foto 3 is boven het gordijn een deel van de zaal te zien. Dat stuk zit sinds 27 december 2026 vast in de zaal, ook als je rondloopt of het gordijn opzij schuift. Daarvoor stond het er alleen in de fotostand. De rest van de zaal volgt andere beelden van het
 Paleis voor Volksvlijt, zie [Bronnen en keuzes](BRONNEN.md#de-zaal-in-het-3d-model).
 
 | Te zien op foto 3 | Ingevuld op de website |
 |---|---|
 | Een sierlijst met een band van bladeren en een eierlijst | De exacte maten. Ze zijn teruggerekend uit de foto en dus geschat |
 | Daarboven een tweede lijst met een tandlijst, met panelen ertussen | De patronen in detail, en alle kleuren |
-| Een gewelf met een gordelboog met ronde rozetten | Hoe het gewelf verderop liep |
+| Een gewelf met een gordelboog met ronde rozetten | De linkerhelft (gespiegeld) en hoe het gewelf verderop liep. De muur tussen dit lage gewelf en het hoge glazen dak is bedacht |
 | Een lichte boog in de hoek bij het gordijn | De kraagstenen |
 | Fries: stijlen op circa 1,88 m van elkaar (geschat), donkere schaduwnaden en kleine haakjes op de lijst | Hoe de fries buiten beeld doorliep |
 | Lambrisering: een geprofileerde bovenlijst met meerdere lijnen, en rechts een paneel met een dubbele bies | De herhaling om de 1,88 m, gelijk met de stijlen in de fries |
@@ -652,7 +655,8 @@ Links, midden en rechts staan dezelfde soorten als erboven. Dat koos Olaf. Het o
 ## 20. Wat de extra krantenberichten toevoegen
 
 Voor de website zijn 43 berichten extra uitgeknipt, over de fontein en over de fabriek. Ze staan met link in de
-[tabel](bronnen/kranten/README.md) en op de krantenpagina van de website. Dit valt op naast de twee artikelen:
+[tabel](bronnen/kranten/README.md) en op de krantenpagina van de website. In december 2026 zijn alle uitsneden nog eens naast de pagina gelegd.
+Sindsdien staan de lange brieven er helemaal op. Dit valt op naast de twee artikelen:
 
 - **De wapens.** [Het vaderland van 1 januari 1876](https://resolver.kb.nl/resolve?urn=MMKB23:001400001:mpeg21:a00012) noemt Nederland, *Arnhem* en Keulen. De berichten van eind
   december 1875 noemen Nederland, Keulen en Amerika. Een vergissing van de verslaggever is mogelijk. Het model volgt de meerderheid.
@@ -667,6 +671,16 @@ Voor de website zijn 43 berichten extra uitgeknipt, over de fontein en over de f
 - **De oprichting.** De vergunning uit december 1873 noemt alleen Van den Bergh. De akte met Verwaaijen is van 15 maart 1875 en werkt terug tot
   1 oktober 1873.
 - **De prijs in Parijs.** Een advertentie uit 1879 claimt de hoogste bekroning. Het was een eervolle vermelding.
+- **Niet alleen de fontein kreeg kritiek.** De kranten uit Parijs zijn boos over de hele Nederlandse afdeling: een doolhof met schotten, ruwe tafels en bruin
+  katoen. Het [Rotterdamsch Nieuwsblad](https://resolver.kb.nl/resolve?urn=ddd:011006246:mpeg21:a0041) rekent de Arnhemse fabriek juist tot de besten. Volgens het
+  [Dagblad van Zuidholland](https://resolver.kb.nl/resolve?urn=MMKB19:003585031:mpeg21:a00002) was dit bijna de enige stand met genoeg uitleg.
+- **Vorm en kleur.** Johan Gram noemt in Het nieuws van den dag van 17 juni 1878 het beeldhouwwerk artistiek en had het liever in de kleur van eikenhout gezien.
+- **De buurman in Philadelphia.** Het lakwerk van G.J. Nooyen uit Rotterdam stond volgens de brief van 12 juli 1876 "slechts een stap verder". Samen met de fontein
+  trok het de meeste dames. Hoe letterlijk die ene stap is, weten we niet.
+- **Een tweede fontein in Arnhem.** In 1879 stond midden in de voorste zaal een waterfontein van zes el hoog. Die is niet van Cuypers. Volgens Keller viel de
+  eau-de-cologne-fontein daarbij in het niet.
+- **De dood van Starke.** De brief die zijn dood meldt is gedateerd op 21 augustus 1876, een dag na zijn sterfdag, en noemt hem al begraven. Dat past slecht bij elkaar.
+  De verklaring kennen we niet.
 - **Na 1879** is er geen bericht over de fontein gevonden. De fabriek deed in 1881 mee in Leeuwarden en in 1883 in Amsterdam, maar volgens Olaf wijst
   niets erop dat de fontein daar stond.
 
@@ -704,7 +718,7 @@ Wikimedia Commons en Delpher. Het is geen volledig overzicht.
 - **Vrouwenarbeid.** Later in 1898 wordt de fabriek genoemd bij de Nationale Tentoonstelling van Vrouwenarbeid in Den Haag.
 - **Eigen merk.** In december 1898 wordt een fabrieksmerk ingeschreven onder nummer 13328.
 - **Rondleiding en laboratorium.** In 1899 beschrijft de Arnhemsche Courant een bezoek aan de fabriek, in 1900 het laboratorium.
-- **Verkoop in 1905.** De [openbare verkoop ging niet door](https://resolver.kb.nl/resolve?urn=MMKB08:000096148:mpeg21:a0034), want de zaak was al onderhands verkocht. Daarna komt Oudshoorn in beeld.
+- **Verkoop in 1905.** Boven de [advertentie van 28 maart 1905](https://resolver.kb.nl/resolve?urn=MMKB08:000097017:mpeg21:a0037) staat "Wegens vertrek naar Indië". Dat is de reden dat de eigenares stopt. De [openbare verkoop ging niet door](https://resolver.kb.nl/resolve?urn=MMKB08:000096148:mpeg21:a0034), want de zaak was al onderhands verkocht. Daarna komt Oudshoorn in beeld.
 - **Einde.** In 1933 noemt een bericht Verhoeven, aan de Velperweg 83. Op 1 mei 1937 sloot de zaak.
 
 De berichten waarop dit rust staan op de [krantenpagina](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/kranten.html).

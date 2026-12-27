@@ -31,6 +31,16 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - Alle krantenuitsneden staan in `bronnen/kranten/` en heten `jjjj-mm-dd-krant.jpg`, met een kort achtervoegsel
   bij meer berichten uit dezelfde krant. De README daar wordt gemaakt door `scripts/website/maak_berichten.py`.
 - Zoek in Delpher, en geef bij elk bericht de link en de plek op de pagina.
+- Link naar het artikelnummer als dat klopt, en anders naar de juiste pagina. Loopt een bericht door, dan telt de pagina waar het begint.
+  Controleer nieuwe links met `python scripts/kranten/controleer_links.py`.
+- Knip altijd het hele artikel uit, van kop tot ondertekening, ook als het maar voor een klein deel over de fontein gaat. Loopt het door in andere kolommen of op een
+  andere pagina, voeg de delen dan in leesvolgorde samen tot één beeld. Zo gaat het:
+  1. `python scripts/kranten/lees_artikel.py <link>` leest het artikel uit de structuurdata van de KB, met de plek van elke alinea. Kijk ook zelf naar de pagina.
+  2. Zet de vakken in `scripts/kranten/knip_berichten.py` en knip.
+  3. `python scripts/kranten/controleer_uitsneden.py <werkmap> <naam>` toont wat er boven en onder staat. Bekijk dat.
+  4. Schrijf de hele tekst over van de scan in `voorleesteksten/`. Een onleesbare plek wordt `[onleesbaar]`.
+  5. Pas samenvatting, wat er staat en duiding aan, maak het geluid (`maak_voorlezen.py`) en de markering (`maak_meelezen.py`) opnieuw, en draai `maak_berichten.py`.
+  6. Zet bij een lang artikel de eerste woorden van het stuk over de fontein in `scripts/kranten/passages.json`. Dan komt er een knop "Naar de fontein".
 - De fontein was niet in Leeuwarden (1881) of Amsterdam (1883). De jaren na 1897 onderzoekt Olaf nog.
 
 ## Website
@@ -48,7 +58,15 @@ python scripts/prompts_bijwerken.py ~/.claude/projects/*arnhemsche*/*.jsonl
 - Beweegt er iets in de zaal, breng de bezoeker er dan eerst naartoe.
 - De site moet blijven voldoen aan WCAG 2.2 AA. Klopt de pagina Toegankelijkheid niet meer, pas die dan aan.
 - Gebruik geen officieel LEGO-logo. Zeg bij elke bouwmanier eerlijk of die al is uitgeprobeerd.
-- Zelf maken staat overal van makkelijk naar moeilijk: bouwplaat, lagenmodel, 3D-printen, hout, Lego.
+- Zelf maken staat overal van makkelijk naar moeilijk: kijkdoos, bouwplaat, lagenmodel, 3D-printen, hout, Lego.
+- De site moet onder de 1 GB blijven, de grens van GitHub Pages. `bouw.py` telt bij elke keer bouwen hoe groot de site is en stopt boven 950 MB. Kijk
+  daar bij elke toevoeging naar. Wordt het krap, begin dan met besparen bij de STL-bestanden, die zijn het grootst.
+- Verandert er een bestand om te printen, te snijden of te frezen? Maak dan de zips opnieuw met `python scripts/website/maak_pakketten.py`.
+- Verandert de kijkdoos, de bouwplaat of het lagenmodel? Maak dan de losse vellen opnieuw met `python scripts/website/maak_vellen.py`. Bied vellen aan als pdf en JPG, niet als WebP.
+- Meer bronnen of links bij elkaar staan als losse punten onder elkaar, niet als één tekstblok.
+- Verandert de zaal? Maak dan ook de kijkdoos opnieuw met `python scripts/kijkdoos.py beelden`.
+- Wat nog laadt, heeft de vorm van wat er komt: grijze regels voor tekst, een kloppend blok in de maat van het beeld voor een beeld.
+- Een download begint nooit vanzelf. Eerst een venster met wat het is en wat je ermee doet, met Annuleren.
 - Figuren en wapenschilden krijgen geen zwaarden, pijlen of andere wapens.
 
 ## Wikimedia Commons

@@ -23,8 +23,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1873-12-10-arnhemsche-courant.jpg",
   "maat": [
-   1400,
-   431
+   900,
+   277
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 10 december 1873",
@@ -43,8 +43,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1874-01-01-arnhemsche-courant.jpg",
   "maat": [
-   1400,
-   901
+   890,
+   573
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 1 januari 1874",
@@ -57,14 +57,14 @@ export const MEER = [
   "staat": "De krant meldt dat de fabriek van N. L. J. van den Bergh en Co. in werking is. Volgens deskundigen is het water niet minder dan de beroemde eau de cologne van Jean Marie Farina. De prijs is een stuk lager, omdat er geen invoerrechten op zitten. Het is te koop bij de heer Neervoort in de Roggestraat. De krant verwacht een goede toekomst voor deze industrie.",
   "duiding": "Dit is het verhaal waarmee de fabriek jarenlang reclame maakt: net zo goed als Keulen, maar van eigen bodem. Wie de deskundigen zijn, zegt de krant niet.",
   "plek": "linkerkolom, onder het midden van de bladzijde",
-  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000086286:mpeg21:a0022",
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000086286:mpeg21:p006",
   "bij": "p. 6, Delpher"
  },
  {
   "src": "site/beelden/kranten/1874-01-05-arnhemsche-courant.jpg",
   "maat": [
-   1400,
-   692
+   890,
+   440
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 5 januari 1874",
@@ -83,8 +83,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1875-03-20-arnhemsche-courant.jpg",
   "maat": [
-   1400,
-   1509
+   890,
+   960
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 20 maart 1875",
@@ -123,8 +123,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1876-01-01-vaderland.jpg",
   "maat": [
-   972,
-   1361
+   850,
+   1191
   ],
   "soort": "fontein",
   "titel": "Het vaderland, 1 januari 1876",
@@ -163,8 +163,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1876-03-01-arnhemsche-courant.jpg",
   "maat": [
-   1400,
-   956
+   900,
+   615
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 1 maart 1876",
@@ -183,8 +183,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1876-03-25-arnhemsche-courant.jpg",
   "maat": [
-   1400,
-   488
+   890,
+   310
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 25 maart 1876",
@@ -263,8 +263,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1876-12-06-algemeen-handelsblad.jpg",
   "maat": [
-   1192,
-   352
+   990,
+   292
   ],
   "soort": "fabriek",
   "titel": "Algemeen Handelsblad, 6 december 1876",
@@ -283,8 +283,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1877-03-23-arnhemsche-courant.jpg",
   "maat": [
-   1400,
-   905
+   900,
+   547
   ],
   "soort": "fontein",
   "titel": "Arnhemsche Courant, 23 maart 1877",
@@ -303,8 +303,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1877-12-15-noordbrabantsche-courant.jpg",
   "maat": [
-   1387,
-   332
+   870,
+   208
   ],
   "soort": "fabriek",
   "titel": "Provinciale Noordbrabantsche en 's Hertogenbossche courant, 15 december 1877",
@@ -343,8 +343,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1878-06-13-utrechtsch-dagblad.jpg",
   "maat": [
-   1034,
-   752
+   838,
+   10546
   ],
   "soort": "fontein",
   "titel": "Utrechtsch provinciaal en stedelijk dagblad, 13 juni 1878",
@@ -353,18 +353,20 @@ export const MEER = [
    "Utrechtsch provinciaal en stedelijk dagblad"
   ],
   "kort": "Kakelbont in Parijs",
-  "tekst": "De fontein staat op de wereldtentoonstelling in Parijs. De verslaggever vindt haar zwaar en bont, en telt drie dragende beelden.",
-  "staat": "De verslaggever bekijkt de parfums in Parijs. De inzending uit Arnhem noemt hij een beetje zwaar. Op een kakelbont onderstel staat een fontein, gedragen door drie beelden. Het water valt in zware bekkens met donkere kleuren. Bloemen, planten en een klein fonteintje van eau de cologne maken het geheel wat vriendelijker.",
-  "duiding": "Dit bericht telt drie dragende beelden, terwijl kranten uit december 1875 er vier noemen. De schrijver kan zich hebben vergist. Het kleine fonteintje ernaast kennen we verder nauwelijks.",
-  "plek": "onderaan de vierde kolom, en verder in de vijfde kolom",
+  "tekst": "De tiende brief over de wereldtentoonstelling in Parijs, een wandeling langs de hele Nederlandse afdeling. De schrijver vindt de Arnhemse fontein zwaar en bont, en telt drie dragende beelden.",
+  "staat": "De schrijver wandelt snel langs de hele Nederlandse afdeling. Hij ziet rekenblokken, verbandkisten, piano’s, zilver, meubelen en tapijten. Bij de parfums noemt hij de inzending uit Arnhem een beetje zwaar. Op een kakelbont onderstel staat een fontein, gedragen door drie beelden. Het water valt in zware bekkens met donkere kleuren. Bloemen, planten en een klein fonteintje van eau de cologne maken het geheel wat vriendelijker. Ernaast staat het wit met blauwe kastje van Van Marken uit Delft. Volgens de schrijver was er weinig plaats, en stond veel achter schotten.",
+  "duiding": "Dit bericht telt drie dragende beelden, terwijl kranten uit december 1875 er vier noemen. De schrijver kan zich hebben vergist. Het kleine fonteintje erbij kennen we verder nauwelijks. De schrijver is ook over andere inzendingen kritisch, dus zijn oordeel gaat niet alleen over de fontein. Waar de fontein precies stond, blijft onzeker.",
+  "plek": "onderaan bladzijde 1, over alle vijf de kolommen, en verder onderaan de eerste twee kolommen van bladzijde 2. De fontein staat onderaan de vierde kolom en gaat verder in de vijfde",
+  "passage": "De parfumerieën worden hier vertegenwoordigd",
+  "passagenaam": "Naar de fontein",
   "url": "https://resolver.kb.nl/resolve?urn=MMUTRA04:253128160:mpeg21:a00005",
   "bij": "p. 1, Delpher"
  },
  {
   "src": "site/beelden/kranten/1878-06-13-vaderland.jpg",
   "maat": [
-   907,
-   876
+   836,
+   10348
   ],
   "soort": "fontein",
   "titel": "Het vaderland, 13 juni 1878",
@@ -373,18 +375,20 @@ export const MEER = [
    "Het vaderland"
   ],
   "kort": "Een pelgrimstocht naar de fontein",
-  "tekst": "In Parijs lopen dames de hele dag naar de fontein om hun zakdoek te laten besprenkelen. Dat is gratis, en daarna kopen ze flesjes.",
-  "staat": "De verslaggever ruikt de hoek met parfums al voordat hij er is. Dames lopen de hele dag naar een heuveltje met bladeren. Daarop staat een fontein die een krachtige straal eau de cologne omhoog spuit. Bezoekers laten hun zakdoek besprenkelen. De Arnhemse firma verkoopt daardoor een enorme hoeveelheid flesjes.",
-  "duiding": "Niet iedereen in Parijs was dus negatief over de fontein. Het heuveltje met één straal omhoog lijkt niet op de grote fontein van Cuypers. Misschien beschrijft de krant het kleine fonteintje dat een ander verslag van dezelfde dag noemt.",
-  "plek": "rechts, iets boven het midden van de bladzijde",
+  "tekst": "Een brief uit Parijs van 7 juni 1878, over de drukte in de stad en de Nederlandse inzendingen op de wereldtentoonstelling. Dames lopen er de hele dag naar de Arnhemse fontein om hun zakdoek te laten besprenkelen.",
+  "staat": "De schrijver vertelt eerst over de drukte in Parijs, de volle schouwburgen en de preken. Dan loopt hij door de Nederlandse afdeling, die nu helemaal klaar is. Hij ziet er meubelen van Het Loo, tapijten, glas en zilver. In de hoek met parfums ruikt het heerlijk. Dames lopen daar de hele dag naar een heuveltje met bladeren. Daarop staat een fontein die een krachtige straal eau de cologne omhoog spuit. Bezoekers mogen hun zakdoek laten besprenkelen. De Arnhemse firma verkoopt er daardoor heel veel flesjes, en staat gunstiger dan de andere parfumeurs.",
+  "duiding": "Niet iedereen in Parijs was dus negatief over de fontein. Ze staat zelfs in de inhoudsopgave boven de brief. Het heuveltje met één straal omhoog lijkt niet op de grote fontein van Cuypers. Misschien beschrijft de krant het kleine fonteintje dat een ander verslag van dezelfde dag noemt. Zeker weten we dat niet.",
+  "plek": "begint in de vierde kolom, iets onder het midden, en loopt door in de vijfde en zesde kolom, boven het feuilleton. Het slot staat op bladzijde 2, bovenaan de eerste kolom. De fontein staat in de zesde kolom, iets boven het midden",
+  "passage": "Iets verderop wordt men aangenaam",
+  "passagenaam": "Naar de fontein",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB23:001403136:mpeg21:a00003",
   "bij": "p. 1, Delpher"
  },
  {
   "src": "site/beelden/kranten/1878-06-17-nieuws-van-den-dag.jpg",
   "maat": [
-   1400,
-   631
+   845,
+   6354
   ],
   "soort": "fontein",
   "titel": "Het nieuws van den dag, 17 juni 1878",
@@ -393,18 +397,20 @@ export const MEER = [
    "Het nieuws van den dag"
   ],
   "kort": "Een harlekijnenpak",
-  "tekst": "Deze verslaggever vindt de vorm mooi, maar de kleuren vreselijk. De neus geniet, het oog lijdt.",
-  "staat": "De verslaggever noemt de inzending in Parijs kakelbont. Het beeldhouwwerk vindt hij wel artistiek. Hij had liever een rustige kleur of de kleur van eikenhout gezien. Nu zitten alle kleuren van de regenboog erop. Door het vlaggendoek erachter lijkt het geheel op een harlekijnenpak.",
-  "duiding": "Dit bericht bevestigt dat de fontein ook in Parijs fel gekleurd was. Welke kleur waar zat, vertelt het niet. Het vlaggendoek als achtergrond is een nieuw detail.",
-  "plek": "tweede kolom, iets boven het midden van de bladzijde",
+  "tekst": "Johan Gram loopt in Parijs door de Nederlandse afdeling, van het onderwijs en de boeken naar het zilver van Van Kempen. De fontein vindt hij mooi gebeeldhouwd, maar veel te bont.",
+  "staat": "Dit is de negende brief van Johan Gram over de wereldtentoonstelling in Parijs. Hij bekijkt het onderwijs, de boekhandel, het papier en het zilver. De boeken liggen er volgens hem slordig bij. In de inzending voor Philadelphia waren ze veel beter uitgestald. Als hij dit deel verlaat, valt de eau-de-cologne-uitstalling uit Arnhem hem op. Het beeldhouwwerk noemt hij artistiek, maar alle kleuren van de regenboog zitten erop. Hij had liever een rustige kleur of de kleur van eikenhout gezien. Door het vlaggendoek erachter lijkt het geheel op een harlekijnenpak.",
+  "duiding": "Dit bericht bevestigt dat de fontein ook in Parijs fel gekleurd was. Welke kleur waar zat, vertelt het niet. Bijzonder is dat Gram de vorm wel prijst, terwijl andere kranten ook die afkeuren. Uit zijn route maken wij op dat de fontein niet ver van het zilver van Van Kempen stond, maar de precieze plek noemt hij niet.",
+  "plek": "begint bovenaan de eerste kolom en loopt door in de tweede, tot onder het midden. De fontein staat in de tweede kolom, iets boven het midden van de bladzijde",
+  "passage": "Bij het verlaten dezer afdeling",
+  "passagenaam": "Naar de fontein",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010061496:mpeg21:a0069",
   "bij": "p. 7, Delpher"
  },
  {
   "src": "site/beelden/kranten/1878-06-19-algemeen-handelsblad.jpg",
   "maat": [
-   1134,
-   366
+   900,
+   7967
   ],
   "soort": "fontein",
   "titel": "Algemeen Handelsblad, 19 juni 1878",
@@ -413,10 +419,12 @@ export const MEER = [
    "Algemeen Handelsblad"
   ],
   "kort": "Een monsterfontein",
-  "tekst": "Een kort en scherp oordeel uit Parijs. De krant ziet drie dunne straaltjes, drie enorme bakken en schelle kleuren.",
-  "staat": "De krant noemt de inzending uit Arnhem kolossaal. De fontein spuit drie heel dunne straaltjes reukwater in drie enorme bakken. De stijl is gotisch en de verf is schel geel en rood. Zonder de geur zou er volgens de krant niets elegants aan zijn. Daarna prijst de krant de vitrine van Van Marken uit Delft.",
-  "duiding": "Drie stralen en drie bekkens kloppen met de foto's en de prent. Geel en rood zijn de kleuren die de schrijver opvielen, niet per se de enige kleuren. De laatste zin loopt door buiten de uitsnede.",
-  "plek": "tweede kolom, boven het midden van de bladzijde",
+  "tekst": "Th. G. Schill bespreekt de Nederlandse kunstnijverheid in Parijs en is over bijna alles streng. De Arnhemse fontein noemt hij een monsterfontein met drie dunne straaltjes en schelle kleuren.",
+  "staat": "Dit is het derde deel van een reeks van Th. G. Schill over de Nederlandse afdeling in Parijs. Hij vindt de meubels te zwaar, het zilver plomp en het aardewerk grof. Alleen de tapijten vindt hij fraai. De inzending uit Arnhem noemt hij kolossaal. De fontein spuit drie heel dunne straaltjes reukwater in drie enorme bakken. De stijl is gotisch en de verf is schel geel en rood. De vitrine van Van Marken uit Delft vindt hij veel smaakvoller, maar die is dicht, zodat je niets ruikt. Ook klaagt hij dat er bijna geen vertegenwoordigers, adreskaarten en prijslijsten zijn.",
+  "duiding": "Drie stralen en drie bekkens kloppen met de foto’s en de prent. Geel en rood zijn de kleuren die de schrijver opvielen, niet per se de enige kleuren. Nu wij het hele artikel lezen, zien we dat de fontein niet als enige onder vuur lag. Bijna niets kon deze schrijver bekoren. Ongewild noemt hij ook de kracht van de fontein: je kon het reukwater echt ruiken.",
+  "plek": "begint in de eerste kolom, boven aan de bladzijde onder een ander bericht, en loopt door bovenaan de tweede. De fontein staat in de tweede kolom, boven het midden van de bladzijde",
+  "passage": "De parfumerie wordt hoofdzakelijk vertegenwoordigd",
+  "passagenaam": "Naar de fontein",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:010102467:mpeg21:a0041",
   "bij": "p. 5, Delpher"
  },
@@ -443,8 +451,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1879-02-14-locomotief.jpg",
   "maat": [
-   982,
-   1548
+   840,
+   1325
   ],
   "soort": "fabriek",
   "titel": "De locomotief, 14 februari 1879",
@@ -463,8 +471,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1879-08-21-soerabaijasch-handelsblad.jpg",
   "maat": [
-   1157,
-   622
+   900,
+   17117
   ],
   "soort": "fontein",
   "titel": "Soerabaijasch handelsblad, 21 augustus 1879",
@@ -473,18 +481,20 @@ export const MEER = [
    "Soerabaijasch handelsblad"
   ],
   "kort": "De fontein in Arnhem",
-  "tekst": "De fontein staat nu op een tentoonstelling in haar eigen stad. Het is dezelfde als in Philadelphia en Parijs.",
-  "staat": "Gerard Keller beschrijft de tentoonstelling in Arnhem. Naast een grote waterfontein valt die van Van den Bergh en Verwaaijen in het niet. Het is dezelfde fontein als in Philadelphia en Parijs. Keller noemt haar grillig van vorm, bontgekleurd en verguld. Bezoekers komen erheen om hun zakdoek te besprenkelen.",
-  "duiding": "Dit bericht zegt met zoveel woorden dat één fontein op alle drie de tentoonstellingen stond. Het is ook een van de laatste keren dat we haar in de kranten tegenkomen.",
-  "plek": "rechterkolom, boven het midden van de bladzijde",
+  "tekst": "Gerard Keller wandelt over de grote tentoonstelling in Arnhem, langs torens van turf, touw en zeep, meubels, machines en een gamelan. In de voorste zaal ziet hij de eau-de-cologne-fontein, dezelfde als in Philadelphia en Parijs, bij een grote waterfontein.",
+  "staat": "Dit is het derde deel van een reeks van Gerard Keller over de tentoonstelling in Arnhem. Hij ziet piramides van turf, touw en zeep, een werkende chocoladefabriek, meubels, machines en klokken. In het midden van de voorste zaal staat een waterfontein van zes el hoog, met twee reusachtige tapijten uit Deventer erachter. Daarbij valt de fontein van Van den Bergh en Verwaaijen volgens hem in het niet. Hij schrijft dat het dezelfde is als in Philadelphia en Parijs. Hij noemt haar grillig gevormd, bontkleurig en verguld, en vindt dat zij een zeer goede indruk maakt. De dunne straal houdt nooit op, en bezoekers komen erheen om hun zakdoek te besprenkelen. In een ander gebouw staan gipsbeelden van Cuypers en Stoltzenberg.",
+  "duiding": "Dit artikel zegt met zoveel woorden dat één fontein op alle drie de tentoonstellingen stond. Het is ook een van de laatste keren dat we haar in de kranten tegenkomen. De waterfontein van zes el is een andere fontein. De tekst wekt de indruk dat de twee dicht bij elkaar stonden, maar zegt dat niet precies. Keller noemt Cuypers wel bij de gipsbeelden, maar niet als ontwerper van de fontein.",
+  "plek": "begint in de eerste kolom, iets boven het midden, loopt door in alle vijf de kolommen boven het feuilleton en eindigt linksboven op pagina 2",
+  "passage": "Bij die fontein zinkt een",
+  "passagenaam": "Naar de fontein",
   "url": "https://resolver.kb.nl/resolve?urn=ddd:011085325:mpeg21:a0001",
   "bij": "p. 1, Delpher"
  },
  {
   "src": "site/beelden/kranten/1879-10-08-leeuwarder-courant.jpg",
   "maat": [
-   1400,
-   1345
+   890,
+   855
   ],
   "soort": "fabriek",
   "titel": "Leeuwarder courant, 8 oktober 1879",
@@ -503,8 +513,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1880-12-07-arnhemsche-courant.jpg",
   "maat": [
-   1337,
-   1855
+   890,
+   1235
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 7 december 1880",
@@ -523,8 +533,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1881-07-21-grondwet.jpg",
   "maat": [
-   1400,
-   1347
+   800,
+   770
   ],
   "soort": "fabriek",
   "titel": "De grondwet, 21 juli 1881",
@@ -543,8 +553,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1881-12-06-nieuws-van-den-dag.jpg",
   "maat": [
-   962,
-   2970
+   575,
+   1775
   ],
   "soort": "fabriek",
   "titel": "Het nieuws van den dag, 6 december 1881",
@@ -563,8 +573,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1886-05-27-nieuws-van-den-dag.jpg",
   "maat": [
-   948,
-   1209
+   565,
+   720
   ],
   "soort": "fabriek",
   "titel": "Het nieuws van den dag, 27 mei 1886",
@@ -623,8 +633,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1897-12-30-arnhemsche-courant.jpg",
   "maat": [
-   1362,
-   1308
+   880,
+   845
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 30 december 1897",
@@ -643,8 +653,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1898-02-01-groninger-courant.jpg",
   "maat": [
-   1121,
-   944
+   825,
+   695
   ],
   "soort": "fabriek",
   "titel": "Nieuwe provinciale Groninger courant, 1 februari 1898",
@@ -663,8 +673,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1898-02-02-nieuws-van-den-dag.jpg",
   "maat": [
-   966,
-   796
+   590,
+   486
   ],
   "soort": "fabriek",
   "titel": "Het nieuws van den dag, 2 februari 1898",
@@ -683,8 +693,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1898-08-21-bredasche-courant.jpg",
   "maat": [
-   1343,
-   2761
+   905,
+   1860
   ],
   "soort": "fabriek",
   "titel": "Bredasche courant, 21 augustus 1898",
@@ -703,8 +713,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1898-09-23-volksdagblad.jpg",
   "maat": [
-   988,
-   1909
+   825,
+   1595
   ],
   "soort": "fabriek",
   "titel": "Het volksdagblad, 23 september 1898",
@@ -723,8 +733,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1899-01-01-staatscourant.jpg",
   "maat": [
-   1400,
-   1639
+   1345,
+   1512
   ],
   "soort": "fabriek",
   "titel": "Nederlandsche staatscourant, 1 januari 1899",
@@ -737,14 +747,14 @@ export const MEER = [
   "staat": "Het merk is op 9 december 1898 ingeschreven, onder nummer 13328. Het geldt voor eau de cologne, haarwater, geurtjes, tandpasta, tandpoeder en tandwater. In de rand staat de naam van Den Bergh & Cie. in Arnhem.",
   "duiding": "De letters staan voor weduwe F. Rutgers. De oude firmanaam blijft in de rand staan. Het oude merk van 1876 had twee wapens met de letters B.V.",
   "plek": "bijlage over fabrieksmerken, pagina 25 rechtsonder en pagina 26 linksboven",
-  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000173012:mpeg21:a0022",
-  "bij": "p. 25, Delpher"
+  "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000173012:mpeg21:p025",
+  "bij": "p. 25 en 26, Delpher"
  },
  {
   "src": "site/beelden/kranten/1899-07-10-arnhemsche-courant.jpg",
   "maat": [
-   1330,
-   1337
+   875,
+   7696
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 10 juli 1899",
@@ -753,10 +763,12 @@ export const MEER = [
    "Arnhemsche Courant"
   ],
   "kort": "Op bezoek in de fabriek",
-  "tekst": "Een verslaggever mag binnenkijken aan de Koningstraat 30. Na de brand van 1898 is alles nu brandvrij gebouwd.",
-  "staat": "De fabriek verkoopt haar water in de hal van een grote medische tentoonstelling in Musis Sacrum. De kelder met spiritus is brandvrij. De ruimtes waar gewerkt wordt, hebben stenen gewelven en ijzeren deuren. Al het werk gebeurt door vrouwen en het is er heel schoon.",
-  "duiding": "Musis Sacrum is ook de plek waar de fontein in 1879 stond. In dit verslag komt de fontein niet voor.",
-  "plek": "linkerhelft, onderaan de kolom, en verder bovenaan de volgende kolom",
+  "tekst": "Een verslag van de medische tentoonstelling in Arnhem bij vijftig jaar Maatschappij van Geneeskunst. De eau-de-cologne-fabriek verkoopt er reukwater in de vestibule, en de verslaggever bezocht ook de fabriek aan de Koningstraat 30. De fontein komt er niet in voor.",
+  "staat": "De krant beschrijft een volle medische tentoonstelling. Er zijn een oude en een moderne cel voor krankzinnigen te zien, en baden, geisers, wastafels en douches. In de vestibule van de grote zaal verkoopt de eau-de-cologne-fabriek haar reukwater. De fabriek is van de weduwe F. Rutgers, firma Van den Bergh en Compagnie, aan de Koningstraat 30. De verslaggever mocht daar binnenkijken. De kelders met spiritus zijn brandvrij, en de werkruimtes hebben gewelven en ijzeren deuren. Al het werk gebeurt door vrouwen en het is er heel schoon. Over de fontein staat er niets.",
+  "duiding": "De nadruk op brandvrij bouwen past bij de brand van 1898, maar die brand noemt de krant hier niet. De verslaggever prijst de vrouw die de zaak leidt. De fabriek verkocht op deze tentoonstelling reukwater, maar de krant noemt geen fontein. Dat bewijst niet dat die er niet meer was. Bezoekers konden uitrusten in het park van Musis, waar in 1879 ook de fontein stond. In welk gebouw de zaal was, zegt dit stuk niet precies.",
+  "plek": "begint in de tweede kolom, iets boven het midden, en loopt door bovenaan in de derde kolom. De fabriek staat onderaan de tweede en bovenaan de derde kolom",
+  "passage": "De eau-de-cologne- en parfumeriefabriek van",
+  "passagenaam": "Naar de fabriek",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000094173:mpeg21:a0038",
   "bij": "p. 10, Delpher"
  },
@@ -783,8 +795,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1905-03-28-arnhemsche-courant.jpg",
   "maat": [
-   1311,
-   1694
+   860,
+   1246
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 28 maart 1905",
@@ -793,9 +805,9 @@ export const MEER = [
    "Arnhemsche Courant"
   ],
   "kort": "De fabriek te koop",
-  "tekst": "Mevrouw Rutgers stopt. Het huis, het pakhuis en de fabriek staan te koop.",
-  "staat": "Het pand aan de Koningstraat 30 is beneden helemaal brandvrij. Ernaast ligt een groot pakhuis. De fabriek is met voorraad en inventaris te koop, los of samen met het huis. De eigenares wil de koper tot 15 augustus inwerken.",
-  "duiding": "Waarom ze stopt, staat er niet. De openbare verkoop van de zaak ging later niet door, omdat er al een koper was.",
+  "tekst": "Mevrouw Rutgers stopt, wegens vertrek naar Indië. Het huis, het pakhuis en de fabriek staan te koop.",
+  "staat": "Boven de advertentie staat groot: wegens vertrek naar Indië. Het pand aan de Koningstraat 30 is beneden helemaal brandvrij. Ernaast ligt een groot pakhuis. De fabriek is met voorraad en inventaris te koop, los of samen met het huis. De eigenares wil de koper tot 15 augustus inwerken.",
+  "duiding": "Nu weten we waarom ze stopt: ze vertrekt naar Nederlands-Indië. De advertentie noemt haar naam niet, alleen de tegenwoordige eigenares. De openbare verkoop van de zaak ging later niet door, omdat er al een koper was.",
   "plek": "linkerhelft, bovenaan de bladzijde",
   "url": "https://resolver.kb.nl/resolve?urn=MMKB08:000097017:mpeg21:a0037",
   "bij": "p. 8, Delpher"
@@ -803,8 +815,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1905-06-21-arnhemsche-courant.jpg",
   "maat": [
-   1364,
-   1620
+   890,
+   1057
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 21 juni 1905",
@@ -823,8 +835,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1907-07-30-arnhemsche-courant.jpg",
   "maat": [
-   1338,
-   766
+   860,
+   492
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 30 juli 1907",
@@ -843,8 +855,8 @@ export const MEER = [
  {
   "src": "site/beelden/kranten/1937-05-01-arnhemsche-courant.jpg",
   "maat": [
-   924,
-   339
+   800,
+   294
   ],
   "soort": "fabriek",
   "titel": "Arnhemsche Courant, 1 mei 1937",

@@ -1,8 +1,11 @@
 <!-- titel: Maak de Eau de Cologne-fontein zelf: van karton, 3D-print, hout of Lego -->
 <!-- omschrijving: Bouw de verdwenen parfumfontein van Cuypers na van karton, met een 3D-printer, van hout of met steentjes. -->
 <div class="paginakop"><div class="maat"><h1>Maak de fontein zelf</h1><p>Alle bestanden kun je gratis downloaden. De makkelijkste manier staat bovenaan. Nog niemand heeft de fontein in het echt gebouwd. Jij kunt de eerste zijn.</p></div></div>
-<nav class="ankers" aria-label="Manieren"><ul class="maat"><!--als site/beelden/bouwplaat/gebouwd.webp--><li><a href="#bouwplaat">Bouwplaat</a></li><!--/als--><li><a href="#lagen">Lagen</a></li><li><a href="#printen">3D-printen</a></li><li><a href="#hout">Hout<span class="lang">: lasersnijden en frezen</span></a></li><li><a href="#steentjes">Lego</a></li></ul></nav>
+<nav class="ankers" aria-label="Manieren"><ul class="maat"><li><a href="#kijkdoos">Kijkdoos</a></li><!--als site/beelden/bouwplaat/gebouwd.webp--><li><a href="#bouwplaat">Bouwplaat</a></li><!--/als--><li><a href="#lagen">Lagen</a></li><li><a href="#printen">3D-printen</a></li><li><a href="#hout">Hout<span class="lang">: lasersnijden en frezen</span></a></li><li><a href="#steentjes">Lego</a></li></ul></nav>
 <main id="inhoud">
+<section class="vlak" id="kijkdoos"><div class="maat">
+{{deel:kijkdoos}}
+</div></section>
 <!--als site/beelden/bouwplaat/gebouwd.webp--><section id="bouwplaat"><div class="maat">
 {{deel:bouwplaat}}
 </div></section>
@@ -16,8 +19,8 @@
   <p>De geprinte fontein wordt 44 centimeter hoog, op een voetstuk van 27 bij 27 centimeter. De echte was bijna dertien keer zo groot. De delen klikken in elkaar met losse pennen. De stang is een metalen staafje van 2 millimeter.</p>
   <p>{{deel:printgetallen}}</p>
   <p><strong>Nog niet getest.</strong> Begin met een klikpen en een klein onderdeel, en kijk of ze goed passen.</p>
-  <p class="knoppen"><a class="knop" href="{{repo}}/tree/main/3d-modellen/printen/3mf">Naar de printbestanden</a> <a class="knop licht" href="printen.html">Lees hoe je print en bouwt</a></p>
-  <p><a href="{{repo}}/tree/main/beelden/bouwtekeningen/delen">Werkblad met maten van elk onderdeel</a><br><a href="site/fontein.glb" download>Het hele model als GLB-bestand</a></p>
+  <p class="knoppen"><a class="knop" href="downloads/arnhemsche-eau-de-cologne-fontein-3mf.zip" data-pakket="3mf stl" data-titel="Alle printbestanden van de fontein" data-los="{{repo}}/tree/main/3d-modellen/printen/3mf">Download de printbestanden</a> <a class="knop licht" href="printen.html">Lees hoe je print en bouwt</a></p>
+  <ul class="bronpunten"><li><a href="{{repo}}/tree/main/beelden/bouwtekeningen/delen">Werkblad met maten van elk onderdeel</a></li><li><a href="site/fontein.glb" download>Het hele model als GLB-bestand</a></li></ul>
  </div>
  <a class="plaat" data-titel="Uit elkaar getrokken" href="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png"><img loading="lazy" src="beelden/bouwtekeningen/03-uit-elkaar-getrokken.png" width="1700" height="2375" alt="Alle delen van het model boven elkaar, uit elkaar getrokken"></a>
 </div>
@@ -25,7 +28,7 @@
 <p>Wil je alleen een figuurtje? Dat kan. Alle 14 figuren uit de zaal hebben een printbestand, ook de kinderwagen met de baby. Een vrouw wordt 14 centimeter hoog. Ze passen bij de geprinte fontein. Kies een figuur in het 3D-model, dan staan de knoppen eronder. Dat werkt ook bij elk onderdeel van de fontein.</p>
 <p>In een 3MF-bestand zitten de kleuren van de kleding. In een STL-bestand passen geen kleuren. Ook de figuren zijn nog niet geprint.</p>
 <a class="plaat" data-titel="De 14 figuren als printbestand" href="site/beelden/figuren-printen.webp"><img loading="lazy" src="site/beelden/figuren-printen.webp" width="2100" height="1160" alt="De 14 figuren op een rij: zeven vrouwen, vier kinderen, twee mannen met een hoed en een kinderwagen"></a>
-<p class="knoppen"><a class="knop" href="index.html?uitleg=mode_blauw">Kies een figuur in 3D</a> <a class="knop licht" href="{{repo}}/tree/main/3d-modellen/figuren">Alle figuren</a></p></div></section>
+<p class="knoppen"><a class="knop" href="index.html?uitleg=mode_blauw">Kies een figuur in 3D</a> <a class="knop licht" href="downloads/arnhemsche-eau-de-cologne-fontein-figuren.zip" data-pakket="figuren" data-titel="Alle 14 figuren uit de zaal" data-los="{{repo}}/tree/main/3d-modellen/figuren">Download alle figuren</a></p></div></section>
 
 <section class="vlak" id="hout"><div class="maat">
 {{deel:hout}}
@@ -38,10 +41,10 @@
 </main>
 <script type="module">
 import { doos, fontein } from './site/steentjes.js';
-import { vergroot } from './site/lichtbak.js';
+import { vellen } from './site/vellen.js';
+import './site/pakket.js';
 import { platen } from './site/platen.js';
 platen('a.plaat');
 for (const [f, id] of [[doos, '#doos3d'], [fontein, '#steen3d']]) { const e = document.querySelector(id); f(e, [...e.parentNode.querySelectorAll('button')]) }
-const alle = [...document.querySelectorAll('.bladen-bouwplaat li>a')], lijst = alle.map(a => ({ src: a.getAttribute('href'), titel: a.textContent.trim(), tekst: '' }));
-alle.forEach((a, n) => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); vergroot(lijst, n) }));
+document.querySelectorAll('.bladen-bouwplaat').forEach(vellen);
 </script>

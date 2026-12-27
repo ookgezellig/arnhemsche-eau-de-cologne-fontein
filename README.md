@@ -50,7 +50,8 @@ Alles past op een bed van 250 x 250 mm. De reling is een messing staaf van 2 mm.
 | Wat | Waar | Getest? |
 |---|---|---|
 | Bouwplaat, 7 vellen A4 en 2 vellen uitleg, 25,5 cm hoog | [bouwplaat](bouwplaat) | Nog niet nagebouwd |
-| Lagenmodel van karton van 3 mm: 106 lagen op 26 vellen A4, 31,8 cm hoog. Ook voor de lasersnijder | [lagenmodel](lagenmodel) | Nog niet gesneden |
+| Kijkdoos van de zaal met de fontein, 9 vellen A4 en 2 vellen uitleg | [kijkdoos](kijkdoos) | Nog niet nagebouwd |
+| Lagenmodel van karton: 85 lagen van 3 mm en losse figuren van 2 mm, op 27 vellen A4, 33 cm hoog. Ook voor de lasersnijder | [lagenmodel](lagenmodel) | Nog niet gesneden |
 | Lasersnijbestanden voor 4 platen triplex van 3 mm, 37,6 cm hoog, met handleiding | [lasersnijden](lasersnijden) | Nog niet gesneden |
 | Freesbestanden (CNC) voor dezelfde houten fontein, met handleiding | [frezen](frezen) | Nog niet gefreesd |
 | Ontwerp van 2390 steentjes, 42,4 cm hoog | [ontwerp/steentjes](ontwerp/steentjes) | Nog niet gebouwd |
@@ -83,10 +84,12 @@ bronnen/          artikelen, foto's, tekeningen en krantenberichten, ongewijzigd
   printen/        3MF met kleuren en STL, in printstand
   figuren/        de mensen in de zaal: 3MF met kleuren en STL
   bekijken/       GLB van het geheel
+kijkdoos/         de zaal met de fontein als kijkdoos, als pdf
 bouwplaat/        de fontein van karton, als pdf
 lagenmodel/       de fontein in lagen van karton: pdf, SVG en DXF
 lasersnijden/     de fontein van hout: SVG, DXF en handleiding
 frezen/           dezelfde houten fontein voor een freesmachine
+downloads/        zips met alle bestanden per bouwmanier en een handleiding, en in vellen/ elk vel los als pdf en JPG
 commons/          voorstel voor Wikimedia Commons, met een pagina om het te controleren
 beelden/
   bouwtekeningen/ aanzichten, doorsneden en werkbladen per deel

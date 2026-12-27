@@ -3,6 +3,36 @@
 De belangrijkste wijzigingen per dag, nieuwste bovenaan. De volledige lijst staat in de
 [commits op GitHub](https://github.com/ookgezellig/arnhemsche-eau-de-cologne-fontein/commits/main).
 
+## 27 december 2026
+
+**Zelf maken**
+
+- Nieuw: de kijkdoos, de zaal met de fontein in een doos. 9 vellen A4 en 2 vellen uitleg. Nog niet nagebouwd.
+- Het lagenmodel van karton is fijner. De maagd, de ridders, de wapens en acht leeuwtjes zijn nu losse stapeltjes van dunner karton. Het zijn 85 lagen op 27 vellen.
+- De printbestanden, de figuren, het lagenmodel en de platen voor de lasersnijder en de freesmachine zijn elk als zip te downloaden, met een handleiding erin.
+- Voordat een download begint, zie je eerst wat het is en wat je ermee doet.
+- De losse vellen en platen staan per bouwmanier in een carrousel. Een klik opent een vel groot. Elk vel is te downloaden als pdf of JPG op ware grootte, elke plaat als SVG of DXF.
+- De printbestanden bij het 3D-model staan nu altijd in de uitleg rechts. Onder het beeld wijst één knop ernaartoe.
+
+**Kranten**
+
+- Alle uitsneden zijn naast de krantenpagina gelegd. Bij 23 berichten ontbrak een deel. Die staan er nu helemaal op, ook als ze over meer kolommen of pagina's lopen.
+- Van 17 daarvan zijn de hele tekst, de samenvatting, de uitleg en de voorgelezen versie nieuw.
+- Gaat een lang artikel maar voor een deel over de fontein, dan brengt de knop "Naar de fontein" je daarheen. Het voorlezen begint dan ook daar. De toets is N.
+- Verbeterd: de fontein stond al op 27 april 1876 in Philadelphia, voor de opening. En de eigenares verkocht de fabriek in 1905 omdat ze naar Indië vertrok.
+- Alle links naar de krantenberichten zijn nagelopen. Zeven wezen naar de verkeerde plek, waaronder twee op de site: 1 januari 1874 en 1 januari 1899.
+- Waar het artikelnummer klopt, gaat de link nu recht naar het artikel.
+
+**Website**
+
+- Het plafond rechtsboven versprong zodra je vanuit de foto ging draaien. De lijsten en de boog van de foto stonden er alleen in het fotobeeld. Nu horen ze vast bij de zaal en verspringt er niets meer.
+- Achter het gordijn zit nu de gestukte boog met ronde velden, zoals op de foto. De linkerhelft is gespiegeld en de muur erboven is bedacht.
+- Zijn er bij een figuur, vlag of deel van het gebouw meer bronnen, dan staan ze als losse punten onder elkaar. Dat geldt ook voor de tabellen met bronnen.
+- Op een telefoon bleef scrollen hangen op de uitleg bij het 3D-model. Dat is verholpen.
+- Een knop in de kop brengt je naar de onderkant van de pagina, en weer terug.
+- Zolang een beeld laadt, zie je een blok in de vorm van dat beeld. Regels zie je alleen nog waar tekst komt.
+- De site telt bij elke keer bouwen hoe groot hij is. De grens van GitHub is 1 GB.
+
 ## 26 december 2026
 
 **Zelf maken**
