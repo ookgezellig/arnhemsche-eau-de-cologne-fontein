@@ -5888,3 +5888,43 @@ Eerst zet ik dit resultaat online. Daarna begin ik aan Starke en het hostingonde
 **Claude** (02:09)
 
 De push loopt. Ondertussen maak ik de pagina over Starke en schrijf ik het hostingonderzoek op.
+
+
+**Claude** (02:11)
+
+De pagina over Starke werkt. Nog twee kleine correcties, dan kijk ik hoe het met de push staat.
+
+
+### Prompt 250 (02:11)
+
+> ook in de backlog wel wat je mag noemen. Ik wil ook, kijk, een heel belangrijk deel van de geschiedenis van de fabriek speelt zich ook af in Philadelphia. En ik heb ook heel veel informatie over die tentoonstelling daar. De deelname van Nederland aan die tentoonstelling en ook de deelname van de fabriek aan die tentoonstelling. Er zijn uitgebreide foto's en tekeningen van hoe dat tentoonstellingsgebouw daar uit heeft gezien. Waar het Nederlands paviljoen is. Er is een plattegrond van het Nederlands paviljoen. Er zijn foto's van dat paviljoen. Dus ik wil, net als ik met het Paleis van Volksvrijheid gedaan heb, ik wil eigenlijk een hele 3D-wereld van dat gebouw van die wereldtentoonstelling in Philadelphia maken. En daar dan ook weer de krantenartikelen die dan te maken hebben met de aanwezigheid van de fabriek en de fontein in Philadelphia. En ook het transport van de fontein naar Amerika en het overlijden van die Starken ook daar en zo. Dus alles wat met Philadelphia te maken heeft, dat ook weer in zo'n hele 3D-wereld proberen weer te gaan geven. Dat is nog een tweede deel. Dat is ook, ja, zet dat in de backlog, dat we dat ook nog willen gaan uitwerken. Dat wordt natuurlijk wel een hele grote wereld weer, dus ik weet niet of dat onder die 1 gig gaat blijven voor GitHub, maar dat zien we dan wel. Maar zet dat alvast wel als een soort placeholder in de backlog, dat we daar nog aan gaan werken dus. Maar daar kom ik dan later op terug. Ik wil eerst zeg maar de fontein en alles wat er omheen zit afmaken. En daarna pas inzoomen op Philadelphia en de tentoonstelling in 1876.
+
+
+### Prompt 251 (02:12)
+
+> duidelijk. Welke nieuwe bronnen heb jij nou kunnen vinden in kranten die ik nog niet eerder had gevonden? Die je dus zelf hebt gevonden op basis van eerdere advertenties. Kan je daar een lijstje van geven?
+
+
+**Claude** (02:12)
+
+Ik zoek dat precies uit: welke berichten staan niet in je artikelen en niet in je presentaties. Philadelphia zet ik meteen in de backlog.
+
+
+**Claude** (02:13)
+
+Zestien berichten lijken nieuw. Voor ik ze zo noem, vergelijk ik ze nog met de tekst van je artikelen, je dia's en Commons.
+
+
+**Claude** (02:13)
+
+Eén valt af: de brand van februari 1898 staat op je dia 129. Ik controleer ook nog de noten van deel 1 en 2, en waarom de push zo lang duurt.
+
+
+**Claude** (02:14)
+
+Git was eerst de repo aan het opruimen, nu is de push echt bezig. Tweede deel: de zestien vergelijken met de volledige tekst van je twee artikelen.
+
+
+**Claude** (02:14)
+
+De eerste push is klaar. Ik check nog twee advertenties van De Dorstige Pleïaden die ik er zelf bij zette, leg de lijst vast en zet alles online.

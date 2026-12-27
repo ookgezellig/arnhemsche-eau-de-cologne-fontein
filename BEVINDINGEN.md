@@ -761,3 +761,26 @@ De herkomst per vondst, met alle vragen, vergissingen en correcties, is terug te
 [BRONNEN.md](BRONNEN.md). De metingen op foto 1 en de lijntekening zijn te herhalen met
 `scripts/onderzoek.py` en `scripts/prentfit.py`, die op de plattegrond met
 `scripts/plattegrond_nameten.py`. Die op foto 3 en de stereofoto met `scripts/foto3_en_stereofoto.py`.
+
+## 24. Zelf gevonden berichten
+
+Deze berichten zijn tijdens dit project in Delpher gevonden. Ze staan niet in deel 1 en 2 van het artikel en niet in de drie presentaties.
+Of Olaf ze op een andere manier al kende, is hieruit niet op te maken.
+
+- [Algemeen Handelsblad, 9 december 1867](https://resolver.kb.nl/resolve?urn=ddd:010138346:mpeg21:a0052): Punsch van De Dorstige Pleïaden, een week voor de advertentie die in de presentatie staat.
+- [Dagblad van Zuidholland, 10 november 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884114:mpeg21:a00011): De fontein is van zink. In een advertentie die in deel 1 staat, wordt deze krant aangehaald als die van 11 november. Dit is het bericht zelf.
+- [Java-bode, 21 december 1875](https://resolver.kb.nl/resolve?urn=ddd:010485063:mpeg21:a0020): Het verslag uit de Arnhemsche Courant haalde ook Batavia.
+- [Dagblad van Zuidholland, 29 december 1875](https://resolver.kb.nl/resolve?urn=MMKB19:000884155:mpeg21:a00017): De etalage staat in het Paleis voor Volksvlijt.
+- [Het vaderland, 1 januari 1876](https://resolver.kb.nl/resolve?urn=MMKB23:001400001:mpeg21:a00012): Noemt het wapen van Arnhem, waar andere kranten het Amerikaanse noemen.
+- [Arnhemsche Courant, 25 maart 1876](https://resolver.kb.nl/resolve?urn=MMKB08:000089802:mpeg21:p002): De koning geeft toestemming voor het koninklijk wapen.
+- [Het nieuws van den dag, 15 mei 1876](https://resolver.kb.nl/resolve?urn=ddd:010062539:mpeg21:a0064): De fontein staat al op 27 april in Philadelphia, voor de opening.
+- [Dagblad van Zuidholland, 4 september 1876](https://resolver.kb.nl/resolve?urn=MMKB19:000887056:mpeg21:a00045): De eau de cologne in de fontein was vervangen door gewoon water.
+- [Arnhemsche Courant, 24 maart 1877](https://resolver.kb.nl/resolve?urn=MMKB08:000095138:mpeg21:a0003): Een vergulde beeldengroep uit de etalage is terug in Arnhem.
+- [Utrechtsch dagblad, 13 juni 1878](https://resolver.kb.nl/resolve?urn=MMUTRA04:253128160:mpeg21:a00005): Parijs: telt drie dragende beelden in plaats van vier.
+- [Het vaderland, 13 juni 1878](https://resolver.kb.nl/resolve?urn=MMKB23:001403136:mpeg21:a00003): Parijs: dames laten de hele dag hun zakdoek besprenkelen.
+- [Het nieuws van den dag, 17 juni 1878](https://resolver.kb.nl/resolve?urn=ddd:010061496:mpeg21:a0069): Parijs: Johan Gram vindt de fontein mooi gemaakt, maar te bont.
+- [Algemeen Handelsblad, 19 juni 1878](https://resolver.kb.nl/resolve?urn=ddd:010102467:mpeg21:a0041): Parijs: een ‘monsterfontein’ met drie dunne straaltjes.
+- [Dagblad van Zuidholland, 7 oktober 1878](https://resolver.kb.nl/resolve?urn=MMKB19:003585031:mpeg21:a00002): Parijs: een open brief met kritiek op de Nederlandse inzending.
+- [Bredasche Courant, 21 augustus 1898](https://resolver.kb.nl/resolve?urn=MMSAB05:259495143:mpeg21:a00029): De weduwe Rutgers op de tentoonstelling van Vrouwenarbeid.
+- [Volksdagblad, 23 september 1898](https://resolver.kb.nl/resolve?urn=MMKB19:002058145:mpeg21:a00010): Marie Jungius over vrouwen aan het hoofd van een fabriek.
+- [Arnhemsche Courant, 24 april 1900](https://resolver.kb.nl/resolve?urn=MMKB08:000094596:mpeg21:a0013): De weduwe Rutgers laat haar water onderzoeken en adverteert ermee.

@@ -8,6 +8,18 @@ Ideeën van Olaf Janssen voor later. Hier wordt nu niet aan gewerkt.
 
 ## 2. De fontein in het Nederlandse paviljoen in Philadelphia
 
+**Tweede deel van het project, voor later.** Olaf wil eerst de fontein en alles eromheen afmaken. Daarna komt Philadelphia, met een eigen 3D-wereld
+zoals die van het Paleis voor Volksvlijt. Hij komt er zelf op terug. Dit moet erin:
+
+- het tentoonstellingsgebouw en het Nederlandse paviljoen, met de fontein op haar plek
+- krantenberichten over de deelname van Nederland en van de fabriek
+- de overtocht van de fontein naar Amerika
+- het verblijf en het overlijden van [Pieter Menso Starke](https://ookgezellig.github.io/arnhemsche-eau-de-cologne-fontein/starke.html)
+
+**Let op de ruimte:** dit past waarschijnlijk niet binnen de 1 GB van GitHub Pages. Kijk eerst in [HOSTING.md](HOSTING.md).
+
+Hieronder staat waar we mee kunnen beginnen.
+
 De scène van de stereofoto nabouwen, alsof je in 1876 het Nederlandse paviljoen in het Main
 Building binnenloopt.
 
