@@ -1,0 +1,1 @@
+export const VOORLEZEN = {"1873-12-10-arnhemsche-courant":12,"1881-12-06-nieuws-van-den-dag":85,"1889-adresboek":39,"1899-07-10-arnhemsche-courant":382,"1878-02-04-arnhemsche-courant":25,"1876-09-21-arnhemsche-courant":12,"1898-01-31-nieuws-van-den-dag":34,"1846-geboorteakte-verwaaijen":39,"1907-overlijdensakte-van-den-bergh":48};
