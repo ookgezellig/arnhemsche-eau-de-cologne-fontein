@@ -87,7 +87,7 @@ export function prent(vak, leeshulp = () => { }) { // leeshulp(true/false): er w
   const bezig = ja => { leest = ja; knop.textContent = ja ? '❚❚ Pauze' : begonnen ? '▶ Verder' : '▶ Lees voor'; knop.setAttribute('aria-label', ja ? 'Pauze' : begonnen ? 'Verder voorlezen' : `Lees het hele artikel voor: ${nu?.titel}. ${inWoorden(nu?.duur || 0)}`); leeshulp(ja); if (ja && !stap) loop() };
   const stop = () => { const was = leest; begonnen = sleept = false; straks = 0; geluid.pause(); if (nu?.stem) { bezig(false); schuif.max = nu.duur; schuif.value = 0; geluid.removeAttribute('src'); geluid.load(); toon() } else if (was) leeshulp(false); leest = false; markeer(true) };
   const snel = () => { geluid.defaultPlaybackRate = geluid.playbackRate = +tempo.value };
-  const speel = () => { if (!begonnen) { begonnen = true; geluid.src = `wandeling/geluid/lees-${nu.stem}.mp3` } snel(); bezig(true); knop.setAttribute('aria-busy', geluid.readyState < 3); geluid.play().catch(e => { if (leest && e.name !== 'AbortError') bezig(false) }) };
+  const speel = () => { if (!begonnen) { begonnen = true; geluid.src = `site/wandeling/geluid/lees-${nu.stem}.mp3` } snel(); bezig(true); knop.setAttribute('aria-busy', geluid.readyState < 3); geluid.play().catch(e => { if (leest && e.name !== 'AbortError') bezig(false) }) };
   const ga = t => { straks = klem(t, 0, Math.max(0, nu.duur - .5)); sleept = false; if (geluid.readyState) geluid.currentTime = straks; zelf = 0; toon(); markeer(true) }; // naar een plek springen, ook voordat het geluid er is
   geluid.onloadedmetadata = () => { if (straks) geluid.currentTime = straks; snel() }; geluid.onseeked = () => { if (!nu?.stem) return; if (begonnen && Math.abs(geluid.currentTime - straks) > 1.5 && !geluid.src.startsWith('blob:')) heelBestand(straks); toon(); markeer(true) };
   // sommige servers kunnen geen stuk uit het midden sturen; dan halen we het hele bestand op, zodat springen toch werkt
@@ -114,7 +114,7 @@ export function prent(vak, leeshulp = () => { }) { // leeshulp(true/false): er w
   async function meelezen(b) { // de tijd en de plek van elk woord ophalen; zonder die gegevens werkt het voorlezen gewoon
     W = []; waar = -1; naarVondst = null; stuk.hidden = !b?.vak; if (b?.vak) { stuk.textContent = 'Naar het detail'; stuk.onclick = detail } vondsten.replaceChildren(); merken.replaceChildren(); leestekst.replaceChildren(); leestekst.hidden = !b?.tekstblad; if (b?.vind && b.woorden) try { const L = await (await fetch(b.woorden)).json(); if (nu === b) vindplekken(b, L) } catch (e) { console.warn('zoekwoorden', e) }
     if (!b?.stem) return;
-    const haal = async n => { const a = await fetch(`wandeling/geluid/${n}-${b.stem}.json`); if (!a.ok) throw a.status; return a.json() };
+    const haal = async n => { const a = await fetch(`site/wandeling/geluid/${n}-${b.stem}.json`); if (!a.ok) throw a.status; return a.json() };
     try {
       const [t, p] = await Promise.all([haal('lees'), b.tekstblad ? null : haal('plek')]); if (nu !== b) return; const lijst = [];
       for (const a of t.alineas) { const el = b.tekstblad ? document.createElement('p') : null; for (const [w, s] of a) { const o = { t: s, w, vak: p?.[lijst.length] }; if (el) { o.el = document.createElement('span'); o.el.textContent = w; el.append(o.el, ' ') } lijst.push(o) } if (el) leestekst.append(el) }

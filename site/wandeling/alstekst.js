@@ -15,7 +15,7 @@ export function alstekst(naam, stem) {
   d.addEventListener('toggle', async () => {
     if (!d.open || t.childElementCount) return; t.innerHTML = '<p>De tekst wordt geladen.</p><div class="regels" aria-hidden="true"><i></i><i></i><i></i><i></i></div>';
     if (metTijd) try {
-      const a = await fetch(`wandeling/geluid/tekst-${stem}.json`); if (!a.ok) throw a.status; const j = await a.json(), W = [], taal = {};
+      const a = await fetch(`site/wandeling/geluid/tekst-${stem}.json`); if (!a.ok) throw a.status; const j = await a.json(), W = [], taal = {};
       const regels = j.alineas.map(r => { const e = document.createElement('p'); for (const [w, s] of r) { const x = document.createElement(w[0] === '[' ? 'em' : 'span'); x.textContent = w; if (s !== undefined) W.push({ t: s, el: x }); e.append(x, ' ') } return zetTaal(r.map(w => w[0]).join(' '), e, taal) });
       t.removeAttribute('aria-live'); t.classList.add('metijd'); t.replaceChildren(...regels, voet(j.o)); d.woorden = W; d.dispatchEvent(new Event('gevuld')); d.dispatchEvent(new Event('woorden')); return;
     } catch (e) { console.warn('tekst met tijden', e) }
