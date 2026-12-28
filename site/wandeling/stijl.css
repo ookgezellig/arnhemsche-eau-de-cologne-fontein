@@ -472,7 +472,7 @@ figcaption cite a{display:inline-block;padding:.2rem 0}
 .stuk .los cite a{display:inline;box-shadow:none;text-decoration:underline}
 /* De wandeling */
 .wandelvak{max-width:62rem;margin:2rem 0 .6rem}.wandelkaart{display:block;width:100%;height:auto;font-family:var(--tekst)}.wandelkaart a:hover circle{fill:#9c3026}.wandelknoppen{display:flex;flex-wrap:wrap;gap:.8rem;max-width:none}.haltekm{display:block;font-weight:400;font-size:1rem}.plekken .zeker{margin-top:.5em;font-weight:700}
-.routes{list-style:none;padding:0;margin:1.2rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;max-width:none}.routes li{background:var(--wit);border-top:4px solid var(--rood);padding:1rem 1.1rem;margin:0}.routes li>*{display:block}.routes strong{font:700 1.25rem/1.2 var(--titel);margin-bottom:.4rem}.routes small{font-size:1rem;margin-top:.5rem}
+.routes{list-style:none;padding:0;margin:1.2rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;max-width:none}.routes li{background:var(--wit);border-top:4px solid var(--rood);padding:1rem 1.1rem;margin:0}.routes li>*{display:block}.routes strong{font:700 1.25rem/1.2 var(--titel);margin-bottom:.4rem}.routes small{font-size:1rem;margin:.5rem 0 1rem}.routes li{display:flex;flex-direction:column}.routes li>.knop{align-self:flex-start;margin-top:auto}
 .ophaalkeuze{border-top:1px solid var(--goud)!important;padding:.8rem 0!important}.ophaalkeuze .printkeuze{margin-top:.4rem}.ophaalkeuze h3,.ophaalkeuze p{margin:0 0 .3rem!important}.beeldwaarom{margin:1.2rem 0 .3rem;font-size:1.15rem}.beeldplaats{margin:0}
 @media (max-width:760px){.wandelvak{overflow-x:auto}.wandelkaart{width:46rem}}
 @media (max-width:760px){.verloop li{grid-template-columns:minmax(0,1fr)}}
